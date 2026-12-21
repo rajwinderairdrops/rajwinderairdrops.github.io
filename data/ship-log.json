@@ -86,5 +86,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:46:31+00:00",
+    "message": "docs: record what each EarnKaro short link resolves to\n\nFive share links resolved. Only the Flipkart one is usable for this niche - the\nothers are Myntra, AJIO, AGEasy and Wondergifts, none of which sell cast iron,\nknives or cutting boards. Adding them would send readers to clothing and read as\nan off-topic outbound link.\n\ndocs/11-earnkaro-link-map.md keeps the table, explains the visitretailer versus\nvisitproduct distinction, and lists the steps to mint a product-level link.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]

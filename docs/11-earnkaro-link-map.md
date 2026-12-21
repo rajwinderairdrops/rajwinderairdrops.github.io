@@ -21,6 +21,16 @@ links have to be copied by hand.
 | `ajiio.in/lUyr5jq` | AJIO | Fashion | No |
 | `bitli.in/1JCm9ds` | AGEasy | Senior care | No |
 | `bitli.in/8meWNob` | Wondergifts | Gifting | No |
+| `bitli.in/AcMf5W4` | Hamara Mall | Deals / cosmetics | No |
+| `bitli.in/i8M0ill` | BOBCARD Eterna | Credit card | No |
+| `bitli.in/YarqSCz` | IDFC First | Credit card | No |
+| `bitli.in/boqzi76` | SBM ZET | Credit card | No |
+| `bitli.in/cIWjU4P` | Axis Neo | Credit card | No |
+
+Ten links, one usable. The credit-card offers are EarnKaro's highest-paying
+category and worth real money, but they belong on a personal-finance site. On a
+knife-care article they would be the clearest possible signal that the page is
+written for a commission rather than a reader.
 
 ## Why the fashion and gifting links stay out
 
