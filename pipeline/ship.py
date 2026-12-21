@@ -88,7 +88,10 @@ def wait_for_deploy(urls: list[str], attempts: int = 12) -> list[tuple[str, int 
             return results
         if attempt < attempts:
             time.sleep(20)
-    return results
+    raise SystemExit(
+        f"live site never served build {expected}; last seen {served or 'no stamp'}. "
+        "Pages may not have rebuilt - check the deploy workflow before trusting the push."
+    )
 
 
 def main() -> int:

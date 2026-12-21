@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import path from 'node:path';
 import { config, categoryBySlug } from './config.mjs';
 import { loadPosts, loadPages, authorFor, relatedPosts, tagIndex, searchIndex, ensureDir } from './lib/content.mjs';
@@ -50,7 +51,21 @@ const DIST = path.join(ROOT, 'dist');
 const NOW = new Date();
 // ship.py compares this stamp against the live page: 200s alone do not prove the
 // new build is being served, only that something is.
-config.buildId = process.env.BUILD_ID || NOW.toISOString().replace(/[-:.TZ]/g, '').slice(0, 14);
+// A content hash, not a timestamp or a commit: the local build and the CI build
+// that publishes it must produce the same stamp, or ship.py can never confirm
+// that the page it is checking is the build it just made.
+config.buildId =
+  process.env.BUILD_ID ||
+  (() => {
+    const hash = crypto.createHash('sha256');
+    const dir = path.join(ROOT, 'content/posts');
+    for (const f of fs.readdirSync(dir).sort()) {
+      hash.update(f);
+      hash.update(fs.readFileSync(path.join(dir, f)));
+    }
+    hash.update(fs.readFileSync(path.join(ROOT, 'site/config.mjs')));
+    return hash.digest('hex').slice(0, 12);
+  })();
 const warnings = [];
 
 const posts = loadPosts();

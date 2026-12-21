@@ -198,5 +198,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T19:56:32+00:00",
+    "message": "content: show the real Amazon rating beside every product link\n\n437 product cards across the site now carry the rating and review count the listing actually has, for example 4.4 out of 5, 701 ratings. A reader deciding whether to click had only a product name before. The numbers come from the resolver cache, so nothing is invented, and the section says the figures are as Amazon showed them when the page was last updated because ratings move.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
