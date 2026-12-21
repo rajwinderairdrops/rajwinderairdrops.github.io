@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Maillard_reaction"
   - title: "Cornbread — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cornbread"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "What is cast iron best for?"
     a: "Anything that needs sustained high heat: searing, frying, baking, and shallow braising."

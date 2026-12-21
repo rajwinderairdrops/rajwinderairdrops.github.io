@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cookware_and_bakeware"
   - title: "Passivation — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Passivation"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
+  - title: "Bar Keepers Friend — cleaning stainless steel"
+    url: "https://www.barkeepersfriend.com/how-to-clean-stainless-steel/"
 faq:
   - q: "Can I use steel wool on stainless steel pans?"
     a: "Avoid it for daily cleaning. Coarse steel wool scratches the surface and leaves particles that can rust. Use a nylon scouring pad, or a stainless-safe cleanser for stubborn marks."

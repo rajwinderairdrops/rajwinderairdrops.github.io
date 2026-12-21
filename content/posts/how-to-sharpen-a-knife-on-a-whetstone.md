@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
   - title: "Blade — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Blade"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "How long does it take to sharpen a knife on a whetstone?"
     a: "Ten to fifteen minutes for a knife that is dull but undamaged. A knife with a chipped edge or a badly worn bevel takes longer, because you are removing metal rather than just refining an existing edge."

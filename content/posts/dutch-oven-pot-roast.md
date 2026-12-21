@@ -64,6 +64,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Beef"
   - title: "Collagen — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Collagen"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "What is the best cut for pot roast?"
     a: "Chuck. It has enough collagen to turn into gelatine over a long cook, and enough fat to stay moist."

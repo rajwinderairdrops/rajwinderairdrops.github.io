@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Stainless_steel"
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Can you season a stainless steel pan?"
     a: "Not in any lasting way. Stainless has no porous iron surface for polymerised oil to bond to, so a seasoning layer wipes off. It is used with heat control and fat instead."

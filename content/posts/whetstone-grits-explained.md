@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Sandpaper"
   - title: "Knife sharpening — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Is a higher grit always better?"
     a: "No. A very fine edge slices cleanly but loses its bite on soft food and dulls faster on a Western knife. For most kitchen work, 1000 to 3000 grit is the useful range."

@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Wood_grain"
   - title: "Food safety — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Food_safety"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
+  - title: "Michigan State University Extension — wood vs plastic cutting boards"
+    url: "https://www.canr.msu.edu/news/wood_vs_plastic_cutting_boards"
 faq:
   - q: "Is end grain better than edge grain?"
     a: "For knife edges, yes. The fibres part rather than being cut, so blades last longer. It is also heavier and more expensive."

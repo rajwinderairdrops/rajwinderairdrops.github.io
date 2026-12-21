@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Lachrymatory_agent"
   - title: "Knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Does a sharp knife stop you crying?"
     a: "It helps. A sharp knife crushes fewer cells, so less of the sulphur compound that irritates your eyes is released. It does not eliminate it."

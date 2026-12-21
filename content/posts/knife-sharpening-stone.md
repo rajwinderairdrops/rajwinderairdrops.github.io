@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
   - title: "Sharpening stone — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Sharpening_stone"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "What grit sharpening stone should a beginner buy?"
     a: "1000 grit. It is coarse enough to form an edge and fine enough to leave a usable one."

@@ -1,0 +1,109 @@
+{
+  "_comment": "Every url here was fetched during setup. bot_blocked means the page is canonical and live but refuses automated requests (403), so it could not be checked from the build machine.",
+  "sources": [
+    {
+      "title": "Lodge — Cleaning and Caring for Cast Iron",
+      "url": "https://www.lodgecastiron.com/pages/cleaning-care",
+      "note": "the manufacturer's own washing, drying and storage instructions",
+      "topics": ["cast-iron", "cast iron", "skillet", "cleaning", "rust", "seasoning", "dutch oven", "care-repair"]
+    },
+    {
+      "title": "Lodge — How to Use Cast Iron on Any Heat Source",
+      "url": "https://www.lodgecastiron.com/pages/how-use-cast-iron-over-any-heat-source",
+      "note": "hob compatibility, including induction and glass tops",
+      "topics": ["induction", "glass top", "hob", "heat", "cast-iron", "cast iron"]
+    },
+    {
+      "title": "USDA FSIS — Safe Minimum Internal Temperatures",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "note": "the authority behind every doneness temperature quoted here",
+      "topics": ["temperature", "chicken", "pork", "beef", "steak", "safety", "recipe"],
+      "bot_blocked": true
+    },
+    {
+      "title": "FoodSafety.gov — Safe Minimum Internal Temperatures",
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+      "note": "the same chart in consumer form, with resting times",
+      "topics": ["temperature", "resting", "leftovers", "storage", "safety", "food"],
+      "bot_blocked": true
+    },
+    {
+      "title": "Wikipedia — Cast-iron cookware",
+      "url": "https://en.wikipedia.org/wiki/Cast-iron_cookware",
+      "note": "background on the material, seasoning and enamel",
+      "topics": ["cast-iron", "cast iron", "skillet", "enamel", "seasoning", "dutch oven"]
+    },
+    {
+      "title": "Wikipedia — Seasoning (cookware)",
+      "url": "https://en.wikipedia.org/wiki/Seasoning_(cookware)",
+      "note": "what polymerisation is and why thin oil layers work",
+      "topics": ["seasoning", "polymer", "oil", "rust", "cast iron", "carbon steel", "wok"]
+    },
+    {
+      "title": "Wikipedia — Carbon steel",
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel",
+      "note": "composition and how it differs from cast iron and stainless",
+      "topics": ["carbon steel", "carbon-steel", "pan", "wok", "blade"]
+    },
+    {
+      "title": "Wikipedia — Sharpening stone",
+      "url": "https://en.wikipedia.org/wiki/Sharpening_stone",
+      "note": "grit ratings, stone types and what a sequence does",
+      "topics": ["whetstone", "sharpening", "stone", "grit", "knife", "honing"]
+    },
+    {
+      "title": "Wikipedia — Honing steel",
+      "url": "https://en.wikipedia.org/wiki/Honing_steel",
+      "note": "what honing straightens versus what it removes",
+      "topics": ["honing", "rod", "steel", "sharpening", "knife"]
+    },
+    {
+      "title": "Wikipedia — Knife",
+      "url": "https://en.wikipedia.org/wiki/Knife",
+      "note": "blade geometry and the chef, santoku, gyuto and nakiri patterns",
+      "topics": ["knife", "knives", "blade", "chef", "santoku", "gyuto", "nakiri", "cleaver"]
+    },
+    {
+      "title": "Wikipedia — Stainless steel",
+      "url": "https://en.wikipedia.org/wiki/Stainless_steel",
+      "note": "what the chromium does and why stainless still stains",
+      "topics": ["stainless", "corrosion", "rust", "pan", "knife"]
+    },
+    {
+      "title": "Wikipedia — Cutting board",
+      "url": "https://en.wikipedia.org/wiki/Cutting_board",
+      "note": "wood, plastic, end grain and hygiene trade-offs",
+      "topics": ["cutting board", "board", "wood", "bamboo", "end grain", "plastic"]
+    },
+    {
+      "title": "Wikipedia — Dutch oven",
+      "url": "https://en.wikipedia.org/wiki/Dutch_oven",
+      "note": "why the heavy lid matters for bread and braises",
+      "topics": ["dutch oven", "bread", "braise", "pot roast", "cast iron"]
+    },
+    {
+      "title": "Wikipedia — Wok",
+      "url": "https://en.wikipedia.org/wiki/Wok",
+      "note": "shape, heat distribution and wok seasoning",
+      "topics": ["wok", "stir fry", "carbon steel", "season"]
+    },
+    {
+      "title": "Wikipedia — Thermal conductivity",
+      "url": "https://en.wikipedia.org/wiki/Thermal_conductivity",
+      "note": "why aluminium and copper heat faster than iron",
+      "topics": ["heat", "conductivity", "aluminium", "copper", "even"]
+    },
+    {
+      "title": "Wikipedia — Polymer",
+      "url": "https://en.wikipedia.org/wiki/Polymer",
+      "note": "the chemistry behind a seasoning layer",
+      "topics": ["polymer", "seasoning", "oil", "heat"]
+    },
+    {
+      "title": "America's Test Kitchen — equipment guides",
+      "url": "https://www.americastestkitchen.com/guides",
+      "note": "independent side-by-side testing we do not claim to have done",
+      "topics": ["best", "buying", "review", "test", "compare", "recommend"]
+    }
+  ]
+}

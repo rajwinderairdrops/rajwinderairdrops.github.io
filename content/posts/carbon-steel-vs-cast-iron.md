@@ -22,6 +22,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Thermal_conductivity"
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Is carbon steel better than cast iron?"
     a: "Neither is better. Carbon steel responds faster and weighs less; cast iron holds heat longer and is more forgiving of abuse. Buy the one that matches how you cook."

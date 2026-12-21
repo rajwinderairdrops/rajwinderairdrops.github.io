@@ -33,6 +33,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Santoku"
   - title: "Cleaver (knife) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cleaver"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Can a nakiri cut meat?"
     a: "It can slice boneless meat, but the blade is thin and the tip is flat. It is not designed for it and it will struggle with anything fibrous."

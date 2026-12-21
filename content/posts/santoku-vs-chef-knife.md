@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Chef%27s_knife"
   - title: "Kitchen knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Kitchen_knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Is a santoku better than a chef's knife?"
     a: "Neither is better. The santoku is better for push-cutting and scooping; the chef's knife is better for rocking and detail work. The right answer depends on how you cut."

@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
   - title: "Blade — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Blade"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "How often should I hone a knife?"
     a: "Every two or three uses for a Western knife in regular rotation. More often than that is harmless if the pressure is light; less often means you are cutting with a rolled edge and working harder."

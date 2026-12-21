@@ -1,5 +1,5 @@
 ---
-title: "Whetstone vs Honing Rod vs Pull-Through: What Each One Actually Does"
+title: "Whetstone vs Honing Rod vs Pull-Through: What Each Does"
 description: "Three tools, three different jobs. What a stone, a rod and a pull-through do to the edge — and which one you actually need first."
 slug: "whetstone-vs-honing-rod-vs-pull-through"
 primary_keyword: "whetstone vs honing rod"
@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Sharpening_stone"
   - title: "Knife — Wikipedia (edge and bevel geometry)"
     url: "https://en.wikipedia.org/wiki/Knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Do I need both a whetstone and a honing rod?"
     a: "They do different jobs. A stone grinds a new apex; a rod realigns an existing one. If you cook daily, a smooth rod used weekly plus a stone every month or two is a sensible pair."

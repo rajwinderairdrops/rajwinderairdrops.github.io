@@ -158,5 +158,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T18:44:08+00:00",
+    "message": "affiliate: real product links on 280 placements\n\nArticles used to send readers to an Amazon search page. They now go to the\nproduct the paragraph describes: 75 products resolved, 280 product links across\n90 pages. The 344 search links that could not be matched stay as search links.\n\nresolve_amazon.py reads the search page for a product query, scores the results,\nand only accepts a pick that clears every bar: 4.0 stars, 150 ratings, a price\ninside the band for that kind of item, every long word of the query in the title,\na named brand in the title, and a buy box on the product page.\n\nThe first pass showed why the last two matter. It linked grapeseed oil to olive\noil and a skillet query to a cast iron lid. strict_ok now rejects those, --validate\nre-prunes existing picks, and five further mismatches (a kadai as a wok lid, an\n8-inch lid for a 26cm query) were dropped by hand and recorded as rejected.\n\nAmazon serves a 2.4KB stub to a request without browser headers, so the script\nsends them, is resumable, and writes after every query. data/amazon-picks.json\nkeeps every candidate and rejection as an audit trail.\n\nVerified: 90 pages build, 280 product links, 344 search links, no page lost.\nRe-running --validate is a no-op on the current set.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]

@@ -1,5 +1,5 @@
 ---
-title: "Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late"
+title: "Carbon Steel Pan Rust: Repair It or Replace It?"
 description: "Carbon steel is thinner than cast iron and rusts faster. How to remove rust without pitting the pan, and the habits that stop it returning."
 slug: "carbon-steel-pan-rust-repair"
 primary_keyword: "carbon steel pan rust"
@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Can a rusty carbon steel pan be saved?"
     a: "Almost always yes. Surface rust comes off with steel wool and oil. Even moderate pitting can be sanded back and reseasoned, though the pan will be slightly thinner."

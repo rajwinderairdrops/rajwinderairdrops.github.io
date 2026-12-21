@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Dutch_oven"
   - title: "Braising — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Braising"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Do I need a lid for a cast iron skillet?"
     a: "Only if you braise, bake, or want to stop splatter. For searing and frying, a lid adds nothing."

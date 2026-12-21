@@ -31,7 +31,7 @@ products:
     why: "Ovens lie about temperature; seasoning needs a real 230C or more."
     query: "oven thermometer stainless"
 image_alt: "A cast iron skillet with flaking black seasoning showing bare iron patches"
-seo_title: "Cast Iron Seasoning Flaking: Causes and Fix"
+seo_title: "Cast Iron Seasoning Flaking Off: Causes and Fixes"
 sources:
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
@@ -39,6 +39,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
   - title: "Drying oil — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Drying_oil"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
 faq:
   - q: "Is flaking seasoning dangerous?"
     a: "No. The flakes are polymerised food-safe oil. It is unpleasant, not harmful, but it means the pan needs reseasoning."

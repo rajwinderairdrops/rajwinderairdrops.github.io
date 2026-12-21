@@ -60,6 +60,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
   - title: "Dough — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Dough"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "What size pan for cast iron pizza?"
     a: "A 25-30cm skillet makes a thick, pan-style pizza for two to three people. A 35cm pan makes a thinner one."

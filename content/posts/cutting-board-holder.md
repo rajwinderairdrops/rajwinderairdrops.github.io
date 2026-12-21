@@ -1,5 +1,5 @@
 ---
-title: "Cutting Board Holder: Four Ways to Store a Board Without Warping It"
+title: "Cutting Board Holder: Four Ways to Store a Board Flat"
 description: "A board stored flat warps on one face. Racks, stands, wall mounts and drawer slots compared, plus the free method most kitchens already have."
 slug: "cutting-board-holder"
 primary_keyword: "cutting board holder"
@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Wood_warping"
   - title: "Wood drying — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Wood_drying"
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - title: "Michigan State University Extension — wood vs plastic cutting boards"
+    url: "https://www.canr.msu.edu/news/wood_vs_plastic_cutting_boards"
 faq:
   - q: "How should I store a wooden cutting board?"
     a: "On its edge, vertically, in open air. Flat storage lets one face dry faster than the other, which is what warps it."

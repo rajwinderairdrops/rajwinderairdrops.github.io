@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Grindstone"
   - title: "Honing steel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Honing_steel"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Are pull-through sharpeners bad for knives?"
     a: "They work, but they remove more metal than necessary and cannot follow a bevel precisely. On a good knife that shortens its life."

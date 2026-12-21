@@ -42,6 +42,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Food_safety"
   - title: "Hypochlorite — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Hypochlorite"
+  - title: "Michigan State University Extension — wood vs plastic cutting boards"
+    url: "https://www.canr.msu.edu/news/wood_vs_plastic_cutting_boards"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
 faq:
   - q: "Does vinegar sanitise a cutting board?"
     a: "Vinegar reduces bacteria but is not a certified sanitiser. It is a reasonable low-odour option for wood, where bleach damages the grain."

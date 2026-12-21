@@ -59,6 +59,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
   - title: "Dry aged beef — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Dry-aged_beef"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "What temperature should the pan be for steak?"
     a: "Hot enough that a drop of water beads and skitters, roughly 200-230°C surface temperature. If the steak does not sizzle loudly on contact, the pan is too cool."

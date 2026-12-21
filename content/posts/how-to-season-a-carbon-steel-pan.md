@@ -22,6 +22,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Polymerization"
   - title: "Bluing (steel) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Bluing_(steel)"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "How many rounds of seasoning does a new carbon steel pan need?"
     a: "Three to four thin oven rounds is enough to start cooking. The pan keeps improving for months with use, so do not chase a perfect black finish on day one."

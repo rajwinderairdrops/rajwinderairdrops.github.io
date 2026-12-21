@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Mineral_oil"
   - title: "Wood — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Wood"
+  - title: "Michigan State University Extension — wood vs plastic cutting boards"
+    url: "https://www.canr.msu.edu/news/wood_vs_plastic_cutting_boards"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
 faq:
   - q: "How often should I oil a wooden cutting board?"
     a: "Every three to four weeks for a board in daily use, or whenever water stops beading on the surface. A board that looks dry and pale needs oil."

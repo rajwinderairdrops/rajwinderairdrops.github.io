@@ -1,5 +1,5 @@
 ---
-title: "How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother"
+title: "Strip and Reseason Cast Iron: Lye or Electrolysis?"
 description: "Four ways to take cast iron back to bare metal, honestly compared for effort, safety, and risk — plus how to know if you need to."
 slug: "how-to-strip-and-reseason-cast-iron"
 primary_keyword: "strip and reseason cast iron"
@@ -22,6 +22,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Electrolysis"
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
 faq:
   - q: "Do I really need to strip cast iron to reseason it?"
     a: "Usually not. If the seasoning is patchy but intact, cook with it or add a layer. Strip only when the layer is flaking, sticky, or contaminated."

@@ -45,6 +45,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Grindstone"
   - title: "Honing steel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Honing_steel"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "What is the minimum kit to sharpen a knife?"
     a: "One stone around 1000 grit and something to hold it steady. Everything else is refinement."

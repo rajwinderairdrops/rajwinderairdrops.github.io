@@ -20,6 +20,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Rust — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Rust"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
 faq:
   - q: "Can a rusty cast iron pan be saved?"
     a: "Almost always. Surface rust is iron oxide on top of the metal, not damage to the metal itself. Scrub it off, dry thoroughly, and re-season."

@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Wood_grain"
   - title: "Knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Is plastic more hygienic than wood?"
     a: "Not reliably. Research on knife-scarred surfaces has found bacteria can survive in plastic grooves and be hard to remove, while wood can draw moisture and bacteria below the surface. Both need proper washing; neither is automatically safer."

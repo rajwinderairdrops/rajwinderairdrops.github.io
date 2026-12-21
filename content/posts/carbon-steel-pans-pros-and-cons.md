@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Is carbon steel better than cast iron?"
     a: "Better for anything needing quick heat changes and lighter handling. Worse for searing huge amounts of food and for oven baking."

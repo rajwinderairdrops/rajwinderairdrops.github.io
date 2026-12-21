@@ -1,6 +1,17 @@
 {
   "internal_total": 201,
-  "external_total": 78,
+  "external_total": 88,
   "broken_internal": [],
-  "external_problems": []
+  "external_problems": [
+    {
+      "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+      "status": "blocked",
+      "code": 403
+    },
+    {
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "status": "blocked",
+      "code": 403
+    }
+  ]
 }

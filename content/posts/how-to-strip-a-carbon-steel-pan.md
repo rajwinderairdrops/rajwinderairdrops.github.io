@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
   - title: "Lye — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Lye"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "How often should a carbon steel pan be stripped?"
     a: "Rarely, and ideally never. A well-maintained pan can go decades without stripping. Stripping is for a pan with flaking, sticky or uneven seasoning that cannot be repaired in place."

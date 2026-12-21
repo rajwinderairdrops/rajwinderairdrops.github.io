@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Cookware and bakeware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cookware_and_bakeware"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Is an expensive cast iron skillet better than a cheap one?"
     a: "Not necessarily. A cheap skillet that is flat, correctly sized and well seasoned will cook as well as an expensive one. The differences are surface finish, weight and handle comfort."

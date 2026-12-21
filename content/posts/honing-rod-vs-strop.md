@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
   - title: "Strop — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Strop"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Does a honing rod sharpen a knife?"
     a: "No. It realigns an edge that has rolled. If the edge is worn away, only an abrasive stone restores it."

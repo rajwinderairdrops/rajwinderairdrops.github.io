@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
   - title: "Bread knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Bread_knife"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Can you sharpen a serrated knife with a regular sharpener?"
     a: "Not with a pull-through or an electric sharpener designed for straight edges. Those flatten the teeth. Use a tapered rod or a stone on the flat side."

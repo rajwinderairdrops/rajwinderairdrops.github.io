@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Fond"
   - title: "Maillard reaction — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Maillard_reaction"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
+  - title: "Bar Keepers Friend — cleaning stainless steel"
+    url: "https://www.barkeepersfriend.com/how-to-clean-stainless-steel/"
 faq:
   - q: "Can you deglaze a carbon steel pan?"
     a: "Yes, with water or stock. Wine and vinegar are acidic and will strip a young seasoning, so use them sparingly and re-oil afterwards."

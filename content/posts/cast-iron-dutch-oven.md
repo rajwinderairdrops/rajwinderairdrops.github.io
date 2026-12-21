@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Braising"
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "What size dutch oven should I buy?"
     a: "5 to 6 litres for a family of four. That fits a whole chicken, a 2kg roast, or a large loaf of bread."

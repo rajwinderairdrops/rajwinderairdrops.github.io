@@ -28,7 +28,7 @@ products:
     why: "A reference pan for what healthy carbon steel seasoning looks like."
     query: "de buyer mineral b 24cm frying pan"
 image_alt: "A carbon steel frying pan with an uneven black and bronze seasoned surface"
-seo_title: "Carbon Steel Pan Black: Bluing vs Seasoning vs Burnt Carbon"
+seo_title: "Why Is My Carbon Steel Pan Black? Three Causes"
 sources:
   - title: "Carbon steel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Bluing (steel) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Bluing_(steel)"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Is a black carbon steel pan good?"
     a: "Usually yes. Black is what polymerised oil looks like. The problem is when the black is thick, sticky, or flaking, which is burnt carbon rather than seasoning."
@@ -161,4 +165,3 @@ Cooking a tomato sauce or a wine reduction in a young pan.
 Acid attacks polymerised oil and bare steel alike. A pan with a year of seasoning survives a quick pan sauce; a pan with a month does not. The sauce strips patches back to grey metal, and those patches rust within a day if the pan is not dried and oiled immediately.
 
 If you want to deglaze with wine or vinegar, do it at the end of cooking, quickly, and re-oil afterwards. See [how to deglaze a pan](/how-to-deglaze-a-pan/). For acidic dishes, use stainless.
-

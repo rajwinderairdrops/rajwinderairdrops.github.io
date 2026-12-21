@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Carbon steel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "How long does it take to season a wok?"
     a: "Thirty to sixty minutes for the initial seasoning, then a few weeks of regular cooking to build a genuinely durable layer. A new wok improves noticeably for the first month."

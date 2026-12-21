@@ -1,5 +1,5 @@
 ---
-title: "Why Food Sticks to Stainless Steel Pans (And the Water-Bead Test That Fixes It)"
+title: "Why Food Sticks to Stainless Steel Pans: The Test"
 description: "Stainless has no seasoning to blame, so sticking is pure technique. Preheating, the bead test, fat, and the mistakes that cause 90% of it."
 slug: "why-food-sticks-to-stainless-steel"
 primary_keyword: "food sticks to stainless steel pan"
@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Stainless_steel"
   - title: "Maillard reaction — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Maillard_reaction"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
+  - title: "Bar Keepers Friend — cleaning stainless steel"
+    url: "https://www.barkeepersfriend.com/how-to-clean-stainless-steel/"
 faq:
   - q: "Are stainless steel pans supposed to be non-stick?"
     a: "No, and they never will be. They can be made temporarily non-stick with correct preheating and fat, which is a technique, not a coating."

@@ -1,5 +1,5 @@
 ---
-title: Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet
+title: "Does Soap Ruin Cast Iron? What Actually Changed"
 description: The no-soap rule is real but out of date. What old soap actually did, what modern soap does,
   and the four things that really destroy seasoning.
 slug: does-soap-ruin-cast-iron
@@ -19,12 +19,16 @@ affiliate: false
 image_alt: A cast iron skillet being washed with a small amount of dish soap
 seo_title: Does Soap Ruin Cast Iron? The Myth and the Real Causes
 sources:
-- title: Seasoning (cookware) — Wikipedia
-  url: https://en.wikipedia.org/wiki/Seasoning_(cookware)
-- title: Soap — Wikipedia (history and saponification)
-  url: https://en.wikipedia.org/wiki/Soap
-- title: Cast-iron cookware — Wikipedia
-  url: https://en.wikipedia.org/wiki/Cast-iron_cookware
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: Seasoning (cookware) — Wikipedia
+    url: https://en.wikipedia.org/wiki/Seasoning_(cookware)
+  - title: Soap — Wikipedia (history and saponification)
+    url: https://en.wikipedia.org/wiki/Soap
+  - title: Cast-iron cookware — Wikipedia
+    url: https://en.wikipedia.org/wiki/Cast-iron_cookware
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
 faq:
 - q: Can I wash cast iron with dish soap?
   a: Yes, with a small amount and a quick wash. Modern dish soap does not strip a cured seasoning layer.

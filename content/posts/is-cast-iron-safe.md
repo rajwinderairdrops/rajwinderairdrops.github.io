@@ -22,6 +22,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Iron_poisoning"
   - title: "Rust — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Rust"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
 faq:
   - q: "Does cooking in cast iron add iron to food?"
     a: "Yes, measurably, especially with acidic foods and longer cooking. The amount varies widely but is generally modest and is often considered a benefit for people with low iron intake."

@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
   - title: "Egg as food — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Egg_as_food"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Why do my eggs stick to carbon steel?"
     a: "Usually the pan is not hot enough, or the seasoning is too thin, or both. Cold pan plus cold egg is the classic sticking combination."

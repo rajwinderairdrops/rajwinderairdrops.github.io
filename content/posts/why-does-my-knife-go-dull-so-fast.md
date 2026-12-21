@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Blade"
   - title: "Cutting board — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cutting_board"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "How often should a home cook sharpen a knife?"
     a: "Two to four times a year for a knife used daily, with honing in between. If you are sharpening monthly, something in your routine is damaging the edge faster than normal use would."

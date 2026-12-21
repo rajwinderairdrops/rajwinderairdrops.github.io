@@ -22,6 +22,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Grind"
   - title: "Mohs scale of mineral hardness — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Mohs_scale"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "How often should I sharpen a kitchen knife?"
     a: "A home cook using one knife daily needs a real sharpening every two to three months, with honing in between. Professional kitchens sharpen weekly."

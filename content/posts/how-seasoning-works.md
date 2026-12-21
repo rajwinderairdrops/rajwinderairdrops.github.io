@@ -22,6 +22,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Drying_oil"
   - title: "Cross-link — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cross-link"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Is seasoning a coating or part of the metal?"
     a: "It is a separate layer of polymerised oil that bonds to the metal surface. It is not absorbed into the iron, and it can be removed with lye or abrasion."

@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Leidenfrost_effect"
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
 faq:
   - q: "Why does food still stick to my seasoned cast iron?"
     a: "Usually temperature. A pan that is not hot enough lets protein bond to the metal before it can release. Seasoning helps, but heat is the larger factor."

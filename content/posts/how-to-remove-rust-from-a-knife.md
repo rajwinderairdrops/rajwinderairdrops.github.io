@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Passivation"
   - title: "Patina — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Patina"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Does rust make a knife unsafe to use?"
     a: "Surface rust is iron oxide and is not toxic. Remove it because it damages the edge and tastes metallic, not because it is dangerous. Pitting that traps food residue is the case worth taking seriously."

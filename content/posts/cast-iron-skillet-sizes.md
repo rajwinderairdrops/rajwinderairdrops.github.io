@@ -1,5 +1,5 @@
 ---
-title: "Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For"
+title: "Cast Iron Skillet Sizes: What 20 to 35cm Are For"
 description: "Most people buy one skillet and spend years cooking badly in it. The size decides what the pan can do, not the brand or the price."
 slug: "cast-iron-skillet-sizes"
 primary_keyword: "cast iron skillet sizes"
@@ -42,6 +42,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Maillard_reaction"
   - title: "Thermal mass — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Thermal_mass"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "What size cast iron skillet is most useful?"
     a: "26cm for one or two people, 30cm for a family. If you can only own one, 30cm is the safer choice because crowding is harder to fix than empty space."

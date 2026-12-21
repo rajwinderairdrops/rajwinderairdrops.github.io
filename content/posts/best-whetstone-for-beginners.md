@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
   - title: "Aluminium oxide — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Aluminium_oxide"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "What grit should a beginner buy?"
     a: "A combination stone with 400 on one side and 1000 on the other, or 1000 and 3000. The 1000 side does the sharpening; the other side handles damage or refinement."

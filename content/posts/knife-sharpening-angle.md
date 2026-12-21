@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Sharpening_stone"
   - title: "Knife — Wikipedia (blade geometry and edge sections)"
     url: "https://en.wikipedia.org/wiki/Knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Is 15 or 20 degrees better for a kitchen knife?"
     a: "Neither is better in isolation. A 15° per side edge cuts more easily and dulls faster; 20° per side is more durable and suits heavier use. Match the angle to the steel and to what you cut."

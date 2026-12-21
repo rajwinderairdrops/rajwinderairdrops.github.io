@@ -42,6 +42,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Polymerization — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Polymerization"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
 faq:
   - q: "Can I use soap on cast iron?"
     a: "Yes. Modern washing-up liquid does not strip polymerised seasoning. Lye-based soap did, and that is where the old advice came from."

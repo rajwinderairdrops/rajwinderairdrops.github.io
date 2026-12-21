@@ -1,5 +1,5 @@
 ---
-title: "Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?"
+title: "Carbon Steel vs Stainless Knives: Which Holds an Edge?"
 description: "Carbon steel takes a keener edge and stains; stainless resists rust and holds it longer. What each means in a real kitchen."
 slug: "carbon-steel-vs-stainless-steel-knife"
 primary_keyword: "carbon steel vs stainless steel knife"
@@ -12,7 +12,7 @@ status: "published"
 featured: false
 affiliate: false
 image_alt: "Two chef's knives, one carbon steel and one stainless, on a wooden board"
-seo_title: "Carbon Steel vs Stainless Steel Knives: An Honest Comparison"
+seo_title: "Carbon Steel vs Stainless Steel Knife: Edge Retention"
 sources:
   - title: "Carbon steel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Stainless_steel"
   - title: "Knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Do carbon steel knives rust easily?"
     a: "Yes, if left wet. They need drying immediately after washing and a thin film of oil for storage. A patina forms with use and gives partial protection, but it is not rust-proof."

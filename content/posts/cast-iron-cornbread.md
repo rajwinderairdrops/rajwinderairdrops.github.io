@@ -62,6 +62,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cornmeal"
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "Why is my cornbread dry and crumbly?"
     a: "Too much cornmeal relative to flour, too long in the oven, or no fat. Cornmeal absorbs water slowly, so the batter needs a rest before baking."

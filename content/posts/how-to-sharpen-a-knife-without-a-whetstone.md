@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Sharpening_stone"
   - title: "Mohs scale of mineral hardness — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Mohs_scale"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Does the bottom of a mug really sharpen a knife?"
     a: "It hones and lightly sharpens. The unglazed ring is aluminium oxide, which is harder than knife steel, so it removes a little metal. It is a stopgap, not a replacement for a stone."

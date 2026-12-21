@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
   - title: "Per- and polyfluoroalkyl substances — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Per-_and_polyfluoroalkyl_substances"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Is cast iron healthier than non-stick?"
     a: "Cast iron has no coating to degrade, and it adds a small amount of dietary iron to food. Non-stick coatings are safe when used within their temperature limits, but they do wear and should be replaced once scratched."

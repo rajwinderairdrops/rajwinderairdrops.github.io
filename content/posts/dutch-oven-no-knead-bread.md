@@ -58,6 +58,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Yeast"
   - title: "Dutch oven — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Dutch_oven"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "Do I need a Dutch oven for no-knead bread?"
     a: "Not strictly, but it is the difference between a flat loaf and a tall one. The sealed pot traps steam, which lets the crust stay soft long enough for the dough to expand."

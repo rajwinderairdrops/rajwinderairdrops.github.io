@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-21T18:44:51.153Z",
+  "builtAt": "2026-12-21T18:55:32.414Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
   "publishedPosts": 81,
   "pages": 7,
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "tags": 120,
+  "tags": 121,
   "warnings": [],
   "posts": [
     {
@@ -105,7 +105,7 @@
     },
     {
       "slug": "carbon-steel-pan-rust-repair",
-      "title": "Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late",
+      "title": "Carbon Steel Pan Rust: Repair It or Replace It?",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1080,
@@ -135,7 +135,7 @@
     },
     {
       "slug": "carbon-steel-vs-stainless-steel-knife",
-      "title": "Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?",
+      "title": "Carbon Steel vs Stainless Knives: Which Holds an Edge?",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1050,
@@ -215,7 +215,7 @@
     },
     {
       "slug": "cast-iron-skillet-sizes",
-      "title": "Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For",
+      "title": "Cast Iron Skillet Sizes: What 20 to 35cm Are For",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1492,
@@ -275,7 +275,7 @@
     },
     {
       "slug": "cutting-board-holder",
-      "title": "Cutting Board Holder: Four Ways to Store a Board Without Warping It",
+      "title": "Cutting Board Holder: Four Ways to Store a Board Flat",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1094,
@@ -295,7 +295,7 @@
     },
     {
       "slug": "does-soap-ruin-cast-iron",
-      "title": "Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet",
+      "title": "Does Soap Ruin Cast Iron? What Actually Changed",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1087,
@@ -325,10 +325,10 @@
     },
     {
       "slug": "honing-rod-vs-whetstone",
-      "title": "Honing Rod vs Whetstone: They Do Different Jobs",
+      "title": "Honing vs Sharpening: Which One Does Your Knife Need?",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1041,
+      "words": 1057,
       "category": "knives",
       "hasImage": true,
       "hasSources": true
@@ -564,16 +564,6 @@
       "hasSources": true
     },
     {
-      "slug": "how-to-strip-and-reseason-cast-iron",
-      "title": "How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother",
-      "published": "2026-12-21",
-      "updated": "2026-12-21",
-      "words": 1112,
-      "category": "cast-iron",
-      "hasImage": true,
-      "hasSources": true
-    },
-    {
       "slug": "how-to-tell-if-a-knife-is-sharp",
       "title": "How to Tell If a Knife Is Sharp: Five Safe Tests",
       "published": "2026-12-21",
@@ -764,6 +754,16 @@
       "hasSources": true
     },
     {
+      "slug": "how-to-strip-and-reseason-cast-iron",
+      "title": "Strip and Reseason Cast Iron: Lye or Electrolysis?",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1112,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "whetstone-grits-explained",
       "title": "Whetstone Grits Explained: Which Grit Do You Actually Need?",
       "published": "2026-12-21",
@@ -785,7 +785,7 @@
     },
     {
       "slug": "why-food-sticks-to-stainless-steel",
-      "title": "Why Food Sticks to Stainless Steel Pans (And the Water-Bead Test That Fixes It)",
+      "title": "Why Food Sticks to Stainless Steel Pans: The Test",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1145,
@@ -815,7 +815,7 @@
     },
     {
       "slug": "whetstone-vs-honing-rod-vs-pull-through",
-      "title": "Whetstone vs Honing Rod vs Pull-Through: What Each One Actually Does",
+      "title": "Whetstone vs Honing Rod vs Pull-Through: What Each Does",
       "published": "2026-12-20",
       "updated": "2026-12-21",
       "words": 1315,
@@ -825,7 +825,7 @@
     },
     {
       "slug": "why-food-sticks-to-carbon-steel",
-      "title": "Why Food Sticks to Carbon Steel (And Why Seasoning Is Rarely the Cause)",
+      "title": "Why Food Sticks to Carbon Steel (It Is Rarely Seasoning)",
       "published": "2026-12-20",
       "updated": "2026-12-21",
       "words": 1205,

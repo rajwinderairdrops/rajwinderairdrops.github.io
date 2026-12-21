@@ -42,6 +42,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Is carbon steel better than non-stick for a wok?"
     a: "Yes for high heat. Non-stick coatings break down above about 260C, which is exactly where wok cooking happens."

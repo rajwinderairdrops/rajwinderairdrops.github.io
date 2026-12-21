@@ -20,6 +20,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Polymerization — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Polymerization"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
 faq:
   - q: "What temperature should I season cast iron at?"
     a: "Around 230–250°C (450–480°F), above the oil's smoke point but below the temperature at which the polymer breaks down. Seasoning at too low a temperature produces a sticky layer."

@@ -1,5 +1,5 @@
 ---
-title: "Why Food Sticks to Carbon Steel (And Why Seasoning Is Rarely the Cause)"
+title: "Why Food Sticks to Carbon Steel (It Is Rarely Seasoning)"
 description: "Sticking is a temperature problem far more often than a seasoning problem. The water-bead test, preheating, and the four real causes."
 slug: "why-food-sticks-to-carbon-steel"
 primary_keyword: "food sticks to carbon steel"
@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Maillard reaction — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Maillard_reaction"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Should I season my carbon steel pan again if food sticks?"
     a: "Usually not. Add a thin layer if the pan looks dry, but check your preheat and your fat first. A sticky pan is often a cold pan."

@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Wood_finishing"
   - title: "Cutting board — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cutting_board"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "What oil should I use on a cutting board?"
     a: "Food-grade mineral oil, or a mineral oil and beeswax blend. Both are cheap, odourless and never go rancid."

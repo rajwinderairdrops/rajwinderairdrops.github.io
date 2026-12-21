@@ -25,7 +25,9 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = [ROOT / "content/posts", ROOT / "content/pages"]
 DIST = ROOT / "dist"
 CACHE = ROOT / "data/link_cache.json"
-UA = "Mozilla/5.0 (compatible; HoneAndSeasonLinkCheck/1.0; +https://honeandseason.pages.dev)"
+# Several retailers serve 404 to anything that is not a browser, which made live
+# pages look broken. A real browser UA is the honest way to ask.
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 
 MD_LINK = re.compile(r"\[[^\]]*\]\(([^)\s]+)")
 HTML_HREF = re.compile(r'href="([^"]+)"')

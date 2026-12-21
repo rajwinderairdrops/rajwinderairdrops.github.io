@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cutting_board"
   - title: "Chef's knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Chef%27s_knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Is a sharp knife safer than a dull one?"
     a: "Yes. A dull knife needs force, force slips, and a slip with force cuts deep. A sharp knife goes where you aim it."

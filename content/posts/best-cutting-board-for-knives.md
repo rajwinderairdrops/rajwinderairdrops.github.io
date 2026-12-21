@@ -45,6 +45,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/High-density_polyethylene"
   - title: "Bamboo — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Bamboo"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Is wood or plastic better for knives?"
     a: "Wood is gentler on an edge because it gives slightly under the blade. Plastic is easier to sanitise and can go in a dishwasher."

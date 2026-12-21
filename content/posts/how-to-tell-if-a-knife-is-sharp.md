@@ -20,6 +20,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Blade"
   - title: "Sharpening stone — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Sharpening_stone"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Does a sharp knife cut paper better than a dull one?"
     a: "Usually, but not always. Paper tests uniformity along the edge. A knife can slice paper and still slide on a tomato if the edge is too polished to bite."

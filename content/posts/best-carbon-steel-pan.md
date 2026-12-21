@@ -12,7 +12,7 @@ status: "published"
 featured: false
 affiliate: false
 image_alt: "Three carbon steel pans of different thicknesses and handle styles"
-seo_title: "How to Choose a Carbon Steel Pan: A Buying Framework"
+seo_title: "Best Carbon Steel Pan: What Actually Matters"
 sources:
   - title: "Carbon steel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cookware_and_bakeware"
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "What thickness should a carbon steel pan be?"
     a: "2.5–3mm for most cooking. Thinner pans heat faster but warp and develop hot spots; thicker pans hold heat better but are heavy and slow to respond."

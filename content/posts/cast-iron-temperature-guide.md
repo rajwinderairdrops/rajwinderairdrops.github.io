@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Leidenfrost_effect"
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
 faq:
   - q: "What temperature should a cast iron pan be for searing?"
     a: "Around 200-230C surface temperature. Water should bead and skitter rather than sizzle away."
@@ -164,4 +168,3 @@ Put a 30cm skillet on medium-high for five minutes. Water skitters. Add oil, wai
 The first steak goes in and the pan drops perhaps 30°C on contact. It recovers within a minute. If you add the second steak immediately, the pan drops again and both steaks steam instead of searing.
 
 That is why the instruction is always "cook in batches". The pan needs a minute between batches to come back up, and cast iron takes that minute whether you want it to or not.
-

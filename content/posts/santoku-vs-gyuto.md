@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Chef%27s_knife"
   - title: "Japanese kitchen knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Japanese_kitchen_knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Is a gyuto better than a santoku?"
     a: "Neither is better. The gyuto rocks and has a pointed tip; the santoku push-cuts and has a flat profile. The right one depends on how you cut."

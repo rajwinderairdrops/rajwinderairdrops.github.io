@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Japanese_kitchen_knife"
   - title: "Kitchen knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Kitchen_knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "What is a santoku knife used for?"
     a: "Vegetables, fish and sliced meat. The flat profile suits straight chopping rather than rocking."

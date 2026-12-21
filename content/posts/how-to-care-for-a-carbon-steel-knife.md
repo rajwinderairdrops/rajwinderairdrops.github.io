@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Patina"
   - title: "Rust — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Rust"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Will a carbon steel knife rust if I look after it properly?"
     a: "It can still spot if left wet, but it will not rust through. The patina that develops from regular use is a stable oxide layer that slows further corrosion considerably."

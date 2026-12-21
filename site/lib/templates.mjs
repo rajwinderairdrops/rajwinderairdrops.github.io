@@ -484,7 +484,16 @@ export function gearBlock(post, gear) {
 }
 
 export function articleTemplate({ config, post, html, toc, related, prev, next, crumbs, author, gear, ads = {} }) {
-  const shareUrl = encodeURIComponent(`${config.url}/${post.slug}/`);
+  // The disclosure has to follow the links, not a frontmatter flag. A gear block
+  // renders on every article regardless of that flag, so deriving it from the
+  // flag alone left 45 articles showing affiliate links with no disclosure.
+  const gearHtml = gearBlock(post, gear);
+  const hasAffiliate =
+    Boolean(post.affiliate) ||
+    Boolean(gearHtml.trim()) ||
+    html.includes('rel="sponsored');
+  const shareUrl = encodeURIComponent(`${config.url}
+/${post.slug}/`);
   const shareTitle = encodeURIComponent(post.title);
   const faqHtml = post.faq?.length
     ? `<section class="faq" aria-labelledby="faq-title">
@@ -525,7 +534,7 @@ ${crumbs}
     </div>
   </header>
   ${post.image ? `<figure class="post__figure"><img src="${esc(post.image)}" alt="${esc(post.imageAlt || post.title)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>` : ''}
-  ${post.affiliate ? `<p class="disclosure">${esc(config.affiliate.disclosure)}</p>` : ''}
+  ${hasAffiliate ? `<p class="disclosure">${esc(config.affiliate.disclosure)}</p>` : ''}
   ${tocBlock(toc)}
   ${ads.top || ''}
   <div class="prose">
@@ -554,7 +563,7 @@ ${html}
     </div>
   </footer>
   ${commentsBlock(config, post)}
-  ${gearBlock(post, gear)}
+  ${gearHtml}
   <nav class="post__pager" aria-label="More articles">
     ${prev ? `<a class="pager__item" href="/${esc(prev.slug)}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}
     ${next ? `<a class="pager__item pager__item--next" href="/${esc(next.slug)}/"><span>Next</span>${esc(next.title)}</a>` : '<span></span>'}

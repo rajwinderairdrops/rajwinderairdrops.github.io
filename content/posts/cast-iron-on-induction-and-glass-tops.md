@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
   - title: "Thermal shock — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Thermal_shock"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Lodge — Using Cast Iron on Any Heat Source"
+    url: "https://www.lodgecastiron.com/pages/how-use-cast-iron-over-any-heat-source"
 faq:
   - q: "Will cast iron scratch an induction hob?"
     a: "It can, if the base is rough or you slide the pan. Induction surfaces are glass ceramic, which is softer than iron. Lift rather than slide, and check the base for burrs."

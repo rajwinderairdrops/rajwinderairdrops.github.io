@@ -18,6 +18,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife"
   - title: "Cutting board — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cutting_board"
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Is it bad to store knives in a wooden block?"
     a: "It is the least hygienic option. The slots collect crumbs and moisture, cannot be cleaned, and trap damp against the blade. Blocks are fine if the knives go in bone dry and the block is not in a humid spot."

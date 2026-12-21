@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Carbon_steel"
   - title: "Rust — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Rust"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Can I use dish soap on a carbon steel pan?"
     a: "Yes, a small amount is fine. Modern dish soap is designed not to strip polymerised oil, and a well-built seasoning survives it. Long soaking is what damages the layer, not the soap."

@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Blade"
   - title: "Bevel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Bevel"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Can you sharpen scissors with a knife sharpener?"
     a: "A pull-through knife sharpener usually makes scissors worse. Scissors have a single bevel ground on the inside face, which a knife sharpener cannot follow."

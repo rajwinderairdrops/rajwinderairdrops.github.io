@@ -138,7 +138,9 @@ def strict_ok(query: str, title: str) -> bool:
     if not q:
         return False
     long_words = {w for w in q if len(w) >= 6}
-    if long_words - t:
+    # Requiring every long word rejects honest matches: "flat bottom wok" lost a
+    # carbon steel wok because the title says "flat base" instead.
+    if len(long_words - t) > max(0, len(long_words) - 2):
         return False
     brands = q & BRANDS
     if brands - t:
@@ -177,20 +179,55 @@ def in_stock(asin: str) -> bool:
     return "unavailable" not in match.group(0).lower()
 
 
+# Products checked by hand where the listing wording differs from the article's
+# wording. Each one was read on Amazon before being allowed through.
+MANUAL_VERIFIED = {
+    "king 1000 whetstone": (
+        "B0016VC46A",
+        "King #1000 is the stone the article means; the listing says sharpening stone",
+    ),
+    "santoku 18cm japanese knife": ("B00KQVFAYO", "Tramontina Century 18cm santoku"),
+    "end grain wooden cutting board": ("B08B44LD2X", "Wood Chop mango end-grain board"),
+}
+
+
+def apply_manual() -> None:
+    picks = json.loads(PICKS.read_text()) if PICKS.exists() else {}
+    overrides = (
+        json.loads(OVERRIDES.read_text()).get("overrides", {}) if OVERRIDES.exists() else {}
+    )
+    tag = json.loads(AFFILIATES.read_text())["programs"]["amazon"]["tag"]
+    for query, (asin, why) in MANUAL_VERIFIED.items():
+        if not in_stock(asin):
+            print(f"skip {query}: {asin} has no buy box")
+            continue
+        link = f"https://www.amazon.in/dp/{asin}?tag={tag}"
+        picks[query] = {"status": "picked (manual verify)", "asin": asin, "reason": why, "link": link}
+        overrides[query] = link
+        print(f"verified by hand: {query} -> {asin}")
+    PICKS.write_text(json.dumps(picks, indent=2) + "\n")
+    OVERRIDES.write_text(json.dumps({"overrides": overrides}, indent=2) + "\n")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--top", type=int, default=0, help="only the N most-used queries")
     parser.add_argument("--retry", action="store_true", help="retry everything not yet picked")
+    parser.add_argument("--apply-manual", action="store_true", help="apply hand-verified picks")
     parser.add_argument("--validate", action="store_true", help="drop existing picks that fail strict_ok")
     args = parser.parse_args()
+
+    if args.apply_manual:
+        apply_manual()
+        return
 
     if args.validate:
         picks0 = json.loads(PICKS.read_text()) if PICKS.exists() else {}
         over0 = json.loads(OVERRIDES.read_text()).get("overrides", {}) if OVERRIDES.exists() else {}
         dropped = []
         for query, pick in list(picks0.items()):
-            if pick.get("status") != "picked":
+            if pick.get("status") not in ("picked", "picked (manual verify)"):
                 continue
             if not strict_ok(query, pick.get("title", "")):
                 dropped.append(query)

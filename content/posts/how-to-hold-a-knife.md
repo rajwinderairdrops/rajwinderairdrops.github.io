@@ -20,6 +20,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife"
   - title: "Knife safety — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Kitchen_knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Is the pinch grip really better than holding the handle?"
     a: "Yes, for control. Gripping the blade at the bolster puts the knife in line with your forearm and gives fine control over the tip. Holding the handle puts the pivot point far from the blade."

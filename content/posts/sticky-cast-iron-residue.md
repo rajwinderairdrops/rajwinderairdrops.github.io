@@ -12,7 +12,7 @@ status: "published"
 featured: false
 affiliate: false
 image_alt: "A cast iron skillet with a glossy tacky patch visible on the cooking surface"
-seo_title: "Sticky Cast Iron: Why It Happens and How to Fix It"
+seo_title: "Sticky Cast Iron Residue: Why and How to Fix It"
 sources:
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
@@ -20,6 +20,8 @@ sources:
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
   - title: "Drying oil — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Drying_oil"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
 faq:
   - q: "Can I cook on a sticky cast iron pan?"
     a: "You can, but food will stick and the layer will keep degrading. It is worth fixing first, and the fix usually takes one baking session."

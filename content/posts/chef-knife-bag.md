@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Chef%27s_knife"
   - title: "Textile — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Textile"
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Do I need a knife bag at home?"
     a: "No. A magnetic strip or a drawer insert is better at home. A bag is for carrying knives out of the house."

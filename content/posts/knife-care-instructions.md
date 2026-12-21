@@ -39,6 +39,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
   - title: "Blade — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Blade"
+  - title: "FoodSafety.gov — Safe Minimum Internal Temperatures"
+    url: "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Should I wash knives in the dishwasher?"
     a: "No. Heat, detergent and movement against other items damage the edge and the handle."

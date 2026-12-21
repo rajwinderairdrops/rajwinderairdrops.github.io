@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Rust"
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
+  - title: "Lodge — Cleaning and Caring for Cast Iron"
+    url: "https://www.lodgecastiron.com/pages/cleaning-care"
+  - title: "All-Clad — cookware care and use"
+    url: "https://www.all-clad.com/care-use"
 faq:
   - q: "Is a rusty cast iron pan safe to use?"
     a: "Surface rust is iron oxide and is not toxic in the amounts involved, but it tastes bad and the pan will keep rusting. Remove it and reseason before cooking. Deep pitting that traps rust is a different matter."

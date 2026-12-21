@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Chef%27s_knife"
   - title: "Knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "Are Japanese knives better than Western knives?"
     a: "They are different, not better. Japanese knives take a finer edge and cut more precisely; Western knives are tougher, more forgiving of poor technique and heavy tasks, and easier to maintain."

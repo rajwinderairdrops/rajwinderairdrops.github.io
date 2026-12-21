@@ -42,6 +42,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Chef%27s_knife"
   - title: "Knife — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife"
+  - title: "USDA FSIS — Safe Minimum Internal Temperatures"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
 faq:
   - q: "Is a knife set better than buying individually?"
     a: "Usually not. Sets are priced on piece count, so the filler knives are what you are paying for. Three good knives cost less than a fourteen-piece set of the same quality."

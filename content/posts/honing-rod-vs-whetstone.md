@@ -1,10 +1,10 @@
 ---
-title: "Honing Rod vs Whetstone: They Do Different Jobs"
+title: "Honing vs Sharpening: Which One Does Your Knife Need?"
 description: "A rod realigns a rolled edge in ten seconds. A stone removes metal and creates a new edge. Using one when you need the other is why knives stay dull."
 slug: "honing-rod-vs-whetstone"
-primary_keyword: "honing rod vs whetstone"
+primary_keyword: "honing vs sharpening"
 category: "knives"
-tags: ["honing rod", "whetstone", "sharpening", "knife care", "comparison"]
+tags: ["honing rod", "whetstone", "sharpening", "knife care", "honing vs sharpening"]
 author: "editorial-team"
 published: 2026-12-21
 updated: 2026-12-21
@@ -28,7 +28,7 @@ products:
     why: "Removes the last of the burr after the finishing stone."
     query: "leather knife strop"
 image_alt: "A ceramic honing rod and a water whetstone side by side on a worktop"
-seo_title: "Honing Rod vs Whetstone: When to Use Each"
+seo_title: "Honing vs Sharpening: Which One Does Your Knife Need?"
 sources:
   - title: "Knife sharpening — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"
@@ -36,6 +36,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Honing_steel"
   - title: "Grindstone — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Grindstone"
+  - title: "Korin — Knife care"
+    url: "https://www.korin.com/knife-care"
+  - title: "Korin — Sharpening stones"
+    url: "https://www.korin.com/sharpening-stones"
 faq:
   - q: "Can a honing rod sharpen a knife?"
     a: "Not meaningfully. A rod realigns a rolled edge. Once the edge is worn away, only abrasive sharpening restores it."
@@ -45,7 +49,7 @@ faq:
     a: "Usually not. Their harder, thinner edges chip rather than roll, and a steel rod can make it worse. Use a stone."
 ---
 
-A honing rod and a whetstone are sold as if they are alternatives. They are not. One realigns an edge; the other creates a new one.
+Honing and sharpening get used as if they mean the same thing. They do not. Honing realigns an edge that has rolled. Sharpening grinds away metal to make a new one. Which you need depends on what actually happened to the blade.
 
 Using a rod when you need a stone is why people say "I sharpen my knife every week and it is still dull". Using a stone every week is why people wear out knives years early.
 

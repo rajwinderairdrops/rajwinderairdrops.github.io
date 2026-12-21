@@ -20,6 +20,10 @@ sources:
     url: "https://en.wikipedia.org/wiki/Cookware_and_bakeware"
   - title: "Stainless steel — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Stainless_steel"
+  - title: "Lodge — Using Cast Iron on Any Heat Source"
+    url: "https://www.lodgecastiron.com/pages/how-use-cast-iron-over-any-heat-source"
+  - title: "America's Test Kitchen — equipment reviews"
+    url: "https://www.americastestkitchen.com/equipment_reviews"
 faq:
   - q: "How do I test if a pan works on induction?"
     a: "Put a magnet on the base. If it sticks firmly, the pan will work. If it barely holds or slides off, it will not heat properly."
