@@ -150,5 +150,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T18:12:43+00:00",
+    "message": "affiliate: turn an Amazon product URL into a tagged link\n\nApproval is through, so the question is no longer whether links work but whether\nthey land on a product page. A search link makes the reader choose again;\n/dp/ASIN goes straight to the thing the article just described.\n\namazon_link.py takes a pasted product URL or a bare ASIN and emits the tagged\nlink, optionally wiring it to a product query so every article using that product\npicks it up. Pasting the address bar is enough - no SiteStripe, no share sheet.\n\nAmazon blocks scripted access to product pages (a 200 with a 2.4KB stub and no\nASINs), so the ASIN has to come from someone who can see the page. Everything\nafter that is mechanical, which is what this script removes.\n\nVerified end to end: linked an ASIN to a query, built, confirmed the /dp/ link\nrendered in the article, removed the override, confirmed 0 leftovers.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
