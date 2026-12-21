@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-21T16:26:02.664Z",
+  "builtAt": "2026-12-21T16:39:17.969Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 64,
+  "publishedPosts": 68,
   "pages": 7,
   "categories": [
     {
@@ -27,12 +27,12 @@
     {
       "slug": "buying-guides",
       "name": "Buying Guides",
-      "count": 12
+      "count": 14
     },
     {
       "slug": "care-repair",
       "name": "Care & Repair",
-      "count": 5
+      "count": 7
     },
     {
       "slug": "techniques",
@@ -40,9 +40,19 @@
       "count": 0
     }
   ],
-  "tags": 101,
+  "tags": 106,
   "warnings": [],
   "posts": [
+    {
+      "slug": "best-carbon-steel-wok",
+      "title": "Best Carbon Steel Wok: Shape, Gauge and the Handle That Matters",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1257,
+      "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "best-cast-iron-skillet",
       "title": "Best Cast Iron Skillet: How to Choose One That Lasts",
@@ -124,6 +134,16 @@
       "hasSources": true
     },
     {
+      "slug": "cast-iron-cleaning-mistakes",
+      "title": "Cast Iron Cleaning Mistakes That Ruin Seasoning",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1390,
+      "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "cast-iron-cornbread",
       "title": "Cast Iron Cornbread: The Preheated-Pan Trick",
       "published": "2026-12-21",
@@ -170,6 +190,16 @@
       "updated": "2026-12-21",
       "words": 1053,
       "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "cast-iron-skillet-sizes",
+      "title": "Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1492,
+      "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
     },
@@ -379,6 +409,16 @@
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1023,
+      "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-sanitize-a-cutting-board",
+      "title": "How to Sanitize a Cutting Board (Wood, Plastic and Bamboo)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1401,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true
