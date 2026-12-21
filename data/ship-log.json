@@ -182,5 +182,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T19:22:31+00:00",
+    "message": "content: five or more working product links in every article\n\n44 articles had no products of their own and fell back to a category default, so some showed two affiliate links and many showed the same generic pair. Each now has a topic-matched set of five or six, ordered by price because a percentage commission earns more on the dearer item, but only among products that fit the article.\n\nThe build had a real defect behind a visible symptom: the internal-link pass ran before gear markers were expanded, so it linked a phrase inside a gear marker and that anchor ended up percent-encoded in the Amazon URL. Markers are protected now and the corrupted scraper query is gone.\n\n28 articles pointed at products that never resolved, which rendered as bare search links. Those entries are dropped and topped up from the same cluster, and sync_links.py keeps the resolver cache and the build override map in step.\n\n23 articles gave temperatures in Celsius only; 87 figures now carry Fahrenheit in brackets. Contact email and privacy copy point at the real address and URL.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
