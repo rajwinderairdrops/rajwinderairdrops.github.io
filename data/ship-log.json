@@ -142,5 +142,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T18:00:59+00:00",
+    "message": "docs: Amazon application is pending - plan the 180 days\n\nThe Associates email confirms the ID and that the application is not yet\napproved. Approval needs three qualified sales inside 180 days, and the clock\ndoes not pause. Personal or solicited purchases do not count and would endanger\nthe account, so the only lever is readers who are already shopping.\n\npipeline/commercial_priority.py scores all 81 articles on buying intent - decision\nlanguage, price, comparison, and how many products each page offers. The top ten\nare the ones to get indexed and pinned first.\n\nTop of the list: cast-iron-skillet-sizes (10), best-whetstone-for-beginners,\nbest-carbon-steel-pan, knife-sharpening-kit (9 each). All carry ten to fifteen\naffiliate links already, verified against the built pages.\n\ndocs/13-amazon-approval-plan.md sets out the phasing, the fallback if the window\ncloses with one sale short, and what the plan refuses to do.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
