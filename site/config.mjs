@@ -78,6 +78,8 @@ export const config = {
     cloudflareToken: process.env.CF_WEB_ANALYTICS_TOKEN || '',
     ga4: process.env.GA4_ID || '',
     searchConsoleVerification: process.env.GSC_VERIFICATION || '',
+    pinterestVerification:
+      process.env.PINTEREST_VERIFICATION || '55ae91781042949c63adca78aed9ce6d',
   },
   adsense: {
     client: process.env.ADSENSE_CLIENT || '',

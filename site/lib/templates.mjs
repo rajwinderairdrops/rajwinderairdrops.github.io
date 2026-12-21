@@ -141,6 +141,7 @@ export function seoHead({
 <meta name="theme-color" content="${config.themeColor}">
 <meta name="color-scheme" content="light dark">
 ${config.analytics.searchConsoleVerification ? `<meta name="google-site-verification" content="${esc(config.analytics.searchConsoleVerification)}">` : ''}
+${config.analytics.pinterestVerification ? `<meta name="p:domain_verify" content="${esc(config.analytics.pinterestVerification)}">` : ''}
 <meta name="cuelinks-verification" content="VERIFY-CL-FFTJKKXF">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png">
