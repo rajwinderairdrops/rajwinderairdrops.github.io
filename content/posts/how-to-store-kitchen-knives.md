@@ -133,3 +133,5 @@ If a drawer is the only option, put a non-slip liner in it and use guards on eve
 That setup protects an edge as well as a magnetic strip. It just takes thirty seconds longer to put a knife away, which is why most people eventually move to a strip.
 
 Storage protects an edge but does not restore it, so the [complete sharpening guide](/knife-sharpening-complete-guide/) covers that side of maintenance.
+
+The full routine, daily to monthly, is in [knife care instructions](/knife-care-instructions/).

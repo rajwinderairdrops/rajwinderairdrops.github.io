@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T16:52:52Z",
+  "generated": "2026-12-21T17:10:45Z",
   "total_suggestions": 139,
   "gaps": [
     {
@@ -8,38 +8,6 @@
       "position": 2,
       "coverage_overlap": 0.6,
       "score": 0.86,
-      "intent": "informational"
-    },
-    {
-      "query": "kitchen knife sharpener",
-      "seed": "kitchen knife",
-      "position": 2,
-      "coverage_overlap": 0.67,
-      "score": 0.86,
-      "intent": "informational"
-    },
-    {
-      "query": "knife sharpening stone",
-      "seed": "knife sharpening",
-      "position": 3,
-      "coverage_overlap": 0.67,
-      "score": 0.74,
-      "intent": "informational"
-    },
-    {
-      "query": "cutting board designs",
-      "seed": "cutting board",
-      "position": 3,
-      "coverage_overlap": 0.67,
-      "score": 0.74,
-      "intent": "informational"
-    },
-    {
-      "query": "knife care instructions",
-      "seed": "knife care",
-      "position": 4,
-      "coverage_overlap": 0.67,
-      "score": 0.62,
       "intent": "informational"
     },
     {
@@ -75,24 +43,8 @@
       "intent": "informational"
     },
     {
-      "query": "whetstone dragonwilds",
-      "seed": "whetstone",
-      "position": 5,
-      "coverage_overlap": 0.5,
-      "score": 0.4,
-      "intent": "informational"
-    },
-    {
       "query": "knife sharpening system",
       "seed": "knife sharpening",
-      "position": 6,
-      "coverage_overlap": 0.67,
-      "score": 0.38,
-      "intent": "informational"
-    },
-    {
-      "query": "chef knife sharpener",
-      "seed": "chef knife",
       "position": 6,
       "coverage_overlap": 0.67,
       "score": 0.38,
@@ -107,7 +59,7 @@
       "intent": "informational"
     },
     {
-      "query": "whetstone flats",
+      "query": "whetstone dragonwilds",
       "seed": "whetstone",
       "position": 6,
       "coverage_overlap": 0.5,
@@ -131,7 +83,7 @@
       "intent": "informational"
     },
     {
-      "query": "whetstone apartments",
+      "query": "whetstone flats",
       "seed": "whetstone",
       "position": 7,
       "coverage_overlap": 0.5,
@@ -179,14 +131,6 @@
       "intent": "informational"
     },
     {
-      "query": "whetstone gulf state park",
-      "seed": "whetstone",
-      "position": 8,
-      "coverage_overlap": 0.25,
-      "score": 0.14,
-      "intent": "informational"
-    },
-    {
       "query": "dutch oven le creuset",
       "seed": "dutch oven",
       "position": 8,
@@ -219,11 +163,19 @@
       "intent": "informational"
     },
     {
-      "query": "whetstone elementary school",
+      "query": "whetstone gulf state park",
       "seed": "whetstone",
       "position": 9,
-      "coverage_overlap": 0.33,
+      "coverage_overlap": 0.25,
       "score": 0.1,
+      "intent": "informational"
+    },
+    {
+      "query": "whetstone apartments",
+      "seed": "whetstone",
+      "position": 8,
+      "coverage_overlap": 0.5,
+      "score": 0.04,
       "intent": "informational"
     }
   ]

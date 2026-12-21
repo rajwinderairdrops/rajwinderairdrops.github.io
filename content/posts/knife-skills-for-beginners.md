@@ -158,3 +158,5 @@ A 12cm utility knife and a stable board are enough. Children copy the grip they 
 If cutting feels like effort, the knife is dull or the board is wrong. It is almost never the cook.
 
 Ten strokes on a rod and a board that grips will make more difference to your speed than any technique video.
+
+The onion is the best practice vegetable, and [how to cut an onion](/how-to-cut-an-onion/) breaks the technique down step by step.

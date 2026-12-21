@@ -146,3 +146,5 @@ If you are buying one board: a large edge-grain hardwood board, at least 2 cm th
 If you already have good knives and use them daily, end grain is the upgrade that pays for itself in edge retention.
 
 For how a board fits into the wider routine, see [how to store kitchen knives](/how-to-store-kitchen-knives/) and [how to care for a carbon steel knife](/how-to-care-for-a-carbon-steel-knife/).
+
+The design features themselves — grain, groove, handles, feet — are ranked in [cutting board designs](/cutting-board-designs/).

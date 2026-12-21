@@ -160,3 +160,7 @@ Oven seasoning is more even, but the hob has one advantage: speed.
 A stovetop touch-up takes five minutes and is ideal for maintaining the cooking surface between full oven sessions. Heat the pan, add a thin oil film, let it smoke, cool, repeat twice.
 
 The limitation is coverage. On an electric or induction hob, only the contact area gets hot, so the sides and rim stay unseasoned. That is why the oven method remains the reference.
+
+If your seasoning is already lifting rather than missing, [cast iron seasoning flaking](/cast-iron-seasoning-flaking/) explains which of the four causes applies.
+
+Once the pan is seasoned, [cast iron skillet recipes](/cast-iron-skillet-recipes/) has ten dishes that work because of the pan rather than despite it.

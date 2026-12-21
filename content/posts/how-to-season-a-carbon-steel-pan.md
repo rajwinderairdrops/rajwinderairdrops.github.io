@@ -139,3 +139,9 @@ A pan that is merely patchy does not need stripping. It needs dinner.
 Once the pan is seasoned, the next problem is usually food sticking, and that is almost always about heat rather than the coating. Read [why food sticks to carbon steel](/why-food-sticks-to-carbon-steel/) before you blame your seasoning.
 
 If you are still deciding between materials, [carbon steel vs cast iron](/carbon-steel-vs-cast-iron/) compares them on weight, heat response, and what they are actually good at.
+
+If you are choosing between models, [best carbon steel pan](/best-carbon-steel-pan/) covers the thickness and handle differences that actually matter.
+
+The same method works on a wok, with a few differences in [best carbon steel wok](/best-carbon-steel-wok/).
+
+If yours has gone black unevenly, [why is my carbon steel pan black](/why-is-my-carbon-steel-pan-black/) explains what the colour means.

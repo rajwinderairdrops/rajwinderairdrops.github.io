@@ -149,3 +149,5 @@ None of these damage seasoning, as long as the pan is dried on the hob and re-oi
 - Never put it in a dishwasher
 - Never pour cold water into a hot pan
 - Never use oven cleaner unless you intend to strip the pan completely
+
+If you are deciding what to buy rather than how to clean it, [cast iron skillet sizes](/cast-iron-skillet-sizes/) explains which size does which job.

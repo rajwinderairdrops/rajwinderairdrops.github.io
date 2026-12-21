@@ -325,3 +325,7 @@ What this means in practice: on a double-bevel knife, sharpening maintains an ex
 - [Japanese vs Western knives](/japanese-vs-western-knives/) — geometry and angles
 - [Carbon steel vs stainless steel knife](/carbon-steel-vs-stainless-steel-knife/) — how steel affects the edge
 - [How to hold a knife](/how-to-hold-a-knife/) — grip and control
+
+The same stones sharpen scissors too, at a different angle — see [how to sharpen scissors](/how-to-sharpen-scissors/).
+
+Choosing the stone itself — grit, size, type — is covered in [knife sharpening stone](/knife-sharpening-stone/).

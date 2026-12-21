@@ -154,3 +154,7 @@ We do not claim to have tested these pans. Our comparisons are based on document
 - [How to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/) — the method for either material
 - [Why food sticks to carbon steel](/why-food-sticks-to-carbon-steel/) — heat control beats coating
 - [Carbon steel pan rust repair](/carbon-steel-pan-rust-repair/) — fixing the most common failure
+
+The full trade-off list, both sides, is in [carbon steel pans pros and cons](/carbon-steel-pans-pros-and-cons/).
+
+For the other comparison people ask about, see [cast iron vs non-stick pan](/cast-iron-vs-non-stick-pan/).

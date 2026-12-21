@@ -164,3 +164,5 @@ If you own a 26cm and a 30cm skillet from the same maker, check whether the lids
 Buying one lid for the pan you use most is the practical choice. A lid that almost fits is worse than no lid, because it invites you to use it and then leaks.
 
 Measure across the inside of the pan, not the outside. Manufacturers list the top diameter, which is wider than the cooking surface on a flared skillet, so a "26cm" lid can be loose on a "26cm" pan.
+
+A lidded pan does most of a Dutch oven's work; [dutch oven pot roast](/dutch-oven-pot-roast/) is the dish that proves it.

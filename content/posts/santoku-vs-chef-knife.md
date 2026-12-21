@@ -164,3 +164,5 @@ For most home cooks, the practical answer is a 20cm chef's knife as the main kni
 If you have one knife and limited space, the santoku is the easier choice. It is shorter, lighter, and the flat profile means it does not need a rocking motion that a small board cannot accommodate.
 
 If you have room for two, buy the chef's knife first and the santoku second. The chef's knife covers more ground; the santoku is a pleasure once the basics are handled.
+
+If you are buying a set rather than one knife, [kitchen knife set](/kitchen-knife-set/) explains which pieces are worth paying for.

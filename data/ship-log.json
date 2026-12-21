@@ -22,5 +22,13 @@
     "urls_ok": 91,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:08:46+00:00",
+    "message": "content: four more gap-driven articles, site now 79 posts\n\nRemaining autocomplete gaps, all 1000+ words with gear blocks, FAQ, sources\nand internal links:\n\n- kitchen knife sharpener (1029w) - four types compared by metal removed,\n  why a stone is the only one that lasts, and the burr as the whole skill\n- knife sharpening stone (1027w) - type, grit, size, and the flattening stone\n  almost everyone skips\n- cutting board designs (1006w) - grain orientation, groove, handle, feet,\n  ranked by what actually matters\n- knife care instructions (1045w) - daily, weekly, monthly, plus why a dull\n  knife is the dangerous one\n\n75 -> 79 articles, 553+ sponsored links.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 95,
+    "urls_ok": 95,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
