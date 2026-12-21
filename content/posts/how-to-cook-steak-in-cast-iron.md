@@ -185,3 +185,9 @@ A 2cm steak and a 4cm steak need different treatment, and no single timing cover
 **Over 4cm:** sear both sides, then finish in a 200°C oven until the thermometer reads your target. A thick steak cannot cook through on the hob without burning the crust.
 
 A thermometer removes the guesswork in all three cases.
+
+## Two steaks at once
+
+A 30cm pan holds two steaks comfortably. Three is too many — the pan drops temperature and the steaks steam.
+
+Cook two, rest them, then cook the next two in the same pan. The pan recovers in a minute, and the second batch benefits from the fat and fond left by the first.

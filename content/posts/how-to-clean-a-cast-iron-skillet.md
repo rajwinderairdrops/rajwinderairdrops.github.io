@@ -130,3 +130,22 @@ Wash with hot water and a brush. Dry on the hob. Oil thinly. Do not soak. Do not
 That routine, done consistently, is the entire secret. Everything else is either repair work or folklore.
 
 For the related question of whether soap is a problem at all, see [does soap ruin cast iron](/does-soap-ruin-cast-iron/), and if the pan has gone rusty, [how to fix a rusty cast iron pan](/how-to-fix-a-rusty-cast-iron-pan/).
+
+## Cleaning after fish, eggs or anything that lingers
+
+Some foods leave a smell or a film that plain water does not shift.
+
+**Fish:** wash, then heat the pan with a little vinegar and water for a minute, and rinse. Dry and oil as usual.
+
+**Eggs:** a stiff brush is usually enough. If egg has bonded, simmer a centimetre of water for two minutes and it lifts.
+
+**Strong spices:** a paste of bicarbonate of soda and water, left for five minutes, takes the smell out of the seasoning.
+
+None of these damage seasoning, as long as the pan is dried on the hob and re-oiled afterwards.
+
+## What never to do
+
+- Never soak it in the sink overnight
+- Never put it in a dishwasher
+- Never pour cold water into a hot pan
+- Never use oven cleaner unless you intend to strip the pan completely

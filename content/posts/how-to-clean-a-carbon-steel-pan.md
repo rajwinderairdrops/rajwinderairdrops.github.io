@@ -133,3 +133,19 @@ Wash warm, scrub gently, rinse hot, dry on heat, oil thinly. Everything else is 
 If something acidic went into the pan — tomatoes, wine, lemon — the seasoning will look dull and patchy afterwards. That is normal and not damage.
 
 Wash as usual, dry on the hob, then wipe a thin film of oil and heat the pan until it just begins to smoke. That single re-oil pass restores the sheen, and the next cook will build on it.
+
+## Cleaning after acidic food
+
+Tomato, wine, vinegar and citrus all attack the seasoning. A young pan shows the damage immediately: grey patches where the black layer has lifted.
+
+Clean as normal, then dry on the hob and apply a thin coat of oil while the pan is still warm. The oil fills the stripped patch and the next few cooking sessions rebuild it.
+
+If the patch rusts, treat it like any rust — see [carbon steel pan rust repair](/carbon-steel-pan-rust-repair/).
+
+## Cleaning after fish
+
+Carbon steel holds fish smell in the seasoning more than cast iron does. Wash with hot water, then heat the pan with a splash of vinegar for thirty seconds before drying and oiling.
+
+## The weekly check
+
+Once a week, run a fingernail across the cooking surface. Smooth and hard is fine. Rough or sticky means residue, which needs a scrub rather than more oil.

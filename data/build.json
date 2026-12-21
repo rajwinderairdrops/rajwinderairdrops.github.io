@@ -1,13 +1,13 @@
 {
-  "builtAt": "2026-12-21T16:15:28.054Z",
+  "builtAt": "2026-12-21T16:26:02.664Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 59,
+  "publishedPosts": 64,
   "pages": 7,
   "categories": [
     {
       "slug": "knives",
       "name": "Knives & Sharpening",
-      "count": 17
+      "count": 18
     },
     {
       "slug": "carbon-steel",
@@ -17,7 +17,7 @@
     {
       "slug": "cast-iron",
       "name": "Cast Iron",
-      "count": 16
+      "count": 18
     },
     {
       "slug": "stainless-steel",
@@ -27,7 +27,7 @@
     {
       "slug": "buying-guides",
       "name": "Buying Guides",
-      "count": 10
+      "count": 12
     },
     {
       "slug": "care-repair",
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "tags": 95,
+  "tags": 101,
   "warnings": [],
   "posts": [
     {
@@ -59,6 +59,16 @@
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1118,
+      "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "knife-sharpening-kit",
+      "title": "Best Knife Sharpening Kit for Beginners: What to Buy First",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1053,
       "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
@@ -88,7 +98,7 @@
       "title": "Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1012,
+      "words": 1080,
       "category": "carbon-steel",
       "hasImage": true,
       "hasSources": true
@@ -148,8 +158,28 @@
       "title": "Cast Iron Pizza: A Better Crust Than Most Delivery",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1012,
+      "words": 1162,
       "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "cast-iron-skillet-recipes",
+      "title": "Cast Iron Skillet Recipes: Ten That Work and Why",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1053,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "cast-iron-skillet-with-lid",
+      "title": "Cast Iron Skillet with a Lid: When It Changes the Cooking",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1158,
+      "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
     },
@@ -168,7 +198,7 @@
       "title": "Cast Iron vs Non-Stick: Which Pan Should You Actually Own?",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 935,
+      "words": 1142,
       "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
@@ -188,7 +218,17 @@
       "title": "Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 999,
+      "words": 1087,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "dutch-oven-pot-roast",
+      "title": "Dutch Oven Pot Roast: The Cut, the Liquid, the Time",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1009,
       "category": "cast-iron",
       "hasImage": true,
       "hasSources": true
@@ -228,7 +268,7 @@
       "title": "How to Care for a Wooden Cutting Board (Oil, Wash, and Repair)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 987,
+      "words": 1123,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true
@@ -258,7 +298,7 @@
       "title": "How to Clean a Carbon Steel Pan Without Stripping the Seasoning",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 983,
+      "words": 1132,
       "category": "carbon-steel",
       "hasImage": true,
       "hasSources": true
@@ -268,7 +308,7 @@
       "title": "How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 939,
+      "words": 1087,
       "category": "cast-iron",
       "hasImage": true,
       "hasSources": true
@@ -278,7 +318,7 @@
       "title": "How to Clean Stainless Steel Pans (Without Scratching Them)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1027,
+      "words": 1114,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true
@@ -288,7 +328,7 @@
       "title": "How to Cook Steak in Cast Iron (The Only Method You Need)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1019,
+      "words": 1077,
       "category": "cast-iron",
       "hasImage": true,
       "hasSources": true
@@ -298,7 +338,7 @@
       "title": "How to Cut an Onion Without Crying (And Cut It Right)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 970,
+      "words": 1169,
       "category": "knives",
       "hasImage": true,
       "hasSources": true
@@ -504,6 +544,16 @@
       "hasSources": true
     },
     {
+      "slug": "knife-skills-for-beginners",
+      "title": "Knife Skills for Beginners: The Five Cuts That Matter",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1049,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "dutch-oven-no-knead-bread",
       "title": "No-Knead Dutch Oven Bread: Four Ingredients, No Skill",
       "published": "2026-12-21",
@@ -518,7 +568,7 @@
       "title": "Santoku vs Chef's Knife: Which One Belongs in Your Kitchen",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1027,
+      "words": 1101,
       "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
@@ -588,7 +638,7 @@
       "title": "How to Fix a Rusty Cast Iron Pan Without Ruining It",
       "published": "2026-12-20",
       "updated": "2026-12-21",
-      "words": 988,
+      "words": 1094,
       "category": "cast-iron",
       "hasImage": true,
       "hasSources": true

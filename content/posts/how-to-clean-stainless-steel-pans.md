@@ -123,3 +123,11 @@ Stainless is the one pan material that tolerates acid, deglazing, dishwasher det
 The trade-off is that it is not non-stick, and food will stick until you learn heat control. That is a technique problem rather than a pan problem — covered in [why food sticks to stainless steel](/why-food-sticks-to-stainless-steel/).
 
 For how it compares with the other common materials, see [stainless steel vs carbon steel pans](/stainless-steel-vs-carbon-steel-pan/).
+
+## Burnt-on protein
+
+Stainless steel is unforgiving about heat. A dry pan over high heat will bond protein to the surface in seconds.
+
+Do not scrape at it cold. Add water to cover the base, bring it to a simmer, and hold for five minutes. The water lifts the fond and the pan comes clean with a spatula.
+
+For stubborn marks, a paste of bicarbonate of soda and water left for ten minutes works without scratching. Bar Keepers Friend does the same job faster on heat tint.

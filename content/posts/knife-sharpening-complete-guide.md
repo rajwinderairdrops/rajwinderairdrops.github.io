@@ -1,6 +1,6 @@
 ---
 title: "Knife Sharpening: The Complete Guide"
-description: "Everything about getting a knife sharp and keeping it that way: what an edge is, angles, stones, grits, honing, stropping, and how to diagnose a knife that will not cut."
+description: "Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp."
 slug: "knife-sharpening-complete-guide"
 primary_keyword: "knife sharpening"
 category: "knives"

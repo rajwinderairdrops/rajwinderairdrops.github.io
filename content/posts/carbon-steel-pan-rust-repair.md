@@ -128,3 +128,9 @@ Scrub rust off with oil and steel wool. Use a 30-minute vinegar soak only if nee
 Rust comes back if the cause is not fixed. Almost every recurrence traces to storage: a pan put away damp, a pan left in a sink, or a pan stacked while still wet.
 
 Dry on the hob, oil thinly, and store it where air moves. A pan kept in a closed cupboard while still warm from washing will sweat as it cools, and that condensation is enough to start rust on a bare patch.
+
+## Rust on the handle and rivets
+
+The handle rusts first because it never gets oiled and it never gets hot enough to dry itself.
+
+Scrub the rust off with steel wool, dry the handle over the hob for a minute, and wipe it with oil. Do this whenever you oil the cooking surface — the handle is part of the pan and it needs the same treatment.

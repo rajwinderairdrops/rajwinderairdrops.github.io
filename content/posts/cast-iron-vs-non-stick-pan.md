@@ -116,3 +116,22 @@ They are free of PFAS, which is a real advantage. But the coating is a sol-gel c
 They are also less tolerant of fat than PTFE — ceramic performs best with a little oil, despite being sold as the oil-free option — and they degrade at similar temperatures.
 
 The honest comparison: ceramic non-stick is a reasonable choice if avoiding PFAS matters to you, at the cost of a shorter useful life. It is not a pan you will keep, and it is not a competitor to cast iron in any respect except convenience.
+
+## Keeping both is the sensible answer
+
+Most people who ask this question are really asking whether they should throw the non-stick pan away. They should not.
+
+A non-stick pan is genuinely better for three jobs: eggs cooked without fat, delicate fish that would tear, and anything where you want zero sticking with no oil at all. A cast iron pan cannot do those as easily, and pretending otherwise leads to frustration.
+
+Cast iron is better for everything that needs heat: searing, frying, baking, and anything that goes into the oven.
+
+The practical kitchen has one of each. The non-stick pan gets replaced every two or three years when the coating wears; the cast iron pan gets handed down. Buying cheap non-stick and good cast iron is the combination that costs least over a decade.
+
+## The cost over ten years
+
+| Pan | Price | Life | Ten-year cost |
+|---|---|---|---|
+| Cheap non-stick | Low | 2-3 years | Three or four replacements |
+| Cast iron | Low to moderate | Decades | One purchase |
+
+That is the argument for cast iron, and it is a good one — as long as you accept that it needs ten minutes of care a month.

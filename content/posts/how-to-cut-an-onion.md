@@ -162,3 +162,23 @@ A cut onion keeps two to three days, covered, in the fridge. Wrap it tightly —
 Do not store it in water. It leaches flavour and the texture goes soft.
 
 If a cut onion has started to dry at the surface, slice a thin layer off before using it.
+
+## After the onion: knife and board care
+
+Onion juice is acidic and it leaves a film on the blade that dulls the edge faster than most vegetables. Rinse the knife under hot water and dry it immediately rather than leaving it on the board.
+
+A wooden board will hold the smell. Rinse it, then rub the surface with half a lemon and a pinch of salt, and leave it to dry on edge. The smell goes with the acid.
+
+Do not put a carbon steel knife down wet after onions. The juice plus water is exactly the combination that produces a rust bloom within an hour. See [how to care for a carbon steel knife](/how-to-care-for-a-carbon-steel-knife/) for the routine.
+
+## Onion types and cut sizes
+
+| Onion | Best cut | Why |
+|---|---|---|
+| Brown | Dice, slice | Holds shape, strong flavour |
+| Red | Thin slice | Raw in salads, mild raw bite |
+| White | Dice | Cooking, sharper flavour |
+| Spring onion | Slice across | Garnish, no cooking needed |
+| Shallot | Fine dice | Sauces, vinaigrettes |
+
+The technique is identical. Only the size of the dice changes.

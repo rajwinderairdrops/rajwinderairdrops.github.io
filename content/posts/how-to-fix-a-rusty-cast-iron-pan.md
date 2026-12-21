@@ -110,3 +110,11 @@ Scrub the rust off with steel wool and oil, use a 30-minute vinegar soak only if
 - [How to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/) — when the whole layer has to go
 - [Does soap ruin cast iron?](/does-soap-ruin-cast-iron/) — the myth, and what actually damages the layer
 - [Carbon steel pan rust repair](/carbon-steel-pan-rust-repair/) — the same problem in a thinner pan
+
+## Rust on the outside
+
+Rust on the base and sides is common and less urgent than rust on the cooking surface. It forms where the factory seasoning is thin, usually near the rim and under the handle.
+
+Scrub it with steel wool and a little oil until the orange is gone, then wipe a thin film of oil over the whole pan — base, sides, handle — and bake it upside down at 230°C for an hour. The outside seasons just like the inside.
+
+Do this once a year whether or not you see rust. It keeps the exterior from corroding in a damp cupboard.

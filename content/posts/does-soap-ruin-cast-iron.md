@@ -139,3 +139,11 @@ Everything else is folklore.
 Soap itself is not the issue, but scrubbing with detergent and an abrasive on a very young layer will remove it. A pan seasoned a week ago has a thin, fragile film; a pan seasoned for a year has a layer that shrugs off a normal wash.
 
 If you are in the first month, use hot water and a brush, and save the soap for when the pan has a proper black surface.
+
+## What soap actually removes
+
+Modern washing-up liquid is a surfactant, not a solvent for polymerised oil. It lifts grease and food residue; it does not dissolve the black layer, which is chemically bonded to the iron.
+
+The old advice came from an era of lye-based soap, which did strip seasoning. That soap has not been sold for decades.
+
+A quick wash with a little soap after a greasy meal is fine. What is not fine is soaking, scrubbing with an abrasive pad, or leaving the pan wet.

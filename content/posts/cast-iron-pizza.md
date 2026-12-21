@@ -184,3 +184,23 @@ Low-moisture mozzarella is the default because it melts without flooding the bas
 A small amount of a hard cheese — parmesan, pecorino — added under the mozzarella adds salt and savouriness without extra moisture.
 
 Avoid pre-shredded cheese if you can. It is coated in starch to stop clumping, and that starch makes it melt poorly.
+
+## Toppings that work and toppings that flood
+
+The pan traps moisture. Anything watery will steam the base instead of baking it.
+
+| Topping | Works? | Note |
+|---|---|---|
+| Mozzarella, patted dry | ✅ | The default |
+| Passata, drained | ✅ | Thick, not runny |
+| Fresh tomato slices | ⚠️ | Salt and drain first |
+| Pineapple | ⚠️ | Drain thoroughly |
+| Mushrooms raw | ❌ | Sauté first or they flood |
+| Wet ricotta | ❌ | Drain overnight |
+| Pesto | ✅ | Oil-based, not watery |
+
+The rule: if it releases water in a pan, dry it before it goes on the pizza.
+
+## Cheese that browns
+
+Low-moisture mozzarella browns and stretches. Fresh mozzarella is wetter and will pool. A little hard cheese — parmesan or pecorino — over the top browns faster and adds salt.

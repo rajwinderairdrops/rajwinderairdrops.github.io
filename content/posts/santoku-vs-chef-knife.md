@@ -158,3 +158,9 @@ A 24cm chef's knife makes long slicing strokes possible, which matters for meat 
 For vegetables, length is less important than the flat edge, which is why the santoku works so well there.
 
 For most home cooks, the practical answer is a 20cm chef's knife as the main knife and a santoku or nakiri as the vegetable knife, if they cook vegetables daily.
+
+## Which one for a small kitchen
+
+If you have one knife and limited space, the santoku is the easier choice. It is shorter, lighter, and the flat profile means it does not need a rocking motion that a small board cannot accommodate.
+
+If you have room for two, buy the chef's knife first and the santoku second. The chef's knife covers more ground; the santoku is a pleasure once the basics are handled.

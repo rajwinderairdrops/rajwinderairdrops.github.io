@@ -127,3 +127,19 @@ An end grain board is a bundle of open tubes. It drinks oil, especially when new
 End grain also dries more slowly, which is why it must be stored on edge with air on both faces. A thick end grain board left flat on a damp counter will grow mould in the tubes long before an edge grain board shows any problem.
 
 The reward for the extra care is a surface that closes up behind the knife, which is gentler on edges and lasts longer. See [how to choose a cutting board](/how-to-choose-a-cutting-board/) for the trade-offs at purchase.
+
+## Rotating and drying
+
+If you have two boards, alternate them. A board that is used every day never fully dries between uses, and constant moisture is what splits wood.
+
+Dry on edge, never flat. Water pools on the down face, that face swells, and the board cups within a month.
+
+Keep the board away from the dishwasher, the sink, and direct heat. All three do more damage than knives.
+
+## When to resurface
+
+Scratches are cosmetic. Deep grooves that hold water are not.
+
+If the surface feels fuzzy or water stops beading even after oiling, a light sanding with 220 then 320 grit restores it. Sand along the grain, wipe off the dust, and re-oil with two or three coats.
+
+A board can be resurfaced several times before it becomes too thin to be stable.
