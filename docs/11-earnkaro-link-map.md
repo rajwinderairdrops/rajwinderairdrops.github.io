@@ -27,7 +27,12 @@ links have to be copied by hand.
 | `bitli.in/boqzi76` | SBM ZET | Credit card | No |
 | `bitli.in/cIWjU4P` | Axis Neo | Credit card | No |
 
-Ten links, one usable. The credit-card offers are EarnKaro's highest-paying
+| `bitli.in/7uFcC2y` | Art of Puja | Puja items | No |
+| `bitli.in/Y5Tsxy1` | Kerala Ayurveda | Supplements | No |
+| `bitli.in/9G8j6pc` | Hummel | Sportswear | No |
+| `bitli.in/SPq0Pz1` | Sirona | Feminine hygiene | No |
+
+Fourteen links, one usable. The credit-card offers are EarnKaro's highest-paying
 category and worth real money, but they belong on a personal-finance site. On a
 knife-care article they would be the clearest possible signal that the page is
 written for a commission rather than a reader.
@@ -54,3 +59,16 @@ Product-level links for cookware and knives:
 Or use `data/affiliate-links.json`, where the key is the product query used in
 the article and the value is the tracked URL. One entry then applies to every
 article that uses that product.
+
+## Checking a link before pasting it
+
+```bash
+python3 pipeline/check_aff_link.py https://bitli.in/XXXXXXX
+```
+
+It prints the retailer, whether the link is a product, a deal card or a store
+front page, and whether the retailer sells anything this site discusses. Worth
+running before hunting for a share link: it saves the round trip.
+
+A product link resolves to `visitproduct/...` without `Catcard` in the path.
+That is the only kind that converts.
