@@ -312,6 +312,19 @@ export function tocBlock(toc) {
 }
 
 
+
+export function gearLink(query, label, gear) {
+  const prog = gear?.programs?.[gear?.active_program] || {};
+  const dest = `https://www.amazon.in/s?k=${encodeURIComponent(query)}`;
+  let href = dest;
+  if (prog.base === 'https://linksredirect.com' && prog.cid) {
+    href = `${prog.base}/?cid=${encodeURIComponent(prog.cid)}&source=${encodeURIComponent(prog.source || 'linkkit')}&url=${encodeURIComponent(dest)}`;
+  } else if (prog.tag) {
+    href = `${dest}&tag=${encodeURIComponent(prog.tag)}`;
+  }
+  return `<a class="inline-gear" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${esc(label)}</a>`;
+}
+
 export function gearBlock(post, gear) {
   if (!gear || !gear.enabled) return '';
   const items = post.products?.length

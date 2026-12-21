@@ -54,7 +54,7 @@ The short version: wash it, dry it properly, oil it thinly. The longer version i
 This is what happens after most meals, and it takes under a minute.
 
 1. **Wipe out the fat** while the pan is still warm, using a paper towel or a scraper.
-2. **Rinse with hot water** and scrub with a stiff brush or a chainmail scrubber. No soap needed, though a drop will not hurt.
+2. **Rinse with hot water** and scrub with a stiff brush or a {{gear:cast iron chainmail scrubber|chainmail scrubber}}. No soap needed, though a drop will not hurt.
 3. **Dry it on the hob** over low heat for a minute or two. Not a towel — heat drives water out of the pores in a way a cloth cannot.
 4. **Wipe a thin film of oil** around the interior with a paper towel while it is still warm.
 

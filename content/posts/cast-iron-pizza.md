@@ -63,7 +63,7 @@ Three things happen that do not happen on a tray:
 
 ## The dough
 
-A no-knead dough is enough and it is hard to ruin.
+A no-knead dough is enough and it is hard to ruin. Weigh it with a {{gear:digital kitchen scale 5kg|digital scale}} — cups vary too much for dough.
 
 - 300g strong white flour
 - 210g water, lukewarm
@@ -79,7 +79,7 @@ Take it out an hour before baking.
 
 1. **Preheat the oven to its maximum**, with the empty pan inside, for at least 20 minutes. A pan that has not fully heated will not deliver the base.
 2. **Oil the hot pan** generously — two tablespoons. Use an oven glove and work quickly.
-3. **Stretch the dough** on a floured surface to roughly the pan's diameter, then lay it in and press it up the sides slightly.
+3. **Stretch the dough** on a floured surface with a {{gear:stainless steel bench scraper|bench scraper}} to roughly the pan's diameter, then lay it in and press it up the sides slightly.
 4. **Sauce lightly.** Two to three tablespoons, spread thin. More sauce means a wet base.
 5. **Cheese, then toppings.** Low-moisture mozzarella. If you use fresh mozzarella, tear it and drain it first.
 6. **Bake for 12-15 minutes**, until the cheese is bubbling and the edge is dark.

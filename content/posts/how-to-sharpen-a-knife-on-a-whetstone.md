@@ -65,7 +65,7 @@ The marker trick settles it in ten seconds. Colour the edge bevel with a pen, ta
 
 ## Step 2: Set the edge on the medium stone
 
-Soak the stone until it stops bubbling. Place it on a stable surface with the coarse side up if it is a combination stone.
+Soak the {{gear:king 1000 6000 combination whetstone|stone}} until it stops bubbling. Place it on a stable surface with the coarse side up if it is a combination stone.
 
 1. Rest the knife on the stone with the edge facing away from you.
 2. Raise the spine until the angle is right. Two stacked coins under the spine is a reasonable guide for a 20° angle on a typical chef's knife.

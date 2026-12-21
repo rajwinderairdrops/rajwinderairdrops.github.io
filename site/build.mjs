@@ -4,7 +4,7 @@ import { config, categoryBySlug } from './config.mjs';
 import { loadPosts, loadPages, authorFor, relatedPosts, tagIndex, searchIndex, ensureDir } from './lib/content.mjs';
 import { renderMarkdown } from './lib/markdown.mjs';
 import { escapeHtml as esc, isoDate, formatDate } from './lib/frontmatter.mjs';
-import { layout, seoHead, articleTemplate, listingTemplate, postCard, breadcrumbs, gearBlock } from './lib/templates.mjs';
+import { layout, seoHead, articleTemplate, listingTemplate, postCard, breadcrumbs, gearBlock, gearLink } from './lib/templates.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 
@@ -221,7 +221,10 @@ posts.forEach((post, idx) => {
   const newer = posts[idx - 1];
   const older = posts[idx + 1];
   const related = relatedPosts(post, posts, 3);
-  const content = articleTemplate({ config, post, html, toc, related, prev: newer, next: older, crumbs, author, gear: AFFILIATES });
+  const htmlWithGear = html.replace(/\{\{gear:([^|]+)\|([^}]+)\}\}/g, (_, q, label) =>
+    gearLink(q.trim(), label.trim(), AFFILIATES),
+  );
+  const content = articleTemplate({ config, post, html: htmlWithGear, toc, related, prev: newer, next: older, crumbs, author, gear: AFFILIATES });
   const head = seoHead({
     config,
     title: post.seo_title || `${post.title} | ${config.name}`,

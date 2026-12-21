@@ -53,7 +53,7 @@ The problem is that people chase this through seasoning alone, and seasoning is 
 
 Before you blame the pan, do this.
 
-Heat the dry pan over medium heat for two to three minutes. Flick a few drops of water into it.
+Heat the dry pan over medium heat for two to three minutes. Flick a few drops of water into it, or read the surface with an {{gear:infrared thermometer cooking|infrared thermometer}}.
 
 | What the water does | What it means |
 |---|---|

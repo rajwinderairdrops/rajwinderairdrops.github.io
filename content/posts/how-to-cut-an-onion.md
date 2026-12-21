@@ -141,7 +141,7 @@ Cutting everything the same size matters more than cutting it small. Uneven piec
 
 ## The knife
 
-Any sharp chef's knife works. A 20cm blade is the right length — long enough to make each cut in one motion, short enough to control.
+Any sharp chef's knife works. A {{gear:victorinox fibrox 20cm chefs knife|20cm blade}} is the right length — long enough to make each cut in one motion, short enough to control.
 
 A santoku also works well here because of the flat edge and push-cut motion; see [santoku vs chef's knife](/santoku-vs-chef-knife/).
 

@@ -79,7 +79,7 @@ Test with a drop of water. It should bead and skitter across the surface. If it 
 
 ## Step 3: Sear, and leave it alone
 
-Add a thin film of oil, then the steak. It should sizzle hard.
+Add a thin film of {{gear:grapeseed oil high heat cooking|high-smoke-point oil}}, then the steak. It should sizzle hard.
 
 Now the hard part: **do not move it**. Two minutes, untouched. The meat releases on its own when a browned crust has formed. Move it early and you tear the crust off and leave it in the pan.
 
@@ -93,7 +93,7 @@ The butter carries heat into the surface and adds flavour. The garlic and thyme 
 
 ## Step 5: Check the temperature, not the clock
 
-Thickness, starting temperature and pan heat all change the timing, so a timer is a guess. A thermometer is not.
+Thickness, starting temperature and pan heat all change the timing, so a timer is a guess. A {{gear:instant read meat thermometer|thermometer}} is not.
 
 | Doneness | Internal temperature |
 |---|---|
