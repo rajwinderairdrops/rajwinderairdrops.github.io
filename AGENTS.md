@@ -80,3 +80,10 @@ the next product.
 - New articles land at ~750 words on first draft. Premium long-form here means 1,000+. Expect to add real sections (diagnosis tables, failure modes, safety detail), not filler.
 - `pipeline/humanizer.py queue` writes one paste-ready file per article; `import <slug> <file> --service NAME` accepts the result only if numbers, links, headings and the primary keyword survive. Never mark an article humanised without that check passing.
 - Buying guides must state that no hands-on testing was done. Do not invent scores or winners.
+
+## Deployment
+
+- Live at https://rajwinderairdrops.github.io, built by `.github/workflows/pages.yml` on push to `main`.
+- The repo is named `rajwinderairdrops.github.io` on purpose: Pages serves it at the domain root, so absolute links work without base-path rewriting.
+- Pages `build_type` must be `workflow`. If it reverts to `legacy`, Jekyll publishes the repo root and the live site shows the README instead of the built site.
+- The Cloudflare workflow is manual-only; it fails on every push otherwise.
