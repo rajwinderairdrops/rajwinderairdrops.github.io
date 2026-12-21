@@ -240,6 +240,7 @@ posts.forEach((post, idx) => {
     sources: post.sources || [],
     faq: post.faq || [],
     wordCount: post.wordCount,
+    recipe: post.recipe,
     breadcrumbs: [
       { label: 'Home', href: '/' },
       { label: post.categoryName, href: `/category/${post.categorySlug}/` },

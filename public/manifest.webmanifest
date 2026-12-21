@@ -1,0 +1,23 @@
+{
+  "name": "Hone & Season",
+  "short_name": "Hone & Season",
+  "description": "Practical, source-backed guides to cast iron, carbon steel and kitchen knife care.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f3",
+  "theme_color": "#b4431f",
+  "icons": [
+    {
+      "src": "/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

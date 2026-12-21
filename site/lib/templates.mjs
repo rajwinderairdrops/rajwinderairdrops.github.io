@@ -32,6 +32,7 @@ export function seoHead({
   noindex = false,
   extraLd = [],
   wordCount,
+  recipe,
 }) {
   const url = `${config.url}${path}`;
   const img = image ? `${config.url}${image}` : `${config.url}/images/og-default.png`;
@@ -86,6 +87,31 @@ export function seoHead({
     });
   }
 
+  if (recipe) {
+    ld.push({
+      '@context': 'https://schema.org',
+      '@type': 'Recipe',
+      name: recipe.name || title,
+      description,
+      image: [img],
+      author: { '@type': 'Organization', name: author || config.name },
+      datePublished: published ? new Date(published).toISOString() : undefined,
+      recipeCategory: recipe.category || section,
+      recipeCuisine: recipe.cuisine,
+      keywords: (tags || []).join(', '),
+      prepTime: recipe.prepTime,
+      cookTime: recipe.cookTime,
+      totalTime: recipe.totalTime,
+      recipeYield: recipe.yield,
+      suitableForDiet: recipe.diet,
+      recipeIngredient: recipe.ingredients || [],
+      recipeInstructions: (recipe.steps || []).map((t) => ({
+        '@type': 'HowToStep',
+        text: t,
+      })),
+    });
+  }
+
   ld.push(...extraLd);
 
   const analytics = [];
@@ -130,13 +156,26 @@ ${themeVars(config)}
 <meta property="og:description" content="${esc(description)}">
 <meta property="og:url" content="${esc(url)}">
 <meta property="og:image" content="${esc(img)}">
+<meta property="og:image:secure_url" content="${esc(img)}">
+<meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${esc(title)}">
+${type === 'article' ? `<meta property="article:published_time" content="${published ? new Date(published).toISOString() : ''}">
+<meta property="article:modified_time" content="${modified ? new Date(modified).toISOString() : ''}">
+${section ? `<meta property="article:section" content="${esc(section)}">` : ''}
+${(tags || []).slice(0, 6).map((t) => `<meta property="article:tag" content="${esc(t)}">`).join('\n')}` : ''}
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(title)}">
 <meta name="twitter:description" content="${esc(description)}">
 <meta name="twitter:image" content="${esc(img)}">
+<meta name="twitter:image:alt" content="${esc(title)}">
+${author ? `<meta name="author" content="${esc(author)}">` : ''}
+<meta name="format-detection" content="telephone=no">
+<meta name="apple-mobile-web-app-title" content="${esc(config.name)}">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preconnect" href="https://www.googletagmanager.com" crossorigin>
+<link rel="dns-prefetch" href="https://pagead2.googlesyndication.com">
 ${analytics.join('\n')}
 ${ld.map(jsonLd).join('\n')}`;
 }
@@ -164,6 +203,29 @@ export function layout({
   showNewsletter = true,
 }) {
   const year = new Date().getFullYear();
+  const siteLd = jsonLd({
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Organization',
+        '@id': `${config.url}/#organization`,
+        name: config.name,
+        url: config.url,
+        logo: { '@type': 'ImageObject', url: `${config.url}/images/logo.png`, width: 512, height: 512 },
+        description: config.description,
+        sameAs: Object.values(config.social || {}).filter(Boolean),
+      },
+      {
+        '@type': 'WebSite',
+        '@id': `${config.url}/#website`,
+        url: config.url,
+        name: config.name,
+        description: config.description,
+        publisher: { '@id': `${config.url}/#organization` },
+        inLanguage: 'en',
+      },
+    ],
+  });
   const nav = config.nav
     .map((n) => {
       const active = currentPath.startsWith(n.href) ? ' aria-current="page"' : '';
@@ -191,7 +253,7 @@ export function layout({
   return `<!doctype html>
 <html lang="${config.lang}">
 <head>
-${head}
+${head}\n${siteLd}
 </head>
 <body class="${esc(bodyClass)}">
 <a class="skip" href="#main">Skip to content</a>

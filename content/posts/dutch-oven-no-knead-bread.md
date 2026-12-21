@@ -27,6 +27,28 @@ products:
   - name: "Instant-read thermometer"
     why: "A loaf is done at 95-99C inside. Colour is a poor guide."
     query: "instant read meat thermometer"
+recipe:
+  name: "No-Knead Dutch Oven Bread"
+  category: "Bread"
+  cuisine: "European"
+  prepTime: "PT15M"
+  cookTime: "PT45M"
+  totalTime: "PT14H"
+  yield: "1 loaf"
+  ingredients:
+    - "400g strong white flour"
+    - "300g lukewarm water"
+    - "3g instant yeast"
+    - "8g fine salt"
+  steps:
+    - "Mix the flour, water, yeast and salt in a bowl for 30 seconds until no dry flour remains. Do not knead."
+    - "Cover and leave at room temperature for 12 to 18 hours, until bubbly and roughly doubled."
+    - "Tip onto a floured surface, fold the four sides into the centre, then shape into a rough ball."
+    - "Rest the shaped dough on parchment for 1 to 2 hours."
+    - "Preheat a covered Dutch oven at 230C for at least 30 minutes."
+    - "Lower the dough into the hot pot on the parchment, cover, and bake for 30 minutes."
+    - "Remove the lid and bake 15 to 20 minutes more, until the crust is dark and the internal temperature reads 95 to 99C."
+    - "Cool for at least an hour before slicing."
 image_alt: "A round no-knead loaf with a dark crust sitting in an open cast iron dutch oven"
 seo_title: "No-Knead Dutch Oven Bread: Recipe and Method"
 sources:
