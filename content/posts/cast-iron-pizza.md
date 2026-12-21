@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: true
+products:
+  - name: "Lodge 30cm cast iron skillet"
+    why: "The pan is the oven here: stored heat plus oil contact is what crisps the base."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "Bench scraper"
+    why: "Moves the wet no-knead dough without fighting it."
+    query: "stainless steel bench scraper dough"
+  - name: "Digital kitchen scale"
+    why: "Dough is a ratio. Grams beat cups for consistency."
+    query: "digital kitchen scale 5kg"
+  - name: "Pizza cutter"
+    why: "Cuts through a crisp pan crust without dragging the toppings."
+    query: "pizza cutter wheel stainless"
+  - name: "Low-moisture mozzarella"
+    why: "Melts without flooding the base, which is the usual cause of a soggy centre."
+    query: "low moisture mozzarella block"
 image_alt: "A deep-dish cast iron pizza with crisp cheese edges in a skillet"
 seo_title: "Cast Iron Pizza: Crisp Crust in a Home Oven"
 sources:

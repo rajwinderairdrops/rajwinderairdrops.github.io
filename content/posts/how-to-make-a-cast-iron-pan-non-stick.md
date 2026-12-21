@@ -13,6 +13,22 @@ featured: false
 affiliate: false
 image_alt: "An egg sliding in a well-seasoned cast iron skillet"
 seo_title: "How to Make Cast Iron Non-Stick: Heat First, Seasoning Second"
+products:
+  - name: "Chainmail scrubber"
+    why: "Clears gummy, over-thick seasoning back to a workable surface."
+    query: "cast iron chainmail scrubber"
+  - name: "Food-grade mineral oil"
+    why: "For the thin coats that build the layer."
+    query: "food grade mineral oil"
+  - name: "Infrared thermometer"
+    why: "Tells you when the pan is at the Leidenfrost point instead of guessing."
+    query: "infrared thermometer cooking"
+  - name: "Metal spatula"
+    why: "A flat-edged spatula keeps the surface level as seasoning builds."
+    query: "stainless steel spatula flat"
+  - name: "Lodge 25cm skillet"
+    why: "A lighter pan heats faster, which makes temperature control easier to learn."
+    query: "lodge 10.25 inch cast iron skillet"
 sources:
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"

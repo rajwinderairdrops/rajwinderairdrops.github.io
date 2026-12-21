@@ -13,6 +13,22 @@ featured: false
 affiliate: false
 image_alt: "A kitchen knife being drawn across a wet sharpening stone at a shallow angle"
 seo_title: "How to Sharpen a Knife on a Whetstone (Step by Step)"
+products:
+  - name: "King 1000/6000 combination stone"
+    why: "One stone for sharpening and refining. The usual starting point."
+    query: "king 1000 6000 combination whetstone"
+  - name: "Stone flattening plate"
+    why: "A dished stone quietly ruins edges. Flatten it regularly."
+    query: "whetstone flattening plate"
+  - name: "Non-slip stone holder"
+    why: "A sliding stone is a cut waiting to happen."
+    query: "whetstone holder non slip base"
+  - name: "Leather strop"
+    why: "Removes the last of the burr and polishes the apex."
+    query: "leather knife strop"
+  - name: "Angle guide"
+    why: "Holds the bevel steady while you learn what the angle feels like."
+    query: "knife sharpening angle guide"
 sources:
   - title: "Sharpening stone — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Sharpening_stone"

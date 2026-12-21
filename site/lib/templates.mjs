@@ -314,15 +314,24 @@ export function tocBlock(toc) {
 
 export function gearBlock(post, gear) {
   if (!gear || !gear.enabled) return '';
-  const items = gear.categories?.[post.category] || gear.categories?.['buying-guides'] || [];
+  const items = post.products?.length
+    ? post.products
+    : gear.categories?.[post.category] || gear.categories?.['buying-guides'] || [];
   if (!items.length) return '';
+
   const prog = gear.programs?.[gear.active_program] || {};
-  const link = (item) => {
-    const base = prog.base || 'https://www.amazon.in/s';
-    const qp = prog.query_param || 'k';
-    const url = `${base}?${qp}=${encodeURIComponent(item.query || item.name)}`;
-    return prog.tag ? `${url}&${prog.tag_param || 'tag'}=${encodeURIComponent(prog.tag)}` : url;
+  const merchant = (item) => {
+    const base = 'https://www.amazon.in/s';
+    return `${base}?k=${encodeURIComponent(item.query || item.name)}`;
   };
+  const link = (item) => {
+    const dest = merchant(item);
+    if (prog.base === 'https://linksredirect.com' && prog.cid) {
+      return `${prog.base}/?cid=${encodeURIComponent(prog.cid)}&source=${encodeURIComponent(prog.source || 'linkkit')}&url=${encodeURIComponent(dest)}`;
+    }
+    return prog.tag ? `${dest}&tag=${encodeURIComponent(prog.tag)}` : dest;
+  };
+
   return `<section class="gear" aria-labelledby="gear-title">
   <h2 id="gear-title" class="gear__title">Gear for this job</h2>
   <p class="gear__note">${esc(gear.disclosure)} <a href="/affiliate-disclosure/">Full disclosure</a>.</p>

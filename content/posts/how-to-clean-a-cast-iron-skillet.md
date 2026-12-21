@@ -13,6 +13,22 @@ featured: false
 affiliate: false
 image_alt: "A cast iron skillet being washed under running water with a brush"
 seo_title: "How to Clean a Cast Iron Skillet: Daily, Stuck, and Deep Clean"
+products:
+  - name: "Chainmail scrubber"
+    why: "Lifts carbon without taking seasoning with it. The best single accessory."
+    query: "cast iron chainmail scrubber"
+  - name: "Pan scraper"
+    why: "For the fond that a sponge will not move."
+    query: "cast iron pan scraper"
+  - name: "Food-grade mineral oil"
+    why: "Restores the layer after washing. Cheap and does not go rancid."
+    query: "food grade mineral oil"
+  - name: "Stiff nylon brush"
+    why: "For daily washing without abrasion."
+    query: "cast iron scrub brush stiff"
+  - name: "Lodge handle cover"
+    why: "A hot handle is the most common cast iron burn."
+    query: "cast iron skillet handle cover silicone"
 sources:
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"

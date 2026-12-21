@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: true
+products:
+  - name: "Lodge 25cm cast iron skillet"
+    why: "The preheated pan is the entire technique. A tin cannot hold the heat."
+    query: "lodge 10.25 inch cast iron skillet"
+  - name: "Medium-grind cornmeal"
+    why: "Coarse grind gives grit; fine grind gives cake. Medium is the balance."
+    query: "medium grind cornmeal"
+  - name: "Balloon whisk"
+    why: "Combines the dry ingredients evenly so the soda is distributed."
+    query: "stainless balloon whisk"
+  - name: "Digital kitchen scale"
+    why: "Baking ratios go wrong in cups. Grams do not."
+    query: "digital kitchen scale 5kg"
+  - name: "Silicone spatula"
+    why: "Folds the batter without developing gluten."
+    query: "silicone spatula baking"
 image_alt: "Golden cornbread baked in a cast iron skillet with a crisp edge"
 seo_title: "Cast Iron Cornbread: Preheated Pan, Crisp Crust"
 sources:

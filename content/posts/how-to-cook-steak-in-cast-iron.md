@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: true
 affiliate: true
+products:
+  - name: "Lodge 30cm cast iron skillet"
+    why: "Wide enough for two steaks without crowding, which is what makes the sear work."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "Instant-read meat thermometer"
+    why: "The only reliable way to hit medium rare. Timing depends on thickness and starting temperature."
+    query: "instant read meat thermometer"
+  - name: "Stainless steel tongs"
+    why: "Turn the steak without piercing it, so the juices stay in."
+    query: "stainless steel kitchen tongs 12 inch"
+  - name: "Grapeseed or avocado oil"
+    why: "High smoke point, so the pan can be hot enough to sear without the fat burning."
+    query: "grapeseed oil high heat cooking"
+  - name: "Basting brush or spoon"
+    why: "For spooning foaming butter over the steak in the last minute."
+    query: "silicone basting brush"
 image_alt: "A seared steak resting in a cast iron skillet with butter and thyme"
 seo_title: "How to Cook Steak in Cast Iron: Sear, Baste, Rest"
 sources:

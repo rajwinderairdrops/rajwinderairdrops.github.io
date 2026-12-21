@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: true
 affiliate: true
+products:
+  - name: "Victorinox Fibrox 20cm chef's knife"
+    why: "Long enough to make each cut in one motion, which is what keeps the dice even."
+    query: "victorinox fibrox 20cm chefs knife"
+  - name: "Large wooden cutting board"
+    why: "An onion needs room. A small board makes the claw unsafe."
+    query: "large wooden cutting board 45cm"
+  - name: "Ceramic honing rod"
+    why: "A dull knife crushes cells and makes you cry. Ten strokes a week helps."
+    query: "ceramic honing rod fine"
+  - name: "Bench scraper"
+    why: "Lifts the diced onion into the pan without chasing it around the board."
+    query: "stainless steel bench scraper"
+  - name: "Airtight container"
+    why: "Cut onion keeps two days and its smell travels. Seal it."
+    query: "glass food storage container airtight"
 image_alt: "Hands dicing a halved onion with a chef's knife on a wooden board"
 seo_title: "How to Cut an Onion: Dice Without Tears"
 sources:

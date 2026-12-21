@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: true
+products:
+  - name: "Victorinox Fibrox 20cm chef's knife"
+    why: "The default first chef's knife: cheap, tough, easy to sharpen."
+    query: "victorinox fibrox 20cm chefs knife"
+  - name: "Tojiro DP santoku 17cm"
+    why: "A thin, hard santoku that shows what the profile does well."
+    query: "tojiro dp santoku 17cm"
+  - name: "King 1000/6000 whetstone"
+    why: "Both knives need sharpening. One stone covers it."
+    query: "king 1000 6000 combination whetstone"
+  - name: "End-grain wooden board"
+    why: "Softer than the edge, so knives stay sharp between sessions."
+    query: "end grain wooden cutting board"
+  - name: "Knife guard or sayas"
+    why: "Storage that keeps the edge off everything else in the drawer."
+    query: "knife blade guard set"
 image_alt: "A santoku and a chef's knife side by side showing different blade profiles"
 seo_title: "Santoku vs Chef's Knife: Profile, Technique, Choice"
 sources:
