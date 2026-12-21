@@ -115,3 +115,15 @@ That is ten minutes a month, and it keeps a board usable for decades.
 Do not cut on a board that is wet from the previous wash. Water on the surface is absorbed into the fibres, and a board that is never allowed to dry fully between uses will split along its weakest line.
 
 Dry it, stack it on edge, and use the other face if you need to cut immediately.
+
+## End grain and edge grain age differently
+
+Both need oil, but not at the same rate.
+
+An edge grain board has a relatively closed surface, so oil sits on it and absorbs slowly. Monthly oiling is usually enough.
+
+An end grain board is a bundle of open tubes. It drinks oil, especially when new, and it needs more frequent oiling for the first year — every two weeks is not excessive. Once the surface stops absorbing quickly, the board has reached a stable state.
+
+End grain also dries more slowly, which is why it must be stored on edge with air on both faces. A thick end grain board left flat on a damp counter will grow mould in the tubes long before an edge grain board shows any problem.
+
+The reward for the extra care is a surface that closes up behind the knife, which is gentler on edges and lasts longer. See [how to choose a cutting board](/how-to-choose-a-cutting-board/) for the trade-offs at purchase.

@@ -116,3 +116,13 @@ For a full method, see [carbon steel pan for eggs](/carbon-steel-pan-for-eggs/) 
 Heat the pan properly, test with water, use a thin film of fat, and leave food alone until it releases. If it still sticks, the seasoning layer is too thick, patchy or burnt — and all three are fixable.
 
 For the underlying mechanism, see [how seasoning works](/how-seasoning-works/) and [why food sticks to carbon steel](/why-food-sticks-to-carbon-steel/).
+
+## Does a new pan need seasoning first?
+
+Modern cast iron is sold pre-seasoned, which means you can cook on it the day you buy it. That factory layer is thin and often uneven, so it behaves more like a starting point than a finished surface.
+
+Two things are worth doing anyway. Wash the pan with hot water to remove factory residue, dry it on the hob, and wipe a thin film of oil around the interior before the first cook. That is not a full seasoning — it is just giving the existing layer something to build on.
+
+If you want a stronger base, one oven cycle at 230°C for an hour with a very thin coat of oil will even out the factory layer. More than one is wasted effort; the pan will not become non-stick in the oven, only through cooking.
+
+A pan bought second-hand, stripped, or rusted is a different matter — that one needs the full treatment, covered in [how to season cast iron in the oven](/how-to-season-cast-iron-in-the-oven/).

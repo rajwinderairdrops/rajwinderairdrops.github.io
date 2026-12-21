@@ -110,3 +110,17 @@ The core does the cutting. The outer layers provide toughness and the visual pat
 Layered construction is not a gimmick, though. Cladding a hard, brittle core in softer steel is a genuine engineering solution: the core holds an edge, the jacket prevents the blade snapping. That is why many high-end Japanese knives are san-mai — three layers — rather than solid.
 
 What to ignore: pattern density, layer count, and claims about "folded 67 times". What matters is the core steel, its hardness, and the grind.
+
+## How to tell which steel you have
+
+Most knives do not state their steel on the blade, so a few practical signs help.
+
+**Does it discolour?** Cut an onion, leave the blade for five minutes, and look. Carbon steel greys or darkens; stainless does not.
+
+**Does a magnet behave differently?** Not usefully — most knife steels are magnetic, carbon and stainless alike. Ignore this test.
+
+**How does it feel on a stone?** Carbon steel abrades quickly and raises a burr in a few passes. Hard stainless takes noticeably longer and feels glassier.
+
+**Does the maker name a steel?** VG-10, SG2, AUS-8, 440C, X50CrMoV15 are stainless. Shirogami, Aogami, 1095, O1 and "carbon" are not.
+
+If the blade has developed a mottled grey-blue patina, it is carbon steel, and it has already told you what it needs.

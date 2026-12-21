@@ -130,3 +130,19 @@ Not all serrations are the same, and the pattern tells you what the knife is for
 **Wave edge** — smooth, rounded waves with no points. Cuts bread and cake cleanly, and is the easiest serrated pattern to maintain because there are no sharp teeth to lose.
 
 For sharpening, scalloped and wave edges respond well to the flat-side method. Micro-serrated edges are effectively disposable — the teeth are too fine to restore individually, and a stone will flatten them.
+
+## The dishwasher question
+
+Serrated knives survive the dishwasher better than straight-edged knives, because the teeth protect the scallops from contact. That does not make it a good idea.
+
+Dishwasher detergent is abrasive over hundreds of cycles, and the basket is where edges knock against other cutlery. A bread knife will last years either way, but it will dull faster in a machine.
+
+Wash by hand, dry immediately, and put it away where the teeth touch nothing. A bread knife stored loose in a drawer loses its points to whatever else is in there.
+
+If the handle is wooden, the dishwasher is out entirely — heat and water will loosen the rivets and split the scales.
+
+## What to do with a knife you cannot fix
+
+Some serrated knives are past saving: micro-serrated utility knives, cheap steak knives, anything that has been through a pull-through sharpener for years.
+
+They are also cheap to replace, and a replacement with deep scallops will outperform a restored knife with worn teeth. There is no point spending an hour on a knife that cost less than a coffee.

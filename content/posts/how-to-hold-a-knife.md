@@ -106,3 +106,19 @@ Pinch the blade between thumb and index finger. Curl the guide hand into a claw 
 Those four things are the whole technique. Everything else is refinement.
 
 For keeping the edge that makes all of this work, see [how to sharpen a knife on a whetstone](/how-to-sharpen-a-knife-on-a-whetstone/) and [how to store kitchen knives](/how-to-store-kitchen-knives/).
+
+## If you are left-handed
+
+Almost every knife, board and technique instruction assumes a right-handed cook. Left-handed cooks adapt easily, but a few things are worth knowing.
+
+A symmetric Western chef's knife works in either hand — there is no handedness to the blade. Japanese knives with a single bevel are handed, and a left-handed version is a different grind, not the same knife flipped.
+
+The claw works identically; it is mirror-image, not different. Where left-handed cooks notice the difference is in board layout and in the direction of the rock chop, both of which are trivial to reverse.
+
+Serrated bread knives are usually symmetric and fine. Offset serrated knives are made in left-handed versions, and if you use one daily it is worth finding.
+
+## Children and beginners
+
+A small hand on a large knife is a bad combination, but a small knife is not the answer either — short blades give less control and encourage the hand to creep toward the edge.
+
+A 20cm chef's knife with the pinch grip and a clawed guide hand is safer for a beginner than a paring knife held loosely. Supervise, start with soft vegetables, and keep the board still.

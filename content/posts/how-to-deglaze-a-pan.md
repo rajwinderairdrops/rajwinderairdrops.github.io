@@ -116,3 +116,21 @@ If you skipped the deglaze and the pan is crusted, [how to clean stainless steel
 ## Why this matters
 
 Deglazing is the difference between cooking meat and making a dish. It costs thirty seconds and uses liquid you already have. It is also the clearest example of a technique where understanding *why* it works — fond is flavour, acid dissolves it — makes it easy to do without a recipe.
+
+## Deglazing without alcohol
+
+Wine is traditional, not essential. Plenty of good pan sauces use none.
+
+**Stock** is the simplest substitute. Chicken or beef stock reduced with the fond gives body without the acidity wine brings. Add a splash of vinegar at the end if the sauce tastes flat.
+
+**Fruit juice** works for pork and chicken — apple juice reduced with a little mustard is a complete sauce in two minutes.
+
+**Water** is legitimate. A splash of water lifts the fond, and reducing it with butter produces a clean, glossy sauce that lets the meat speak.
+
+**Soy sauce and stock** together make a fast pan sauce for steak, with no wine needed.
+
+What to avoid: anything sweet and thick, like balsamic glaze or syrup. Sugar burns on a hot pan and turns the fond bitter before the liquid has a chance to dissolve it.
+
+## Deglazing and fond with fish
+
+Fish leaves less fond than red meat, and what it leaves is delicate. Deglaze gently with white wine or stock, and reduce briefly — a long reduction will concentrate the fish flavour into something muddy rather than clean. Finish with butter and lemon off the heat.

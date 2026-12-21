@@ -123,3 +123,21 @@ A stripped and re-seasoned pan starts dark grey and uneven. After a month of coo
 Old cast iron is usually better iron than new cast iron: smoother, thinner, and better finished. That is why a rusted pan found in a garage is worth an afternoon.
 
 For the repair process, see [how to fix a rusty cast iron pan](/how-to-fix-a-rusty-cast-iron-pan/) and [how to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/). For daily care that prevents all of this, see [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/).
+
+## What old pans are worth
+
+If a pan is beyond saving for cooking, it is not necessarily scrap.
+
+Griswold, Wagner and early Lodge skillets are collected, and even cracked examples sell as decorative pieces. A pan with a cracked wall can hang on a wall; it cannot hold dinner.
+
+For a usable pan, old iron is often better than new. Vintage skillets were machined smooth after casting, which is why they feel glassy compared with the pebbled surface of a modern pan. A rusted Griswold found in a garage is worth an afternoon of work; a rusted supermarket pan is worth an afternoon only if you like the pan.
+
+## A note on lead and unknown history
+
+Cast iron from unknown sources occasionally turns up with lead contamination, usually from pans used for melting lead in a workshop rather than for cooking. It is rare, and it is worth knowing about if you buy scrap iron.
+
+Cheap lead test swabs are available. For a pan of unknown history that you intend to cook on daily, testing is a reasonable precaution, and a positive result means the pan is decorative only.
+
+## The one thing not to do
+
+Do not put a cracked or badly warped pan back into service because it "still works". A pan that fails while holding hot oil is a burn injury waiting to happen. Cast iron is cheap; hands are not.

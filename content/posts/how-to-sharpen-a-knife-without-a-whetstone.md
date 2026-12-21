@@ -116,3 +116,15 @@ A mug will get you through dinner. A honing rod maintains an edge that is alread
 None of them replace a stone, because a stone is the only one that gives you a flat, consistent abrasive surface and full control of the angle. When you are ready, [a beginner's whetstone](/best-whetstone-for-beginners/) costs less than a decent pan and lasts decades.
 
 For the full technique, see [how to sharpen a knife on a whetstone](/how-to-sharpen-a-knife-on-a-whetstone/).
+
+## Keeping an edge so you sharpen less often
+
+Most dullness is not wear, it is damage. Two habits prevent it.
+
+**Cut on wood or plastic, never glass or stone.** A glass board will roll an edge in one meal. This single change is worth more than any sharpening gadget.
+
+**Wash and dry immediately.** A knife left wet, or rattling loose in a drawer, loses its edge to corrosion and contact rather than to cutting.
+
+Then there is the honing question. A rod every week or two keeps a rolled edge straight, which means the knife goes months between real sharpenings. Used correctly it is maintenance; used as a substitute for sharpening it is a way of avoiding the inevitable.
+
+Store knives so the edge touches nothing. A guard, a strip, or a block all work — see [how to store kitchen knives](/how-to-store-kitchen-knives/) for which suits a given kitchen.
