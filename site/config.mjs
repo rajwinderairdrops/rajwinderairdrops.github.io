@@ -83,6 +83,16 @@ export const config = {
   },
   adsense: {
     client: process.env.ADSENSE_CLIENT || '',
+    // Ad unit ids from the AdSense dashboard. Empty means that slot is skipped.
+    slots: {
+      articleTop: process.env.ADSENSE_SLOT_TOP || '',
+      articleMid: process.env.ADSENSE_SLOT_MID || '',
+      articleEnd: process.env.ADSENSE_SLOT_END || '',
+      listing: process.env.ADSENSE_SLOT_LISTING || '',
+    },
+    // Renders labelled empty boxes instead of real units, for layout review
+    // before the account is approved.
+    preview: process.env.ADSENSE_PREVIEW === '1',
   },
   newsletter: {
     endpoint: process.env.NEWSLETTER_ENDPOINT || '',

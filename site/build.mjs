@@ -4,7 +4,7 @@ import { config, categoryBySlug } from './config.mjs';
 import { loadPosts, loadPages, authorFor, relatedPosts, tagIndex, searchIndex, ensureDir } from './lib/content.mjs';
 import { renderMarkdown } from './lib/markdown.mjs';
 import { escapeHtml as esc, isoDate, formatDate } from './lib/frontmatter.mjs';
-import { layout, seoHead, articleTemplate, listingTemplate, postCard, breadcrumbs, gearBlock, gearLink } from './lib/templates.mjs';
+import { layout, seoHead, articleTemplate, listingTemplate, postCard, breadcrumbs, gearBlock, gearLink, adUnit } from './lib/templates.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 
@@ -25,6 +25,12 @@ const AFFILIATES = (() => {
   }
   return base;
 })();
+const ADS = {
+  top: adUnit(config, 'articleTop', 'article top, below the table of contents', 280),
+  mid: adUnit(config, 'articleMid', 'article middle, after the second section', 280),
+  end: adUnit(config, 'articleEnd', 'article end, before the FAQ', 280),
+  listing: adUnit(config, 'listing', 'listing page, after the first row of cards', 250),
+};
 const DIST = path.join(ROOT, 'dist');
 const NOW = new Date();
 const warnings = [];
@@ -45,6 +51,12 @@ function write(relPath, contents) {
 function page({ title, description, path: p, content, bodyClass = '', image, type, noindex, extraLd, showNewsletter = true }) {
   const head = seoHead({ config, title, description, path: p, image, type, noindex, extraLd });
   return layout({ config, head, content, bodyClass, currentPath: p, showNewsletter, affiliates: AFFILIATES });
+}
+
+/* ----------------------------------------------------------------- ads.txt */
+if (config.adsense.client) {
+  const pub = config.adsense.client.replace(/^ca-/, '');
+  write('/ads.txt', `google.com, ${pub}, DIRECT, f08c47fec0942fa0\n`);
 }
 
 /* ------------------------------------------------------------------ home */
@@ -200,6 +212,7 @@ write(
 ${breadcrumbs([{ label: 'Home', href: '/' }, { label: 'Articles' }])}
 <header class="section__header"><h1 class="section__title">All articles</h1><p class="section__intro">${posts.length} guides, newest first.</p></header>
 <div class="grid grid--3">${allPages[0].map((p) => postCard(p)).join('')}</div>
+${ADS.listing}
 ${pager(1, allPages.length, (x) => (x === 1 ? '/articles/' : `/articles/page/${x}/`))}
 </div>`,
   }),
@@ -231,10 +244,18 @@ posts.forEach((post, idx) => {
   const newer = posts[idx - 1];
   const older = posts[idx + 1];
   const related = relatedPosts(post, posts, 3);
-  const htmlWithGear = html.replace(/\{\{gear:([^|]+)\|([^}]+)\}\}/g, (_, q, label) =>
+  let htmlWithGear = html.replace(/\{\{gear:([^|]+)\|([^}]+)\}\}/g, (_, q, label) =>
     gearLink(q.trim(), label.trim(), AFFILIATES, post.slug),
   );
-  const content = articleTemplate({ config, post, html: htmlWithGear, toc, related, prev: newer, next: older, crumbs, author, gear: AFFILIATES });
+  if (ADS.mid) {
+    // Placed on a section boundary so an ad never splits a paragraph.
+    const sections = htmlWithGear.split(/(?=<h2 )/);
+    if (sections.length > 2) {
+      sections.splice(2, 0, ADS.mid);
+      htmlWithGear = sections.join('');
+    }
+  }
+  const content = articleTemplate({ config, post, html: htmlWithGear, toc, related, prev: newer, next: older, crumbs, author, gear: AFFILIATES, ads: ADS });
   const head = seoHead({
     config,
     title: post.seo_title || `${post.title} | ${config.name}`,

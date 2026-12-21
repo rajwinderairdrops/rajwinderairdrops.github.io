@@ -207,6 +207,28 @@ function footerStore(affiliates) {
   return rows.length ? ` We also earn from qualifying purchases at partner stores.${rows.join('')}` : '';
 }
 
+/**
+ * One reserved ad box. The height is fixed in CSS so a late-loading ad cannot
+ * push the article down; an empty slot is reserved space, not a gap.
+ */
+export function adUnit(config, slotKey, label, minHeight) {
+  const ads = config?.adsense;
+  if (!ads) return '';
+  const slot = ads.slots?.[slotKey];
+  const live = ads.client && slot;
+  if (!live && !ads.preview) return '';
+
+  const inner = live
+    ? `<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ads.client)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>`
+    : `<p class="ad__placeholder">Ad slot: ${esc(label)}</p>`;
+
+  return `<aside class="ad ad--${esc(slotKey)}" aria-label="Advertisement" style="min-height:${esc(String(minHeight))}px">
+    <p class="ad__label">Advertisement</p>
+    ${inner}
+  </aside>`;
+}
+
 export function layout({
   config,
   head,
@@ -462,7 +484,7 @@ export function gearBlock(post, gear) {
 </section>`;
 }
 
-export function articleTemplate({ config, post, html, toc, related, prev, next, crumbs, author, gear }) {
+export function articleTemplate({ config, post, html, toc, related, prev, next, crumbs, author, gear, ads = {} }) {
   const shareUrl = encodeURIComponent(`${config.url}/${post.slug}/`);
   const shareTitle = encodeURIComponent(post.title);
   const faqHtml = post.faq?.length
@@ -506,9 +528,11 @@ ${crumbs}
   ${post.image ? `<figure class="post__figure"><img src="${esc(post.image)}" alt="${esc(post.imageAlt || post.title)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>` : ''}
   ${post.affiliate ? `<p class="disclosure">${esc(config.affiliate.disclosure)}</p>` : ''}
   ${tocBlock(toc)}
+  ${ads.top || ''}
   <div class="prose">
 ${html}
   </div>
+  ${ads.end || ''}
   ${faqHtml}
   ${sourcesHtml}
   <div class="post__share">

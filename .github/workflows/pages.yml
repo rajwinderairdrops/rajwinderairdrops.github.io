@@ -30,6 +30,11 @@ jobs:
           SITE_URL: https://rajwinderairdrops.github.io
           # Public by design: this value is rendered into the page as a meta tag.
           GSC_VERIFICATION: Q5GH8q9tsP9yQVISvZ-5b46ODKvR2PVyrzs4H-ii78E
+          ADSENSE_CLIENT: ${{ vars.ADSENSE_CLIENT }}
+          ADSENSE_SLOT_TOP: ${{ vars.ADSENSE_SLOT_TOP }}
+          ADSENSE_SLOT_MID: ${{ vars.ADSENSE_SLOT_MID }}
+          ADSENSE_SLOT_END: ${{ vars.ADSENSE_SLOT_END }}
+          ADSENSE_SLOT_LISTING: ${{ vars.ADSENSE_SLOT_LISTING }}
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

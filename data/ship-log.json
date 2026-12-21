@@ -110,5 +110,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:53:27+00:00",
+    "message": "affiliate: put the owner's Flipkart share link on every page\n\nThe owner supplied https://fktr.in/nly8wM3 and asked for it sitewide. It is a\nstore-level EarnKaro link, so it is added where a store link belongs rather than\npretending to be a product recommendation:\n\n- footer, every page (90 pages): \"We also earn from qualifying purchases at\n  partner stores. Shop kitchen gear on Flipkart.\"\n- gear block, every article: after the product-specific Flipkart search, \"or\n  browse the whole kitchen range on Flipkart\"\n\nThe exact short URL is used rather than the reconstructed affid parameters, so\nattribution is whatever EarnKaro issued. The product-specific search link stays\nbecause it lands the reader on the item the article discussed.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
