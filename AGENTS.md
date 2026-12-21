@@ -73,3 +73,10 @@ the next product.
 - `node monetization/test/run.js` runs 36 tests with real crypto and a real HTTP server. CI runs it.
 - Research in `monetization/research/` marks each claim **verified** or **unverified** with the fetch date. Keep that convention when updating it.
 - RevenueCat web billing cannot sell to India-based customers; mobile IAP is unaffected. See `research/01-billing-india.md` before choosing a provider.
+
+## Content workflow
+
+- Write → gate → expand if thin → rebuild → test. The quality gate blocks deploys below 75, so a short article fails loudly rather than shipping.
+- New articles land at ~750 words on first draft. Premium long-form here means 1,000+. Expect to add real sections (diagnosis tables, failure modes, safety detail), not filler.
+- `pipeline/humanizer.py queue` writes one paste-ready file per article; `import <slug> <file> --service NAME` accepts the result only if numbers, links, headings and the primary keyword survive. Never mark an article humanised without that check passing.
+- Buying guides must state that no hands-on testing was done. Do not invent scores or winners.
