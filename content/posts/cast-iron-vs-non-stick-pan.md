@@ -73,7 +73,7 @@ Non-stick pans are thin, and more importantly their coatings have a temperature 
 
 Non-stick coatings are safe when used as intended. The concern is overheating: above their rated limits, coatings can release fumes that cause flu-like symptoms in people and are lethal to pet birds. This is a real, documented hazard, and it is the reason non-stick pans should never be preheated empty on high heat.
 
-Cast iron has no coating. The risk is the opposite kind: it is heavy, it gets very hot, and a hot handle burns. A handle cover solves that.
+Cast iron has no coating. The risk is the opposite kind: it is heavy, it gets very hot, and a hot handle burns. A {{gear:cast iron skillet handle cover silicone|handle cover}} solves that.
 
 Both are safe. They fail in different ways.
 

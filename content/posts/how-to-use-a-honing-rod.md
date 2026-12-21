@@ -29,7 +29,7 @@ faq:
     a: "They do different jobs. A smooth steel realigns. A diamond or ceramic rod removes metal, so it sharpens slowly and should be used far less often. Most home cooks only need a smooth steel."
 ---
 
-A honing rod does not sharpen. It straightens.
+A {{gear:ceramic honing rod fine|honing rod}} does not sharpen. It straightens.
 
 The fine edge of a knife is thin enough to bend. After a few minutes of cutting, the apex curls slightly to one side, and the knife feels dull even though no metal has been lost. A honing rod pushes that curled edge back into line.
 

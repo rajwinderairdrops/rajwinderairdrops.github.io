@@ -111,7 +111,7 @@ Two pans — a 25cm and a 30cm — cover almost everything a home kitchen does.
 - **"Pre-seasoned with flaxseed"** as a premium feature; you will season it yourself anyway.
 - **A matching set** before you know which size you use.
 - **A lid** unless you will braise; cast iron lids are heavy and most pans work with a universal lid.
-- **A silicone handle cover** as an included extra; buy one separately for a few pounds.
+- **A silicone handle cover** as an included extra; a {{gear:cast iron skillet handle cover silicone|handle cover}} costs very little bought separately.
 
 ## Checking a pan before you commit
 

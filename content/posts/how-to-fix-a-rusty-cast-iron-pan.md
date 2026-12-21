@@ -49,7 +49,7 @@ Run a fingernail across the affected area. If it glides over the rust, you have 
 
 1. **Scrub it off dry first.** Steel wool (coarse grade) or a stainless scrubber, with a little oil to lift the rust into a paste. Wipe with paper towel. This alone often removes light rust.
 2. **If it persists, use a short vinegar soak.** White vinegar at 1:1 with water, **no more than 30 minutes**. Acid dissolves rust and then starts eating the iron underneath, which is why the time limit matters.
-3. **Scrub again** with steel wool or a stiff brush while it is wet.
+3. **Scrub again** with {{gear:fine steel wool 0000|fine steel wool}} or a stiff brush while it is wet.
 4. **Rinse, then dry immediately and completely.** Towel dry, then put it on a low burner for 2–3 minutes. Every trace of moisture has to go.
 5. **Oil it while warm.** A thin film of neutral oil over the whole surface, inside and out, including the handle.
 6. **Reseason.** One or two oven rounds at 230 °C / 450 °F for an hour, or a stovetop round if the pan is otherwise well seasoned.

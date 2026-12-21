@@ -112,7 +112,7 @@ For the underlying chemistry, see [how seasoning works](/how-seasoning-works/). 
 
 New cast iron usually ships with a factory seasoning and a protective wax or oil layer. Both need attention.
 
-1. **Wash it** in hot water with a little dish soap and a brush. This removes the transport coating, which is not seasoning.
+1. **Wash it** in hot water with a little dish soap and a {{gear:cast iron scrub brush stiff|stiff brush}}. This removes the transport coating, which is not seasoning.
 2. **Dry it thoroughly**, then heat it on the hob for a few minutes to drive moisture out of the porous surface.
 3. **Inspect the surface.** A sandy, pebbled texture is normal for sand-cast iron. Rough patches of rust are not — remove those first.
 

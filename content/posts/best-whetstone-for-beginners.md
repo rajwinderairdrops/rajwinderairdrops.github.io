@@ -49,7 +49,7 @@ That is one object, one purchase, and it covers sharpening, refinement, and mino
 
 **4. Material.** Aluminium oxide is the standard: durable, consistent, affordable. Silicon carbide cuts faster and wears faster. Natural stones are a specialist interest. Diamond plates stay flat forever but cut aggressively.
 
-**5. Base or holder.** A stone that slides is dangerous. Buy one with a non-slip base, or plan to set it on a damp towel.
+**5. Base or holder.** A stone that slides is dangerous. Buy one with a non-slip base, or set it on a damp towel. A {{gear:whetstone holder non slip base|holder}} is cheaper than a dropped stone.
 
 ## What the specs mean in practice
 
