@@ -54,5 +54,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:27:55+00:00",
+    "message": "seo: add Pinterest domain verification tag\n\nPinterest requires a meta tag on the site to claim the domain. Added as\npinterestVerification in site/config.mjs (env-overridable) and emitted in\nseoHead() alongside the Search Console and Cuelinks tags.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
