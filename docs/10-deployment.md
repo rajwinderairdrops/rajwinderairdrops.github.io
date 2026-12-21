@@ -84,9 +84,26 @@ git commit -am "content: ..." && git push pages main
 
 The push triggers the build. No manual step.
 
+## Launch verification (live domain, after GSC verification)
+
+Run against https://rajwinderairdrops.github.io after deployment:
+
+| Check | Result |
+|---|---|
+| Every URL in `sitemap.xml` | 46/46 return 200 |
+| Structured data | BlogPosting, FAQPage, BreadcrumbList, Organization, WebPage, ImageObject |
+| Open Graph + Twitter cards | present on articles |
+| H1 per page | exactly 1 |
+| Featured image alt text | descriptive; decorative images correctly empty |
+| Search Console | ownership verified by the site owner |
+| Canonical URLs | point at the production host |
+
 ## Still open
 
 - Humanizer pass: none of the 30 articles has been through an external humanizer.
   Every free service blocks automation. See `docs/08-humanizer-status.md`.
 - Monetization: AdSense requires the site to be live and indexed for a while
-  before an application is realistic.
+  before an application is realistic. No `ads.txt` exists yet because there is no
+  publisher ID to put in it, and inventing one would be worse than having none.
+- Daily publishing: `pipeline/daily.py` exists but needs an AI provider key to
+  write drafts. Without one it can research and queue topics but not write.
