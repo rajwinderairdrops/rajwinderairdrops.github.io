@@ -1,0 +1,253 @@
+{
+  "generated": "2026-12-21T10:16:42+00:00",
+  "site": {
+    "name": "Hone & Season",
+    "url": "https://honeandseason.pages.dev"
+  },
+  "content": {
+    "total": 11,
+    "published": 11,
+    "scheduled": 0,
+    "draft": 0,
+    "total_words": 12537,
+    "avg_words": 1140
+  },
+  "calendar": {
+    "total": 40,
+    "published": 11,
+    "queued": 29
+  },
+  "quality": {
+    "seo_average": 87.6,
+    "threshold": 75,
+    "gate_passed": true,
+    "below_threshold": [],
+    "structural_problems": [],
+    "grades": {
+      "A": 6,
+      "B": 5
+    }
+  },
+  "links": {
+    "internal_total": 48,
+    "external_total": 18,
+    "broken_internal": [],
+    "external_problems": []
+  },
+  "humanizer": {
+    "counts": {
+      "not_run": 10,
+      "completed_local": 1
+    }
+  },
+  "build": {
+    "built_at": "2026-12-21T10:16:42.283Z",
+    "posts": 11,
+    "tags": 21
+  },
+  "search_console": {
+    "status": "not_connected",
+    "note": "Add GSC_VERIFICATION and submit /sitemap.xml after attaching the domain. No data is shown until then, because inventing it would be worse than showing nothing."
+  },
+  "analytics": {
+    "status": "not_connected",
+    "note": "Set CF_WEB_ANALYTICS_TOKEN (free, cookieless) and redeploy to collect page views."
+  },
+  "monetization": {
+    "adsense": {
+      "enabled": false,
+      "note": "Set ADSENSE_CLIENT after approval."
+    },
+    "affiliate": {
+      "enabled": true,
+      "note": "Disclosure pages in place; add real affiliate IDs to links when approved."
+    },
+    "readiness": [
+      "Privacy policy published",
+      "Affiliate disclosure published",
+      "Editorial policy published",
+      "Contact page published",
+      "Original, sourced content (11+ articles)",
+      "No artificial traffic or paid placement"
+    ]
+  },
+  "posts": [
+    {
+      "slug": "carbon-steel-pan-rust-repair",
+      "title": "Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-21",
+      "words": 933,
+      "score": 91.6,
+      "grade": "A",
+      "issues": [
+        "short: 900 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "knife-sharpening-angle",
+      "title": "What Angle Should You Sharpen a Kitchen Knife At?",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-19",
+      "words": 1513,
+      "score": 90.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-strip-and-reseason-cast-iron",
+      "title": "How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-21",
+      "words": 1109,
+      "score": 88.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "carbon-steel-vs-cast-iron",
+      "title": "Carbon Steel vs Cast Iron: Which Pan Fits Your Cooking?",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-21",
+      "words": 1209,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "whetstone-vs-honing-rod-vs-pull-through",
+      "title": "Whetstone vs Honing Rod vs Pull-Through: What Each One Actually Does",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-20",
+      "words": 1298,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "why-food-sticks-to-carbon-steel",
+      "title": "Why Food Sticks to Carbon Steel (And Why Seasoning Is Rarely the Cause)",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-20",
+      "words": 1189,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-season-a-carbon-steel-pan",
+      "title": "How to Season a Carbon Steel Pan (Oven and Stovetop Methods)",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-19",
+      "words": 1326,
+      "score": 86.2,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "does-soap-ruin-cast-iron",
+      "title": "Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-21",
+      "words": 920,
+      "score": 86.0,
+      "grade": "B",
+      "issues": [
+        "short: 887 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "completed_local"
+    },
+    {
+      "slug": "how-to-fix-a-rusty-cast-iron-pan",
+      "title": "How to Fix a Rusty Cast Iron Pan Without Ruining It",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-20",
+      "words": 984,
+      "score": 86.0,
+      "grade": "B",
+      "issues": [
+        "short: 956 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "why-food-sticks-to-stainless-steel",
+      "title": "Why Food Sticks to Stainless Steel Pans (And the Water-Bead Test That Fixes It)",
+      "status": "published",
+      "category": "stainless-steel",
+      "published": "2026-12-21",
+      "words": 1146,
+      "score": 86.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "H1 is 79 chars; consider a shorter headline"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-clean-a-carbon-steel-pan",
+      "title": "How to Clean a Carbon Steel Pan Without Stripping the Seasoning",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-21",
+      "words": 910,
+      "score": 84.2,
+      "grade": "B",
+      "issues": [
+        "short: 875 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    }
+  ]
+}

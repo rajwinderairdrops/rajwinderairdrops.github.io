@@ -1,0 +1,28 @@
+{
+  "name": "hone-and-season",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hone & Season — source-backed guides to kitchen knives and cookware. Static site, content factory, and admin CMS.",
+  "scripts": {
+    "build": "node site/build.mjs",
+    "dev": "node site/build.mjs && python3 -m http.server 12000 --directory dist",
+    "images": "python3 pipeline/make_images.py",
+    "admin": "node pipeline/admin.mjs",
+    "test": "node site/build.mjs && python3 tests/test_site.py",
+    "check:seo": "python3 pipeline/seo_check.py",
+    "check:gate": "python3 pipeline/quality_gate.py",
+    "check:links": "python3 pipeline/check_links.py",
+    "dashboard": "python3 pipeline/dashboard_data.py",
+    "daily": "python3 pipeline/daily.py",
+    "publish": "python3 pipeline/publish.py",
+    "all": "python3 pipeline/make_images.py && node site/build.mjs && python3 pipeline/seo_check.py && python3 pipeline/quality_gate.py && python3 pipeline/check_links.py --internal && python3 pipeline/dashboard_data.py && python3 tests/test_site.py"
+  },
+  "dependencies": {
+    "js-yaml": "^4.3.3",
+    "marked": "^15.0.12"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

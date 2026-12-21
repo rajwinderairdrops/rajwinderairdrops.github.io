@@ -1,0 +1,2052 @@
+[
+  {
+    "seed": "knife sharpening",
+    "long_tail_count": 89,
+    "question_ratio": 0.225,
+    "commercial_ratio": 0.393,
+    "wiki_title": "Knife sharpening",
+    "wiki_pageviews_6mo": 5978,
+    "sample_suggestions": [
+      "knife sharpening",
+      "knife sharpening kit",
+      "knife sharpening stone",
+      "knife sharpening near me",
+      "knife sharpening service near me",
+      "knife sharpening tools",
+      "knife sharpening system",
+      "knife sharpening angle guide",
+      "knife sharpening angle",
+      "knife sharpening rod",
+      "how to knife sharpening",
+      "how to knife sharpening stone"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 4,
+      "monetisation_fit_1_10": 9,
+      "content_feasibility_1_10": 8,
+      "note": "Highest measured commercial ratio; low competition, tool-heavy affiliate."
+    },
+    "scores": {
+      "demand_35": 20.6,
+      "commercial_25": 21.7,
+      "competition_25": 16.7,
+      "feasibility_15": 12.0,
+      "total_100": 71.0
+    }
+  },
+  {
+    "seed": "carbon steel pan",
+    "long_tail_count": 85,
+    "question_ratio": 0.235,
+    "commercial_ratio": 0.341,
+    "wiki_title": "Frying pan",
+    "wiki_pageviews_6mo": 19914,
+    "sample_suggestions": [
+      "carbon steel pan",
+      "carbon steel pan vs stainless steel",
+      "carbon steel pan vs cast iron",
+      "carbon steel pan set",
+      "carbon steel pan reddit",
+      "carbon steel pan seasoning",
+      "carbon steel pans pros and cons",
+      "carbon steel pan reviews",
+      "carbon steel pan care",
+      "carbon steel pan for eggs",
+      "how to carbon steel pan",
+      "how to season carbon steel pan"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 4,
+      "monetisation_fit_1_10": 9,
+      "content_feasibility_1_10": 8,
+      "note": "Few dedicated sites; forum results rank, which signals a weak SERP."
+    },
+    "scores": {
+      "demand_35": 21.6,
+      "commercial_25": 19.6,
+      "competition_25": 16.7,
+      "feasibility_15": 12.0,
+      "total_100": 69.8
+    }
+  },
+  {
+    "seed": "bike maintenance",
+    "long_tail_count": 90,
+    "question_ratio": 0.144,
+    "commercial_ratio": 0.389,
+    "wiki_title": "Bicycle tools",
+    "wiki_pageviews_6mo": 5648,
+    "sample_suggestions": [
+      "bike maintenance",
+      "bike maintenance stand",
+      "bike maintenance near me",
+      "bike maintenance classes near me",
+      "bike maintenance kit",
+      "bike maintenance class",
+      "bike maintenance schedule",
+      "bike maintenance checklist",
+      "bike maintenance shop near me",
+      "bike maintenance tools",
+      "how to bike maintenance",
+      "how to maintenance bike chain"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 5,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 7,
+      "note": "Park Tool dominates; practical long-tail still open."
+    },
+    "scores": {
+      "demand_35": 19.1,
+      "commercial_25": 20.5,
+      "competition_25": 13.9,
+      "feasibility_15": 10.5,
+      "total_100": 64.1
+    }
+  },
+  {
+    "seed": "pressure cooking",
+    "long_tail_count": 91,
+    "question_ratio": 0.22,
+    "commercial_ratio": 0.143,
+    "wiki_title": "Pressure cooker",
+    "wiki_pageviews_6mo": 49761,
+    "sample_suggestions": [
+      "pressure cooking chicken breast",
+      "pressure cooking",
+      "pressure cooking beans",
+      "pressure cooking potatoes",
+      "pressure cooking chicken",
+      "pressure cooking rice",
+      "pressure cooking a turkey",
+      "pressure cooking frozen chicken breast",
+      "pressure cooking chicken thighs",
+      "pressure cooking pinto beans",
+      "how to pressure cook in instant pot",
+      "how to pressure cook chicken"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 5,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 8,
+      "note": "Good long-tail, moderate competition."
+    },
+    "scores": {
+      "demand_35": 23.7,
+      "commercial_25": 8.6,
+      "competition_25": 13.9,
+      "feasibility_15": 12.0,
+      "total_100": 58.1
+    }
+  },
+  {
+    "seed": "espresso at home",
+    "long_tail_count": 74,
+    "question_ratio": 0.365,
+    "commercial_ratio": 0.203,
+    "wiki_title": "Espresso machine",
+    "wiki_pageviews_6mo": 24799,
+    "sample_suggestions": [
+      "espresso at home",
+      "espresso at home without machine",
+      "espresso at home machine",
+      "espresso at home recipes",
+      "espresso at home for beginners",
+      "espresso at home with instant coffee",
+      "espresso at home with french press",
+      "espresso at home reddit",
+      "espresso at home accessories",
+      "espresso at home repair",
+      "how to espresso at home",
+      "how to make espresso at home"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 9,
+      "content_feasibility_1_10": 7,
+      "note": "High equipment spend; specialist sites dominate reviews."
+    },
+    "scores": {
+      "demand_35": 22.3,
+      "commercial_25": 14.0,
+      "competition_25": 11.1,
+      "feasibility_15": 10.5,
+      "total_100": 57.9
+    }
+  },
+  {
+    "seed": "composting at home",
+    "long_tail_count": 50,
+    "question_ratio": 0.52,
+    "commercial_ratio": 0.22,
+    "wiki_title": "Home composting",
+    "wiki_pageviews_6mo": 1348,
+    "sample_suggestions": [
+      "composting at home",
+      "composting at home for beginners",
+      "composting at home without smell",
+      "composting at home meaning",
+      "composting at home meaning in hindi",
+      "composting at home epa",
+      "composting at home diy",
+      "composting at home 101",
+      "composting at home machine",
+      "composting at home pdf",
+      "how to composting at home",
+      "how to compost at home for beginners"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 3,
+      "monetisation_fit_1_10": 5,
+      "content_feasibility_1_10": 7,
+      "note": "Highest measured question ratio; government/extension pages rank, few modern blogs."
+    },
+    "scores": {
+      "demand_35": 16.8,
+      "commercial_25": 10.7,
+      "competition_25": 19.4,
+      "feasibility_15": 10.5,
+      "total_100": 57.4
+    }
+  },
+  {
+    "seed": "sewing machine",
+    "long_tail_count": 84,
+    "question_ratio": 0.238,
+    "commercial_ratio": 0.429,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "sewing machine",
+      "sewing machine repair near me",
+      "sewing machine for beginners",
+      "sewing machines near me",
+      "sewing machine table",
+      "sewing machine repair",
+      "sewing machine oil",
+      "sewing machine needles",
+      "sewing machine store near me",
+      "sewing machine black friday",
+      "how to sewing machine",
+      "how to sewing machine for beginners"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 6,
+      "note": "Highest commercial ratio; needs machine knowledge."
+    },
+    "scores": {
+      "demand_35": 14.6,
+      "commercial_25": 22.1,
+      "competition_25": 11.1,
+      "feasibility_15": 9.0,
+      "total_100": 56.8
+    }
+  },
+  {
+    "seed": "bread baking",
+    "long_tail_count": 91,
+    "question_ratio": 0.22,
+    "commercial_ratio": 0.242,
+    "wiki_title": "Soda bread",
+    "wiki_pageviews_6mo": 52376,
+    "sample_suggestions": [
+      "bread baking pan",
+      "bread baking temperature",
+      "bread baking temperature and time",
+      "bread baking classes near me",
+      "bread baking",
+      "bread baking supplies",
+      "bread baking dutch oven",
+      "bread baking dish",
+      "bread baking kit",
+      "bread baking tools",
+      "how to baking bread",
+      "how to bread making"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 8,
+      "note": "Crowded by recipe sites."
+    },
+    "scores": {
+      "demand_35": 23.8,
+      "commercial_25": 12.6,
+      "competition_25": 8.3,
+      "feasibility_15": 12.0,
+      "total_100": 56.7
+    }
+  },
+  {
+    "seed": "food dehydrator",
+    "long_tail_count": 89,
+    "question_ratio": 0.247,
+    "commercial_ratio": 0.337,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "food dehydrator",
+      "food dehydrator machine",
+      "food dehydrator walmart",
+      "food dehydrator near me",
+      "food dehydrator vs freeze dryer",
+      "food dehydrator for jerky",
+      "food dehydrator recipes",
+      "food dehydrator amazon",
+      "food dehydrator nearby",
+      "food dehydrator for filament",
+      "how to food dehydrator",
+      "how to use food dehydrator"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 5,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Device reviews crowded by big publishers."
+    },
+    "scores": {
+      "demand_35": 15.7,
+      "commercial_25": 16.4,
+      "competition_25": 13.9,
+      "feasibility_15": 10.5,
+      "total_100": 56.5
+    }
+  },
+  {
+    "seed": "resume writing",
+    "long_tail_count": 85,
+    "question_ratio": 0.235,
+    "commercial_ratio": 0.282,
+    "wiki_title": "R\u00e9sum\u00e9",
+    "wiki_pageviews_6mo": 175629,
+    "sample_suggestions": [
+      "resume writing services",
+      "resume writing",
+      "resume writing services near me",
+      "resume writing tips",
+      "resume writing help",
+      "resume writing group",
+      "resume writing skill claude",
+      "resume writing guide",
+      "resume writing ai",
+      "resume writing in 2026",
+      "how to resume writing format",
+      "how to resume writing"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 6,
+      "note": "Career YMYL, crowded."
+    },
+    "scores": {
+      "demand_35": 24.4,
+      "commercial_25": 16.2,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 55.2
+    }
+  },
+  {
+    "seed": "cast iron cookware",
+    "long_tail_count": 76,
+    "question_ratio": 0.263,
+    "commercial_ratio": 0.224,
+    "wiki_title": "Cast-iron cookware",
+    "wiki_pageviews_6mo": 22398,
+    "sample_suggestions": [
+      "cast iron cookware",
+      "cast iron cookware set",
+      "cast iron cookware made in usa",
+      "cast iron cookware brands",
+      "cast iron cookware health risks",
+      "cast iron cookware near me",
+      "cast iron cookware disadvantages",
+      "cast iron cookware for sale",
+      "cast iron cookware set sale",
+      "cast iron cookware auction",
+      "how to cast iron pan",
+      "how to cast iron pan season"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 8,
+      "note": "Established brands own head terms; long-tail care problems are weakly served."
+    },
+    "scores": {
+      "demand_35": 20.5,
+      "commercial_25": 13.8,
+      "competition_25": 8.3,
+      "feasibility_15": 12.0,
+      "total_100": 54.7
+    }
+  },
+  {
+    "seed": "food fermentation",
+    "long_tail_count": 81,
+    "question_ratio": 0.296,
+    "commercial_ratio": 0.148,
+    "wiki_title": "Fermentation in food processing",
+    "wiki_pageviews_6mo": 29618,
+    "sample_suggestions": [
+      "food fermentation",
+      "food fermentation kit",
+      "food fermentation in stomach",
+      "food fermentation examples",
+      "food fermentation process",
+      "food fermentation pdf",
+      "food fermentation meaning",
+      "food fermentation ideas",
+      "food fermentation ppt",
+      "food fermentation technology",
+      "how to fermentation food",
+      "how to ferment food for probiotics"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 5,
+      "monetisation_fit_1_10": 5,
+      "content_feasibility_1_10": 7,
+      "note": "Passionate audience, low commercial density."
+    },
+    "scores": {
+      "demand_35": 22.5,
+      "commercial_25": 7.8,
+      "competition_25": 13.9,
+      "feasibility_15": 10.5,
+      "total_100": 54.7
+    }
+  },
+  {
+    "seed": "woodworking",
+    "long_tail_count": 91,
+    "question_ratio": 0.22,
+    "commercial_ratio": 0.374,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "woodworking tools",
+      "woodworking",
+      "woodworking classes near me",
+      "woodworking classes",
+      "woodworking store near me",
+      "woodworking projects",
+      "woodworking shop near me",
+      "woodworking plans",
+      "woodworking clamps",
+      "woodworking near me",
+      "how to woodworking projects",
+      "how to woodworking videos"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 6,
+      "note": "Strong affiliate, needs project imagery."
+    },
+    "scores": {
+      "demand_35": 15.6,
+      "commercial_25": 18.9,
+      "competition_25": 11.1,
+      "feasibility_15": 9.0,
+      "total_100": 54.6
+    }
+  },
+  {
+    "seed": "3d printing",
+    "long_tail_count": 94,
+    "question_ratio": 0.213,
+    "commercial_ratio": 0.245,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "3d printing",
+      "3d printing service",
+      "3d printing pen",
+      "3d printing files",
+      "3d printing near me",
+      "3d printing websites",
+      "3d printing filament",
+      "3d printing ideas",
+      "3d printing machine",
+      "3d printing service near me",
+      "how to 3d printing",
+      "how to 3d printing design"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 5,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 7,
+      "note": "Technical, fast-moving."
+    },
+    "scores": {
+      "demand_35": 16.1,
+      "commercial_25": 13.7,
+      "competition_25": 13.9,
+      "feasibility_15": 10.5,
+      "total_100": 54.1
+    }
+  },
+  {
+    "seed": "sourdough bread baking",
+    "long_tail_count": 87,
+    "question_ratio": 0.195,
+    "commercial_ratio": 0.138,
+    "wiki_title": "Sourdough",
+    "wiki_pageviews_6mo": 210727,
+    "sample_suggestions": [
+      "sourdough bread baking temperature and time",
+      "sourdough bread baking pan",
+      "sourdough bread baking temperature",
+      "sourdough bread baking",
+      "sourdough bread baking kit",
+      "sourdough bread baking time",
+      "sourdough bread baking instructions",
+      "sourdough bread baking supplies",
+      "sourdough bread baking dish",
+      "sourdough bread baking accessories",
+      "how to sourdough bread recipe",
+      "how to bake sourdough bread oven"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 8,
+      "note": "Deep hobby audience, many strong blogs."
+    },
+    "scores": {
+      "demand_35": 24.3,
+      "commercial_25": 9.4,
+      "competition_25": 8.3,
+      "feasibility_15": 12.0,
+      "total_100": 54.0
+    }
+  },
+  {
+    "seed": "hydroponic gardening",
+    "long_tail_count": 82,
+    "question_ratio": 0.256,
+    "commercial_ratio": 0.329,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "hydroponic gardening",
+      "hydroponic gardening system",
+      "hydroponic gardening at home",
+      "hydroponic gardening for beginners",
+      "hydroponic gardening supplies",
+      "hydroponic gardening supplies near me",
+      "hydroponic gardening indoors",
+      "hydroponic gardening near me",
+      "hydroponic gardening tower",
+      "hydroponic gardening classes near me",
+      "how to hydroponic garden",
+      "how to hydroponic garden at home"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 7,
+      "note": "Kit-heavy affiliate market."
+    },
+    "scores": {
+      "demand_35": 14.5,
+      "commercial_25": 17.1,
+      "competition_25": 11.1,
+      "feasibility_15": 10.5,
+      "total_100": 53.2
+    }
+  },
+  {
+    "seed": "drone photography",
+    "long_tail_count": 86,
+    "question_ratio": 0.244,
+    "commercial_ratio": 0.372,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "drone photography",
+      "drone photography near me",
+      "drone photography jobs",
+      "drone photography pricing",
+      "drone photography for real estate",
+      "drone photography classes",
+      "drone photography business",
+      "drone photography jobs near me",
+      "drone photography license",
+      "drone photography salary",
+      "how to drone photography",
+      "how to learn drone photography"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 5,
+      "note": "Regulation-heavy."
+    },
+    "scores": {
+      "demand_35": 15.1,
+      "commercial_25": 18.8,
+      "competition_25": 11.1,
+      "feasibility_15": 7.5,
+      "total_100": 52.5
+    }
+  },
+  {
+    "seed": "mechanical keyboard",
+    "long_tail_count": 85,
+    "question_ratio": 0.235,
+    "commercial_ratio": 0.306,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "mechanical keyboard",
+      "mechanical keyboard switches",
+      "mechanical keyboard vs regular",
+      "mechanical keyboard reddit",
+      "mechanical keyboard for mac",
+      "mechanical keyboard wireless",
+      "mechanical keyboard keycaps",
+      "mechanical keyboard switch types",
+      "mechanical keyboard near me",
+      "mechanical keyboard sounds",
+      "how to mechanical keyboard",
+      "how to gaming keyboard"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 6,
+      "note": "Enthusiast community, strong affiliate."
+    },
+    "scores": {
+      "demand_35": 14.7,
+      "commercial_25": 17.2,
+      "competition_25": 11.1,
+      "feasibility_15": 9.0,
+      "total_100": 52.0
+    }
+  },
+  {
+    "seed": "excel spreadsheet",
+    "long_tail_count": 95,
+    "question_ratio": 0.2,
+    "commercial_ratio": 0.211,
+    "wiki_title": "Microsoft Excel",
+    "wiki_pageviews_6mo": 476907,
+    "sample_suggestions": [
+      "excel spreadsheet",
+      "excel spreadsheet templates",
+      "excel spreadsheet formulas",
+      "excel spreadsheet for budget",
+      "excel spreadsheet cheat sheet",
+      "excel spreadsheet free",
+      "excel spreadsheet online",
+      "excel spreadsheet download",
+      "excel spreadsheet login",
+      "excel spreadsheet classes",
+      "how to excel spreadsheet",
+      "how to excel spreadsheet formulas"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 9,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Microsoft owns the SERP."
+    },
+    "scores": {
+      "demand_35": 27.0,
+      "commercial_25": 11.3,
+      "competition_25": 2.8,
+      "feasibility_15": 10.5,
+      "total_100": 51.6
+    }
+  },
+  {
+    "seed": "van life",
+    "long_tail_count": 90,
+    "question_ratio": 0.222,
+    "commercial_ratio": 0.3,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "van life",
+      "van life for sale",
+      "van life trader",
+      "van life outfitters",
+      "van life us",
+      "van life rentals",
+      "van life campgrounds",
+      "van life essentials",
+      "van life giveaway",
+      "van life builds",
+      "how to van life",
+      "how to van life with a cat"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 6,
+      "note": "Lifestyle content, seasonal."
+    },
+    "scores": {
+      "demand_35": 15.4,
+      "commercial_25": 15.9,
+      "competition_25": 11.1,
+      "feasibility_15": 9.0,
+      "total_100": 51.5
+    }
+  },
+  {
+    "seed": "budgeting app",
+    "long_tail_count": 94,
+    "question_ratio": 0.213,
+    "commercial_ratio": 0.372,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "budgeting apps",
+      "budgeting apps free",
+      "budgeting apps for couples",
+      "budgeting apps reddit",
+      "budgeting apps that connect to bank account",
+      "budgeting apps for college students",
+      "budgeting apps for teens",
+      "budgeting app reviews",
+      "budgeting apps for couples free",
+      "budgeting app that connects to bank free",
+      "how to budget app",
+      "how to apply budgeting advance universal credit"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 6,
+      "note": "Finance YMYL."
+    },
+    "scores": {
+      "demand_35": 16.1,
+      "commercial_25": 19.8,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 50.5
+    }
+  },
+  {
+    "seed": "knitting",
+    "long_tail_count": 95,
+    "question_ratio": 0.211,
+    "commercial_ratio": 0.253,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "knitting for olive",
+      "knitting",
+      "knitting vs crochet",
+      "knitting machine",
+      "knitting needles",
+      "knitting patterns",
+      "knitting classes near me",
+      "knitting store near me",
+      "knitting factory spokane",
+      "knitting factory boise",
+      "how to knitting for beginners",
+      "how to knitting"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 6,
+      "note": "Patterns drive traffic, hard to monetise."
+    },
+    "scores": {
+      "demand_35": 16.2,
+      "commercial_25": 13.0,
+      "competition_25": 11.1,
+      "feasibility_15": 9.0,
+      "total_100": 49.3
+    }
+  },
+  {
+    "seed": "dog training",
+    "long_tail_count": 95,
+    "question_ratio": 0.211,
+    "commercial_ratio": 0.358,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "dog training near me",
+      "dog training",
+      "dog training collars",
+      "dog training classes near me",
+      "dog training treats",
+      "dog training elite",
+      "dog training classes",
+      "dog training clicker",
+      "dog training pads",
+      "dog training school",
+      "how to dog training",
+      "how to dog training at home"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 5,
+      "note": "Animal behaviour claims need credentials."
+    },
+    "scores": {
+      "demand_35": 16.2,
+      "commercial_25": 17.3,
+      "competition_25": 8.3,
+      "feasibility_15": 7.5,
+      "total_100": 49.3
+    }
+  },
+  {
+    "seed": "bike commuting",
+    "long_tail_count": 75,
+    "question_ratio": 0.227,
+    "commercial_ratio": 0.16,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "bike commuting",
+      "bike commuting in the rain",
+      "bike commuting backpack",
+      "bike commuting in winter",
+      "bike commuting reddit",
+      "bike commuting essentials",
+      "bike commuting gear",
+      "bike commuting accessories",
+      "bike commuting clothes",
+      "bike commuting tips",
+      "how to bike commute in the rain",
+      "how to bike commute"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 4,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Smaller audience."
+    },
+    "scores": {
+      "demand_35": 12.5,
+      "commercial_25": 9.2,
+      "competition_25": 16.7,
+      "feasibility_15": 10.5,
+      "total_100": 48.9
+    }
+  },
+  {
+    "seed": "raised bed gardening",
+    "long_tail_count": 49,
+    "question_ratio": 0.306,
+    "commercial_ratio": 0.245,
+    "wiki_title": "Raised-bed gardening",
+    "wiki_pageviews_6mo": 5440,
+    "sample_suggestions": [
+      "raised bed gardening",
+      "raised bed gardening for beginners",
+      "raised bed gardening book",
+      "raised bed gardening for beginners pdf",
+      "raised bed gardening ideas",
+      "raised bed gardening for beginners book",
+      "raised bed gardening soil",
+      "raised bed gardening youtube",
+      "raised bed gardening in arizona",
+      "how to raised bed garden",
+      "how to raised garden bed wood",
+      "how to raised garden bed cheap"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Seasonal."
+    },
+    "scores": {
+      "demand_35": 14.1,
+      "commercial_25": 12.7,
+      "competition_25": 11.1,
+      "feasibility_15": 10.5,
+      "total_100": 48.4
+    }
+  },
+  {
+    "seed": "dehumidifier",
+    "long_tail_count": 86,
+    "question_ratio": 0.244,
+    "commercial_ratio": 0.267,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "dehumidifier",
+      "dehumidifier for house",
+      "dehumidifier for bathroom",
+      "dehumidifier basement",
+      "dehumidifier home depot",
+      "dehumidifier near me",
+      "dehumidifier for bedroom",
+      "dehumidifier for crawl space",
+      "dehumidifier with pump",
+      "dehumidifier with drain hose",
+      "how to dehumidifiers work",
+      "how to dehumidifier a room"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 6,
+      "note": "Review-led, high spend."
+    },
+    "scores": {
+      "demand_35": 15.1,
+      "commercial_25": 15.6,
+      "competition_25": 8.3,
+      "feasibility_15": 9.0,
+      "total_100": 48.0
+    }
+  },
+  {
+    "seed": "meal planning",
+    "long_tail_count": 88,
+    "question_ratio": 0.227,
+    "commercial_ratio": 0.159,
+    "wiki_title": "Hungryroot",
+    "wiki_pageviews_6mo": 3275,
+    "sample_suggestions": [
+      "meal planning app",
+      "meal planning",
+      "meal planning ideas",
+      "meal planning template",
+      "meal planning app with grocery list",
+      "meal planning app free",
+      "meal planning app with grocery list free",
+      "meal planning for weight loss",
+      "meal planning service",
+      "meal planning calendar",
+      "how to meal planning",
+      "how to menu planning"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Recipe incumbents."
+    },
+    "scores": {
+      "demand_35": 19.7,
+      "commercial_25": 9.2,
+      "competition_25": 8.3,
+      "feasibility_15": 10.5,
+      "total_100": 47.7
+    }
+  },
+  {
+    "seed": "photography for beginners",
+    "long_tail_count": 72,
+    "question_ratio": 0.222,
+    "commercial_ratio": 0.319,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "photography for beginners",
+      "photography for beginners book",
+      "photography for beginners classes near me",
+      "photography for beginners with phone",
+      "photography for beginners pdf",
+      "photography for beginners camera",
+      "photography for beginners course",
+      "photography for beginners youtube",
+      "photography for beginners near me",
+      "photography for beginners reddit",
+      "how to photography for beginners",
+      "how to be a photographer for beginners"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 7,
+      "note": "Gear affiliate, crowded."
+    },
+    "scores": {
+      "demand_35": 11.8,
+      "commercial_25": 16.7,
+      "competition_25": 8.3,
+      "feasibility_15": 10.5,
+      "total_100": 47.4
+    }
+  },
+  {
+    "seed": "container gardening",
+    "long_tail_count": 71,
+    "question_ratio": 0.239,
+    "commercial_ratio": 0.141,
+    "wiki_title": "Container garden",
+    "wiki_pageviews_6mo": 3812,
+    "sample_suggestions": [
+      "container gardening",
+      "container gardening for beginners",
+      "container gardening vegetables",
+      "container gardening book",
+      "container gardening ideas",
+      "container gardening in florida",
+      "container gardening in arizona",
+      "container gardening handbook",
+      "container gardening soil",
+      "container gardening ideas for small spaces",
+      "how to container garden",
+      "how to container garden vegetables"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Seasonal traffic swings."
+    },
+    "scores": {
+      "demand_35": 16.7,
+      "commercial_25": 8.5,
+      "competition_25": 11.1,
+      "feasibility_15": 10.5,
+      "total_100": 46.8
+    }
+  },
+  {
+    "seed": "car maintenance",
+    "long_tail_count": 94,
+    "question_ratio": 0.213,
+    "commercial_ratio": 0.298,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "car maintenance near me",
+      "car maintenance",
+      "car maintenance checklist",
+      "car maintenance schedule",
+      "car maintenance insurance",
+      "car maintenance log",
+      "car maintenance app",
+      "car maintenance log book",
+      "car maintenance shops near me",
+      "car maintenance lights",
+      "how to car maintenance",
+      "how to schedule car maintenance"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 5,
+      "note": "Needs vehicle-specific accuracy; liability risk."
+    },
+    "scores": {
+      "demand_35": 16.1,
+      "commercial_25": 14.8,
+      "competition_25": 8.3,
+      "feasibility_15": 7.5,
+      "total_100": 46.7
+    }
+  },
+  {
+    "seed": "power tools",
+    "long_tail_count": 95,
+    "question_ratio": 0.211,
+    "commercial_ratio": 0.221,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "power tools",
+      "power tools on sale",
+      "power tools brands",
+      "power tools list",
+      "power tools with thread",
+      "power tools near me",
+      "power tools at home depot",
+      "power tools set",
+      "power tools windows",
+      "power tools for kids",
+      "how to power tools",
+      "how to store power tools"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 5,
+      "note": "Testing-dependent reviews."
+    },
+    "scores": {
+      "demand_35": 16.2,
+      "commercial_25": 13.7,
+      "competition_25": 8.3,
+      "feasibility_15": 7.5,
+      "total_100": 45.8
+    }
+  },
+  {
+    "seed": "language learning app",
+    "long_tail_count": 87,
+    "question_ratio": 0.253,
+    "commercial_ratio": 0.253,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "language learning apps",
+      "language learning apps that don't use ai",
+      "language learning apps free",
+      "language learning apps better than duolingo",
+      "language learning apps without ai",
+      "language learning apps for kids",
+      "language learning app that doesn't use ai",
+      "language learning apps reddit",
+      "language learning apps reviews",
+      "language learning apps that actually work",
+      "how to create language learning app",
+      "how many language learning apps are there"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 6,
+      "note": "App affiliate, crowded."
+    },
+    "scores": {
+      "demand_35": 15.5,
+      "commercial_25": 14.0,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 44.0
+    }
+  },
+  {
+    "seed": "backpacking gear",
+    "long_tail_count": 86,
+    "question_ratio": 0.174,
+    "commercial_ratio": 0.291,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "backpacking gear",
+      "backpacking gear list",
+      "backpacking gear checklist",
+      "backpacking gear rental",
+      "backpacking gear sale",
+      "backpacking gear near me",
+      "backpacking gear reviews",
+      "backpacking gear for beginners",
+      "backpacking gear storage",
+      "backpacking gear essentials",
+      "how to rent backpacking gear",
+      "how to fly with backpacking gear"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 5,
+      "note": "Testing-dependent."
+    },
+    "scores": {
+      "demand_35": 13.7,
+      "commercial_25": 16.6,
+      "competition_25": 5.6,
+      "feasibility_15": 7.5,
+      "total_100": 43.3
+    }
+  },
+  {
+    "seed": "air purifier",
+    "long_tail_count": 85,
+    "question_ratio": 0.235,
+    "commercial_ratio": 0.2,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "air purifier",
+      "air purifier for pets",
+      "air purifier for home",
+      "air purifier for mold",
+      "air purifier and humidifier",
+      "air purifier for dust",
+      "air purifier with hepa filter",
+      "air purifier costco",
+      "air purifier for allergies",
+      "air purifier walmart",
+      "how to air purifiers work",
+      "how to air purifier at home"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 9,
+      "content_feasibility_1_10": 6,
+      "note": "Wirecutter/NYT own the category."
+    },
+    "scores": {
+      "demand_35": 14.7,
+      "commercial_25": 13.9,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 43.1
+    }
+  },
+  {
+    "seed": "ai productivity tools",
+    "long_tail_count": 38,
+    "question_ratio": 0.158,
+    "commercial_ratio": 0.316,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "ai productivity tools",
+      "ai productivity tools examples",
+      "ai productivity tools list",
+      "ai productivity tools for work",
+      "ai productivity tools for admin professionals",
+      "ai productivity tools 2026",
+      "ai productivity tools course",
+      "ai productivity tools market",
+      "ai productivity tools for developers",
+      "ai productivity tools for students",
+      "how to boost productivity with ai tools",
+      "how to build ai tools"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 7,
+      "note": "Fast-moving; content dates quickly."
+    },
+    "scores": {
+      "demand_35": 3.8,
+      "commercial_25": 17.6,
+      "competition_25": 11.1,
+      "feasibility_15": 10.5,
+      "total_100": 42.9
+    }
+  },
+  {
+    "seed": "mattress buying",
+    "long_tail_count": 62,
+    "question_ratio": 0.226,
+    "commercial_ratio": 0.452,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "mattress buying guide",
+      "mattress buying guide reddit",
+      "mattress buying tips",
+      "mattress buying reddit",
+      "mattress buying guide india",
+      "mattress buying guide uk",
+      "mattress buying",
+      "mattress buying online",
+      "mattress buying near me",
+      "buying mattress from costco",
+      "how to buy mattress",
+      "how to buy mattress online"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 10,
+      "monetisation_fit_1_10": 10,
+      "content_feasibility_1_10": 5,
+      "note": "Most competitive affiliate vertical; avoid."
+    },
+    "scores": {
+      "demand_35": 9.9,
+      "commercial_25": 25.0,
+      "competition_25": 0.0,
+      "feasibility_15": 7.5,
+      "total_100": 42.4
+    }
+  },
+  {
+    "seed": "password manager",
+    "long_tail_count": 86,
+    "question_ratio": 0.233,
+    "commercial_ratio": 0.14,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "password manager",
+      "password manager google",
+      "password manager chrome",
+      "password manager google chrome",
+      "password manager android",
+      "password manager app",
+      "password manager google account",
+      "password manager iphone",
+      "password manager settings",
+      "password manager opera",
+      "how to password managers work",
+      "how to password manager"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Security YMYL; trust barrier for new sites."
+    },
+    "scores": {
+      "demand_35": 14.9,
+      "commercial_25": 8.4,
+      "competition_25": 8.3,
+      "feasibility_15": 10.5,
+      "total_100": 42.1
+    }
+  },
+  {
+    "seed": "cat care",
+    "long_tail_count": 94,
+    "question_ratio": 0.202,
+    "commercial_ratio": 0.149,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "cat care clinic",
+      "cat careers",
+      "cat care",
+      "cat care hospital",
+      "cat care center",
+      "cat care of fayette",
+      "cat care society",
+      "cat care near me",
+      "cat care clinic madison",
+      "cat care professionals",
+      "how to cat care",
+      "how to care cat at home"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 6,
+      "note": "Vet-adjacent YMYL."
+    },
+    "scores": {
+      "demand_35": 15.8,
+      "commercial_25": 8.8,
+      "competition_25": 8.3,
+      "feasibility_15": 9.0,
+      "total_100": 42.0
+    }
+  },
+  {
+    "seed": "note taking app",
+    "long_tail_count": 84,
+    "question_ratio": 0.202,
+    "commercial_ratio": 0.155,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "note taking apps",
+      "note taking apps for ipad",
+      "note taking apps for college students",
+      "note taking apps for windows",
+      "note taking apps for android",
+      "note taking apps for mac",
+      "note taking apps free",
+      "note taking app for iphone",
+      "note taking apps for macbook",
+      "note taking apps for meetings",
+      "how to take notes apple pencil",
+      "how to take notes app"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 7,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 7,
+      "note": "Software affiliate is weak."
+    },
+    "scores": {
+      "demand_35": 13.8,
+      "commercial_25": 9.0,
+      "competition_25": 8.3,
+      "feasibility_15": 10.5,
+      "total_100": 41.7
+    }
+  },
+  {
+    "seed": "home server self hosting",
+    "long_tail_count": 33,
+    "question_ratio": 0.212,
+    "commercial_ratio": 0.152,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "home server self hosting",
+      "home server self hosted apps",
+      "best home server for self hosting",
+      "hosting your own server at home",
+      "self hosting meaning",
+      "hosting a website on a home server",
+      "self hosting vs web hosting",
+      "hosting a server at home",
+      "hosting your own email server at home",
+      "what to host on home server",
+      "best self hosted apps for home server",
+      "microsoft hosted vs self hosted agent"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 4,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 8,
+      "note": "Technical audience, low commercial density."
+    },
+    "scores": {
+      "demand_35": 3.8,
+      "commercial_25": 8.9,
+      "competition_25": 16.7,
+      "feasibility_15": 12.0,
+      "total_100": 41.4
+    }
+  },
+  {
+    "seed": "home office ergonomics",
+    "long_tail_count": 30,
+    "question_ratio": 0.167,
+    "commercial_ratio": 0.333,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "home office ergonomics",
+      "home office ergonomics checklist",
+      "home office ergonomics assessment",
+      "home office ergonomics chair",
+      "home office ergonomics consultant",
+      "home office ergonomic desk chair bestoffice",
+      "home office ergonomic mesh task chair",
+      "home office ergonomic desk chair",
+      "home office ergonomic equipment",
+      "home office ergonomic desk",
+      "how to set up home office ergonomics",
+      "how to make home office ergonomic"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 6,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 7,
+      "note": "Moderate competition, strong intent."
+    },
+    "scores": {
+      "demand_35": 2.3,
+      "commercial_25": 17.3,
+      "competition_25": 11.1,
+      "feasibility_15": 10.5,
+      "total_100": 41.2
+    }
+  },
+  {
+    "seed": "index fund investing",
+    "long_tail_count": 51,
+    "question_ratio": 0.294,
+    "commercial_ratio": 0.235,
+    "wiki_title": "Index fund",
+    "wiki_pageviews_6mo": 41334,
+    "sample_suggestions": [
+      "index fund investing",
+      "index fund investing basics",
+      "index fund investing reddit",
+      "index fund investing calculator",
+      "index fund investing strategy",
+      "index fund investing south africa",
+      "index fund investing australia",
+      "index fund investing uk",
+      "index fund investing for dummies",
+      "index fund investing books",
+      "how to index fund invest",
+      "how to start index fund investing"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 9,
+      "monetisation_fit_1_10": 9,
+      "content_feasibility_1_10": 4,
+      "note": "Finance YMYL."
+    },
+    "scores": {
+      "demand_35": 16.9,
+      "commercial_25": 15.3,
+      "competition_25": 2.8,
+      "feasibility_15": 6.0,
+      "total_100": 41.0
+    }
+  },
+  {
+    "seed": "houseplant care",
+    "long_tail_count": 49,
+    "question_ratio": 0.224,
+    "commercial_ratio": 0.224,
+    "wiki_title": "Houseplant",
+    "wiki_pageviews_6mo": 21200,
+    "sample_suggestions": [
+      "houseplant care",
+      "houseplant careers",
+      "houseplant care guide",
+      "houseplant care basics",
+      "houseplant care book",
+      "houseplant care app",
+      "houseplant care chart",
+      "houseplant care near me",
+      "houseplant care tips",
+      "houseplant care tags",
+      "how to care indoor plant",
+      "how to care for houseplant"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 6,
+      "note": "Very crowded, strong incumbents."
+    },
+    "scores": {
+      "demand_35": 14.3,
+      "commercial_25": 11.8,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 40.7
+    }
+  },
+  {
+    "seed": "standing desk",
+    "long_tail_count": 85,
+    "question_ratio": 0.235,
+    "commercial_ratio": 0.165,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "standing desk",
+      "standing desk reviews",
+      "standing desk converter",
+      "standing desk with drawers",
+      "standing desk topper",
+      "standing desk with storage",
+      "standing desk legs",
+      "standing desk near me",
+      "standing desks for home office",
+      "standing desk frame",
+      "how to standing desk",
+      "how to adjustable desk"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 8,
+      "content_feasibility_1_10": 6,
+      "note": "Heavily reviewed."
+    },
+    "scores": {
+      "demand_35": 14.7,
+      "commercial_25": 11.4,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 40.7
+    }
+  },
+  {
+    "seed": "baby sleep training",
+    "long_tail_count": 78,
+    "question_ratio": 0.256,
+    "commercial_ratio": 0.269,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "baby sleep training",
+      "baby sleep training methods",
+      "baby sleep training books",
+      "baby sleep training near me",
+      "baby sleep training consultant",
+      "baby sleep training program",
+      "baby sleep training app",
+      "baby sleep training course",
+      "baby sleep training schedule",
+      "baby sleep training specialist",
+      "how to baby sleep train",
+      "how to do baby sleep training"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 4,
+      "note": "Child health YMYL; avoid."
+    },
+    "scores": {
+      "demand_35": 13.7,
+      "commercial_25": 14.7,
+      "competition_25": 5.6,
+      "feasibility_15": 6.0,
+      "total_100": 39.9
+    }
+  },
+  {
+    "seed": "video editing",
+    "long_tail_count": 92,
+    "question_ratio": 0.217,
+    "commercial_ratio": 0.13,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "video editing software",
+      "video editing app",
+      "video editing",
+      "video editing software free",
+      "video editing jobs",
+      "video editing online free",
+      "video editing ai",
+      "video editing classes",
+      "video editing software for mac",
+      "video editing free",
+      "how to video editing",
+      "how to video editing in mobile"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 6,
+      "note": "Software affiliate, crowded."
+    },
+    "scores": {
+      "demand_35": 15.7,
+      "commercial_25": 9.0,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 39.3
+    }
+  },
+  {
+    "seed": "mold in house",
+    "long_tail_count": 79,
+    "question_ratio": 0.392,
+    "commercial_ratio": 0.127,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "mold in house symptoms",
+      "mold in house",
+      "mold in house what to do",
+      "mold in house plant soil",
+      "mold in house how to get rid of it",
+      "mold in house symptoms in kids",
+      "mold in house signs",
+      "mold in house side effects",
+      "mold in house plants",
+      "mold in house test",
+      "how to mold in house",
+      "how to prevent mold in house"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 5,
+      "note": "YMYL-adjacent; remediation industry dominates."
+    },
+    "scores": {
+      "demand_35": 16.6,
+      "commercial_25": 7.9,
+      "competition_25": 5.6,
+      "feasibility_15": 7.5,
+      "total_100": 37.6
+    }
+  },
+  {
+    "seed": "small apartment organization",
+    "long_tail_count": 45,
+    "question_ratio": 0.022,
+    "commercial_ratio": 0.133,
+    "wiki_title": "Apartment",
+    "wiki_pageviews_6mo": 62875,
+    "sample_suggestions": [
+      "small apartment organization",
+      "small apartment organization ideas",
+      "small apartment organization reddit",
+      "small apartment organization with kids",
+      "small room organization ideas",
+      "small space organization",
+      "small space organization ideas",
+      "small room organization",
+      "small house organization ideas",
+      "small house organization",
+      "best small space organization",
+      "best small space organization ideas"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 7,
+      "content_feasibility_1_10": 7,
+      "note": "Apartment Therapy dominates; low measured question ratio."
+    },
+    "scores": {
+      "demand_35": 12.4,
+      "commercial_25": 9.1,
+      "competition_25": 5.6,
+      "feasibility_15": 10.5,
+      "total_100": 37.6
+    }
+  },
+  {
+    "seed": "sleep hygiene",
+    "long_tail_count": 82,
+    "question_ratio": 0.244,
+    "commercial_ratio": 0.122,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "sleep hygiene",
+      "sleep hygiene pdf",
+      "sleep hygiene tips",
+      "sleep hygiene checklist",
+      "sleep hygiene therapist aid",
+      "sleep hygiene handout",
+      "sleep hygiene definition",
+      "sleep hygiene techniques",
+      "sleep hygiene for teens",
+      "sleep hygiene worksheet",
+      "how to sleep hygiene",
+      "how to improve sleep hygiene"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 8,
+      "monetisation_fit_1_10": 6,
+      "content_feasibility_1_10": 6,
+      "note": "Sleep Foundation and clinics dominate."
+    },
+    "scores": {
+      "demand_35": 14.3,
+      "commercial_25": 7.7,
+      "competition_25": 5.6,
+      "feasibility_15": 9.0,
+      "total_100": 36.5
+    }
+  },
+  {
+    "seed": "credit score",
+    "long_tail_count": 94,
+    "question_ratio": 0.234,
+    "commercial_ratio": 0.128,
+    "wiki_title": null,
+    "wiki_pageviews_6mo": 0,
+    "sample_suggestions": [
+      "credit score",
+      "credit score ranges",
+      "credit score check",
+      "credit score chart",
+      "credit score scale",
+      "credit score simulator",
+      "credit score report card",
+      "credit score check free",
+      "credit score to buy a house",
+      "credit score ratings",
+      "how to credit score",
+      "how to credit score increase"
+    ],
+    "measured": [
+      "long_tail_count",
+      "question_ratio",
+      "commercial_ratio",
+      "wiki_pageviews_6mo"
+    ],
+    "estimated": {
+      "competition_1_10": 10,
+      "monetisation_fit_1_10": 9,
+      "content_feasibility_1_10": 4,
+      "note": "Finance YMYL; near-impossible for a new site."
+    },
+    "scores": {
+      "demand_35": 16.5,
+      "commercial_25": 10.9,
+      "competition_25": 0.0,
+      "feasibility_15": 6.0,
+      "total_100": 33.4
+    }
+  }
+]

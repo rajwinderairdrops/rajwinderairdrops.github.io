@@ -1,0 +1,6 @@
+# Cloudflare Pages deployment settings.
+# Either connect the repo in the Cloudflare dashboard (recommended) or run:
+#   npx wrangler pages deploy dist --project-name=hone-and-season
+name = "hone-and-season"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-01-01"

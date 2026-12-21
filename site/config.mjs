@@ -1,0 +1,87 @@
+/**
+ * Site configuration. Every value here is read at build time.
+ * Secrets never belong in this file - use environment variables.
+ */
+export const config = {
+  name: 'Hone & Season',
+  tagline: 'Sharper knives. Better pans. Cooking that lasts.',
+  description:
+    'Practical, source-backed guides to buying, seasoning, sharpening and maintaining kitchen knives and cookware — cast iron, carbon steel, and stainless steel.',
+  // Set SITE_URL when you attach a custom domain.
+  url: (process.env.SITE_URL || 'https://honeandseason.pages.dev').replace(/\/$/, ''),
+  locale: 'en_US',
+  lang: 'en',
+  timezone: 'UTC',
+  themeColor: '#b4431f',
+  foundedYear: 2026,
+  publisher: {
+    name: 'Hone & Season',
+    legalName: 'Hone & Season',
+    email: 'hello@honeandseason.com',
+  },
+  authors: [
+    {
+      slug: 'editorial-team',
+      name: 'The Hone & Season Test Kitchen',
+      role: 'Editorial team',
+      bio: 'Hone & Season is written by a small editorial team that researches cookware and cutlery from primary sources: manufacturer care instructions, metallurgy references, standards bodies, and named third-party testing. We do not claim hands-on testing we have not done.',
+      expertise: ['Cookware materials', 'Edge geometry', 'Seasoning and polymerisation', 'Kitchen tool maintenance'],
+      sameAs: [],
+    },
+  ],
+  nav: [
+    { label: 'Knives & Sharpening', href: '/category/knives/' },
+    { label: 'Carbon Steel', href: '/category/carbon-steel/' },
+    { label: 'Cast Iron', href: '/category/cast-iron/' },
+    { label: 'Buying Guides', href: '/category/buying-guides/' },
+    { label: 'Care & Repair', href: '/category/care-repair/' },
+  ],
+  categories: [
+    { slug: 'knives', name: 'Knives & Sharpening', description: 'Edge geometry, stones, rods, and keeping a knife that actually cuts.' },
+    { slug: 'carbon-steel', name: 'Carbon Steel', description: 'Seasoning, cooking, and repairing carbon steel pans and woks.' },
+    { slug: 'cast-iron', name: 'Cast Iron', description: 'Cast iron care, cooking, and knowing when a pan is beyond saving.' },
+    { slug: 'stainless-steel', name: 'Stainless & Clad', description: 'Clad pans, sticking problems, and stainless care without myths.' },
+    { slug: 'buying-guides', name: 'Buying Guides', description: 'Spec-based comparisons. No invented testing, no paid rankings.' },
+    { slug: 'care-repair', name: 'Care & Repair', description: 'Rust, warping, loose handles, and bringing tools back to life.' },
+    { slug: 'techniques', name: 'Techniques', description: 'Heat control, deglazing, and the moves that make a tool work.' },
+  ],
+  social: {
+    // Leave empty to hide the link.
+    x: '',
+    instagram: '',
+    pinterest: '',
+    youtube: '',
+  },
+  features: {
+    search: true,
+    darkMode: true,
+    comments: Boolean(process.env.SUPABASE_URL),
+    newsletter: Boolean(process.env.NEWSLETTER_ENDPOINT),
+    ads: Boolean(process.env.ADSENSE_CLIENT),
+  },
+  analytics: {
+    // Cloudflare Web Analytics: free, cookieless. Paste the token from the dashboard.
+    cloudflareToken: process.env.CF_WEB_ANALYTICS_TOKEN || '',
+    ga4: process.env.GA4_ID || '',
+    searchConsoleVerification: process.env.GSC_VERIFICATION || '',
+  },
+  adsense: {
+    client: process.env.ADSENSE_CLIENT || '',
+  },
+  newsletter: {
+    endpoint: process.env.NEWSLETTER_ENDPOINT || '',
+    providerLabel: process.env.NEWSLETTER_PROVIDER || 'our newsletter',
+  },
+  comments: {
+    supabaseUrl: process.env.SUPABASE_URL || '',
+    supabaseAnonKey: process.env.SUPABASE_ANON_KEY || '',
+    table: 'comments',
+  },
+  affiliate: {
+    disclosure: 'Some links on this page are affiliate links. If you buy through them we may earn a commission at no extra cost to you. We only link to products we would recommend on the evidence cited in the article.',
+  },
+  postsPerPage: 9,
+};
+
+export const categoryBySlug = new Map(config.categories.map((c) => [c.slug, c]));
+export const authorBySlug = new Map(config.authors.map((a) => [a.slug, a]));

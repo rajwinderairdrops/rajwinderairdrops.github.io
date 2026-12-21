@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches-ignore: []
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          npm ci
+          pip install -r requirements.txt
+
+      - name: Build site
+        run: node site/build.mjs
+
+      - name: SEO analysis
+        run: python3 pipeline/seo_check.py
+
+      - name: Publication gate
+        run: python3 pipeline/quality_gate.py
+
+      - name: Internal link check
+        run: python3 pipeline/check_links.py --internal
+
+      - name: Site tests
+        run: python3 tests/test_site.py
+
+      - name: Dashboard data
+        run: python3 pipeline/dashboard_data.py
+
+      - name: Upload build
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-build
+          path: dist
+          retention-days: 7

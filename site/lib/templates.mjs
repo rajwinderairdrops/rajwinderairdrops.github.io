@@ -1,0 +1,408 @@
+import { escapeHtml, formatDate, isoDate } from './frontmatter.mjs';
+
+const esc = escapeHtml;
+
+function jsonLd(obj) {
+  return `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
+}
+
+function socialLinks(config) {
+  const labels = { x: 'X', instagram: 'Instagram', pinterest: 'Pinterest', youtube: 'YouTube' };
+  return Object.entries(config.social)
+    .filter(([, url]) => url)
+    .map(([k, url]) => `<a href="${esc(url)}" rel="me noopener" target="_blank">${labels[k] || k}</a>`)
+    .join('');
+}
+
+export function seoHead({
+  config,
+  title,
+  description,
+  path,
+  image,
+  type = 'website',
+  published,
+  modified,
+  author,
+  section,
+  tags = [],
+  sources = [],
+  faq = [],
+  breadcrumbs = [],
+  noindex = false,
+  extraLd = [],
+  wordCount,
+}) {
+  const url = `${config.url}${path}`;
+  const img = image ? `${config.url}${image}` : `${config.url}/images/og-default.png`;
+  const ld = [];
+
+  ld.push({
+    '@context': 'https://schema.org',
+    '@type': type === 'article' ? 'BlogPosting' : 'WebPage',
+    headline: title,
+    description,
+    image: [img],
+    ...(published ? { datePublished: new Date(published).toISOString() } : {}),
+    ...(modified ? { dateModified: new Date(modified).toISOString() } : {}),
+    ...(author ? { author: { '@type': 'Organization', name: author } } : {}),
+    publisher: {
+      '@type': 'Organization',
+      name: config.name,
+      logo: { '@type': 'ImageObject', url: `${config.url}/images/logo.png` },
+    },
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    ...(section ? { articleSection: section } : {}),
+    ...(tags.length ? { keywords: tags.join(', ') } : {}),
+    ...(wordCount ? { wordCount } : {}),
+    ...(sources.length
+      ? { citation: sources.map((s) => ({ '@type': 'CreativeWork', name: s.title, url: s.url })) }
+      : {}),
+    isAccessibleForFree: true,
+  });
+
+  if (breadcrumbs.length) {
+    ld.push({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: breadcrumbs.map((b, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: b.label,
+        item: `${config.url}${b.href}`,
+      })),
+    });
+  }
+
+  if (faq.length) {
+    ld.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faq.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    });
+  }
+
+  ld.push(...extraLd);
+
+  const analytics = [];
+  if (config.analytics.cloudflareToken) {
+    analytics.push(
+      `<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"${esc(config.analytics.cloudflareToken)}"}'></script>`,
+    );
+  }
+  if (config.analytics.ga4) {
+    analytics.push(
+      `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(config.analytics.ga4)}"></script>`,
+      `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${esc(config.analytics.ga4)}');</script>`,
+    );
+  }
+  if (config.features.ads && config.adsense.client) {
+    analytics.push(
+      `<script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(config.adsense.client)}"></script>`,
+    );
+  }
+
+  return `<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${esc(url)}">
+<meta name="robots" content="${noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large,max-snippet:-1'}">
+<meta name="theme-color" content="${config.themeColor}">
+<meta name="color-scheme" content="light dark">
+${config.analytics.searchConsoleVerification ? `<meta name="google-site-verification" content="${esc(config.analytics.searchConsoleVerification)}">` : ''}
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/images/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="${esc(config.name)}" href="/rss.xml">
+<link rel="preload" href="/assets/main.css" as="style">
+<link rel="stylesheet" href="/assets/main.css">
+<meta property="og:type" content="${type === 'article' ? 'article' : 'website'}">
+<meta property="og:site_name" content="${esc(config.name)}">
+<meta property="og:locale" content="${esc(config.locale)}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${esc(url)}">
+<meta property="og:image" content="${esc(img)}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(title)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(title)}">
+<meta name="twitter:description" content="${esc(description)}">
+<meta name="twitter:image" content="${esc(img)}">
+${analytics.join('\n')}
+${ld.map(jsonLd).join('\n')}`;
+}
+
+export function layout({
+  config,
+  head,
+  bodyClass = '',
+  content,
+  currentPath = '',
+  showNewsletter = true,
+}) {
+  const year = new Date().getFullYear();
+  const nav = config.nav
+    .map((n) => {
+      const active = currentPath.startsWith(n.href) ? ' aria-current="page"' : '';
+      return `<li><a href="${esc(n.href)}"${active}>${esc(n.label)}</a></li>`;
+    })
+    .join('');
+
+  const newsletter =
+    showNewsletter && config.features.newsletter
+      ? `<section class="newsletter" aria-labelledby="nl-title">
+  <div class="wrap newsletter__inner">
+    <div>
+      <h2 id="nl-title">One useful email, twice a month</h2>
+      <p>Sharpening angles, seasoning fixes, and the gear worth the money. No filler.</p>
+    </div>
+    <form class="newsletter__form" action="${esc(config.newsletter.endpoint)}" method="post">
+      <label class="sr-only" for="nl-email">Email address</label>
+      <input id="nl-email" type="email" name="email" placeholder="you@example.com" required autocomplete="email">
+      <button type="submit">Subscribe</button>
+    </form>
+  </div>
+</section>`
+      : '';
+
+  return `<!doctype html>
+<html lang="${config.lang}">
+<head>
+${head}
+</head>
+<body class="${esc(bodyClass)}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="brand" href="/" aria-label="${esc(config.name)} home">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 24c6-1 9-4 11-9l4 4c-5 2-8 5-9 11z" fill="currentColor"/><path d="M15 14 27 2l3 3-12 12z" fill="currentColor" opacity=".55"/></svg>
+      <span class="brand__name">Hone <span class="amp">&amp;</span> Season</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>${nav}</ul>
+    </nav>
+    <div class="tools">
+      ${config.features.search ? '<button class="icon-btn" data-open-search type="button" aria-label="Search articles"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2"/></svg></button>' : ''}
+      ${config.features.darkMode ? '<button class="icon-btn" data-theme-toggle type="button" aria-label="Toggle dark mode"><svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4" stroke="currentColor" stroke-width="1.8"/></svg><svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/></svg></button>' : ''}
+    </div>
+  </div>
+</header>
+<main id="main">
+${content}
+</main>
+${newsletter}
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div class="footer__brand">
+      <p class="footer__name">Hone &amp; Season</p>
+      <p class="footer__tag">${esc(config.tagline)}</p>
+      <p class="footer__note">Independent, source-backed kitchen craft. We cite our sources and we do not invent testing.</p>
+    </div>
+    <div>
+      <h2 class="footer__h">Topics</h2>
+      <ul class="footer__list">
+        ${config.categories.map((c) => `<li><a href="/category/${c.slug}/">${esc(c.name)}</a></li>`).join('')}
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer__h">About</h2>
+      <ul class="footer__list">
+        <li><a href="/about/">About us</a></li>
+        <li><a href="/editorial-policy/">Editorial policy</a></li>
+        <li><a href="/authors/editorial-team/">Who writes this</a></li>
+        <li><a href="/contact/">Contact</a></li>
+        <li><a href="/rss.xml">RSS feed</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="footer__h">Legal</h2>
+      <ul class="footer__list">
+        <li><a href="/affiliate-disclosure/">Affiliate disclosure</a></li>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+      </ul>
+      ${socialLinks(config) ? `<div class="footer__social">${socialLinks(config)}</div>` : ''}
+    </div>
+  </div>
+  <div class="wrap footer__legal">
+    <p>&copy; ${year} ${esc(config.publisher.legalName)}. All rights reserved.</p>
+    <p>As an Amazon Associate we earn from qualifying purchases.</p>
+  </div>
+</footer>
+${config.features.search ? searchOverlay() : ''}
+<script>window.HS_CONFIG=${JSON.stringify({
+    supabaseUrl: config.comments.supabaseUrl,
+    supabaseAnonKey: config.comments.supabaseAnonKey,
+    table: config.comments.table,
+  }).replace(/</g, '\\u003c')};</script>
+<script src="/assets/app.js" defer></script>
+</body>
+</html>`;
+}
+
+function searchOverlay() {
+  return `<dialog class="search" id="search-dialog" aria-labelledby="search-title">
+  <form class="search__form" role="search" onsubmit="return false">
+    <label id="search-title" class="sr-only" for="search-input">Search articles</label>
+    <input id="search-input" type="search" placeholder="Search: seasoning, angle, rust…" autocomplete="off">
+    <button type="button" class="search__close" data-close-search aria-label="Close search">&times;</button>
+  </form>
+  <div class="search__results" id="search-results" role="listbox" aria-live="polite"></div>
+  <p class="search__hint">Tip: try a problem, not a keyword — “pan rusted overnight”.</p>
+</dialog>`;
+}
+
+export function breadcrumbs(items) {
+  return `<nav class="crumbs" aria-label="Breadcrumb"><ol>${items
+    .map((b, i) =>
+      i === items.length - 1
+        ? `<li aria-current="page">${esc(b.label)}</li>`
+        : `<li><a href="${esc(b.href)}">${esc(b.label)}</a></li>`,
+    )
+    .join('')}</ol></nav>`;
+}
+
+export function postCard(post, { featured = false } = {}) {
+  const media = post.image
+    ? `<img src="${esc(post.image)}" ${post.imageSmall ? `srcset="${esc(post.imageSmall)} 640w, ${esc(post.image)} 1200w" sizes="(max-width: 720px) 100vw, 400px"` : ''} width="1200" height="630" alt="" loading="lazy" decoding="async">`
+    : '';
+  return `<article class="card${featured ? ' card--featured' : ''}">
+  <a class="card__media" href="/${esc(post.slug)}/" tabindex="-1" aria-hidden="true">${media}</a>
+  <div class="card__body">
+    <p class="eyebrow"><a href="/category/${esc(post.categorySlug)}/">${esc(post.categoryName)}</a></p>
+    <h3 class="card__title"><a href="/${esc(post.slug)}/">${esc(post.title)}</a></h3>
+    <p class="card__desc">${esc(post.description)}</p>
+    <p class="card__meta"><time datetime="${isoDate(post.published)}">${formatDate(post.published)}</time><span aria-hidden="true">·</span>${post.readingTime} min read</p>
+  </div>
+</article>`;
+}
+
+export function tocBlock(toc) {
+  if (toc.length < 3) return '';
+  return `<nav class="toc" aria-labelledby="toc-title">
+  <h2 id="toc-title" class="toc__title">In this article</h2>
+  <ol>${toc
+    .filter((t) => t.level === 2)
+    .map((t) => `<li><a href="#${esc(t.id)}">${esc(t.text)}</a></li>`)
+    .join('')}</ol>
+</nav>`;
+}
+
+export function articleTemplate({ config, post, html, toc, related, prev, next, crumbs, author }) {
+  const shareUrl = encodeURIComponent(`${config.url}/${post.slug}/`);
+  const shareTitle = encodeURIComponent(post.title);
+  const faqHtml = post.faq?.length
+    ? `<section class="faq" aria-labelledby="faq-title">
+  <h2 id="faq-title">Frequently asked</h2>
+  ${post.faq
+    .map(
+      (f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`,
+    )
+    .join('\n')}
+</section>`
+    : '';
+  const sourcesHtml = post.sources?.length
+    ? `<section class="sources" aria-labelledby="sources-title">
+  <h2 id="sources-title">Sources and further reading</h2>
+  <ol>${post.sources
+    .map(
+      (s) =>
+        `<li><a href="${esc(s.url)}" rel="noopener nofollow" target="_blank">${esc(s.title)}</a>${s.note ? ` — ${esc(s.note)}` : ''}</li>`,
+    )
+    .join('')}</ol>
+</section>`
+    : '';
+
+  return `<div class="wrap">
+${crumbs}
+<article class="post">
+  <header class="post__header">
+    <p class="eyebrow"><a href="/category/${esc(post.categorySlug)}/">${esc(post.categoryName)}</a></p>
+    <h1 class="post__title">${esc(post.title)}</h1>
+    <p class="post__standfirst">${esc(post.description)}</p>
+    <div class="post__meta">
+      <span>By <a href="/authors/${esc(author.slug)}/">${esc(author.name)}</a></span>
+      <span aria-hidden="true">·</span>
+      <span>Published <time datetime="${isoDate(post.published)}">${formatDate(post.published)}</time></span>
+      ${post.updated && isoDate(post.updated) !== isoDate(post.published) ? `<span aria-hidden="true">·</span><span>Updated <time datetime="${isoDate(post.updated)}">${formatDate(post.updated)}</time></span>` : ''}
+      <span aria-hidden="true">·</span>
+      <span>${post.readingTime} min read</span>
+    </div>
+  </header>
+  ${post.image ? `<figure class="post__figure"><img src="${esc(post.image)}" alt="${esc(post.imageAlt || post.title)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>` : ''}
+  ${post.affiliate ? `<p class="disclosure">${esc(config.affiliate.disclosure)}</p>` : ''}
+  ${tocBlock(toc)}
+  <div class="prose">
+${html}
+  </div>
+  ${faqHtml}
+  ${sourcesHtml}
+  <div class="post__share">
+    <p>Found this useful? Send it to someone whose pan needs it.</p>
+    <div class="share">
+      <a href="https://twitter.com/intent/tweet?text=${shareTitle}&url=${shareUrl}" rel="noopener nofollow" target="_blank">Share on X</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u=${shareUrl}" rel="noopener nofollow" target="_blank">Share on Facebook</a>
+      <a href="https://www.reddit.com/submit?url=${shareUrl}&title=${shareTitle}" rel="noopener nofollow" target="_blank">Submit to Reddit</a>
+      <button type="button" data-copy-link>Copy link</button>
+    </div>
+  </div>
+  <footer class="post__footer">
+    <div class="author-box">
+      <div class="author-box__avatar" aria-hidden="true">H&amp;S</div>
+      <div>
+        <p class="author-box__name"><a href="/authors/${esc(author.slug)}/">${esc(author.name)}</a></p>
+        <p class="author-box__bio">${esc(author.bio)}</p>
+        <p class="author-box__link"><a href="/editorial-policy/">How we research and review articles</a></p>
+      </div>
+    </div>
+  </footer>
+  ${commentsBlock(config, post)}
+  <nav class="post__pager" aria-label="More articles">
+    ${prev ? `<a class="pager__item" href="/${esc(prev.slug)}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}
+    ${next ? `<a class="pager__item pager__item--next" href="/${esc(next.slug)}/"><span>Next</span>${esc(next.title)}</a>` : '<span></span>'}
+  </nav>
+</article>
+${related.length ? `<section class="related" aria-labelledby="related-title">
+  <h2 id="related-title" class="section__title">Keep reading</h2>
+  <div class="grid grid--3">${related.map((p) => postCard(p)).join('')}</div>
+</section>` : ''}
+</div>`;
+}
+
+function commentsBlock(config, post) {
+  if (!config.features.comments) {
+    return `<section class="comments" aria-labelledby="comments-title">
+  <h2 id="comments-title">Comments</h2>
+  <p class="muted">Comments are closed for now. Email corrections to <a href="mailto:${esc(config.publisher.email)}">${esc(config.publisher.email)}</a> — we fix errors fast.</p>
+</section>`;
+  }
+  return `<section class="comments" id="comments" data-post="${esc(post.slug)}" aria-labelledby="comments-title">
+  <h2 id="comments-title">Comments</h2>
+  <div id="comment-list" class="comments__list"><p class="muted">Loading comments…</p></div>
+  <form id="comment-form" class="comments__form">
+    <label>Name <input name="author_name" required maxlength="60" autocomplete="name"></label>
+    <label>Comment <textarea name="body" required maxlength="2000" rows="4"></textarea></label>
+    <label class="hp" aria-hidden="true">Leave blank <input name="website" tabindex="-1" autocomplete="off"></label>
+    <button type="submit">Post comment</button>
+    <p class="comments__note">Comments are moderated. Be useful; be kind.</p>
+  </form>
+</section>`;
+}
+
+export function listingTemplate({ config, title, description, path, posts, crumbs, intro = '', extraLd = [] }) {
+  return `<div class="wrap">
+${crumbs}
+<header class="section__header">
+  <h1 class="section__title">${esc(title)}</h1>
+  ${intro ? `<p class="section__intro">${esc(intro)}</p>` : ''}
+</header>
+${posts.length ? `<div class="grid grid--3">${posts.map((p) => postCard(p)).join('')}</div>` : '<p class="muted">Nothing here yet.</p>'}
+</div>`;
+}

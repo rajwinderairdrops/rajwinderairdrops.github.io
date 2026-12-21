@@ -1,0 +1,218 @@
+{
+  "average_score": 87.6,
+  "posts": [
+    {
+      "file": "how-to-clean-a-carbon-steel-pan.md",
+      "slug": "how-to-clean-a-carbon-steel-pan",
+      "status": "published",
+      "title": "How to Clean a Carbon Steel Pan (Without Ruining Seasoning)",
+      "words": 875,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 3,
+      "faq": 3,
+      "score": 84.2,
+      "grade": "B",
+      "issues": [
+        "short: 875 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "does-soap-ruin-cast-iron.md",
+      "slug": "does-soap-ruin-cast-iron",
+      "status": "published",
+      "title": "Does Soap Ruin Cast Iron? The Myth and the Real Causes",
+      "words": 887,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 3,
+      "faq": 3,
+      "score": 86.0,
+      "grade": "B",
+      "issues": [
+        "short: 887 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "how-to-fix-a-rusty-cast-iron-pan.md",
+      "slug": "how-to-fix-a-rusty-cast-iron-pan",
+      "status": "published",
+      "title": "How to Fix a Rusty Cast Iron Pan (Surface Rust vs Pitting)",
+      "words": 956,
+      "h2": 8,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 3,
+      "faq": 3,
+      "score": 86.0,
+      "grade": "B",
+      "issues": [
+        "short: 956 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "why-food-sticks-to-stainless-steel.md",
+      "slug": "why-food-sticks-to-stainless-steel",
+      "status": "published",
+      "title": "Why Food Sticks to Stainless Steel Pans and How to Stop It",
+      "words": 1088,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 3,
+      "faq": 3,
+      "score": 86.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "H1 is 79 chars; consider a shorter headline"
+      ]
+    },
+    {
+      "file": "how-to-season-a-carbon-steel-pan.md",
+      "slug": "how-to-season-a-carbon-steel-pan",
+      "status": "published",
+      "title": "How to Season a Carbon Steel Pan: Oven and Stovetop",
+      "words": 1282,
+      "h2": 11,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 4,
+      "faq": 4,
+      "score": 86.2,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "carbon-steel-vs-cast-iron.md",
+      "slug": "carbon-steel-vs-cast-iron",
+      "status": "published",
+      "title": "Carbon Steel vs Cast Iron: Weight, Heat, and Which to Buy",
+      "words": 1117,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 4,
+      "faq": 4,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "whetstone-vs-honing-rod-vs-pull-through.md",
+      "slug": "whetstone-vs-honing-rod-vs-pull-through",
+      "status": "published",
+      "title": "Whetstone vs Honing Rod vs Pull-Through Sharpener",
+      "words": 1229,
+      "h2": 9,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 3,
+      "faq": 3,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "why-food-sticks-to-carbon-steel.md",
+      "slug": "why-food-sticks-to-carbon-steel",
+      "status": "published",
+      "title": "Why Food Sticks to Carbon Steel: Heat, Not Seasoning",
+      "words": 1127,
+      "h2": 9,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 3,
+      "faq": 3,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "how-to-strip-and-reseason-cast-iron.md",
+      "slug": "how-to-strip-and-reseason-cast-iron",
+      "status": "published",
+      "title": "How to Strip and Reseason Cast Iron (4 Methods Compared)",
+      "words": 1072,
+      "h2": 11,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 4,
+      "faq": 3,
+      "score": 88.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "knife-sharpening-angle.md",
+      "slug": "knife-sharpening-angle",
+      "status": "published",
+      "title": "Knife Sharpening Angle: 15\u00b0 vs 20\u00b0 and How to Hold It",
+      "words": 1463,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 3,
+      "faq": 3,
+      "score": 90.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "carbon-steel-pan-rust-repair.md",
+      "slug": "carbon-steel-pan-rust-repair",
+      "status": "published",
+      "title": "Carbon Steel Pan Rust: How to Repair and Prevent It",
+      "words": 900,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 3,
+      "faq": 3,
+      "score": 91.6,
+      "grade": "A",
+      "issues": [
+        "short: 900 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not used in any H2"
+      ]
+    }
+  ],
+  "published": 11,
+  "threshold": 75,
+  "failing": []
+}

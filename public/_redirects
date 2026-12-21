@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects. Keep one 301 per line.
+/feed /rss.xml 301
+/articles/page/1/ /articles/ 301

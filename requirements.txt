@@ -1,0 +1,3 @@
+# Build-time helpers (images, analysis). The site build itself needs only Node.
+PyYAML==6.0.5
+pillow==12.1.0

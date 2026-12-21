@@ -1,0 +1,59 @@
+# AGENTS.md
+
+Repository memory for anyone (human or agent) working here.
+
+## What this is
+
+A static publication about kitchen knives and cookware. Node builds `dist/` from markdown. Python handles research, analysis and publishing. Deployed to Cloudflare Pages. No server at request time.
+
+## Commands
+
+```bash
+npm ci
+npm run build      # -> dist/
+npm run dev        # build + serve :12000
+npm run all        # images, build, SEO, gate, links, dashboard, tests
+npm test           # build + structural tests
+npm run admin      # local CMS on :12000 (token printed)
+```
+
+`npm run all` is the definition of "green". If it fails, the change is not done.
+
+## Rules that exist for a reason
+
+**Never publish below the gate.** `pipeline/quality_gate.py` exits non-zero under 75. Fix the article, do not lower the threshold.
+
+**Never claim testing or experience that did not happen.** The editorial policy is enforceable: no "we tested", no invented measurements, no fake star ratings. Buying guides are spec-based and say so explicitly in the body.
+
+**Every factual claim gets a source.** `sources:` in frontmatter, and `check_links.py` verifies the URLs resolve.
+
+**The humanizer record must be truthful.** `pipeline/humanizer.py` writes a status into each article's frontmatter. `not_run` and `blocked_by_service` are honest outcomes. Do not edit them to look better.
+
+**Do not bypass access controls.** No CAPTCHA solving, no login walls, no paywall circumvention, no rate-limit evasion. The adapter stops and records why.
+
+**One intent per article.** `data/calendar.json` maps every planned article to a distinct search intent. Two articles answering the same question is cannibalisation; merge them.
+
+## Architecture notes
+
+- `SITE_URL` is the single source for canonicals, sitemap, RSS and JSON-LD. Never hardcode a domain elsewhere.
+- `dist/` is deleted at the start of every build. Do not "fix" this; it prevents stale pages.
+- Internal linking is automatic at build time (`site/lib/markdown.mjs`), capped per article, and skips existing links and headings. Hand-written links are still better where they exist.
+- The in-page featured image is art-only; the OG image carries the title. Do not re-add the title to the in-page image.
+- Comments degrade to an email fallback when Supabase is not configured. Keep that behaviour.
+
+## Content conventions
+
+- Frontmatter schema is in README.md. `category` must match a slug in `site/config.mjs`.
+- `seo_title` ≤ 65 characters; `description` 110–165; `title` is the H1 and may be longer.
+- Body starts with `##`, never `#` — the template renders the H1.
+- Sentence rhythm matters: the analyser flags a standard deviation below 4 words. Vary short and long sentences deliberately.
+- Tables are used for comparisons, not decoration.
+- British spelling in prose ("seasoning", "aluminium"), but keep quoted product names as they are.
+
+## Gotchas
+
+- New post → run `npm run images` before building, or the gate fails on a missing image.
+- Renaming a slug breaks inbound links; add a rule to `public/_redirects`.
+- `data/link_cache.json` caches external checks for 7 days; delete it to force a refresh.
+- Supabase free projects pause after a week of inactivity.
+- The admin server is local-only. Do not deploy it.

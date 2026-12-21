@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.DS_Store
+data/link_cache.json
+.agent_tmp/
+*.log
