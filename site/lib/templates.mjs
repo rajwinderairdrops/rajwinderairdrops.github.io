@@ -376,14 +376,18 @@ export function tocBlock(toc) {
 
 
 
-export function gearLink(query, label, gear) {
+export function gearLink(query, label, gear, subtag = '') {
   const prog = gear?.programs?.[gear?.active_program] || {};
   const dest = `https://www.amazon.in/s?k=${encodeURIComponent(query)}`;
-  let href = dest;
-  if (prog.base === 'https://linksredirect.com' && prog.cid) {
+  const override = gear?.overrides?.[query] || gear?.overrides?.[label];
+  let href = override || dest;
+  if (override) {
+    href = override;
+  } else if (prog.base === 'https://linksredirect.com' && prog.cid) {
     href = `${prog.base}/?cid=${encodeURIComponent(prog.cid)}&source=${encodeURIComponent(prog.source || 'linkkit')}&url=${encodeURIComponent(dest)}`;
   } else if (prog.tag) {
-    href = `${dest}&tag=${encodeURIComponent(prog.tag)}`;
+    // ascsubtag shows which article drove the click in the Associates report.
+    href = `${dest}&tag=${encodeURIComponent(prog.tag)}${subtag ? `&ascsubtag=${encodeURIComponent(subtag)}` : ''}`;
   }
   return `<a class="inline-gear" href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">${esc(label)}</a>`;
 }
@@ -402,10 +406,13 @@ export function gearBlock(post, gear) {
   };
   const link = (item) => {
     const dest = merchant(item);
+    const override = gear?.overrides?.[item.query] || gear?.overrides?.[item.name];
+    if (override) return override;
     if (prog.base === 'https://linksredirect.com' && prog.cid) {
       return `${prog.base}/?cid=${encodeURIComponent(prog.cid)}&source=${encodeURIComponent(prog.source || 'linkkit')}&url=${encodeURIComponent(dest)}`;
     }
-    return prog.tag ? `${dest}&tag=${encodeURIComponent(prog.tag)}` : dest;
+    if (!prog.tag) return dest;
+    return `${dest}&tag=${encodeURIComponent(prog.tag)}&ascsubtag=${encodeURIComponent(post.slug)}`;
   };
 
   return `<section class="gear" aria-labelledby="gear-title">

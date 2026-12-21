@@ -9,11 +9,21 @@ import { layout, seoHead, articleTemplate, listingTemplate, postCard, breadcrumb
 const ROOT = path.resolve(import.meta.dirname, '..');
 
 const AFFILIATES = (() => {
+  let base;
   try {
-    return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/affiliates.json'), 'utf8'));
+    base = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/affiliates.json'), 'utf8'));
   } catch {
-    return { enabled: false, categories: {} };
+    return { enabled: false, categories: {}, overrides: {} };
   }
+  // data/affiliate-links.json lets a real tracked URL replace the generic
+  // search link for one query, without touching any article source.
+  try {
+    const extra = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/affiliate-links.json'), 'utf8'));
+    base.overrides = { ...(base.overrides || {}), ...(extra.overrides || {}) };
+  } catch {
+    base.overrides = base.overrides || {};
+  }
+  return base;
 })();
 const DIST = path.join(ROOT, 'dist');
 const NOW = new Date();
@@ -222,7 +232,7 @@ posts.forEach((post, idx) => {
   const older = posts[idx + 1];
   const related = relatedPosts(post, posts, 3);
   const htmlWithGear = html.replace(/\{\{gear:([^|]+)\|([^}]+)\}\}/g, (_, q, label) =>
-    gearLink(q.trim(), label.trim(), AFFILIATES),
+    gearLink(q.trim(), label.trim(), AFFILIATES, post.slug),
   );
   const content = articleTemplate({ config, post, html: htmlWithGear, toc, related, prev: newer, next: older, crumbs, author, gear: AFFILIATES });
   const head = seoHead({

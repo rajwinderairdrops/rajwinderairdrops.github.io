@@ -62,5 +62,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:31:52+00:00",
+    "message": "docs: daily pin calendar, ordered by demand\n\npromotion/PIN-CALENDAR.md splits all 81 pins across 27 days at 3 per day.\nThe 15 highest-demand articles come first; the rest rotate round-robin across\nthe five boards so no single board gets flooded.\n\nEach entry names the pin image, the board and the article URL, so posting is\ncopy-paste rather than a decision.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
