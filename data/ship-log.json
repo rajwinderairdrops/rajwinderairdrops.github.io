@@ -126,5 +126,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:56:05+00:00",
+    "message": "affiliate: gear block renders any configured store link\n\nThe Flipkart row was hardcoded. It now renders every entry in store_links, so a\nsecond storefront (an Amazon storefront link, an EarnKaro store link) is a data\nedit in data/affiliates.json and nothing else.\n\nWording changed from 'Prefer Flipkart?' to 'Also sold at:', because with two\nstores listed a merchant-specific question stops making sense.\n\nVerified by adding a test Amazon store link: 90 pages rendered it, then reverted\nto 0 leftovers.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
