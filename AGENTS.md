@@ -87,3 +87,12 @@ the next product.
 - The repo is named `rajwinderairdrops.github.io` on purpose: Pages serves it at the domain root, so absolute links work without base-path rewriting.
 - Pages `build_type` must be `workflow`. If it reverts to `legacy`, Jekyll publishes the repo root and the live site shows the README instead of the built site.
 - The Cloudflare workflow is manual-only; it fails on every push otherwise.
+- Two repositories. This one holds the source; `pages` (remote) is
+  `rajwinderairdrops.github.io`, where `pages.yml` builds `dist/` and publishes it.
+  `ship.py` pushes to both. Deleting `pages.yml` here deletes it there and stops
+  every production rebuild, which is exactly what happened once.
+- `pages.yml` carries `if: github.repository == 'rajwinderairdrops/rajwinderairdrops.github.io'`
+  so it skips here, where Pages is not enabled and the job could only fail.
+- Every page has `<meta name="build-id">` and `ship.py` compares it with the live
+  homepage. HTTP 200 across the sitemap proved nothing while Pages served a stale
+  build; the stamp is what proves the new content is live.
