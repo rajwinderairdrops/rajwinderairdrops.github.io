@@ -1,6 +1,6 @@
 # Promotion kit
 
-79 articles. Pin images in `pins/`, copy in `captions/`.
+81 articles. Pin images in `pins/`, copy in `captions/`.
 
 | Article | Category | Pin | Copy | Live |
 |---|---|---|---|---|
@@ -25,7 +25,9 @@
 | Cast Iron Skillet with a Lid: When It Changes the Cooking | buying-guides | `pins/cast-iron-skillet-with-lid.png` | `captions/cast-iron-skillet-with-lid.md` | [open](https://rajwinderairdrops.github.io/cast-iron-skillet-with-lid/) |
 | Cast Iron Temperature Guide: What Heat for What Food | cast-iron | `pins/cast-iron-temperature-guide.png` | `captions/cast-iron-temperature-guide.md` | [open](https://rajwinderairdrops.github.io/cast-iron-temperature-guide/) |
 | Cast Iron vs Non-Stick: Which Pan Should You Actually Own? | buying-guides | `pins/cast-iron-vs-non-stick-pan.png` | `captions/cast-iron-vs-non-stick-pan.md` | [open](https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/) |
+| Chef Knife Bag: What to Look For and When You Need One | buying-guides | `pins/chef-knife-bag.png` | `captions/chef-knife-bag.md` | [open](https://rajwinderairdrops.github.io/chef-knife-bag/) |
 | Cutting Board Designs: What Each Shape and Detail Is For | buying-guides | `pins/cutting-board-designs.png` | `captions/cutting-board-designs.md` | [open](https://rajwinderairdrops.github.io/cutting-board-designs/) |
+| Cutting Board Holder: Four Ways to Store a Board Without Warping It | care-repair | `pins/cutting-board-holder.png` | `captions/cutting-board-holder.md` | [open](https://rajwinderairdrops.github.io/cutting-board-holder/) |
 | Cutting Board Oil: What to Use, What Ruins Wood | buying-guides | `pins/cutting-board-oil.png` | `captions/cutting-board-oil.md` | [open](https://rajwinderairdrops.github.io/cutting-board-oil/) |
 | Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet | cast-iron | `pins/does-soap-ruin-cast-iron.png` | `captions/does-soap-ruin-cast-iron.md` | [open](https://rajwinderairdrops.github.io/does-soap-ruin-cast-iron/) |
 | No-Knead Dutch Oven Bread: Four Ingredients, No Skill | cast-iron | `pins/dutch-oven-no-knead-bread.png` | `captions/dutch-oven-no-knead-bread.md` | [open](https://rajwinderairdrops.github.io/dutch-oven-no-knead-bread/) |

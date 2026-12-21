@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-21T17:14:06.105Z",
+  "builtAt": "2026-12-21T17:16:29.532Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 79,
+  "publishedPosts": 81,
   "pages": 7,
   "categories": [
     {
@@ -27,12 +27,12 @@
     {
       "slug": "buying-guides",
       "name": "Buying Guides",
-      "count": 18
+      "count": 19
     },
     {
       "slug": "care-repair",
       "name": "Care & Repair",
-      "count": 9
+      "count": 10
     },
     {
       "slug": "techniques",
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "tags": 118,
+  "tags": 120,
   "warnings": [],
   "posts": [
     {
@@ -254,12 +254,32 @@
       "hasSources": true
     },
     {
+      "slug": "chef-knife-bag",
+      "title": "Chef Knife Bag: What to Look For and When You Need One",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1151,
+      "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "cutting-board-designs",
       "title": "Cutting Board Designs: What Each Shape and Detail Is For",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1171,
       "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "cutting-board-holder",
+      "title": "Cutting Board Holder: Four Ways to Store a Board Without Warping It",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1094,
+      "category": "care-repair",
       "hasImage": true,
       "hasSources": true
     },

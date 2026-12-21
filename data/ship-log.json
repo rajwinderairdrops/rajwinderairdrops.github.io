@@ -30,5 +30,13 @@
     "urls_ok": 95,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:13:24+00:00",
+    "message": "seo: eliminate all 15 orphan pages with inbound internal links\n\nInternal linking audit found 15 articles with zero inbound links, which is the\nweakest crawl signal a site can have. pipeline/fix_orphans.py holds a\nhand-written sentence for each orphan and inserts it into a well-linked host\narticle, refusing to run if any slug is unknown.\n\nOrphans: 15 -> 0. Every article now has at least one internal inbound link.\n\nAlso adds pipeline/index_queue.py, which ranks the 79 articles for manual\nSearch Console indexing requests - fewer inbound links and higher word count\nraise priority, since those are the pages the crawler is least likely to reach\non its own. Output: data/index-queue.md.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 95,
+    "urls_ok": 95,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
