@@ -1,13 +1,13 @@
 {
-  "builtAt": "2026-12-21T16:39:17.969Z",
+  "builtAt": "2026-12-21T16:46:17.342Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 68,
+  "publishedPosts": 70,
   "pages": 7,
   "categories": [
     {
       "slug": "knives",
       "name": "Knives & Sharpening",
-      "count": 18
+      "count": 19
     },
     {
       "slug": "carbon-steel",
@@ -32,7 +32,7 @@
     {
       "slug": "care-repair",
       "name": "Care & Repair",
-      "count": 7
+      "count": 8
     },
     {
       "slug": "techniques",
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "tags": 106,
+  "tags": 108,
   "warnings": [],
   "posts": [
     {
@@ -180,6 +180,16 @@
       "updated": "2026-12-21",
       "words": 1162,
       "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "cast-iron-seasoning-flaking",
+      "title": "Cast Iron Seasoning Flaking Off: Why It Happens and How to Fix It",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1083,
+      "category": "care-repair",
       "hasImage": true,
       "hasSources": true
     },
@@ -610,6 +620,16 @@
       "updated": "2026-12-21",
       "words": 1101,
       "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "santoku-vs-gyuto",
+      "title": "Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1367,
+      "category": "knives",
       "hasImage": true,
       "hasSources": true
     },

@@ -1,0 +1,326 @@
+{
+  "generated": "2026-12-21T16:44:06Z",
+  "total_suggestions": 139,
+  "gaps": [
+    {
+      "query": "kitchen knife set",
+      "seed": "kitchen knife",
+      "position": 0,
+      "coverage_overlap": 0.67,
+      "score": 1.1,
+      "intent": "informational"
+    },
+    {
+      "query": "chef knife set",
+      "seed": "chef knife",
+      "position": 1,
+      "coverage_overlap": 0.67,
+      "score": 0.98,
+      "intent": "informational"
+    },
+    {
+      "query": "carbon steel wok flat bottom",
+      "seed": "carbon steel wok",
+      "position": 2,
+      "coverage_overlap": 0.6,
+      "score": 0.86,
+      "intent": "informational"
+    },
+    {
+      "query": "kitchen knife sharpener",
+      "seed": "kitchen knife",
+      "position": 2,
+      "coverage_overlap": 0.67,
+      "score": 0.86,
+      "intent": "informational"
+    },
+    {
+      "query": "knife sharpening stone",
+      "seed": "knife sharpening",
+      "position": 3,
+      "coverage_overlap": 0.67,
+      "score": 0.74,
+      "intent": "informational"
+    },
+    {
+      "query": "santoku knife uses",
+      "seed": "santoku",
+      "position": 3,
+      "coverage_overlap": 0.67,
+      "score": 0.74,
+      "intent": "informational"
+    },
+    {
+      "query": "cutting board designs",
+      "seed": "cutting board",
+      "position": 3,
+      "coverage_overlap": 0.67,
+      "score": 0.74,
+      "intent": "informational"
+    },
+    {
+      "query": "santoku vs gyuto",
+      "seed": "santoku",
+      "position": 6,
+      "coverage_overlap": 0.5,
+      "score": 0.63,
+      "intent": "commercial"
+    },
+    {
+      "query": "knife care instructions",
+      "seed": "knife care",
+      "position": 4,
+      "coverage_overlap": 0.67,
+      "score": 0.62,
+      "intent": "informational"
+    },
+    {
+      "query": "cutting board holder",
+      "seed": "cutting board",
+      "position": 4,
+      "coverage_overlap": 0.67,
+      "score": 0.62,
+      "intent": "informational"
+    },
+    {
+      "query": "santoku vs nakiri",
+      "seed": "santoku",
+      "position": 7,
+      "coverage_overlap": 0.5,
+      "score": 0.51,
+      "intent": "commercial"
+    },
+    {
+      "query": "chef knife bag",
+      "seed": "chef knife",
+      "position": 5,
+      "coverage_overlap": 0.67,
+      "score": 0.5,
+      "intent": "informational"
+    },
+    {
+      "query": "cutting board set",
+      "seed": "cutting board",
+      "position": 5,
+      "coverage_overlap": 0.67,
+      "score": 0.5,
+      "intent": "informational"
+    },
+    {
+      "query": "caressolove knife",
+      "seed": "knife care",
+      "position": 5,
+      "coverage_overlap": 0.5,
+      "score": 0.4,
+      "intent": "informational"
+    },
+    {
+      "query": "santoku meaning",
+      "seed": "santoku",
+      "position": 5,
+      "coverage_overlap": 0.5,
+      "score": 0.4,
+      "intent": "informational"
+    },
+    {
+      "query": "whetstone dragonwilds",
+      "seed": "whetstone",
+      "position": 5,
+      "coverage_overlap": 0.5,
+      "score": 0.4,
+      "intent": "informational"
+    },
+    {
+      "query": "honing rod vs strop",
+      "seed": "honing rod",
+      "position": 8,
+      "coverage_overlap": 0.67,
+      "score": 0.39,
+      "intent": "commercial"
+    },
+    {
+      "query": "cast iron seasoning flaking off",
+      "seed": "cast iron seasoning",
+      "position": 6,
+      "coverage_overlap": 0.6,
+      "score": 0.38,
+      "intent": "informational"
+    },
+    {
+      "query": "carbon steel pans pros and cons",
+      "seed": "carbon steel pan",
+      "position": 6,
+      "coverage_overlap": 0.67,
+      "score": 0.38,
+      "intent": "informational"
+    },
+    {
+      "query": "knife sharpening system",
+      "seed": "knife sharpening",
+      "position": 6,
+      "coverage_overlap": 0.67,
+      "score": 0.38,
+      "intent": "informational"
+    },
+    {
+      "query": "chef knife sharpener",
+      "seed": "chef knife",
+      "position": 6,
+      "coverage_overlap": 0.67,
+      "score": 0.38,
+      "intent": "informational"
+    },
+    {
+      "query": "dutch oven meaning",
+      "seed": "dutch oven",
+      "position": 6,
+      "coverage_overlap": 0.67,
+      "score": 0.38,
+      "intent": "informational"
+    },
+    {
+      "query": "honing rod vs leather strop",
+      "seed": "honing rod",
+      "position": 9,
+      "coverage_overlap": 0.5,
+      "score": 0.35,
+      "intent": "commercial"
+    },
+    {
+      "query": "whetstone flats",
+      "seed": "whetstone",
+      "position": 6,
+      "coverage_overlap": 0.5,
+      "score": 0.28,
+      "intent": "informational"
+    },
+    {
+      "query": "cast iron cauldron",
+      "seed": "cast iron",
+      "position": 7,
+      "coverage_overlap": 0.67,
+      "score": 0.26,
+      "intent": "informational"
+    },
+    {
+      "query": "chef knife roll",
+      "seed": "chef knife",
+      "position": 7,
+      "coverage_overlap": 0.67,
+      "score": 0.26,
+      "intent": "informational"
+    },
+    {
+      "query": "kitchen knives set",
+      "seed": "kitchen knife",
+      "position": 7,
+      "coverage_overlap": 0.67,
+      "score": 0.26,
+      "intent": "informational"
+    },
+    {
+      "query": "whetstone apartments",
+      "seed": "whetstone",
+      "position": 7,
+      "coverage_overlap": 0.5,
+      "score": 0.16,
+      "intent": "informational"
+    },
+    {
+      "query": "cast iron griddle",
+      "seed": "cast iron",
+      "position": 8,
+      "coverage_overlap": 0.67,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "carbon steel wok for electric stove",
+      "seed": "carbon steel wok",
+      "position": 8,
+      "coverage_overlap": 0.67,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "total knife care",
+      "seed": "knife care",
+      "position": 8,
+      "coverage_overlap": 0.67,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "santoku knife set",
+      "seed": "santoku",
+      "position": 8,
+      "coverage_overlap": 0.67,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "kitchen knife brands",
+      "seed": "kitchen knife",
+      "position": 8,
+      "coverage_overlap": 0.67,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "cutting boards that look like books",
+      "seed": "cutting board",
+      "position": 8,
+      "coverage_overlap": 0.5,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "whetstone gulf state park",
+      "seed": "whetstone",
+      "position": 8,
+      "coverage_overlap": 0.25,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "dutch oven le creuset",
+      "seed": "dutch oven",
+      "position": 8,
+      "coverage_overlap": 0.67,
+      "score": 0.14,
+      "intent": "informational"
+    },
+    {
+      "query": "chef knife tattoo",
+      "seed": "chef knife",
+      "position": 9,
+      "coverage_overlap": 0.67,
+      "score": 0.1,
+      "intent": "informational"
+    },
+    {
+      "query": "santoku knife purpose",
+      "seed": "santoku",
+      "position": 9,
+      "coverage_overlap": 0.67,
+      "score": 0.1,
+      "intent": "informational"
+    },
+    {
+      "query": "cutting board feet",
+      "seed": "cutting board",
+      "position": 9,
+      "coverage_overlap": 0.67,
+      "score": 0.1,
+      "intent": "informational"
+    },
+    {
+      "query": "whetstone elementary school",
+      "seed": "whetstone",
+      "position": 9,
+      "coverage_overlap": 0.33,
+      "score": 0.1,
+      "intent": "informational"
+    }
+  ]
+}

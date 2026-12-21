@@ -1,0 +1,10 @@
+[
+  {
+    "at": "2026-12-21T16:38:42+00:00",
+    "message": "content: four long-form articles, plus a verified ship script\n\nEvery article now runs 1000+ words, and these four go further:\n\n- cast iron skillet sizes (1487w): which size for which job, why crowding\n  changes the cooking process rather than just slowing it\n- how to sanitize a cutting board (1345w): material by material, including\n  why wood is more forgiving than plastic and when plastic must be replaced\n- best carbon steel wok (1280w): shape, gauge, handle, and why a domestic hob\n  cannot replicate a 30kW burner\n- cast iron cleaning mistakes (1396w): nine habits, what each does to the\n  seasoning, and the soap myth separated out\n\npipeline/ship.py runs build, gate, links, tests, commit, push, waits for Pages,\nverifies every sitemap URL returns 200 and submits IndexNow. It exits non-zero\nif any stage fails, so an incomplete run cannot be mistaken for a good one.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 84,
+    "urls_ok": 84,
+    "urls_failed": [],
+    "indexnow_exit": 0
+  }
+]
