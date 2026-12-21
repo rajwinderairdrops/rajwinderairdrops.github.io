@@ -21,12 +21,12 @@
     "cuelinks": {
       "label": "Cuelinks",
       "base": "https://linksredirect.com",
-      "cid": "",
+      "cid": "291411",
       "source": "linkkit",
-      "note": "Paste your CID from the Cuelinks dashboard. Links are then wrapped as linksredirect.com/?cid=...&url=... so any merchant works."
+      "note": "CID recorded but untested: every linksredirect URL with this CID returns cuelinks.com/broken-links. Do not set active_program to cuelinks until a real Link Kit URL is confirmed."
     }
   },
-  "active_program": "cuelinks",
+  "active_program": "amazon",
   "categories": {
     "cast-iron": [
       {
