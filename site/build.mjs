@@ -25,6 +25,21 @@ const AFFILIATES = (() => {
   }
   return base;
 })();
+// Real rating and review counts for the products that resolved to a listing.
+// Shown next to the link so a reader has something to judge it by.
+const PICKS = (() => {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(ROOT, 'data/amazon-picks.json'), 'utf8'));
+  } catch {
+    return {};
+  }
+})();
+AFFILIATES.ratings = Object.fromEntries(
+  Object.entries(PICKS)
+    .filter(([, v]) => v.status === 'picked' && v.rating)
+    .map(([q, v]) => [q, { rating: v.rating, ratings: v.ratings || 0 }]),
+);
+
 const ADS = {
   top: adUnit(config, 'articleTop', 'article top, below the table of contents', 280),
   mid: adUnit(config, 'articleMid', 'article middle, after the second section', 280),

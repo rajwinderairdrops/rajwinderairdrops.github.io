@@ -684,3 +684,11 @@ body {
 .ad__placeholder { margin: 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
 .ad .adsbygoogle { width: 100%; }
 @media (min-width: 900px) { .ad--articleTop, .ad--articleMid, .ad--articleEnd { margin: 2.5rem 0; } }
+
+.gear__meta {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.82rem;
+  color: var(--ink-soft, #5a5a52);
+  font-variant-numeric: tabular-nums;
+}

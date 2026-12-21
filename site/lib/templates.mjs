@@ -469,15 +469,20 @@ export function gearBlock(post, gear) {
 
   return `<section class="gear" aria-labelledby="gear-title">
   <h2 id="gear-title" class="gear__title">Gear for this job</h2>
-  <p class="gear__note">${esc(gear.disclosure)} <a href="/affiliate-disclosure/">Full disclosure</a>.</p>
+  <p class="gear__note">${esc(gear.disclosure)} Ratings are as Amazon showed them when this page was last updated. <a href="/affiliate-disclosure/">Full disclosure</a>.</p>
   <ul class="gear__list">
     ${items
-      .map(
-        (i) => `<li class="gear__item">
+      .map((i) => {
+        const r = (gear.ratings || {})[i.query];
+        const meta = r
+          ? `<span class="gear__meta">${r.rating.toFixed(1)} out of 5, ${r.ratings.toLocaleString('en-IN')} ratings</span>`
+          : '';
+        return `<li class="gear__item">
       <a class="gear__link" href="${esc(link(i))}" rel="sponsored nofollow noopener" target="_blank">${esc(i.name)}</a>
+      ${meta}
       <span class="gear__why">${esc(i.why)}</span>
-    </li>`,
-      )
+    </li>`;
+      })
       .join('\n    ')}
   </ul>
   ${alternativeRow}
