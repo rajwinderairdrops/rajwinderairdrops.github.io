@@ -121,6 +121,7 @@ ${config.analytics.searchConsoleVerification ? `<meta name="google-site-verifica
 <link rel="alternate" type="application/rss+xml" title="${esc(config.name)}" href="/rss.xml">
 <link rel="preload" href="/assets/main.css" as="style">
 <link rel="stylesheet" href="/assets/main.css">
+${themeVars(config)}
 <meta property="og:type" content="${type === 'article' ? 'article' : 'website'}">
 <meta property="og:site_name" content="${esc(config.name)}">
 <meta property="og:locale" content="${esc(config.locale)}">
@@ -137,6 +138,20 @@ ${config.analytics.searchConsoleVerification ? `<meta name="google-site-verifica
 <meta name="twitter:image" content="${esc(img)}">
 ${analytics.join('\n')}
 ${ld.map(jsonLd).join('\n')}`;
+}
+
+
+/** CSS custom-property overrides from site/theme.json, or nothing when unset. */
+function themeVars(config) {
+  const t = config.theme || {};
+  const decl = [];
+  if (t.accent) decl.push(`--accent:${t.accent}`, `--accent-ink:${t.accent}`);
+  if (t.paper) decl.push(`--paper:${t.paper}`);
+  if (t.ink) decl.push(`--ink:${t.ink}`);
+  if (t.radius) decl.push(`--radius:${t.radius}`);
+  if (t.fontBody) decl.push(`--font-body:${t.fontBody}`);
+  if (t.fontHeading) decl.push(`--font-heading:${t.fontHeading}`);
+  return decl.length ? `<style>:root{${decl.join(';')}}</style>` : '';
 }
 
 export function layout({

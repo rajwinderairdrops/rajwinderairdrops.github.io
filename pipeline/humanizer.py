@@ -223,10 +223,126 @@ def process(path: Path, provider: str) -> dict:
     return record
 
 
+
+QUEUE_DIR = ROOT / "data/humanizer_queue"
+QUEUE_MANIFEST = QUEUE_DIR / "manifest.json"
+
+
+def cmd_queue(targets: list[Path]) -> int:
+    """Write one paste-ready file per article for manual processing on any humanizer site.
+
+    This exists because every legitimate free humanizer blocks automation with a
+    CAPTCHA, a login, or a paywall. Rather than pretend otherwise, the queue hands
+    you the exact text to paste and takes back the result.
+    """
+    QUEUE_DIR.mkdir(parents=True, exist_ok=True)
+    manifest = {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": []}
+
+    for path in targets:
+        data, body, _ = split(path.read_text(encoding="utf-8"))
+        slug = path.stem
+        out = QUEUE_DIR / f"{slug}.input.txt"
+        out.write_text(body.strip() + "\n", encoding="utf-8")
+        words = len(body.split())
+        manifest["items"].append({
+            "slug": slug,
+            "title": data.get("title", ""),
+            "input_file": out.name,
+            "words": words,
+            "primary_keyword": data.get("primary_keyword", ""),
+            "humanizer_status": (data.get("editorial") or {}).get("humanizer", {}).get("status", "not_run"),
+        })
+        print(f"{slug:<48} {words:>5} words -> {out.name}")
+
+    QUEUE_MANIFEST.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    (QUEUE_DIR / "README.md").write_text(
+        "# Humanizer queue\n\n"
+        "Each `.input.txt` file holds one article body, ready to paste into a humanizer.\n\n"
+        "1. Open your chosen service in a browser and sign in if required.\n"
+        "2. Paste the contents of one `.input.txt` file.\n"
+        "3. Complete any CAPTCHA yourself. That is why this step is manual.\n"
+        "4. Copy the humanised text into a new file, e.g. `results/<slug>.txt`.\n"
+        "5. Import it:\n\n"
+        "```\n"
+        "python3 pipeline/humanizer.py import <slug> data/humanizer_queue/results/<slug>.txt \\\n"
+        "  --service \"Name of service used\"\n"
+        "```\n\n"
+        "The import runs the meaning-preservation check. If the service dropped a number,\n"
+        "a link, a heading or the primary keyword, the output is rejected and the article\n"
+        "is left untouched. Nothing is marked as humanised unless it passed.\n",
+        encoding="utf-8",
+    )
+    print(f"\n{len(targets)} file(s) queued in {QUEUE_DIR.relative_to(ROOT)}/")
+    print("See data/humanizer_queue/README.md for the import command.")
+    return 0
+
+
+def cmd_import(slug: str, result_file: Path, service: str) -> int:
+    path = ROOT / "content/posts" / f"{slug}.md"
+    if not path.exists():
+        print(f"no such post: {path}")
+        return 1
+    if not result_file.exists():
+        print(f"no such result file: {result_file}")
+        return 1
+
+    data, body, _ = split(path.read_text(encoding="utf-8"))
+    keyword = (data.get("primary_keyword") or "").lower()
+    revised = result_file.read_text(encoding="utf-8").strip()
+
+    if len(revised.split()) < len(body.split()) * 0.6:
+        print(f"REJECTED: output is {len(revised.split())} words vs {len(body.split())} original. "
+              "More than 40% was lost.")
+        status, detail = "rejected_meaning_drift", "output far shorter than source"
+    else:
+        ok, reasons = verify(body, revised, keyword)
+        status = "completed_external" if ok else "rejected_meaning_drift"
+        detail = f"service={service}; " + ("passed meaning check" if ok else "; ".join(reasons))
+        if ok:
+            write(path, data, revised)
+
+    data, body, _ = split(path.read_text(encoding="utf-8"))
+    data.setdefault("editorial", {})
+    if not isinstance(data["editorial"], dict):
+        data["editorial"] = {}
+    data["editorial"]["humanizer"] = {
+        "provider": service,
+        "status": status,
+        "detail": detail[:200],
+        "at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    }
+    write(path, data, body)
+
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(json.dumps({"file": path.name, "provider": service, "status": status,
+                            "detail": detail, "at": data["editorial"]["humanizer"]["at"]}) + "\n")
+
+    print(f"{slug:<48} {status:<24} {detail[:70]}")
+    return 0 if status == "completed_external" else 2
+
+
 def main() -> int:
-    provider = os.environ.get("HUMANIZER_PROVIDER", "local" if "--apply" in sys.argv else "none").lower()
-    args = [a for a in sys.argv[1:] if not a.startswith("-")]
-    targets = sorted((ROOT / "content/posts").glob("*.md")) if "--all" in sys.argv else [Path(a) for a in args]
+    argv = sys.argv[1:]
+
+    if argv and argv[0] == "queue":
+        targets = sorted((ROOT / "content/posts").glob("*.md"))
+        if len(argv) > 1:
+            targets = [ROOT / "content/posts" / f"{a}.md" for a in argv[1:]]
+        return cmd_queue(targets)
+
+    if argv and argv[0] == "import":
+        if len(argv) < 3:
+            print("usage: humanizer.py import <slug> <result-file> [--service NAME]")
+            return 1
+        service = "unspecified"
+        if "--service" in argv:
+            service = argv[argv.index("--service") + 1]
+        return cmd_import(argv[1], Path(argv[2]), service)
+
+    provider = os.environ.get("HUMANIZER_PROVIDER", "local" if "--apply" in argv else "none").lower()
+    args = [a for a in argv if not a.startswith("-")]
+    targets = sorted((ROOT / "content/posts").glob("*.md")) if "--all" in argv else [Path(a) for a in args]
     if not targets:
         print(__doc__)
         return 1

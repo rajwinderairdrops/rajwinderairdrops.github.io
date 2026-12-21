@@ -2,6 +2,20 @@
  * Site configuration. Every value here is read at build time.
  * Secrets never belong in this file - use environment variables.
  */
+import fs from 'node:fs';
+import path from 'node:path';
+
+/** Optional operator overrides written by the admin settings page. */
+function loadTheme() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'theme.json'), 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+const theme = loadTheme();
+
 export const config = {
   name: 'Hone & Season',
   tagline: 'Sharper knives. Better pans. Cooking that lasts.',
@@ -81,6 +95,21 @@ export const config = {
     disclosure: 'Some links on this page are affiliate links. If you buy through them we may earn a commission at no extra cost to you. We only link to products we would recommend on the evidence cited in the article.',
   },
   postsPerPage: 9,
+};
+
+// Operator overrides from site/theme.json (written by the admin settings page).
+if (theme.siteName) config.name = theme.siteName;
+if (theme.tagline) config.tagline = theme.tagline;
+if (theme.description) config.description = theme.description;
+if (Array.isArray(theme.nav) && theme.nav.length) config.nav = theme.nav;
+if (theme.accent) config.themeColor = theme.accent;
+config.theme = {
+  accent: theme.accent || '',
+  paper: theme.paper || '',
+  ink: theme.ink || '',
+  fontBody: theme.fontBody || '',
+  fontHeading: theme.fontHeading || '',
+  radius: theme.radius || '',
 };
 
 export const categoryBySlug = new Map(config.categories.map((c) => [c.slug, c]));

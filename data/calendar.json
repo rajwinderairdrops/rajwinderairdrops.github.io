@@ -137,7 +137,7 @@
       "primary_keyword": "how to sharpen a knife on a whetstone",
       "intent": "informational",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 12,
@@ -148,7 +148,7 @@
       "primary_keyword": "whetstone grits explained",
       "intent": "informational",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 13,
@@ -159,7 +159,7 @@
       "primary_keyword": "how to use a honing rod",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 14,
@@ -170,7 +170,7 @@
       "primary_keyword": "how to tell if a knife is sharp",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 15,
@@ -181,7 +181,7 @@
       "primary_keyword": "knife goes dull fast",
       "intent": "problem-solving",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 16,
@@ -192,7 +192,7 @@
       "primary_keyword": "japanese vs western knives",
       "intent": "commercial-investigation",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 17,
@@ -203,7 +203,7 @@
       "primary_keyword": "carbon steel knife care",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 18,
@@ -214,7 +214,7 @@
       "primary_keyword": "best whetstone for beginners",
       "intent": "commercial",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 19,
@@ -247,7 +247,7 @@
       "primary_keyword": "strip carbon steel pan",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 22,
@@ -269,7 +269,7 @@
       "primary_keyword": "how to season a wok",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 24,
@@ -280,7 +280,7 @@
       "primary_keyword": "carbon steel pan for eggs",
       "intent": "problem-solving",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 25,
@@ -302,7 +302,7 @@
       "primary_keyword": "best carbon steel pan",
       "intent": "commercial",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 27,
@@ -313,7 +313,7 @@
       "primary_keyword": "how to season cast iron",
       "intent": "informational",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 28,
@@ -324,7 +324,7 @@
       "primary_keyword": "sticky cast iron",
       "intent": "problem-solving",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 29,
@@ -335,7 +335,7 @@
       "primary_keyword": "is cast iron safe",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 30,
@@ -346,7 +346,7 @@
       "primary_keyword": "cast iron on glass top stove",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 31,
@@ -434,7 +434,7 @@
       "primary_keyword": "how does seasoning work",
       "intent": "informational",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 39,
@@ -445,7 +445,7 @@
       "primary_keyword": "induction compatible cookware",
       "intent": "commercial-investigation",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 40,
@@ -456,7 +456,7 @@
       "primary_keyword": "best cast iron skillet",
       "intent": "commercial",
       "priority": 2,
-      "status": "queued"
+      "status": "published"
     }
   ]
 }

@@ -14,3 +14,7 @@ data/link_cache.json
 monetization/.keys/
 monetization/.data/
 monetization/node_modules/
+
+# humanizer queue (generated; regenerate with: python3 pipeline/humanizer.py queue)
+data/humanizer_queue/
+.backup-*.tar.gz

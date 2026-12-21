@@ -1,49 +1,49 @@
 {
-  "generated": "2026-12-21T10:17:48+00:00",
+  "generated": "2026-12-21T11:08:01+00:00",
   "site": {
     "name": "Hone & Season",
     "url": "https://honeandseason.pages.dev"
   },
   "content": {
-    "total": 11,
-    "published": 11,
+    "total": 30,
+    "published": 30,
     "scheduled": 0,
     "draft": 0,
-    "total_words": 12537,
-    "avg_words": 1140
+    "total_words": 36979,
+    "avg_words": 1233
   },
   "calendar": {
     "total": 40,
-    "published": 11,
-    "queued": 29
+    "published": 30,
+    "queued": 10
   },
   "quality": {
-    "seo_average": 87.6,
+    "seo_average": 86.4,
     "threshold": 75,
     "gate_passed": true,
     "below_threshold": [],
     "structural_problems": [],
     "grades": {
-      "A": 6,
-      "B": 5
+      "B": 18,
+      "A": 12
     }
   },
   "links": {
-    "internal_total": 48,
-    "external_total": 18,
+    "internal_total": 86,
+    "external_total": 36,
     "broken_internal": [],
     "external_problems": []
   },
   "humanizer": {
     "counts": {
-      "not_run": 10,
+      "not_run": 29,
       "completed_local": 1
     }
   },
   "build": {
-    "built_at": "2026-12-21T10:17:47.846Z",
-    "posts": 11,
-    "tags": 21
+    "built_at": "2026-12-21T11:07:53.523Z",
+    "posts": 30,
+    "tags": 48
   },
   "search_console": {
     "status": "not_connected",
@@ -73,6 +73,32 @@
   },
   "posts": [
     {
+      "slug": "cast-iron-on-induction-and-glass-tops",
+      "title": "Cast Iron on Induction and Glass Tops: What to Know",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-21",
+      "words": 1292,
+      "score": 96.4,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "best-cast-iron-skillet",
+      "title": "Best Cast Iron Skillet: How to Choose One That Lasts",
+      "status": "published",
+      "category": "buying-guides",
+      "published": "2026-12-21",
+      "words": 1221,
+      "score": 94.0,
+      "grade": "A",
+      "issues": [
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "carbon-steel-pan-rust-repair",
       "title": "Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late",
       "status": "published",
@@ -83,6 +109,21 @@
       "grade": "A",
       "issues": [
         "short: 900 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "best-whetstone-for-beginners",
+      "title": "Best Whetstone for Beginners: What to Buy First",
+      "status": "published",
+      "category": "buying-guides",
+      "published": "2026-12-21",
+      "words": 1285,
+      "score": 90.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
         "primary keyword not used in any H2"
       ],
       "humanizer": "not_run"
@@ -134,6 +175,54 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "how-seasoning-works",
+      "title": "How Seasoning Works: The Chemistry of a Non-Stick Pan",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-21",
+      "words": 1248,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-season-cast-iron-in-the-oven",
+      "title": "How to Season Cast Iron in the Oven (Correct Method)",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-21",
+      "words": 1267,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-strip-a-carbon-steel-pan",
+      "title": "How to Strip a Carbon Steel Pan (And Start Over)",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-21",
+      "words": 1226,
+      "score": 88.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "whetstone-vs-honing-rod-vs-pull-through",
       "title": "Whetstone vs Honing Rod vs Pull-Through: What Each One Actually Does",
       "status": "published",
@@ -162,6 +251,21 @@
         "primary keyword not in description",
         "primary keyword missing from the opening 150 words",
         "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "carbon-steel-pan-for-eggs",
+      "title": "Carbon Steel Pan for Eggs: Building a Non-Stick Surface",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-21",
+      "words": 1367,
+      "score": 87.6,
+      "grade": "B",
+      "issues": [
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
       ],
       "humanizer": "not_run"
     },
@@ -233,6 +337,85 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "how-to-use-a-honing-rod",
+      "title": "How to Use a Honing Rod (And When It Will Not Help)",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-21",
+      "words": 1139,
+      "score": 85.6,
+      "grade": "B",
+      "issues": [
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "best-carbon-steel-pan",
+      "title": "How to Choose a Carbon Steel Pan: A Buying Framework",
+      "status": "published",
+      "category": "buying-guides",
+      "published": "2026-12-21",
+      "words": 1394,
+      "score": 84.8,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in title: 'best carbon steel pan'",
+        "primary keyword not in description",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-season-a-wok",
+      "title": "How to Season a Wok: Carbon Steel, Step by Step",
+      "status": "published",
+      "category": "carbon-steel",
+      "published": "2026-12-21",
+      "words": 1378,
+      "score": 84.8,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-sharpen-a-knife-on-a-whetstone",
+      "title": "How to Sharpen a Knife on a Whetstone, Step by Step",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-21",
+      "words": 1472,
+      "score": 84.8,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "is-cast-iron-safe",
+      "title": "Is Cast Iron Safe? Iron, Rust, and Non-Stick Coatings",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-21",
+      "words": 1323,
+      "score": 84.8,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "how-to-clean-a-carbon-steel-pan",
       "title": "How to Clean a Carbon Steel Pan Without Stripping the Seasoning",
       "status": "published",
@@ -246,6 +429,125 @@
         "primary keyword not in description",
         "primary keyword missing from the opening 150 words",
         "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-care-for-a-carbon-steel-knife",
+      "title": "How to Care for a Carbon Steel Knife (Daily Routine)",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-21",
+      "words": 1319,
+      "score": 82.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "induction-compatible-cookware",
+      "title": "Induction Compatible Cookware: How to Check Any Pan",
+      "status": "published",
+      "category": "buying-guides",
+      "published": "2026-12-21",
+      "words": 1327,
+      "score": 82.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "japanese-vs-western-knives",
+      "title": "Japanese vs Western Knives: Which Suits Your Cooking?",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-21",
+      "words": 1188,
+      "score": 82.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "0 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "sticky-cast-iron-residue",
+      "title": "Sticky Cast Iron: Why It Happens and How to Fix It",
+      "status": "published",
+      "category": "cast-iron",
+      "published": "2026-12-21",
+      "words": 1233,
+      "score": 82.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in title: 'sticky cast iron residue'",
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "whetstone-grits-explained",
+      "title": "Whetstone Grits Explained: Which Grit Do You Actually Need?",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-21",
+      "words": 1307,
+      "score": 82.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "0 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "why-does-my-knife-go-dull-so-fast",
+      "title": "Why Does My Knife Go Dull So Fast? Six Real Causes",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-21",
+      "words": 1310,
+      "score": 82.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "1 internal link(s) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "how-to-tell-if-a-knife-is-sharp",
+      "title": "How to Tell If a Knife Is Sharp: Five Safe Tests",
+      "status": "published",
+      "category": "knives",
+      "published": "2026-12-21",
+      "words": 1146,
+      "score": 80.0,
+      "grade": "B",
+      "issues": [
+        "primary keyword not in description",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2",
+        "0 internal link(s) (target 2+)"
       ],
       "humanizer": "not_run"
     }

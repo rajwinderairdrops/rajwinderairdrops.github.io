@@ -114,7 +114,7 @@ pre{background:#fff;border:1px solid var(--rule);padding:.8rem;border-radius:6px
 .media img{width:100%;display:block}.media figcaption{font-size:.72rem;padding:.4rem .5rem;color:var(--muted);word-break:break-all}
 </style></head><body>
 ${nav ? `<header class="top"><strong>Hone &amp; Season</strong><nav>
-<a href="/">Dashboard</a><a href="/posts">Posts</a><a href="/new">New post</a><a href="/media">Media</a>
+<a href="/">Dashboard</a><a href="/posts">Posts</a><a href="/new">New post</a><a href="/media">Media</a><a href="/taxonomy">Taxonomy</a><a href="/settings">Settings</a>
 <a href="/preview/" target="_blank">Preview site</a><a href="/logout">Sign out</a></nav></header>` : ''}
 <main>${body}</main></body></html>`;
 }
@@ -261,6 +261,116 @@ function mediaView() {
   return page('Media', `<h1>Media library</h1><p class="muted">${files.length} files in public/images</p><div class="media">${cards}</div>`);
 }
 
+
+const THEME_FILE = path.join(ROOT, 'site/theme.json');
+
+function readTheme() {
+  try {
+    return JSON.parse(fs.readFileSync(THEME_FILE, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+function taxonomyView() {
+  const posts = fs
+    .readdirSync(POSTS)
+    .filter((f) => f.endsWith('.md'))
+    .map((f) => fs.readFileSync(path.join(POSTS, f), 'utf8'));
+
+  const cats = new Map();
+  const tags = new Map();
+  for (const raw of posts) {
+    const fm = raw.slice(0, raw.indexOf('\n---', 3));
+    const cat = (fm.match(/^category:\s*"?([^"\n]+)"?/m) || [])[1];
+    if (cat) cats.set(cat, (cats.get(cat) || 0) + 1);
+    const tagLine = (fm.match(/^tags:\s*\[(.*?)\]/m) || [])[1] || '';
+    for (const t of tagLine.split(',').map((x) => x.trim().replace(/^"|"$/g, '')).filter(Boolean)) {
+      tags.set(t, (tags.get(t) || 0) + 1);
+    }
+  }
+
+  const rows = (m) =>
+    [...m.entries()]
+      .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+      .map(([k, v]) => `<tr><td>${esc(k)}</td><td>${v}</td></tr>`)
+      .join('');
+
+  return page(
+    'Taxonomy',
+    `<h1>Categories and tags</h1>
+<p class="muted">Counts are read from the frontmatter of ${posts.length} posts. Edit them in the post editor.</p>
+<h2>Categories</h2>
+<table><thead><tr><th>Category</th><th>Posts</th></tr></thead><tbody>${rows(cats)}</tbody></table>
+<h2>Tags</h2>
+<table><thead><tr><th>Tag</th><th>Posts</th></tr></thead><tbody>${rows(tags)}</tbody></table>`,
+  );
+}
+
+function settingsView(saved = false) {
+  const t = readTheme();
+  const navText = Array.isArray(t.nav) ? t.nav.map((n) => `${n.label} | ${n.href}`).join('\n') : '';
+  return page(
+    'Settings',
+    `<h1>Site settings</h1>
+${saved ? '<p style="color:#1a7f4b">Saved. Run a build to apply.</p>' : ''}
+<p class="muted">These override <code>site/config.mjs</code> at build time and are stored in <code>site/theme.json</code>.</p>
+<form method="POST" action="/settings">
+  <label>Site name<br><input type="text" name="siteName" value="${esc(t.siteName || '')}"></label>
+  <label>Tagline<br><input type="text" name="tagline" value="${esc(t.tagline || '')}"></label>
+  <label>Meta description<br><input type="text" name="description" value="${esc(t.description || '')}"></label>
+  <label>Accent colour (hex)<br><input type="text" name="accent" value="${esc(t.accent || '')}" placeholder="#b4431f"></label>
+  <label>Page background (hex)<br><input type="text" name="paper" value="${esc(t.paper || '')}" placeholder="#fbf8f3"></label>
+  <label>Text colour (hex)<br><input type="text" name="ink" value="${esc(t.ink || '')}" placeholder="#17130f"></label>
+  <label>Body font stack<br><input type="text" name="fontBody" value="${esc(t.fontBody || '')}" placeholder="system-ui, sans-serif"></label>
+  <label>Heading font stack<br><input type="text" name="fontHeading" value="${esc(t.fontHeading || '')}" placeholder="Georgia, serif"></label>
+  <label>Corner radius<br><input type="text" name="radius" value="${esc(t.radius || '')}" placeholder="10px"></label>
+  <label>Navigation (one per line, <code>Label | /href</code>)<br>
+    <textarea name="nav" rows="6" style="width:100%;max-width:32rem;font-family:ui-monospace,monospace">${esc(navText)}</textarea>
+  </label>
+  <p><button type="submit">Save settings</button></p>
+</form>
+<p class="muted">Leave a field blank to fall back to the default in <code>site/config.mjs</code>.</p>`,
+  );
+}
+
+function writeTheme(data) {
+  const clean = {};
+  for (const [k, v] of Object.entries(data)) {
+    if (typeof v === 'string' && v.trim()) clean[k] = v.trim();
+    else if (Array.isArray(v) && v.length) clean[k] = v;
+  }
+  fs.writeFileSync(THEME_FILE, JSON.stringify(clean, null, 2) + '\n');
+}
+
+function exportBackup(res) {
+  const stamp = new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-');
+  const name = `hone-and-season-backup-${stamp}.tar.gz`;
+  const tmp = path.join(ROOT, `.backup-${stamp}.tar.gz`);
+  const targets = ['content', 'data', 'site/config.mjs', 'site/theme.json', 'public/images'].filter((t) =>
+    fs.existsSync(path.join(ROOT, t)),
+  );
+  execFile(
+    'tar',
+    ['-czf', tmp, ...targets],
+    { cwd: ROOT },
+    (err) => {
+      if (err) {
+        res.writeHead(500, { 'Content-Type': 'text/plain' });
+        return res.end('Backup failed: ' + err.message);
+      }
+      const buf = fs.readFileSync(tmp);
+      fs.unlinkSync(tmp);
+      res.writeHead(200, {
+        'Content-Type': 'application/gzip',
+        'Content-Disposition': `attachment; filename="${name}"`,
+        'Content-Length': buf.length,
+      });
+      res.end(buf);
+    },
+  );
+}
+
 function loginView(error = '') {
   return page(
     'Sign in',
@@ -358,6 +468,31 @@ const server = http.createServer(async (req, res) => {
     return send(303, '', { Location: `/edit?slug=${encodeURIComponent(slug)}` });
   }
 
+  if (url.pathname === '/taxonomy') return send(200, taxonomyView());
+  if (url.pathname === '/settings' && req.method === 'POST') {
+    const body = await readBody(req);
+    const form = new URLSearchParams(body);
+    const nav = (form.get('nav') || '')
+      .split('\n')
+      .map((line) => line.split('|').map((x) => x.trim()))
+      .filter((parts) => parts[0] && parts[1])
+      .map(([label, href]) => ({ label, href }));
+    writeTheme({
+      siteName: form.get('siteName') || '',
+      tagline: form.get('tagline') || '',
+      description: form.get('description') || '',
+      accent: form.get('accent') || '',
+      paper: form.get('paper') || '',
+      ink: form.get('ink') || '',
+      fontBody: form.get('fontBody') || '',
+      fontHeading: form.get('fontHeading') || '',
+      radius: form.get('radius') || '',
+      ...(nav.length ? { nav } : {}),
+    });
+    return send(200, settingsView(true));
+  }
+  if (url.pathname === '/settings') return send(200, settingsView());
+  if (url.pathname === '/export') return exportBackup(res);
   if (url.pathname === '/') return send(200, dashboardView());
   if (url.pathname === '/posts') return send(200, postsView());
   if (url.pathname === '/new') return send(200, newView());

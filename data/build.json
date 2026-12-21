@@ -1,23 +1,23 @@
 {
-  "builtAt": "2026-12-21T10:54:42.943Z",
+  "builtAt": "2026-12-21T11:07:53.523Z",
   "siteUrl": "https://honeandseason.pages.dev",
-  "publishedPosts": 11,
+  "publishedPosts": 30,
   "pages": 7,
   "categories": [
     {
       "slug": "knives",
       "name": "Knives & Sharpening",
-      "count": 2
+      "count": 9
     },
     {
       "slug": "carbon-steel",
       "name": "Carbon Steel",
-      "count": 5
+      "count": 8
     },
     {
       "slug": "cast-iron",
       "name": "Cast Iron",
-      "count": 3
+      "count": 8
     },
     {
       "slug": "stainless-steel",
@@ -27,7 +27,7 @@
     {
       "slug": "buying-guides",
       "name": "Buying Guides",
-      "count": 0
+      "count": 4
     },
     {
       "slug": "care-repair",
@@ -40,9 +40,39 @@
       "count": 0
     }
   ],
-  "tags": 21,
+  "tags": 48,
   "warnings": [],
   "posts": [
+    {
+      "slug": "best-cast-iron-skillet",
+      "title": "Best Cast Iron Skillet: How to Choose One That Lasts",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1221,
+      "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "best-whetstone-for-beginners",
+      "title": "Best Whetstone for Beginners: What to Buy First",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1285,
+      "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "carbon-steel-pan-for-eggs",
+      "title": "Carbon Steel Pan for Eggs: Building a Non-Stick Surface",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1367,
+      "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "carbon-steel-pan-rust-repair",
       "title": "Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late",
@@ -64,12 +94,52 @@
       "hasSources": true
     },
     {
+      "slug": "cast-iron-on-induction-and-glass-tops",
+      "title": "Cast Iron on Induction and Glass Tops: What to Know",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1292,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "does-soap-ruin-cast-iron",
       "title": "Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 920,
       "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-seasoning-works",
+      "title": "How Seasoning Works: The Chemistry of a Non-Stick Pan",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1248,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-care-for-a-carbon-steel-knife",
+      "title": "How to Care for a Carbon Steel Knife (Daily Routine)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1319,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "best-carbon-steel-pan",
+      "title": "How to Choose a Carbon Steel Pan: A Buying Framework",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1394,
+      "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
     },
@@ -84,12 +154,132 @@
       "hasSources": true
     },
     {
+      "slug": "how-to-season-a-wok",
+      "title": "How to Season a Wok: Carbon Steel, Step by Step",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1378,
+      "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-season-cast-iron-in-the-oven",
+      "title": "How to Season Cast Iron in the Oven (Correct Method)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1267,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-sharpen-a-knife-on-a-whetstone",
+      "title": "How to Sharpen a Knife on a Whetstone, Step by Step",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1472,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-strip-a-carbon-steel-pan",
+      "title": "How to Strip a Carbon Steel Pan (And Start Over)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1226,
+      "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "how-to-strip-and-reseason-cast-iron",
       "title": "How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1109,
       "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-tell-if-a-knife-is-sharp",
+      "title": "How to Tell If a Knife Is Sharp: Five Safe Tests",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1146,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-use-a-honing-rod",
+      "title": "How to Use a Honing Rod (And When It Will Not Help)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1139,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "induction-compatible-cookware",
+      "title": "Induction Compatible Cookware: How to Check Any Pan",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1327,
+      "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "is-cast-iron-safe",
+      "title": "Is Cast Iron Safe? Iron, Rust, and Non-Stick Coatings",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1323,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "japanese-vs-western-knives",
+      "title": "Japanese vs Western Knives: Which Suits Your Cooking?",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1188,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sticky-cast-iron-residue",
+      "title": "Sticky Cast Iron: Why It Happens and How to Fix It",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1233,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "whetstone-grits-explained",
+      "title": "Whetstone Grits Explained: Which Grit Do You Actually Need?",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1307,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "why-does-my-knife-go-dull-so-fast",
+      "title": "Why Does My Knife Go Dull So Fast? Six Real Causes",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1310,
+      "category": "knives",
       "hasImage": true,
       "hasSources": true
     },
