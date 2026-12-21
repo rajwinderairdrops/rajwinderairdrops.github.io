@@ -9,3 +9,8 @@ __pycache__/
 data/link_cache.json
 .agent_tmp/
 *.log
+
+# monetization module
+monetization/.keys/
+monetization/.data/
+monetization/node_modules/

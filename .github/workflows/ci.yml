@@ -43,6 +43,9 @@ jobs:
       - name: Dashboard data
         run: python3 pipeline/dashboard_data.py
 
+      - name: Monetization module tests
+        run: node monetization/test/run.js
+
       - name: Upload build
         uses: actions/upload-artifact@v4
         with:

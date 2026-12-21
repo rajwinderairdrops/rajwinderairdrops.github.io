@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Name — one line about the outcome</title>
+<meta name="description" content="Under 160 characters. What it does, for whom, and the outcome.">
+<!-- EDIT: replace canonical + og:url with your domain -->
+<link rel="canonical" href="https://example.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Product Name">
+<meta property="og:description" content="What it does, in one line.">
+<meta property="og:image" content="/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+  :root{
+    --ink:#14161a; --muted:#5c6470; --line:#e3e5e9; --paper:#fbfaf7; --card:#fff;
+    --accent:#1f5f4f; --accent-ink:#fff; --radius:10px;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{ --ink:#eef0f2; --muted:#a2a9b3; --line:#2a2e35; --paper:#101215; --card:#171a1f; --accent:#7fc9ac; --accent-ink:#0d1a15; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:960px;margin:0 auto;padding-left:24px;padding-right:24px}
+  header{padding:20px 0;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .brand{font-weight:650;letter-spacing:-.01em}
+  nav a{color:var(--muted);text-decoration:none;font-size:14px;margin-left:20px}
+  nav a:hover{color:var(--ink)}
+  .hero{padding:72px 0 56px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{font-family:var(--serif);font-weight:600;font-size:clamp(2.1rem,5vw,3.4rem);line-height:1.08;letter-spacing:-.02em;margin:14px 0 18px;max-width:20ch}
+  .lede{font-size:clamp(1.05rem,2vw,1.25rem);color:var(--muted);max-width:56ch;margin:0 0 28px}
+  .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:12px 22px;border-radius:var(--radius);font-weight:600;text-decoration:none;font-size:15px;border:1px solid transparent}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-ghost{border-color:var(--line);color:var(--ink);background:var(--card)}
+  section{padding:64px 0;border-bottom:1px solid var(--line)}
+  h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.5rem,3vw,2rem);letter-spacing:-.01em;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 32px;max-width:60ch}
+  ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:22px}
+  ol.steps li{counter-increment:s;padding-left:52px;position:relative}
+  ol.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:0;font-family:var(--serif);font-size:1.4rem;color:var(--accent);font-weight:600}
+  ol.steps strong{display:block;margin-bottom:2px}
+  ol.steps span{color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+  .card h3{margin:0 0 6px;font-size:1rem}
+  .card p{margin:0;color:var(--muted);font-size:14.5px}
+  .pricing{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;align-items:start}
+  .plan{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .plan.featured{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+  .plan .name{font-weight:650;font-size:.95rem;letter-spacing:.01em}
+  .plan .price{font-family:var(--serif);font-size:2.2rem;letter-spacing:-.02em;margin:10px 0 2px}
+  .plan .per{color:var(--muted);font-size:13px}
+  .plan ul{list-style:none;padding:0;margin:18px 0 22px;font-size:14.5px}
+  .plan li{padding:6px 0 6px 22px;position:relative;color:var(--muted)}
+  .plan li::before{content:"—";position:absolute;left:0;color:var(--accent)}
+  .plan .btn{width:100%;text-align:center}
+  details{border-bottom:1px solid var(--line);padding:16px 0}
+  details summary{cursor:pointer;font-weight:600;list-style:none}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";float:right;color:var(--muted);font-weight:400}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);margin:10px 0 0}
+  footer{padding:40px 0;color:var(--muted);font-size:14px}
+  footer a{color:var(--muted)}
+  .note{font-size:13px;color:var(--muted);margin-top:18px}
+  .shot{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;
+        aspect-ratio:16/10;max-height:420px;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+        color:var(--muted);font-size:14px;text-align:center;padding:24px}
+  .shot span{font-size:12.5px;opacity:.8}
+  @media (max-width:600px){ .hero{padding:48px 0 40px} section{padding:44px 0} nav a{margin-left:14px} }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Product Name</div>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="#pricing" class="btn btn-primary" style="padding:8px 16px;font-size:14px">Get it</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <div class="eyebrow">One category, stated plainly</div>
+    <h1>The outcome, not the feature list.</h1>
+    <p class="lede">Two sentences. What it does, who it is for, and what changes for them afterwards. If a stranger cannot repeat it back, it is too long.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#pricing">Start free</a>
+      <a class="btn btn-ghost" href="#how">See how it works</a>
+    </div>
+    <p class="note">Free tier, no account required. Paid plans from ₹299/month.</p>
+  </div>
+
+  <!-- EDIT: replace with a real screenshot of the product. Alt text describes the action, not "screenshot". -->
+  <section class="wrap" aria-label="Product screenshot">
+    <div class="shot" role="img" aria-label="Placeholder for the main product screenshot">
+      Replace this block with a real screenshot of the product.
+      <span>Recommended 1600×1000, showing realistic data — never an empty state.</span>
+    </div>
+  </section>
+
+  <section class="wrap" id="how">
+    <h2>How it works</h2>
+    <p class="sub">Three steps. If it takes more than three, the product is doing too much.</p>
+    <ol class="steps">
+      <li><strong>Do the first thing</strong><span>One sentence about the smallest possible input.</span></li>
+      <li><strong>It does the work</strong><span>One sentence about what happens without the user.</span></li>
+      <li><strong>You get the result</strong><span>One sentence about the output and where it goes.</span></li>
+    </ol>
+  </section>
+
+  <section class="wrap">
+    <h2>What is included</h2>
+    <p class="sub">Capabilities, not adjectives.</p>
+    <div class="grid">
+      <div class="card"><h3>Does a specific thing</h3><p>So you can do the thing you actually wanted to do.</p></div>
+      <div class="card"><h3>Works offline</h3><p>No account, no network call, no waiting.</p></div>
+      <div class="card"><h3>Exports what you put in</h3><p>Your data leaves in a format you can use elsewhere.</p></div>
+    </div>
+  </section>
+
+  <section class="wrap" id="pricing">
+    <h2>Pricing</h2>
+    <p class="sub">The free tier is useful on its own. Paid plans remove the limits.</p>
+    <div class="pricing">
+      <div class="plan">
+        <div class="name">Free</div>
+        <div class="price">₹0</div>
+        <div class="per">forever</div>
+        <ul><li>Core feature</li><li>Up to 3 projects</li><li>5 exports a month</li></ul>
+        <a class="btn btn-ghost" href="#pricing">Start free</a>
+      </div>
+      <div class="plan featured">
+        <div class="name">Pro — annual</div>
+        <div class="price">₹2,499</div>
+        <div class="per">per year · about ₹208/month</div>
+        <ul><li>Everything, no limits</li><li>Cloud sync</li><li>Priority support</li></ul>
+        <a class="btn btn-primary" href="#pricing">Choose annual</a>
+      </div>
+      <div class="plan">
+        <div class="name">Pro — monthly</div>
+        <div class="price">₹299</div>
+        <div class="per">per month</div>
+        <ul><li>Everything, no limits</li><li>Cloud sync</li><li>Cancel anytime</li></ul>
+        <a class="btn btn-ghost" href="#pricing">Choose monthly</a>
+      </div>
+    </div>
+    <p class="note">Prices in INR. International pricing in USD at checkout. Refunds within 7 days, no questions.</p>
+  </section>
+
+  <section class="wrap" id="faq">
+    <h2>Questions</h2>
+    <p class="sub">The six that arrive by email otherwise.</p>
+    <details><summary>Do I need an account?</summary><p>Answer plainly. If the free tier needs no account, say so.</p></details>
+    <details><summary>What happens to my data?</summary><p>Where it is stored, whether it leaves the device, and how to delete it. Link the privacy policy.</p></details>
+    <details><summary>Can I use it on more than one device?</summary><p>State the exact number.</p></details>
+    <details><summary>What is your refund policy?</summary><p>Seven days, no questions. Then honour it without an argument.</p></details>
+    <details><summary>How do updates work?</summary><p>Included while subscribed, or included for lifetime purchases. Say which.</p></details>
+    <details><summary>Which platforms are supported?</summary><p>List them exactly. Do not imply support you have not tested.</p></details>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p>
+    Product Name ·
+    <a href="/privacy/">Privacy</a> ·
+    <a href="/terms/">Terms</a> ·
+    <a href="/licence/">Licence</a> ·
+    <a href="mailto:support@example.com">support@example.com</a>
+  </p>
+  <p style="font-size:13px">Payments handled by the provider named at checkout. This page does not process card details.</p>
+</footer>
+
+</body>
+</html>

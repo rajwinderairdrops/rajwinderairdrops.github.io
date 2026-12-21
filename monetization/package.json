@@ -1,0 +1,20 @@
+{
+  "name": "@raj/monetization",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Provider-agnostic monetization module: plans, entitlements, signed licences, webhook adapters for RevenueCat / Razorpay / Paddle / Gumroad, and a feature gate.",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./providers/*": "./src/providers/*.js"
+  },
+  "scripts": {
+    "test": "node test/run.js",
+    "serve": "node src/cli.js serve",
+    "keygen": "node src/cli.js keygen"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

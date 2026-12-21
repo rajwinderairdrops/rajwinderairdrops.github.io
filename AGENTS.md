@@ -57,3 +57,19 @@ npm run admin      # local CMS on :12000 (token printed)
 - `data/link_cache.json` caches external checks for 7 days; delete it to force a refresh.
 - Supabase free projects pause after a week of inactivity.
 - The admin server is local-only. Do not deploy it.
+
+## monetization/ — the sales module
+
+An independent, dependency-free module for selling software. It does not import the
+site and the site does not import it. Keep it that way; it is meant to be copied into
+the next product.
+
+- `src/catalog.js` is the only file you edit per product.
+- Gate on **entitlements** (`pro`, `cloud_sync`), never on plan IDs.
+- Webhook verifiers take the **raw body**. Re-serialising JSON breaks every HMAC.
+- `store.markEvent()` is what stops a retried webhook double-granting access.
+- Licence tokens are Ed25519. Private key server-side only; products embed the public key.
+- Never invent a checkout URL. If unconfigured the server returns 501 and names the env var.
+- `node monetization/test/run.js` runs 36 tests with real crypto and a real HTTP server. CI runs it.
+- Research in `monetization/research/` marks each claim **verified** or **unverified** with the fetch date. Keep that convention when updating it.
+- RevenueCat web billing cannot sell to India-based customers; mobile IAP is unaffected. See `research/01-billing-india.md` before choosing a provider.

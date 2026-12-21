@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Hone & Season — source-backed guides to kitchen knives and cookware. Static site, content factory, and admin CMS.",
+  "description": "Hone & Season \u2014 source-backed guides to kitchen knives and cookware. Static site, content factory, and admin CMS.",
   "scripts": {
     "build": "node site/build.mjs",
     "dev": "node site/build.mjs && python3 -m http.server 12000 --directory dist",
@@ -16,7 +16,9 @@
     "dashboard": "python3 pipeline/dashboard_data.py",
     "daily": "python3 pipeline/daily.py",
     "publish": "python3 pipeline/publish.py",
-    "all": "python3 pipeline/make_images.py && node site/build.mjs && python3 pipeline/seo_check.py && python3 pipeline/quality_gate.py && python3 pipeline/check_links.py --internal && python3 pipeline/dashboard_data.py && python3 tests/test_site.py"
+    "all": "python3 pipeline/make_images.py && node site/build.mjs && python3 pipeline/seo_check.py && python3 pipeline/quality_gate.py && python3 pipeline/check_links.py --internal && python3 pipeline/dashboard_data.py && python3 tests/test_site.py",
+    "monetization:test": "node monetization/test/run.js",
+    "monetization:serve": "node monetization/src/cli.js serve"
   },
   "dependencies": {
     "js-yaml": "^4.3.3",
