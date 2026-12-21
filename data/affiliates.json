@@ -7,8 +7,9 @@
       "base": "https://www.amazon.in/s",
       "query_param": "k",
       "tag_param": "tag",
-      "tag": "",
-      "note": "Set tag to your Associates tracking ID after approval. Until then links are plain searches and earn nothing."
+      "tag": "raju369blog-21",
+      "note": "Set tag to your Associates tracking ID after approval. Until then links are plain searches and earn nothing.",
+      "store": "amazon.in"
     },
     "flipkart": {
       "label": "Flipkart Affiliate",
