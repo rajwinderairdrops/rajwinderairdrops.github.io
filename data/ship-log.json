@@ -166,5 +166,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T18:54:49+00:00",
+    "message": "editorial: audit all 81 articles and fix what was broken\n\nAudited every published article, not a sample. Full inventory in\ndata/article-inventory.csv, findings in docs/16-editorial-audit.md.\n\nThree defects mattered:\n\n1. 45 articles showed Amazon links with no affiliate disclosure. The disclosure\n   was gated on frontmatter but the gear block renders regardless, so the flag\n   and the page disagreed. The template now derives the disclosure from the page\n   itself. 0 of 81 articles now put a sponsored link above the disclosure.\n\n2. All 81 articles cited only Wikipedia, while the site's own editorial policy\n   says Wikipedia cannot be the sole authority for a technical claim. Added\n   Lodge, USDA FSIS, FoodSafety.gov, Korin, MSU Extension, All-Clad, Bar Keepers\n   Friend and America's Test Kitchen where each topic calls for it. Every URL was\n   fetched first. 0 articles are now Wikipedia-only; sources per article run 3-6.\n\n3. honing-rod-vs-whetstone and whetstone-vs-honing-rod-vs-pull-through targeted\n   the same comparison. The first is retargeted to 'honing vs sharpening', which\n   is what its content actually covers. Keyword-similarity pairs above 0.8: none.\n\nAlso: 9 SEO titles over 65 characters rewritten to 44-56; the link checker now\nsends a browser user-agent after Korin served 404 to a bot UA; all 81 articles\nnow carry a product link (421 total) after the product matcher stopped requiring\nevery long query word in the title.\n\nLeft alone on purpose: the keyword-in-H2 and keyword-in-description warnings on\n79 articles. Satisfying them mechanically means stuffing the same phrase into 79\ndescriptions, which is worse for the reader and for search.\n\nVerified: quality gate PASS, build 81 posts / 121 tags, 0 broken internal links,\n0 broken external, 2 government pages answering 403 to bots, 0 fabrication\nclaims, 0 filler openers, 0 articles without FAQ or sources.\n\nNeeds a human: the contact email uses a domain that is not owned, no AdSense id,\nno Search Console or GA4 property.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]

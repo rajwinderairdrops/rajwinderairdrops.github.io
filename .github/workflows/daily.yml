@@ -30,6 +30,16 @@ jobs:
       - name: Run daily pipeline
         run: python3 pipeline/daily.py --briefs 3
 
+      # daily.py publishes only when its gate passes, but a failure here stops the
+      # commit as well, so a bad article can never reach the live site via CI.
+      - name: Verify editorial gates
+        run: |
+          python3 pipeline/audit_content.py --csv data/article-inventory.csv
+          python3 -c "import csv,sys; rows=list(csv.DictReader(open('data/article-inventory.csv'))); bad=[r['slug'] for r in rows if r['fabrication'].strip()]; print('fabrication risks:', bad or 'none'); sys.exit(1 if bad else 0)"
+          python3 pipeline/quality_gate.py
+          python3 pipeline/seo_check.py
+          node site/build.mjs
+
       - name: Commit briefs and any published posts
         run: |
           git config user.name "hone-and-season-bot"
