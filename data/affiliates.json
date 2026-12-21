@@ -24,6 +24,11 @@
       "cid": "291411",
       "source": "linkkit",
       "note": "CID recorded but untested: every linksredirect URL with this CID returns cuelinks.com/broken-links. Do not set active_program to cuelinks until a real Link Kit URL is confirmed."
+    },
+    "earnkaro": {
+      "label": "EarnKaro",
+      "shared_by": "5873728",
+      "note": "EarnKaro has no URL-based link conversion: /redirect, /earn, /deals and /search all 404 or 307. Links are minted per deal inside their app, so 255 products would mean 255 manual conversions. Not usable programmatically."
     }
   },
   "active_program": "amazon",
