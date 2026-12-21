@@ -1,18 +1,18 @@
 {
-  "builtAt": "2026-12-21T16:46:17.342Z",
+  "builtAt": "2026-12-21T16:51:55.596Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 70,
+  "publishedPosts": 75,
   "pages": 7,
   "categories": [
     {
       "slug": "knives",
       "name": "Knives & Sharpening",
-      "count": 19
+      "count": 22
     },
     {
       "slug": "carbon-steel",
       "name": "Carbon Steel",
-      "count": 10
+      "count": 11
     },
     {
       "slug": "cast-iron",
@@ -27,7 +27,7 @@
     {
       "slug": "buying-guides",
       "name": "Buying Guides",
-      "count": 14
+      "count": 15
     },
     {
       "slug": "care-repair",
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "tags": 108,
+  "tags": 114,
   "warnings": [],
   "posts": [
     {
@@ -109,6 +109,16 @@
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1080,
+      "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "carbon-steel-pans-pros-and-cons",
+      "title": "Carbon Steel Pans: Pros and Cons After Living With One",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1073,
       "category": "carbon-steel",
       "hasImage": true,
       "hasSources": true
@@ -270,6 +280,16 @@
       "updated": "2026-12-21",
       "words": 1009,
       "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "honing-rod-vs-strop",
+      "title": "Honing Rod vs Strop: Two Tools, Two Different Jobs",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1205,
+      "category": "knives",
       "hasImage": true,
       "hasSources": true
     },
@@ -584,6 +604,16 @@
       "hasSources": true
     },
     {
+      "slug": "kitchen-knife-set",
+      "title": "Kitchen Knife Sets: What a Good One Contains and What It Does Not",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1115,
+      "category": "buying-guides",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "knife-sharpening-complete-guide",
       "title": "Knife Sharpening: The Complete Guide",
       "published": "2026-12-21",
@@ -614,6 +644,16 @@
       "hasSources": true
     },
     {
+      "slug": "santoku-knife-uses",
+      "title": "Santoku Knife Uses: What It Does Well and What It Cannot Do",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1173,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "santoku-vs-chef-knife",
       "title": "Santoku vs Chef's Knife: Which One Belongs in Your Kitchen",
       "published": "2026-12-21",
@@ -629,6 +669,16 @@
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1367,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "santoku-vs-nakiri",
+      "title": "Santoku vs Nakiri: The Vegetable Knife Question",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1224,
       "category": "knives",
       "hasImage": true,
       "hasSources": true

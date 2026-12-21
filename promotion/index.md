@@ -1,6 +1,6 @@
 # Promotion kit
 
-70 articles. Pin images in `pins/`, copy in `captions/`.
+75 articles. Pin images in `pins/`, copy in `captions/`.
 
 | Article | Category | Pin | Copy | Live |
 |---|---|---|---|---|
@@ -11,6 +11,7 @@
 | Best Whetstone for Beginners: What to Buy First | buying-guides | `pins/best-whetstone-for-beginners.png` | `captions/best-whetstone-for-beginners.md` | [open](https://rajwinderairdrops.github.io/best-whetstone-for-beginners/) |
 | Carbon Steel Pan for Eggs: Building a Non-Stick Surface | carbon-steel | `pins/carbon-steel-pan-for-eggs.png` | `captions/carbon-steel-pan-for-eggs.md` | [open](https://rajwinderairdrops.github.io/carbon-steel-pan-for-eggs/) |
 | Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late | carbon-steel | `pins/carbon-steel-pan-rust-repair.png` | `captions/carbon-steel-pan-rust-repair.md` | [open](https://rajwinderairdrops.github.io/carbon-steel-pan-rust-repair/) |
+| Carbon Steel Pans: Pros and Cons After Living With One | carbon-steel | `pins/carbon-steel-pans-pros-and-cons.png` | `captions/carbon-steel-pans-pros-and-cons.md` | [open](https://rajwinderairdrops.github.io/carbon-steel-pans-pros-and-cons/) |
 | Carbon Steel vs Cast Iron: Which Pan Fits Your Cooking? | carbon-steel | `pins/carbon-steel-vs-cast-iron.png` | `captions/carbon-steel-vs-cast-iron.md` | [open](https://rajwinderairdrops.github.io/carbon-steel-vs-cast-iron/) |
 | Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better? | knives | `pins/carbon-steel-vs-stainless-steel-knife.png` | `captions/carbon-steel-vs-stainless-steel-knife.md` | [open](https://rajwinderairdrops.github.io/carbon-steel-vs-stainless-steel-knife/) |
 | Cast Iron Cleaning Mistakes That Ruin Seasoning | care-repair | `pins/cast-iron-cleaning-mistakes.png` | `captions/cast-iron-cleaning-mistakes.md` | [open](https://rajwinderairdrops.github.io/cast-iron-cleaning-mistakes/) |
@@ -28,6 +29,7 @@
 | Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet | cast-iron | `pins/does-soap-ruin-cast-iron.png` | `captions/does-soap-ruin-cast-iron.md` | [open](https://rajwinderairdrops.github.io/does-soap-ruin-cast-iron/) |
 | No-Knead Dutch Oven Bread: Four Ingredients, No Skill | cast-iron | `pins/dutch-oven-no-knead-bread.png` | `captions/dutch-oven-no-knead-bread.md` | [open](https://rajwinderairdrops.github.io/dutch-oven-no-knead-bread/) |
 | Dutch Oven Pot Roast: The Cut, the Liquid, the Time | cast-iron | `pins/dutch-oven-pot-roast.png` | `captions/dutch-oven-pot-roast.md` | [open](https://rajwinderairdrops.github.io/dutch-oven-pot-roast/) |
+| Honing Rod vs Strop: Two Tools, Two Different Jobs | knives | `pins/honing-rod-vs-strop.png` | `captions/honing-rod-vs-strop.md` | [open](https://rajwinderairdrops.github.io/honing-rod-vs-strop/) |
 | Honing Rod vs Whetstone: They Do Different Jobs | knives | `pins/honing-rod-vs-whetstone.png` | `captions/honing-rod-vs-whetstone.md` | [open](https://rajwinderairdrops.github.io/honing-rod-vs-whetstone/) |
 | How Seasoning Works: The Chemistry of a Non-Stick Pan | cast-iron | `pins/how-seasoning-works.png` | `captions/how-seasoning-works.md` | [open](https://rajwinderairdrops.github.io/how-seasoning-works/) |
 | How to Care for a Carbon Steel Knife (Daily Routine) | knives | `pins/how-to-care-for-a-carbon-steel-knife.png` | `captions/how-to-care-for-a-carbon-steel-knife.md` | [open](https://rajwinderairdrops.github.io/how-to-care-for-a-carbon-steel-knife/) |
@@ -60,12 +62,15 @@
 | Induction Compatible Cookware: How to Check Any Pan | buying-guides | `pins/induction-compatible-cookware.png` | `captions/induction-compatible-cookware.md` | [open](https://rajwinderairdrops.github.io/induction-compatible-cookware/) |
 | Is Cast Iron Safe? Iron, Rust, and Non-Stick Coatings | cast-iron | `pins/is-cast-iron-safe.png` | `captions/is-cast-iron-safe.md` | [open](https://rajwinderairdrops.github.io/is-cast-iron-safe/) |
 | Japanese vs Western Knives: Which Suits Your Cooking? | knives | `pins/japanese-vs-western-knives.png` | `captions/japanese-vs-western-knives.md` | [open](https://rajwinderairdrops.github.io/japanese-vs-western-knives/) |
+| Kitchen Knife Sets: What a Good One Contains and What It Does Not | buying-guides | `pins/kitchen-knife-set.png` | `captions/kitchen-knife-set.md` | [open](https://rajwinderairdrops.github.io/kitchen-knife-set/) |
 | What Angle Should You Sharpen a Kitchen Knife At? | knives | `pins/knife-sharpening-angle.png` | `captions/knife-sharpening-angle.md` | [open](https://rajwinderairdrops.github.io/knife-sharpening-angle/) |
 | Knife Sharpening: The Complete Guide | knives | `pins/knife-sharpening-complete-guide.png` | `captions/knife-sharpening-complete-guide.md` | [open](https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/) |
 | Best Knife Sharpening Kit for Beginners: What to Buy First | buying-guides | `pins/knife-sharpening-kit.png` | `captions/knife-sharpening-kit.md` | [open](https://rajwinderairdrops.github.io/knife-sharpening-kit/) |
 | Knife Skills for Beginners: The Five Cuts That Matter | knives | `pins/knife-skills-for-beginners.png` | `captions/knife-skills-for-beginners.md` | [open](https://rajwinderairdrops.github.io/knife-skills-for-beginners/) |
+| Santoku Knife Uses: What It Does Well and What It Cannot Do | knives | `pins/santoku-knife-uses.png` | `captions/santoku-knife-uses.md` | [open](https://rajwinderairdrops.github.io/santoku-knife-uses/) |
 | Santoku vs Chef's Knife: Which One Belongs in Your Kitchen | buying-guides | `pins/santoku-vs-chef-knife.png` | `captions/santoku-vs-chef-knife.md` | [open](https://rajwinderairdrops.github.io/santoku-vs-chef-knife/) |
 | Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen | knives | `pins/santoku-vs-gyuto.png` | `captions/santoku-vs-gyuto.md` | [open](https://rajwinderairdrops.github.io/santoku-vs-gyuto/) |
+| Santoku vs Nakiri: The Vegetable Knife Question | knives | `pins/santoku-vs-nakiri.png` | `captions/santoku-vs-nakiri.md` | [open](https://rajwinderairdrops.github.io/santoku-vs-nakiri/) |
 | Stainless Steel vs Carbon Steel Pans: Which Should You Buy? | buying-guides | `pins/stainless-steel-vs-carbon-steel-pan.png` | `captions/stainless-steel-vs-carbon-steel-pan.md` | [open](https://rajwinderairdrops.github.io/stainless-steel-vs-carbon-steel-pan/) |
 | Sticky Cast Iron: Why It Happens and How to Fix It | cast-iron | `pins/sticky-cast-iron-residue.png` | `captions/sticky-cast-iron-residue.md` | [open](https://rajwinderairdrops.github.io/sticky-cast-iron-residue/) |
 | Whetstone Grits Explained: Which Grit Do You Actually Need? | knives | `pins/whetstone-grits-explained.png` | `captions/whetstone-grits-explained.md` | [open](https://rajwinderairdrops.github.io/whetstone-grits-explained/) |

@@ -6,5 +6,13 @@
     "urls_ok": 84,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T16:45:39+00:00",
+    "message": "growth: promotion kit, demand gap finder, two gap-driven articles\n\nTraffic work:\n- pipeline/promo_kit.py writes a 1000x1500 pin and a caption file for every\n  published article (Pinterest, Instagram, X, Facebook, Reddit, Quora, Medium).\n  70 pins, 70 caption files, plus promotion/PLAYBOOK.md with the per-platform\n  rules and a weekly routine. Nothing auto-posts: each platform requires a\n  logged-in account and forbids unofficial automation.\n- pipeline/find_gaps.py queries Google autocomplete across 16 seeds, filters\n  homonyms ('whetstone climbing', 'cast iron plant'), compares against existing\n  coverage tokens and ranks what is left. 139 suggestions, 40 genuine gaps.\n\nArticles from the top of that list:\n- santoku vs gyuto (1342w): profile, rock versus chop, handle balance\n- cast iron seasoning flaking (1061w): four causes, how to tell them apart,\n  and the reseason that holds\n\nGate PASS, 0 broken links, 10634 checks.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 86,
+    "urls_ok": 86,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
