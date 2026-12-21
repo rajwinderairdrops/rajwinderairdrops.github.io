@@ -57,13 +57,32 @@ def http_status(url: str) -> int | str:
         return "ERR"
 
 
+def build_id() -> str:
+    m = re.search(r'name="build-id" content="([^"]*)"', (ROOT / "dist/index.html").read_text())
+    return m.group(1) if m else ""
+
+
+def live_build_id() -> str:
+    try:
+        with urllib.request.urlopen("https://rajwinderairdrops.github.io/", timeout=30) as r:
+            m = re.search(r'name="build-id" content="([^"]*)"', r.read().decode("utf-8", "replace"))
+            return m.group(1) if m else ""
+    except Exception:
+        return ""
+
+
 def wait_for_deploy(urls: list[str], attempts: int = 12) -> list[tuple[str, int | str]]:
+    # A 200 only proves a page exists, not that this build is the one being served.
+    expected = build_id()
     results: list[tuple[str, int | str]] = []
     for attempt in range(1, attempts + 1):
         with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
             results = list(ex.map(lambda u: (u, http_status(u)), urls))
         bad = [r for r in results if r[1] != 200]
-        print(f"  deploy check {attempt}/{attempts}: {len(results) - len(bad)}/{len(results)} OK")
+        served = live_build_id()
+        if expected and served and served != expected:
+            bad.append(("build-id", f"live={served} expected={expected}"))
+        print(f"  deploy check {attempt}/{attempts}: {len(results) - len([r for r in results if r[1] != 200])}/{len(results)} OK, build-id {served or '?'}")
         if not bad:
             return results
         if attempt < attempts:

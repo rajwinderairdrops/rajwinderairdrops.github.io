@@ -289,6 +289,7 @@ export function layout({
   return `<!doctype html>
 <html lang="${config.lang}">
 <head>
+<meta name="build-id" content="${config.buildId || ''}">
 ${head}\n${siteLd}
 </head>
 <body class="${esc(bodyClass)}">

@@ -33,6 +33,9 @@ const ADS = {
 };
 const DIST = path.join(ROOT, 'dist');
 const NOW = new Date();
+// ship.py compares this stamp against the live page: 200s alone do not prove the
+// new build is being served, only that something is.
+config.buildId = process.env.BUILD_ID || NOW.toISOString().replace(/[-:.TZ]/g, '').slice(0, 14);
 const warnings = [];
 
 const posts = loadPosts();
