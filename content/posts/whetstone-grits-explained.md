@@ -81,11 +81,11 @@ That last row is not a joke. If you sharpen rarely, a clean 1000-grit edge beats
 
 Most listings give grit, dimensions, and material. The three things that actually affect use:
 
-**Size.** A stone shorter than your knife's blade makes the stroke awkward. 180mm × 60mm is a common minimum; 200mm × 70mm is comfortable.
+Size matters because a stone shorter than your blade forces you to sharpen in sections, and that is where inconsistent angles come from. 180mm × 60mm is a common minimum; 200mm × 70mm is comfortable.
 
-**Thickness.** Thicker stones last longer and feel more stable. 25mm is a reasonable floor.
+Thicker stones last longer and feel more stable under the hand. 25mm is a reasonable floor, and anything under 20mm is a travel stone.
 
-**Material.** Aluminium oxide is the standard, durable choice. Silicon carbide cuts faster and wears faster. Natural stones are a specialist interest, not a starting point.
+On material, aluminium oxide is the standard durable choice, silicon carbide cuts faster but wears faster, and natural stones are a specialist interest rather than a starting point.
 
 Soaking requirements matter too. Most water stones need 5–15 minutes submerged; some are splash-and-go. Diamond plates need no soaking and stay flat, but they cut aggressively and are better for repair than for finishing.
 

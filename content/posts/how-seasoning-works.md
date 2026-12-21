@@ -73,13 +73,13 @@ The fix — wipe the oil off until the pan looks dry — is not fussiness. It's 
 
 Four mechanisms, and each maps to a piece of advice you have heard.
 
-**Overheating.** Above roughly 300°C the polymer itself begins to break down and carbonise. A pan left empty on a high flame will burn its seasoning off. This is why you are told not to heat a dry pan excessively.
+Overheating is the fastest. Above roughly 300°C the polymer itself begins to break down and carbonise, so a pan left empty on a high flame burns its seasoning off. That is where the warning about heating a dry pan comes from.
 
-**Acid.** Acid catalyses hydrolysis of the polymer chains, breaking them apart. Tomato sauce simmered for an hour in a cast iron pan will strip a thin seasoning. A well-established layer survives a short exposure.
+Acid is the most common cause in a normal kitchen. It catalyses hydrolysis of the polymer chains and breaks them apart, so a tomato sauce simmered for an hour in a cast iron pan will strip a thin seasoning. A well-established layer survives a short exposure.
 
-**Water and soaking.** Water works into microscopic gaps and lifts the layer. A pan left in the sink overnight loses seasoning. A quick wash does not.
+Water and soaking work slowly but surely. Water finds microscopic gaps and lifts the layer, which is why a pan left in the sink overnight loses seasoning while a quick wash does not.
 
-**Abrasion.** Scrubbing with abrasives removes the layer physically. This is why soap is not the enemy but steel wool is.
+Abrasion removes the layer physically. This is the reason soap is not the enemy but steel wool is.
 
 ## Why soap is not the problem
 

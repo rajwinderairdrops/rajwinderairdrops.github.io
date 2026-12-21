@@ -65,11 +65,11 @@ The right-hand column is not "bad". It's "you will not notice the difference unt
 
 ## Things worth paying slightly more for
 
-**A base that does not move.** This is a safety feature, not a luxury.
+A base that does not move is a safety feature rather than a luxury. A stone sliding across a worktop mid-stroke is how people cut themselves.
 
-**A flattening stone or plate.** Stones dish out with use. A dished stone cannot produce a straight bevel. A cheap diamond flattening plate extends the life of the stone indefinitely.
+A flattening stone or diamond plate is worth buying with the stone. Every water stone dishes out with use, and a dished stone cannot produce a straight bevel no matter how good your technique is. A cheap flattening plate extends the life of the stone indefinitely.
 
-**Clear grit labelling.** Some stones print a grit number that does not correspond to any standard. Buying from a seller that states the standard (JIS, ANSI) tells you what you are actually getting.
+Clear grit labelling matters more than it should. Some stones print a number that does not correspond to any standard, so a "3000" from one seller is a different stone from a "3000" from another. Buying where the standard is stated (JIS or ANSI) tells you what you are actually getting.
 
 ## Things not worth paying for at the start
 
@@ -102,13 +102,13 @@ For the technique itself, see [how to sharpen a knife on a whetstone](/how-to-sh
 
 A new stone needs preparation before it will work properly.
 
-**Soak it.** Submerge the stone in water for five to fifteen minutes, until bubbles stop rising. A stone that is not fully soaked will absorb water from the slurry and stop cutting.
+Soak the stone first. Submerge it in water for five to fifteen minutes, until bubbles stop rising. A stone that is not fully soaked will pull water out of the slurry and stop cutting halfway through, which feels exactly like a bad stone.
 
-**Mount it.** Use the base, or set it on a damp towel on a stable surface. A stone that slides is the main cause of sharpening injuries.
+Then mount it. Use the base if it has one, or set it on a damp towel on a stable surface. A stone that slides is the main cause of sharpening injuries, and it is a two-second fix.
 
-**Check it is flat.** Lay a straight edge across the surface. New stones are usually flat; inexpensive ones sometimes are not.
+Check it is flat by laying a straight edge across the surface. New stones are usually flat; inexpensive ones sometimes are not, and it is better to find out before you start.
 
-**Start with the coarse side.** If it is a combination stone, the lower grit goes first.
+If it is a combination stone, start with the coarse side. The lower grit does the work of establishing the bevel; the finer side only refines what is already there.
 
 Then sharpen. See [how to sharpen a knife on a whetstone](/how-to-sharpen-a-knife-on-a-whetstone/) for the technique, which matters more than any of this.
 

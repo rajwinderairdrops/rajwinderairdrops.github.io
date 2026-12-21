@@ -116,13 +116,13 @@ A wok is a lifetime pan. Treat the first hour properly and it will outlast most 
 
 A wok is designed around a concentrated heat source. How well it seasons and cooks depends on what you set it on.
 
-**Gas.** The ideal. The flame wraps the curved base and heats the sides, which is what a wok is shaped for. Seasoning builds evenly because the whole interior gets hot.
+Gas is the ideal. The flame wraps the curved base and climbs the sides, which is the shape a wok was designed around, so seasoning builds evenly because the whole interior gets hot.
 
-**Induction.** Works, but only where the base contacts the ring. The sides stay comparatively cool, so seasoning concentrates at the bottom. Use a wok with a flat base designed for induction, and expect to build the side seasoning slowly through cooking.
+Induction works, but only where the base touches the ring. The sides stay comparatively cool, so the seasoning concentrates at the bottom and creeps up slowly. Use a flat-based wok made for induction and expect the sides to take months rather than weeks.
 
-**Electric coil and ceramic.** The ring contacts only part of the curved base, producing a hot spot and a cool perimeter. A flat-bottomed wok is much better here than a round one.
+Electric coil and ceramic rings contact only part of a curved base, which gives you a hot spot and a cool perimeter. A flat-bottomed wok is far better here than a round one.
 
-**Open fire.** Traditional and effective, but hard to control. Season in stages rather than all at once.
+Open fire is traditional and effective, but hard to control. Season in stages rather than trying to do it in one pass.
 
 If your hob cannot heat the sides, the wok will still work — it just takes longer to become non-stick across the whole interior.
 
@@ -142,17 +142,17 @@ Seasoning survives cooking; it does not survive certain habits.
 
 ## Common wok mistakes
 
-**Seasoning over the factory coating.** The single most common failure. The coating burns on and the wok never behaves properly.
+Seasoning over the factory coating is the single most common failure. The coating burns on and the wok never behaves properly, no matter how many times it is re-seasoned afterwards.
 
-**Too much oil when seasoning.** Produces a sticky, uneven layer. Thin is right.
+Using too much oil produces a sticky, uneven layer. Thin is right; a film you can barely see is enough.
 
-**Scrubbing with soap after every use.** A little soap is harmless, but scrubbing a young wok with detergent and steel wool removes what you just built.
+Scrubbing with soap after every use is overkill. A little soap is harmless, but detergent and steel wool on a young wok removes what you just built.
 
-**Soaking.** Water in a wok for an hour undoes a week of cooking.
+Soaking is worse. An hour of water in a wok undoes a week of cooking.
 
-**Storing it wet.** Dry it on the hob, oil it, and put it away dry.
+Storing it wet is how rust starts. Dry it on the hob, wipe a drop of oil around, and put it away dry.
 
-**Expecting non-stick immediately.** A new wok is not non-stick. It becomes so over weeks of cooking with fat.
+Expecting it to be non-stick immediately is the mistake that makes people give up. A new wok is not non-stick. It becomes so over weeks of cooking with fat, and there is no shortcut.
 
 ## What a well-seasoned wok looks like
 

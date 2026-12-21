@@ -47,13 +47,13 @@ Do this before buying, in the shop, on any pan you are unsure about. It's more r
 
 ## What the base is actually made of
 
-Induction needs a magnetic material in contact with the hob. Three constructions achieve this:
+Induction needs a magnetic material in contact with the hob, and there are three ways pans achieve that.
 
-**Solid magnetic steel.** Carbon steel and cast iron are entirely ferromagnetic. Best performance, no compromises.
+The simplest is solid magnetic steel. Carbon steel and cast iron are entirely ferromagnetic, so they perform best with no compromises at all.
 
-**Magnetic stainless base.** A layer of a magnetic grade (often a 400-series stainless) bonded to the bottom of a non-magnetic body (often 304 stainless). Works well; the magnetic layer is what heats.
+The next is a magnetic stainless base: a layer of magnetic grade, often 400-series stainless, bonded to the bottom of a non-magnetic body, often 304. This works well, and the magnetic layer is what heats.
 
-**Encapsulated disc base.** A separate aluminium or copper disc bonded to the base, with a magnetic stainless outer layer. Common on budget pans. Works, but the disc can separate with age and the heat transfer to the pan body is less efficient.
+The third is an encapsulated disc base — a separate aluminium or copper disc bonded to the base with a magnetic stainless outer layer. It is common on budget pans. It works, but the disc can separate with age and heat transfer into the pan body is less efficient.
 
 | Construction | Induction performance | Durability |
 |---|---|---|
