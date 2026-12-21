@@ -58,3 +58,25 @@ These were run, not assumed.
 - `data/link_cache.json` caches external link results for 7 days. Delete it to force a re-check.
 - The humanizer records what happened in each article's frontmatter. If it says `not_run`, the article was not humanised by a service, and the record should stay that way.
 - Nothing in this repository requires a paid service. If a future change introduces one, that is a decision to make explicitly.
+
+## Blocker encountered during handover
+
+The GitHub token available in the build environment is a fine-grained token without
+repository-administration permission. It can read the two existing public repositories
+but returns `403 Resource not accessible by integration` when asked to create a new one.
+No code was pushed, and nothing was written to any of your existing repositories.
+
+The local repository is committed on branch `main` with 112 tracked files. To publish it:
+
+```bash
+# Option A — CLI, from this directory
+gh repo create hone-and-season --private --source=. --remote=origin --push
+
+# Option B — create the empty repo at github.com/new, then
+git remote add origin https://github.com/rajwinderairdrops/hone-and-season.git
+git push -u origin main
+```
+
+A private repository is the safer default while the site is unlaunched; Cloudflare Pages
+can connect to private repositories. Switch it to public later if you want the code to be
+part of your public portfolio.
