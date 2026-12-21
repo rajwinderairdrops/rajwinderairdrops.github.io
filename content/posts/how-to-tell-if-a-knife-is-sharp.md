@@ -144,3 +144,7 @@ That rhythm means you sharpen when the knife needs it rather than on a calendar,
 If you cook at someone else's house, their knives will be dull, and their idea of sharp will be different from yours. Do not sharpen someone else's knife without asking — you may take off more metal than they want, and a knife can be sentimental.
 
 Offer to hone it instead. It's reversible, it takes thirty seconds, and it usually produces a dramatic improvement that makes the case for you.
+
+If the tests show the knife is dull, the [complete sharpening guide](/knife-sharpening-complete-guide/) walks through the fix, from angles to burr removal.
+
+If the edge has rolled rather than worn, [how to use a honing rod](/how-to-use-a-honing-rod/) explains how to bring it back without sharpening.

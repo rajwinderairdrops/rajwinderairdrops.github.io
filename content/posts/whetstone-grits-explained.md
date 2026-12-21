@@ -148,3 +148,7 @@ A hard Japanese blade at 60+ HRC takes a finer edge and holds it, so a 3000–50
 The mistake is buying a very fine stone for a soft knife. The edge looks impressive and disappears in a week.
 
 Match the finish to the steel, and the steel to the job. That is the whole discipline.
+
+Grit is one part of the picture, and the [complete sharpening guide](/knife-sharpening-complete-guide/) covers the progression and when to stop.
+
+If you are choosing a first stone, [best whetstone for beginners](/best-whetstone-for-beginners/) applies these grit numbers to specific buying criteria.

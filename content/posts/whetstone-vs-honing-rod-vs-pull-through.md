@@ -140,3 +140,5 @@ That routine costs one stone and a little practice, and it will keep a knife wor
 If you are still deciding what angle to sharpen at, start with [the angle guide](/knife-sharpening-angle/). The number matters less than holding it consistently, but you still need a number.
 
 If you are new to all of this, [start here](/start-here/) for the six guides that cover the basics in order.
+
+For the technique behind each of these tools, the [complete sharpening guide](/knife-sharpening-complete-guide/) is the place to start.

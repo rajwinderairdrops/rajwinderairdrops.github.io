@@ -124,3 +124,5 @@ Most knives do not state their steel on the blade, so a few practical signs help
 **Does the maker name a steel?** VG-10, SG2, AUS-8, 440C, X50CrMoV15 are stainless. Shirogami, Aogami, 1095, O1 and "carbon" are not.
 
 If the blade has developed a mottled grey-blue patina, it is carbon steel, and it has already told you what it needs.
+
+For how each steel behaves on a stone, the [knife sharpening guide](/knife-sharpening-complete-guide/) covers angles and grits by steel type.

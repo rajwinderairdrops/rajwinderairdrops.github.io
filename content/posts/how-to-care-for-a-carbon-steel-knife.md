@@ -146,3 +146,5 @@ Before using it again, wash off the storage oil and dry it. The patina underneat
 A well-kept carbon steel knife after a year has an even dark patina, no rust, a tight handle, and an edge that sharpens in five minutes because the bevel has stayed consistent.
 
 A neglected one has rust spots, a shrunken handle, and a blade that needs twenty minutes on a coarse stone to restore. The difference between the two is about two minutes a week.
+
+Sharpening is the other half of care, and the [complete sharpening guide](/knife-sharpening-complete-guide/) covers the full routine.

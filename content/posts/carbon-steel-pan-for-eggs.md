@@ -158,3 +158,5 @@ Do not use soap and steel wool together on a young pan. You will strip the layer
 A carbon steel pan used daily for eggs becomes genuinely slick in two to four weeks. Before that, expect some sticking and adjust with more fat and more heat rather than more scrubbing.
 
 If you cook eggs twice a week, that timeline stretches. If you cook them daily, it compresses. Seasoning is cumulative, and eggs are one of the best things to build it with because they are quick, fatty and frequent.
+
+If eggs still stick after all of this, [how to make a cast iron pan non-stick](/how-to-make-a-cast-iron-pan-non-stick/) covers the temperature test in detail.

@@ -162,3 +162,5 @@ Most knives can be maintained indefinitely. Replace when:
 - **The steel is so soft** that it dulls within a single cooking session, which is a sign of very cheap material rather than maintenance failure.
 
 Everything else — chips, rolls, rust spots, a worn bevel — is repairable.
+
+If the cause is ordinary edge wear rather than abuse, the [complete sharpening guide](/knife-sharpening-complete-guide/) covers restoring it.

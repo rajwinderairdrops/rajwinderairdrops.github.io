@@ -146,3 +146,5 @@ If the handle is wooden, the dishwasher is out entirely — heat and water will 
 Some serrated knives are past saving: micro-serrated utility knives, cheap steak knives, anything that has been through a pull-through sharpener for years.
 
 They are also cheap to replace, and a replacement with deep scallops will outperform a restored knife with worn teeth. There is no point spending an hour on a knife that cost less than a coffee.
+
+Serrated edges are one chapter of a larger subject, and the [complete sharpening guide](/knife-sharpening-complete-guide/) covers straight edges, grinds and angles.

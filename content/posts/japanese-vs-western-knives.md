@@ -150,3 +150,7 @@ For all their differences, both traditions agree on maintenance:
 - Do not put knives in a dishwasher
 
 A cheap knife maintained this way will outperform an expensive knife maintained badly. That is the most useful thing to know before spending money on either tradition.
+
+The geometry decides the angle you sharpen at, and the [complete sharpening guide](/knife-sharpening-complete-guide/) gives the numbers by knife type.
+
+The angle that follows from each geometry is covered in [knife sharpening angle](/knife-sharpening-angle/).

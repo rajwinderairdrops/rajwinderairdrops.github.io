@@ -181,3 +181,5 @@ Before buying any pan for induction:
 5. **Check the handle's oven rating** if you plan to finish dishes in the oven.
 
 That is five checks and it eliminates almost every induction disappointment.
+
+For how induction treats cast iron specifically, see [cast iron on induction and glass tops](/cast-iron-on-induction-and-glass-tops/).

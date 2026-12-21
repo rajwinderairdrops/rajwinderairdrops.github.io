@@ -12,7 +12,7 @@ status: "published"
 featured: true
 affiliate: false
 image_alt: "A chef's knife on a whetstone with water and slurry visible on the surface"
-seo_title: "Knife Sharpening: The Complete Guide"
+seo_title: "Knife Sharpening Guide: Angles, Stones and Technique"
 sources:
   - title: "Knife sharpening — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Knife_sharpening"

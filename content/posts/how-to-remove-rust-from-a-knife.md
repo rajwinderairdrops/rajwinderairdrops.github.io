@@ -133,3 +133,5 @@ Some knives are past it:
 - **Rust that returns within a day of cleaning** usually means the steel is heavily compromised or the storage is hopelessly damp.
 
 For a knife worth keeping, the maintenance routine matters more than any single cleaning method. See [how to care for a carbon steel knife](/how-to-care-for-a-carbon-steel-knife/) for the routine that prevents most of this.
+
+Once the rust is gone the edge usually needs attention too, which the [complete sharpening guide](/knife-sharpening-complete-guide/) covers.

@@ -131,3 +131,5 @@ The general principle is that a knife should require a deliberate action to reac
 If a drawer is the only option, put a non-slip liner in it and use guards on every knife. Line them up so blades cannot touch, and keep the drawer shallow enough that the blades do not slide under the drawer above.
 
 That setup protects an edge as well as a magnetic strip. It just takes thirty seconds longer to put a knife away, which is why most people eventually move to a strip.
+
+Storage protects an edge but does not restore it, so the [complete sharpening guide](/knife-sharpening-complete-guide/) covers that side of maintenance.

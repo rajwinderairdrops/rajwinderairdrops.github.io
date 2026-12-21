@@ -158,3 +158,5 @@ Cast iron's failure modes are visible and repairable. A non-stick pan's failure 
 For most households, cast iron is one of the safer cooking surfaces available: inert when seasoned, repairable when damaged, and free of coatings that degrade invisibly.
 
 The two things genuinely worth doing are drying the pan properly and testing any vintage pan of unknown origin for lead. Everything else is preference.
+
+For what to do when a pan looks damaged, see [how to tell if cast iron is ruined](/how-to-tell-if-cast-iron-is-ruined/).

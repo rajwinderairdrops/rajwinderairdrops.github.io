@@ -161,3 +161,5 @@ After a month of regular use, the interior should be dark, glossy and even, with
 A wok with a thick black crust that flakes is over-seasoned. A wok with grey patches is under-seasoned or has been scrubbed. Both are fixable; neither is ruined.
 
 The honest test is cooking. Heat the wok, add oil, crack an egg into it. If the egg slides, the wok is ready.
+
+For the same principles applied to a skillet, see [how seasoning works](/how-seasoning-works/).

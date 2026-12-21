@@ -160,3 +160,5 @@ Some knives should not be sharpened further:
 - Serrated knives, unless you have the correct rod-shaped stone
 
 Recognising that a knife is finished is part of maintaining a set well. Sharpening a worn-out blade wastes time and removes the last of the useful metal.
+
+For the wider context — angles, grits and how often to do this — the [complete sharpening guide](/knife-sharpening-complete-guide/) is the hub.

@@ -158,3 +158,5 @@ A mid-priced skillet that is flat and well cared for will outlast several cheap 
 The premium you pay for a machined surface buys convenience in the first months, not durability. If you cook eggs daily and want a smooth surface from day one, it is worth it. If you are willing to let seasoning do the work, it is not.
 
 Buy for the specifications, season it properly, and the pan will outlive the decision.
+
+Once you own one, [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/) covers the daily routine.

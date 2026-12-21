@@ -128,3 +128,5 @@ Most dullness is not wear, it is damage. Two habits prevent it.
 Then there is the honing question. A rod every week or two keeps a rolled edge straight, which means the knife goes months between real sharpenings. Used correctly it is maintenance; used as a substitute for sharpening it is a way of avoiding the inevitable.
 
 Store knives so the edge touches nothing. A guard, a strip, or a block all work — see [how to store kitchen knives](/how-to-store-kitchen-knives/) for which suits a given kitchen.
+
+To compare these stopgaps against a real stone, the [complete sharpening guide](/knife-sharpening-complete-guide/) sets out all four methods side by side.

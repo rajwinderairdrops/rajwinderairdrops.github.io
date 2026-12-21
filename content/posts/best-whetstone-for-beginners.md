@@ -151,3 +151,5 @@ If the stone feels slick and nothing happens, it is either dry, glazed, or not t
 A mid-priced combination stone and a flattening plate will cost less than one premium knife and will last years. There is no reason to spend more until you know what you prefer, and no reason to spend less than the price of a stone that stays flat and cuts.
 
 Buy the stone you will actually use. A cheap stone in a drawer sharpens nothing.
+
+If you are still deciding whether a stone is the right first purchase, the [complete knife sharpening guide](/knife-sharpening-complete-guide/) compares it against every other method.

@@ -136,3 +136,5 @@ That plan is boring, and boring is what a working knife needs.
 If you are choosing tools, read [whetstone vs honing rod vs pull-through](/whetstone-vs-honing-rod-vs-pull-through/) before you buy anything. If your knife dulls faster than you expect, the cause is usually storage, board choice, or how often it meets a bone — not the angle you chose.
 
 The short version: pick an angle your steel can hold, hold it steadily, and stop changing your mind.
+
+This page covers one variable. The [complete sharpening guide](/knife-sharpening-complete-guide/) puts angle alongside grit, technique and maintenance.

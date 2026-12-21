@@ -143,3 +143,5 @@ Then test with paper. If the knife drags, the burr is still there — a few more
 Keep it dry and out of the dishwasher. A steel rod that lives in a damp drawer will spot with rust, and a rusty rod will mark your knife edge.
 
 Wipe it with an oiled cloth occasionally. It will outlast several knives.
+
+A rod maintains an edge that is already there. When it stops working, the [complete sharpening guide](/knife-sharpening-complete-guide/) explains what comes next.
