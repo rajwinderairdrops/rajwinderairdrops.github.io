@@ -12,7 +12,7 @@ import random
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 POSTS = ROOT / "content/posts"
@@ -103,43 +103,147 @@ def blade(draw: ImageDraw.ImageDraw, cx: int, cy: int, scale: float, color: tupl
     draw.polygon([p(132, -158), p(146, -132), p(160, -146), p(146, -172)], fill=PAPER)
 
 
-def make_featured(title: str, category: str, seed: int, w: int = 1200, h: int = 630, add_grain: bool = True, with_title: bool = True) -> Image.Image:
-    img = Image.new("RGB", (w, h), PAPER)
-    d = ImageDraw.Draw(img)
-    accent = CATEGORY_COLOR.get(category, (180, 67, 31))
+GRADIENT = {
+    "cast-iron": ((124, 45, 18), (234, 88, 12)),
+    "carbon-steel": ((12, 74, 110), (8, 145, 178)),
+    "knives": ((76, 29, 149), (124, 58, 237)),
+    "buying-guides": ((120, 53, 15), (202, 138, 4)),
+    "care-repair": ((20, 83, 45), (22, 163, 74)),
+    "stainless-steel": ((30, 41, 59), (100, 116, 139)),
+    "techniques": ((131, 24, 67), (225, 29, 72)),
+}
 
-    # soft tinted arc in the top-right
-    for i in range(70, 0, -1):
-        r = int(w * 0.52 * (i / 70))
-        col = tuple(int(PAPER[c] + (accent[c] - PAPER[c]) * 0.05) for c in range(3))
-        d.ellipse([w - r - 40, -r + 40, w + r - 40, r + 40], fill=col)
+
+def gradient(w: int, h: int, c1, c2) -> Image.Image:
+    img = Image.new("RGB", (w, h))
+    d = ImageDraw.Draw(img)
+    for y in range(h):
+        t = y / max(1, h - 1)
+        d.line([(0, y), (w, y)], fill=tuple(int(c1[i] + (c2[i] - c1[i]) * t) for i in range(3)))
+    return img
+
+
+def glow(img: Image.Image, cx: int, cy: int, r: int, strength: int = 46) -> None:
+    layer = Image.new("RGBA", img.size, (0, 0, 0, 0))
+    dl = ImageDraw.Draw(layer)
+    steps = 26
+    for i in range(steps, 0, -1):
+        rr = int(r * i / steps)
+        a = int(strength * (1 - i / steps) ** 1.6)
+        dl.ellipse([cx - rr, cy - rr, cx + rr, cy + rr], fill=(255, 255, 255, a))
+    layer = layer.filter(ImageFilter.GaussianBlur(r * 0.16))
+    img.paste(Image.alpha_composite(img.convert("RGBA"), layer).convert("RGB"), (0, 0))
+
+
+def motif(d: ImageDraw.ImageDraw, kind: str, cx: int, cy: int, s: float, col, width: int = 10) -> None:
+    """Line-art kitchen motifs, drawn at scale s around (cx, cy)."""
+    def pt(x, y):
+        return (cx + x * s, cy + y * s)
+
+    if kind == "knives":
+        d.polygon([pt(-150, 120), pt(-110, 146), pt(150, -120), pt(126, -150)], fill=col)
+        d.polygon([pt(-150, 120), pt(-110, 146), pt(-96, 128), pt(-134, 104)],
+                  fill=tuple(min(255, c + 70) for c in col))
+        d.polygon([pt(126, -150), pt(150, -120), pt(232, -206), pt(206, -236)],
+                  fill=tuple(max(0, c - 30) for c in col))
+    elif kind == "cast-iron":
+        r = 120
+        d.ellipse([pt(-r, -r), pt(r, r)], outline=col, width=width)
+        d.ellipse([pt(-r * .74, -r * .74), pt(r * .74, r * .74)], outline=col, width=max(3, width // 2))
+        d.line([pt(r * .92, 0), pt(r * 1.95, -34)], fill=col, width=width)
+        d.line([pt(r * .92, 0), pt(r * 1.95, 34)], fill=col, width=width)
+    elif kind == "carbon-steel":
+        d.polygon([pt(-160, -60), pt(160, -60), pt(120, 120), pt(-120, 120)], outline=col, width=width)
+        d.line([pt(160, -60), pt(250, -96)], fill=col, width=width)
+    elif kind == "buying-guides":
+        for i in range(3):
+            y = -110 + i * 110
+            d.line([pt(-150, y), pt(150, y)], fill=col, width=width)
+            d.ellipse([pt(-186, y - 20), pt(-146, y + 20)], outline=col, width=max(3, width // 2))
+    elif kind == "care-repair":
+        d.ellipse([pt(-110, -150), pt(110, 70)], outline=col, width=width)
+        d.polygon([pt(-110, 10), pt(110, 10), pt(0, 170)], outline=col, width=width)
+        d.line([pt(-52, -60), pt(-20, -20), pt(56, -110)], fill=col, width=width)
+    elif kind == "stainless-steel":
+        d.rectangle([pt(-150, -110), pt(150, 120)], outline=col, width=width)
+        d.arc([pt(-150, -190), pt(150, -30)], 180, 360, fill=col, width=width)
+        d.line([pt(-190, -110), pt(-150, -110)], fill=col, width=width)
+        d.line([pt(150, -110), pt(190, -110)], fill=col, width=width)
+    else:  # techniques
+        d.arc([pt(-120, -120), pt(120, 120)], 200, 340, fill=col, width=width)
+        for i, y in enumerate((-150, -60, 30, 120)):
+            d.arc([pt(-70 + i * 8, y), pt(70 - i * 8, y + 90)], 200, 340, fill=col, width=max(3, width // 2))
+
+
+def make_featured(title: str, category: str, seed: int, w: int = 1200, h: int = 630,
+                  add_grain: bool = False, with_title: bool = True) -> Image.Image:
+    c1, c2 = GRADIENT.get(category, ((124, 45, 18), (234, 88, 12)))
+    img = gradient(w, h, c1, c2)
+
+    # light bloom so the flat gradient has depth
+    glow(img, int(w * 0.78), int(h * 0.18), int(h * 0.95), 40)
+    glow(img, int(w * 0.12), int(h * 0.95), int(h * 0.75), 22)
+
+    d = ImageDraw.Draw(img)
+    ink = (255, 250, 244)
+    soft = tuple(int(ink[i] * 0.86 + c2[i] * 0.14) for i in range(3))
 
     if with_title:
-        blade(d, int(w * 0.845), int(h * 0.52), h / 630 * 1.0, accent)
+        motif(d, category, int(w * 0.72), int(h * 0.56), h / 630 * 0.92, soft, width=9)
     else:
-        # art-only composition: larger motif, centred, with a hairline ring
-        ring = int(h * 0.42)
-        d.ellipse([int(w * 0.60) - ring, int(h * 0.5) - ring, int(w * 0.60) + ring, int(h * 0.5) + ring],
-                  outline=tuple(min(255, c + 30) for c in accent), width=2)
-        blade(d, int(w * 0.60), int(h * 0.50), h / 630 * 1.75, accent)
+        # art-only: motif in a ring, with a seed-varied backdrop so two articles
+        # in the same category do not produce identical artwork
+        rnd = random.Random(seed)
+        cx = int(w * rnd.uniform(0.56, 0.64))
+        cy = int(h * rnd.uniform(0.47, 0.53))
+        ring = int(h * rnd.uniform(0.30, 0.38))
+        faint = tuple(int(soft[i] * 0.40 + c2[i] * 0.60) for i in range(3))
+        d.ellipse([cx - ring, cy - ring, cx + ring, cy + ring], outline=faint, width=2)
+        if rnd.random() < 0.5:
+            d.ellipse([cx - ring - 26, cy - ring - 26, cx + ring + 26, cy + ring + 26],
+                      outline=tuple(int(soft[i] * 0.20 + c2[i] * 0.80) for i in range(3)), width=1)
+        pattern = rnd.choice(("dots", "arcs", "hatch", "scatter"))
+        if pattern == "dots":
+            for gx in range(4):
+                for gy in range(3):
+                    px, py = int(w * (0.05 + gx * 0.045)), int(h * (0.70 + gy * 0.10))
+                    d.ellipse([px, py, px + 5, py + 5], fill=faint)
+        elif pattern == "arcs":
+            for k in range(4):
+                r = int(h * (0.30 + k * 0.09))
+                d.arc([w - r * 2 - 20, -r, w - 20, r], 90, 180, fill=faint, width=2)
+        elif pattern == "hatch":
+            for k in range(6):
+                d.line([(w * 0.02, h * (0.72 + k * 0.06)), (w * 0.30, h * (0.46 + k * 0.06))],
+                       fill=faint, width=1)
+        else:
+            for _ in range(9):
+                px, py = int(w * rnd.uniform(0.02, 0.40)), int(h * rnd.uniform(0.62, 0.96))
+                rr = rnd.randint(3, 11)
+                d.ellipse([px, py, px + rr, py + rr], fill=faint)
+        motif(d, category, cx, cy, h / 630 * rnd.uniform(1.02, 1.18), soft, width=10)
 
     pad = int(w * 0.062)
-    # category label
-    fl = font(SANS_BOLD, 19)
-    d.text((pad, pad + 4), CATEGORY_LABEL.get(category, "KITCHEN CRAFT"), font=fl, fill=accent)
+
+    # category pill
+    label = CATEGORY_LABEL.get(category, "KITCHEN CRAFT")
+    fl = font(SANS_BOLD, 18)
+    lw = d.textlength(label, font=fl)
+    d.rounded_rectangle([pad, pad, pad + lw + 44, pad + 44], radius=22, fill=(255, 255, 255, 255))
+    d.ellipse([pad + 16, pad + 18, pad + 26, pad + 28], fill=c2)
+    d.text((pad + 34, pad + 13), label, font=fl, fill=c1)
 
     if with_title:
-        ft = font(SERIF_BOLD, 62 if len(title) < 58 else 54)
-        lines = wrap(d, title, ft, int(w * 0.62))[:4]
-        y = int(h * 0.30)
+        ft = font(SERIF_BOLD, 66 if len(title) < 46 else 56 if len(title) < 68 else 48)
+        lines = wrap(d, title, ft, int(w * 0.60))[:4]
+        y = int(h * 0.34)
         for line in lines:
-            d.text((pad, y), line, font=ft, fill=INK)
-            y += int(ft.size * 1.18)
+            d.text((pad, y), line, font=ft, fill=ink)
+            y += int(ft.size * 1.14)
 
-    # rule + wordmark
-    d.line([(pad, h - pad - 46), (pad + 64, h - pad - 46)], fill=accent, width=3)
-    fw = font(SERIF, 26)
-    d.text((pad + 80, h - pad - 60), "Hone & Season", font=fw, fill=MUTED)
+    if with_title:
+        d.line([(pad, h - pad - 30), (pad + 54, h - pad - 30)], fill=ink, width=3)
+        d.text((pad + 70, h - pad - 44), "Hone & Season", font=font(SERIF, 24), fill=soft)
 
     if add_grain:
         grain(img, seed)

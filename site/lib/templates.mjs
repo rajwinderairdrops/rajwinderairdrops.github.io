@@ -289,10 +289,10 @@ export function postCard(post, { featured = false } = {}) {
   const media = post.image
     ? `<img src="${esc(post.image)}" ${post.imageSmall ? `srcset="${esc(post.imageSmall)} 640w, ${esc(post.image)} 1200w" sizes="(max-width: 720px) 100vw, 400px"` : ''} width="1200" height="630" alt="" loading="lazy" decoding="async">`
     : '';
-  return `<article class="card${featured ? ' card--featured' : ''}">
+  return `<article class="card${featured ? ' card--featured' : ''} card--${esc(post.categorySlug)}">
   <a class="card__media" href="/${esc(post.slug)}/" tabindex="-1" aria-hidden="true">${media}</a>
   <div class="card__body">
-    <p class="eyebrow"><a href="/category/${esc(post.categorySlug)}/">${esc(post.categoryName)}</a></p>
+    <p class="eyebrow"><a class="chip" href="/category/${esc(post.categorySlug)}/">${esc(post.categoryName)}</a></p>
     <h3 class="card__title"><a href="/${esc(post.slug)}/">${esc(post.title)}</a></h3>
     <p class="card__desc">${esc(post.description)}</p>
     <p class="card__meta"><time datetime="${isoDate(post.published)}">${formatDate(post.published)}</time><span aria-hidden="true">·</span>${post.readingTime} min read</p>
@@ -388,9 +388,9 @@ export function articleTemplate({ config, post, html, toc, related, prev, next, 
 
   return `<div class="wrap">
 ${crumbs}
-<article class="post">
+<article class="post post--${esc(post.categorySlug)}">
   <header class="post__header">
-    <p class="eyebrow"><a href="/category/${esc(post.categorySlug)}/">${esc(post.categoryName)}</a></p>
+    <p class="eyebrow"><a class="chip" href="/category/${esc(post.categorySlug)}/">${esc(post.categoryName)}</a></p>
     <h1 class="post__title">${esc(post.title)}</h1>
     <p class="post__standfirst">${esc(post.description)}</p>
     <div class="post__meta">
