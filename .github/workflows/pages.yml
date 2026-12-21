@@ -28,6 +28,8 @@ jobs:
         run: node site/build.mjs
         env:
           SITE_URL: https://rajwinderairdrops.github.io
+          # Public by design: this value is rendered into the page as a meta tag.
+          GSC_VERIFICATION: Q5GH8q9tsP9yQVISvZ-5b46ODKvR2PVyrzs4H-ii78E
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
