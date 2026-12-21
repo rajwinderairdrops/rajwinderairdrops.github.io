@@ -80,7 +80,8 @@ def wait_for_deploy(urls: list[str], attempts: int = 12) -> list[tuple[str, int 
             results = list(ex.map(lambda u: (u, http_status(u)), urls))
         bad = [r for r in results if r[1] != 200]
         served = live_build_id()
-        if expected and served and served != expected:
+        # An empty stamp is a stale page too, so it must keep retrying.
+        if expected and served != expected:
             bad.append(("build-id", f"live={served} expected={expected}"))
         print(f"  deploy check {attempt}/{attempts}: {len(results) - len([r for r in results if r[1] != 200])}/{len(results)} OK, build-id {served or '?'}")
         if not bad:
