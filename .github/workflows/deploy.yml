@@ -1,8 +1,8 @@
 name: Deploy to Cloudflare Pages
 
 on:
-  push:
-    branches: [main]
+  # Manual only: production hosting moved to GitHub Pages (pages.yml).
+  # Kept for a future Cloudflare Pages migration once account access exists.
   workflow_dispatch:
 
 permissions:
