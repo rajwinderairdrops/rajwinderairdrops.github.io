@@ -22,7 +22,7 @@ export const config = {
   description:
     'Practical, source-backed guides to buying, seasoning, sharpening and maintaining kitchen knives and cookware — cast iron, carbon steel, and stainless steel.',
   // Set SITE_URL when you attach a custom domain.
-  url: (process.env.SITE_URL || 'https://honeandseason.pages.dev').replace(/\/$/, ''),
+  url: (process.env.SITE_URL || 'https://rajwinderairdrops.github.io').replace(/\/$/, ''),
   locale: 'en_US',
   lang: 'en',
   timezone: 'UTC',
