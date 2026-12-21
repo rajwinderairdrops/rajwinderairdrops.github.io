@@ -127,3 +127,9 @@ Wash warm, scrub gently, rinse hot, dry on heat, oil thinly. Everything else is 
 - [How to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/) — building the layer you are protecting
 - [Why food sticks to carbon steel](/why-food-sticks-to-carbon-steel/) — when the problem is heat, not cleaning
 - [Does soap ruin cast iron?](/does-soap-ruin-cast-iron/) — the same myth in a heavier pan
+
+## Cleaning after acidic food
+
+If something acidic went into the pan — tomatoes, wine, lemon — the seasoning will look dull and patchy afterwards. That is normal and not damage.
+
+Wash as usual, dry on the hob, then wipe a thin film of oil and heat the pan until it just begins to smoke. That single re-oil pass restores the sheen, and the next cook will build on it.

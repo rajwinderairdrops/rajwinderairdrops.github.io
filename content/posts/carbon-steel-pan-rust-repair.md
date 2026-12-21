@@ -122,3 +122,9 @@ Scrub rust off with oil and steel wool. Use a 30-minute vinegar soak only if nee
 - [How to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/) — the layer that prevents all of this
 - [How to clean a carbon steel pan](/how-to-clean-a-carbon-steel-pan/) — without creating the conditions for rust
 - [How to fix a rusty cast iron pan](/how-to-fix-a-rusty-cast-iron-pan/) — the same problem in a thicker pan
+
+## Preventing the next round
+
+Rust comes back if the cause is not fixed. Almost every recurrence traces to storage: a pan put away damp, a pan left in a sink, or a pan stacked while still wet.
+
+Dry on the hob, oil thinly, and store it where air moves. A pan kept in a closed cupboard while still warm from washing will sweat as it cools, and that condensation is enough to start rust on a bare patch.

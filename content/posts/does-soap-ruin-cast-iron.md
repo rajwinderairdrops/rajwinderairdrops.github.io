@@ -133,3 +133,9 @@ Everything else is folklore.
 - [How to fix a rusty cast iron pan](/how-to-fix-a-rusty-cast-iron-pan/) — when the layer has already failed
 - [How to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/) — the deliberate version of what lye soap used to do by accident
 - [How to clean a carbon steel pan](/how-to-clean-a-carbon-steel-pan/) — the same routine for a thinner pan
+
+## The one case where soap is a problem
+
+Soap itself is not the issue, but scrubbing with detergent and an abrasive on a very young layer will remove it. A pan seasoned a week ago has a thin, fragile film; a pan seasoned for a year has a layer that shrugs off a normal wash.
+
+If you are in the first month, use hot water and a brush, and save the soap for when the pan has a proper black surface.
