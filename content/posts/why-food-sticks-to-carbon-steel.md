@@ -63,7 +63,7 @@ One caveat: the bead test is about temperature, not about seasoning. A bare, fre
 
 **1. Cold pan.** The most common cause by a wide margin. Food goes into a pan that is still climbing to temperature, sits against cool metal, and bonds. Fix: preheat for a full 2–3 minutes on medium, then adjust.
 
-**2. Wet food.** Surface moisture has to boil off before the food can brown. While it boils, the food steams and sticks. Fix: pat meat and fish dry with paper towel; let refrigerated food sit out for 10–15 minutes; don't crowd the pan, because crowding traps steam.
+**2. Wet food.** Surface moisture has to boil off before the food can brown. While it boils, the food steams and sticks. Fix: pat meat and fish dry with paper towel, or use an {{gear:infrared thermometer cooking|infrared thermometer}} to check the pan is at the Leidenfrost point; let refrigerated food sit out for 10–15 minutes; don't crowd the pan, because crowding traps steam.
 
 **3. Not enough fat.** A thin film of oil conducts heat and provides a physical layer between food and metal. A dry pan is not a non-stick pan, no matter how good the seasoning. Fix: a tablespoon of oil or a knob of butter for a 26 cm pan, more for starchy food.
 

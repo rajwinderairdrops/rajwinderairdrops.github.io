@@ -51,7 +51,7 @@ But "almost always repairable" is not "always". Here is how to tell which situat
 
 Rust is the most common panic and the least serious problem. It is iron oxide sitting on the surface, and it forms whenever the pan is left damp.
 
-**What to do:** scrub with steel wool and hot water until the orange is gone and you see grey iron. Dry on the hob over low heat. Oil immediately and re-season.
+**What to do:** scrub with {{gear:fine steel wool 0000|steel wool}} and hot water until the orange is gone and you see grey iron. Dry on the hob over low heat. Oil immediately and re-season.
 
 A pan with surface rust has lost no meaningful metal. A pan left rusting for years can develop pitting, which is different — see below.
 

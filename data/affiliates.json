@@ -171,8 +171,23 @@
     "buying-guides": [
       {
         "name": "Lodge 12-inch cast iron skillet",
-        "why": "The default first pan. Cheap enough to try, good enough to keep.",
+        "why": "The default first pan: cheap, pre-seasoned, and spares are universal.",
         "query": "lodge 12 inch cast iron skillet"
+      },
+      {
+        "name": "Lodge 10.25-inch skillet",
+        "why": "The lighter everyday size, and easier to handle for most cooks.",
+        "query": "lodge 10.25 inch cast iron skillet"
+      },
+      {
+        "name": "de Buyer Mineral B 24cm",
+        "why": "The carbon steel counterpart: lighter than iron, same searing ability.",
+        "query": "de buyer mineral b 24cm frying pan"
+      },
+      {
+        "name": "All-Clad D3 10-inch fry pan",
+        "why": "Tri-ply stainless for deglazing and acidic sauces that would strip iron.",
+        "query": "all clad d3 10 inch fry pan"
       },
       {
         "name": "Victorinox Fibrox 20cm chef's knife",
@@ -180,19 +195,19 @@
         "query": "victorinox fibrox 20cm chefs knife"
       },
       {
+        "name": "Tojiro DP gyuto 21cm",
+        "why": "A step up in geometry and hardness without hand-forged pricing.",
+        "query": "tojiro dp gyuto 21cm"
+      },
+      {
         "name": "King 1000/6000 combination stone",
-        "why": "One purchase that keeps both of the above working.",
+        "why": "One purchase that keeps both knives working.",
         "query": "king 1000 6000 combination whetstone"
       },
       {
-        "name": "Food-grade mineral oil",
-        "why": "Needed by wood, carbon steel and cast iron alike.",
-        "query": "food grade mineral oil"
-      },
-      {
-        "name": "Instant-read thermometer",
-        "why": "The tool that improves cooking more than any pan upgrade.",
-        "query": "instant read meat thermometer"
+        "name": "End-grain wooden board",
+        "why": "Softer than the edge, so knives stay sharp between sessions.",
+        "query": "end grain wooden cutting board"
       }
     ],
     "techniques": [

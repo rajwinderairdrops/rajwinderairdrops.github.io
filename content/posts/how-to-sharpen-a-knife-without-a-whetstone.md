@@ -73,7 +73,7 @@ The limitation is that paper tears and loads up quickly, and holding a consisten
 
 ## 4. A diamond plate or credit-card sharpener
 
-A small diamond plate is the most honest "without a whetstone" option, because it is a whetstone in a different form. It stays flat, needs no soaking, and cuts fast.
+A {{gear:diamond sharpening plate 400 1000|small diamond plate}} is the most honest "without a whetstone" option, because it is a whetstone in a different form. It stays flat, needs no soaking, and cuts fast.
 
 A credit-card-sized diamond sharpener lives in a wallet or a drawer and will bring a dull knife back to usable in a couple of minutes. It is not pleasant to use and the angle is hard to control, but it works.
 

@@ -29,7 +29,7 @@ faq:
     a: "Simmer a centimetre of water in the pan for a minute, then scrape with a wooden spatula. The steam and heat lift the residue without abrasive damage."
 ---
 
-Cleaning carbon steel is faster than cleaning a non-stick pan, and the rules are simpler than the internet makes them sound: **hot water, a brush, dry it on the stove, wipe on a film of oil.**
+Cleaning carbon steel is faster than cleaning a non-stick pan, and the rules are simpler than the internet makes them sound: **hot water, a {{gear:cast iron scrub brush stiff|stiff brush}}, dry it on the stove, wipe on a film of oil.**
 
 The one thing that genuinely damages seasoning is not soap. It's water sitting on the pan for a long time.
 

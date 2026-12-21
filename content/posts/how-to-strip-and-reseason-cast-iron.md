@@ -55,7 +55,7 @@ Lye — sodium hydroxide — dissolves polymerised oil and grease. It does not t
 
 **Mix:** roughly 450 g of lye per 20 litres of water. **Always add lye to water, never water to lye** — the reaction is violently exothermic.
 
-**Soak:** submerge the pan for 1–7 days depending on how thick the gunk is. Check daily and scrub with a stiff brush.
+**Soak:** submerge the pan for 1–7 days depending on how thick the gunk is. Check daily and scrub with a {{gear:cast iron scrub brush stiff|stiff brush}}.
 
 **Safety:** lye causes serious chemical burns and permanent eye damage. Gloves and goggles are not optional. Work outdoors or in a well-ventilated space. Keep children and pets away. Neutralise spills with vinegar.
 

@@ -87,7 +87,7 @@ For the difference between Japanese and Western profiles, see [japanese vs weste
 
 ## The board matters too
 
-A board that slides makes every grip worse. A damp towel underneath, or rubber feet, fixes it.
+A board that slides makes every grip worse. A heavier {{gear:end grain wooden cutting board|wooden board}} stays put where a thin one walks. A damp towel underneath, or rubber feet, fixes it.
 
 Board height matters as well: if the counter is too low, you round your shoulders and lose control. A thick board raises the work surface, which is one of the underrated arguments for a proper wooden board. See [how to choose a cutting board](/how-to-choose-a-cutting-board/).
 

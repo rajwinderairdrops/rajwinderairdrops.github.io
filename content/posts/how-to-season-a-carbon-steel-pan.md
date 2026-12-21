@@ -51,7 +51,7 @@ New carbon steel ships with a protective layer — often beeswax, sometimes a pe
 
 1. Wash the pan in hot water with a small amount of dish soap and a non-scratch scrubber.
 2. Scrub the whole surface, inside and out, until water sheets evenly rather than beading.
-3. Dry it immediately and thoroughly with a towel, then on a low burner for a minute.
+3. Dry it immediately and thoroughly with a towel, then on a low burner for a minute. Follow with a thin film of {{gear:food grade mineral oil|mineral oil}}.
 
 Do not skip this. Seasoning over the factory film traps it under the polymer layer, and it will flake off later in patches.
 

@@ -87,7 +87,7 @@ If an egg does stick, do not scrape it with metal or attack it with soap.
 
 1. Remove the egg.
 2. Add a splash of hot water to the hot pan and let it sizzle — the steam lifts the residue.
-3. Wipe with a paper towel or a soft brush.
+3. Wipe with a paper towel or a {{gear:cast iron scrub brush stiff|soft brush}}.
 4. Rinse, dry on the hob, wipe a drop of oil.
 
 The seasoning survives. What kills it is scrubbing with abrasives or soaking.
