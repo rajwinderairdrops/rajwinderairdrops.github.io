@@ -1,0 +1,146 @@
+---
+title: "Cast Iron Pizza: A Better Crust Than Most Delivery"
+description: "Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base."
+slug: "cast-iron-pizza"
+primary_keyword: "cast iron pizza"
+category: "cast-iron"
+tags: ["cast iron", "pizza", "baking", "dough", "technique"]
+author: "editorial-team"
+published: 2026-12-21
+updated: 2026-12-21
+status: "published"
+featured: false
+affiliate: true
+image_alt: "A deep-dish cast iron pizza with crisp cheese edges in a skillet"
+seo_title: "Cast Iron Pizza: Crisp Crust in a Home Oven"
+sources:
+  - title: "Pizza — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Pizza"
+  - title: "Cast-iron cookware — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
+  - title: "Dough — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Dough"
+faq:
+  - q: "What size pan for cast iron pizza?"
+    a: "A 25-30cm skillet makes a thick, pan-style pizza for two to three people. A 35cm pan makes a thinner one."
+  - q: "Should I preheat the pan before adding dough?"
+    a: "Yes for a crisp base. Preheat the empty pan in the oven, then oil it and add the dough carefully. A cold pan gives a softer, breadier crust."
+  - q: "Why is my pizza base soggy?"
+    a: "Usually wet sauce, too much cheese, or dough that has not rested. Drain the sauce and use less than you think."
+---
+
+A home oven tops out around 250-275°C. A pizza oven runs at 450°C. That gap is why home pizza usually disappoints.
+
+Cast iron closes some of it. A heavy pan stores heat and keeps delivering it to the base after the dough goes in, which is the job a pizza stone does — except the pan also holds oil, which fries the bottom edge crisp.
+
+The result is a pan pizza with a crisp, almost fried base and a soft interior. Different from a Neapolitan, and arguably better for a home kitchen.
+
+## Why the pan works
+
+Three things happen that do not happen on a tray:
+
+**Stored heat.** The pan holds enough energy to keep the base cooking hard even when cold dough lands on it. A thin tray loses that heat instantly.
+
+**Oil contact.** Oil between the pan and the dough fries the base. That is where the crisp comes from.
+
+**Confinement.** The walls hold the cheese and toppings in place, so you can be generous without anything sliding off.
+
+## The dough
+
+A no-knead dough is enough and it is hard to ruin.
+
+- 300g strong white flour
+- 210g water, lukewarm
+- 5g instant yeast
+- 6g salt
+- 10g olive oil
+
+Mix until no dry flour remains. Cover. Leave at room temperature for 2 hours, then in the fridge overnight. The cold ferment is what gives it flavour; two hours at room temperature gives you bread, not pizza.
+
+Take it out an hour before baking.
+
+## The method
+
+1. **Preheat the oven to its maximum**, with the empty pan inside, for at least 20 minutes. A pan that has not fully heated will not deliver the base.
+2. **Oil the hot pan** generously — two tablespoons. Use an oven glove and work quickly.
+3. **Stretch the dough** on a floured surface to roughly the pan's diameter, then lay it in and press it up the sides slightly.
+4. **Sauce lightly.** Two to three tablespoons, spread thin. More sauce means a wet base.
+5. **Cheese, then toppings.** Low-moisture mozzarella. If you use fresh mozzarella, tear it and drain it first.
+6. **Bake for 12-15 minutes**, until the cheese is bubbling and the edge is dark.
+7. **Rest for 2 minutes** in the pan, then loosen with a spatula and slide it out.
+
+## The soggy base problem
+
+Almost always one of four things:
+
+| Cause | Fix |
+|---|---|
+| Wet sauce | Drain tinned tomatoes for 10 minutes, or use passata |
+| Too much cheese | Less than looks right; it releases water as it melts |
+| Cold pan | Preheat it properly, 20 minutes minimum |
+| Underbaked | The base needs direct contact time, not just melted cheese |
+
+If the top browns before the base crisps, move the pan to the lowest shelf and finish there.
+
+## Toppings that work in a pan
+
+The pan holds moisture in, so wet toppings are the enemy.
+
+**Good:** pepperoni, cooked sausage, olives, roasted peppers, caramelised onion, spinach wilted first, mushrooms sautéed first.
+
+**Bad raw:** fresh tomato slices, pineapple straight from the tin, raw mushrooms, watery mozzarella.
+
+A rule that helps: anything that releases water gets cooked or drained before it goes on.
+
+## Pan pizza versus stone pizza
+
+| | Cast iron pan | Pizza stone |
+|---|---|---|
+| Base texture | Crisp, fried edge | Dry, crackery |
+| Crust thickness | Thick | Thin to medium |
+| Needs a peel | No | Yes |
+| Preheat time | 20 minutes | 45-60 minutes |
+| Max practical size | Pan diameter | Stone size |
+| Difficulty | Low | Moderate |
+
+For a home cook without a peel and without an hour of preheat, the pan is the practical choice.
+
+## Care afterwards
+
+Pizza leaves the pan in good shape. The oil and heat add to the seasoning rather than damaging it.
+
+Let the pan cool, wipe out the fat, wash with hot water, dry on the hob, and oil thinly. If cheese has baked on, simmer a little water in the pan and it will lift.
+
+Full routine: [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/). If the pan is new, season it first — [how to season cast iron in the oven](/how-to-season-cast-iron-in-the-oven/).
+
+## The one habit that matters
+
+Preheat the pan, and keep the toppings dry. Those two things account for most of the difference between a crisp cast iron pizza and a sad one.
+
+## Dough weight by pan size
+
+Matching dough to pan is the difference between a thick crust that cooks through and a thin one that burns.
+
+| Pan size | Dough weight | Result |
+|---|---|---|
+| 25cm | 280-320g | Thick, Detroit-ish |
+| 30cm | 350-400g | Medium pan pizza |
+| 35cm | 450-500g | Thinner, crisper |
+
+Too much dough in a small pan and the centre stays raw while the edge blackens. Too little and you get a cracker with toppings sliding off.
+
+## Making it ahead
+
+The dough is better made the day before. Two hours at room temperature then overnight in the fridge gives flavour that same-day dough cannot have.
+
+Shaped dough freezes well: stretch it, oil it, lay it on parchment, freeze flat, then stack. Defrost overnight in the fridge and it behaves like fresh.
+
+A finished pizza does not freeze well. The crust goes leathery and the cheese separates.
+
+## Cheese choice matters more than you think
+
+Low-moisture mozzarella is the default because it melts without flooding the base. Fresh mozzarella tastes better but releases water, so tear it, drain it on paper for twenty minutes, and use less.
+
+A small amount of a hard cheese — parmesan, pecorino — added under the mozzarella adds salt and savouriness without extra moisture.
+
+Avoid pre-shredded cheese if you can. It is coated in starch to stop clumping, and that starch makes it melt poorly.

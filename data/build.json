@@ -1,13 +1,13 @@
 {
-  "builtAt": "2026-12-21T15:02:36.042Z",
+  "builtAt": "2026-12-21T15:05:41.536Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 46,
+  "publishedPosts": 51,
   "pages": 7,
   "categories": [
     {
       "slug": "knives",
       "name": "Knives & Sharpening",
-      "count": 14
+      "count": 15
     },
     {
       "slug": "carbon-steel",
@@ -17,7 +17,7 @@
     {
       "slug": "cast-iron",
       "name": "Cast Iron",
-      "count": 10
+      "count": 13
     },
     {
       "slug": "stainless-steel",
@@ -27,7 +27,7 @@
     {
       "slug": "buying-guides",
       "name": "Buying Guides",
-      "count": 7
+      "count": 8
     },
     {
       "slug": "care-repair",
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "tags": 72,
+  "tags": 83,
   "warnings": [],
   "posts": [
     {
@@ -104,11 +104,31 @@
       "hasSources": true
     },
     {
+      "slug": "cast-iron-cornbread",
+      "title": "Cast Iron Cornbread: The Preheated-Pan Trick",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1044,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "cast-iron-on-induction-and-glass-tops",
       "title": "Cast Iron on Induction and Glass Tops: What to Know",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1290,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "cast-iron-pizza",
+      "title": "Cast Iron Pizza: A Better Crust Than Most Delivery",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 989,
       "category": "cast-iron",
       "hasImage": true,
       "hasSources": true
@@ -210,6 +230,26 @@
       "updated": "2026-12-21",
       "words": 1027,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-cook-steak-in-cast-iron",
+      "title": "How to Cook Steak in Cast Iron (The Only Method You Need)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1011,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-cut-an-onion",
+      "title": "How to Cut an Onion Without Crying (And Cut It Right)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 966,
+      "category": "knives",
       "hasImage": true,
       "hasSources": true
     },
@@ -400,6 +440,16 @@
       "updated": "2026-12-21",
       "words": 2849,
       "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "santoku-vs-chef-knife",
+      "title": "Santoku vs Chef's Knife: Which One Belongs in Your Kitchen",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 1023,
+      "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
     },
