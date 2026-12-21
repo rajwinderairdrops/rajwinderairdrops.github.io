@@ -1,6 +1,6 @@
 # Promotion kit
 
-75 articles. Pin images in `pins/`, copy in `captions/`.
+79 articles. Pin images in `pins/`, copy in `captions/`.
 
 | Article | Category | Pin | Copy | Live |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@
 | Cast Iron Skillet with a Lid: When It Changes the Cooking | buying-guides | `pins/cast-iron-skillet-with-lid.png` | `captions/cast-iron-skillet-with-lid.md` | [open](https://rajwinderairdrops.github.io/cast-iron-skillet-with-lid/) |
 | Cast Iron Temperature Guide: What Heat for What Food | cast-iron | `pins/cast-iron-temperature-guide.png` | `captions/cast-iron-temperature-guide.md` | [open](https://rajwinderairdrops.github.io/cast-iron-temperature-guide/) |
 | Cast Iron vs Non-Stick: Which Pan Should You Actually Own? | buying-guides | `pins/cast-iron-vs-non-stick-pan.png` | `captions/cast-iron-vs-non-stick-pan.md` | [open](https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/) |
+| Cutting Board Designs: What Each Shape and Detail Is For | buying-guides | `pins/cutting-board-designs.png` | `captions/cutting-board-designs.md` | [open](https://rajwinderairdrops.github.io/cutting-board-designs/) |
 | Cutting Board Oil: What to Use, What Ruins Wood | buying-guides | `pins/cutting-board-oil.png` | `captions/cutting-board-oil.md` | [open](https://rajwinderairdrops.github.io/cutting-board-oil/) |
 | Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet | cast-iron | `pins/does-soap-ruin-cast-iron.png` | `captions/does-soap-ruin-cast-iron.md` | [open](https://rajwinderairdrops.github.io/does-soap-ruin-cast-iron/) |
 | No-Knead Dutch Oven Bread: Four Ingredients, No Skill | cast-iron | `pins/dutch-oven-no-knead-bread.png` | `captions/dutch-oven-no-knead-bread.md` | [open](https://rajwinderairdrops.github.io/dutch-oven-no-knead-bread/) |
@@ -63,9 +64,12 @@
 | Is Cast Iron Safe? Iron, Rust, and Non-Stick Coatings | cast-iron | `pins/is-cast-iron-safe.png` | `captions/is-cast-iron-safe.md` | [open](https://rajwinderairdrops.github.io/is-cast-iron-safe/) |
 | Japanese vs Western Knives: Which Suits Your Cooking? | knives | `pins/japanese-vs-western-knives.png` | `captions/japanese-vs-western-knives.md` | [open](https://rajwinderairdrops.github.io/japanese-vs-western-knives/) |
 | Kitchen Knife Sets: What a Good One Contains and What It Does Not | buying-guides | `pins/kitchen-knife-set.png` | `captions/kitchen-knife-set.md` | [open](https://rajwinderairdrops.github.io/kitchen-knife-set/) |
+| Kitchen Knife Sharpener: Which Type Actually Works | buying-guides | `pins/kitchen-knife-sharpener.png` | `captions/kitchen-knife-sharpener.md` | [open](https://rajwinderairdrops.github.io/kitchen-knife-sharpener/) |
+| Knife Care Instructions: The Routine That Keeps an Edge | care-repair | `pins/knife-care-instructions.png` | `captions/knife-care-instructions.md` | [open](https://rajwinderairdrops.github.io/knife-care-instructions/) |
 | What Angle Should You Sharpen a Kitchen Knife At? | knives | `pins/knife-sharpening-angle.png` | `captions/knife-sharpening-angle.md` | [open](https://rajwinderairdrops.github.io/knife-sharpening-angle/) |
 | Knife Sharpening: The Complete Guide | knives | `pins/knife-sharpening-complete-guide.png` | `captions/knife-sharpening-complete-guide.md` | [open](https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/) |
 | Best Knife Sharpening Kit for Beginners: What to Buy First | buying-guides | `pins/knife-sharpening-kit.png` | `captions/knife-sharpening-kit.md` | [open](https://rajwinderairdrops.github.io/knife-sharpening-kit/) |
+| Knife Sharpening Stone: How to Choose Grit, Size and Type | buying-guides | `pins/knife-sharpening-stone.png` | `captions/knife-sharpening-stone.md` | [open](https://rajwinderairdrops.github.io/knife-sharpening-stone/) |
 | Knife Skills for Beginners: The Five Cuts That Matter | knives | `pins/knife-skills-for-beginners.png` | `captions/knife-skills-for-beginners.md` | [open](https://rajwinderairdrops.github.io/knife-skills-for-beginners/) |
 | Santoku Knife Uses: What It Does Well and What It Cannot Do | knives | `pins/santoku-knife-uses.png` | `captions/santoku-knife-uses.md` | [open](https://rajwinderairdrops.github.io/santoku-knife-uses/) |
 | Santoku vs Chef's Knife: Which One Belongs in Your Kitchen | buying-guides | `pins/santoku-vs-chef-knife.png` | `captions/santoku-vs-chef-knife.md` | [open](https://rajwinderairdrops.github.io/santoku-vs-chef-knife/) |

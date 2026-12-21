@@ -14,5 +14,13 @@
     "urls_ok": 86,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T16:51:15+00:00",
+    "message": "content: five gap-driven articles from autocomplete demand\n\nThe gap finder ranked these as uncovered demand. All five are 1000+ words with\ngear blocks, FAQ, sources and internal links:\n\n- kitchen knife set (1007w) - the highest-scoring gap at 1.10\n- santoku knife uses (1040w) - what the flat profile is and is not for\n- santoku vs nakiri (1033w) - the vegetable knife question\n- honing rod vs strop (1075w) - realign versus polish, and why neither sharpens\n- carbon steel pans pros and cons (1006w) - the honest list, both sides\n\n70 -> 75 articles.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 91,
+    "urls_ok": 91,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
