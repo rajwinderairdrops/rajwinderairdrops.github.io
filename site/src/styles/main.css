@@ -107,7 +107,8 @@ p { text-wrap: pretty; }
   min-height: 68px;
 }
 .brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--ink); text-decoration: none; }
-.brand__mark { width: 26px; height: 26px; color: var(--accent); flex: none; }
+.brand__mark { width: 30px; height: 30px; color: var(--ink); flex: none; transition: transform .4s var(--ease); }
+.brand:hover .brand__mark { transform: rotate(-4deg) scale(1.04); }
 .brand__name {
   font-family: var(--font-serif); font-size: 1.2rem; font-weight: 600; letter-spacing: -0.01em;
   white-space: nowrap;
@@ -176,8 +177,10 @@ html[data-theme="dark"] .icon-moon { display: block; }
 @media (max-width: 980px) { .grid--3 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .grid--3 { grid-template-columns: 1fr; } }
 
-.card { display: flex; flex-direction: column; gap: .85rem; min-width: 0; }
-.card__media { display: block; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--rule); background: var(--paper-2); }
+.card { display: flex; flex-direction: column; gap: .85rem; min-width: 0; transition: transform .4s var(--ease); }
+.card:hover { transform: translateY(-3px); }
+.card__media { display: block; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--rule); background: var(--paper-2); transition: box-shadow .4s var(--ease), border-color .4s var(--ease); }
+.card:hover .card__media { border-color: var(--rule-strong); box-shadow: var(--shadow); }
 .card__media img { aspect-ratio: 1200 / 630; object-fit: cover; width: 100%; transition: transform .5s var(--ease); }
 .card:hover .card__media img { transform: scale(1.03); }
 .card__body { display: flex; flex-direction: column; gap: .5rem; }

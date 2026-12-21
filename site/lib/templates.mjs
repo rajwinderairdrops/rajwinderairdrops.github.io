@@ -197,7 +197,7 @@ ${head}
 <header class="masthead">
   <div class="wrap masthead__inner">
     <a class="brand" href="/" aria-label="${esc(config.name)} home">
-      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 24c6-1 9-4 11-9l4 4c-5 2-8 5-9 11z" fill="currentColor"/><path d="M15 14 27 2l3 3-12 12z" fill="currentColor" opacity=".55"/></svg>
+      <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="10" fill="currentColor"/><path d="M11 29 L24 16" stroke="var(--paper)" stroke-width="3.6" stroke-linecap="round"/><circle cx="28" cy="12" r="3.1" fill="var(--accent)"/></svg>
       <span class="brand__name">Hone <span class="amp">&amp;</span> Season</span>
     </a>
     <nav class="nav" aria-label="Primary">

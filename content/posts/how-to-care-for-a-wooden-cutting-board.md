@@ -1,0 +1,117 @@
+---
+title: "How to Care for a Wooden Cutting Board (Oil, Wash, and Repair)"
+description: "How often to oil, why you never soak it, how to remove smells and stains, and what to do when a board starts to crack."
+slug: "how-to-care-for-a-wooden-cutting-board"
+primary_keyword: "how to care for a wooden cutting board"
+category: "care-repair"
+tags: ["cutting board", "wood care", "cleaning", "maintenance"]
+author: "editorial-team"
+published: 2026-12-21
+updated: 2026-12-21
+status: "published"
+featured: false
+affiliate: false
+image_alt: "A wooden cutting board being wiped with oil and a cloth"
+seo_title: "How to Care for a Wooden Cutting Board: Oil, Wash, Repair"
+sources:
+  - title: "Cutting board — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Cutting_board"
+  - title: "Mineral oil — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Mineral_oil"
+  - title: "Wood — Wikipedia"
+    url: "https://en.wikipedia.org/wiki/Wood"
+faq:
+  - q: "How often should I oil a wooden cutting board?"
+    a: "Every three to four weeks for a board in daily use, or whenever water stops beading on the surface. A board that looks dry and pale needs oil."
+  - q: "Can I put a wooden cutting board in the dishwasher?"
+    a: "No. Heat and prolonged soaking swell the wood, break glue lines and cause warping and cracking. Wooden boards are hand wash only."
+  - q: "What oil should I use?"
+    a: "Food-safe mineral oil, or a mineral oil and beeswax mix. Avoid olive, vegetable and nut oils, which turn rancid inside the wood."
+---
+
+A wooden board is the one piece of kitchen equipment that improves with age — but only if it is maintained. Neglected, it warps, splits, and grows things you do not want near food.
+
+The routine is short. The mistakes are specific and avoidable.
+
+## The weekly wash
+
+Wash with hot water and a little dish soap, using a cloth or a non-abrasive sponge. Rinse, then dry immediately with a towel and stand it on edge so air reaches both faces.
+
+Never soak it. Never leave it flat on a wet counter. Never put it in a dishwasher.
+
+That is the whole wash routine. Wood is not fragile, but it is hygroscopic: it takes on and releases moisture, and uneven moisture is what causes warping and splitting.
+
+## Oiling
+
+Oil replaces the water in the surface fibres, which keeps the wood from swelling and drying repeatedly.
+
+**How often:** every three to four weeks for a board in daily use. A simple test — sprinkle a few drops of water on the surface. If they bead, the board is protected. If they soak in and darken the wood, it needs oil.
+
+**How to do it:**
+
+1. Make sure the board is completely dry.
+2. Pour a tablespoon of food-safe mineral oil on the surface.
+3. Spread it with a cloth or your fingers, covering the whole face and the edges.
+4. Leave it for several hours or overnight.
+5. Wipe off any oil that has not absorbed.
+
+**What to use:** food-safe mineral oil, or a mineral oil and beeswax blend. Both are stable and do not go rancid.
+
+**What not to use:** olive oil, vegetable oil, sunflower oil, nut oils. These are food, and food inside wood goes rancid. The board will smell like old frying oil within a month.
+
+## Removing smells and stains
+
+Wood holds odours from garlic, onion and fish, and stains from turmeric and beetroot.
+
+**For smells:** rub the board with a cut lemon and coarse salt, leave for ten minutes, then rinse and dry. The salt draws material out of the surface and the acid neutralises odours.
+
+**For stains:** a paste of baking soda and water, left for fifteen minutes, then scrubbed and rinsed. For stubborn stains, leave the board in indirect sunlight for a few hours — UV light bleaches many food dyes out of wood.
+
+**For deep cleaning:** a diluted white vinegar wipe, then rinse and dry. Do not use bleach solutions on wood; they dry and degrade it.
+
+## Sanitising, honestly
+
+The evidence on wood and bacteria is more reassuring than most people expect. Studies of knife-scarred boards have found that wood draws moisture and bacteria below the surface, where they die, while bacteria can survive in the grooves of scarred plastic.
+
+What this means in practice: wash with hot soapy water after raw meat, dry properly, and do not worry beyond that. If you want extra assurance, keep a separate plastic board for raw meat and put it in the dishwasher.
+
+## Repairing damage
+
+**Light scratches and knife marks** are normal. Sand lightly with fine paper along the grain, wipe off the dust, and re-oil.
+
+**Raised grain** — a fuzzy surface after washing — is wood fibres lifting. Sand lightly and oil; the oil prevents it recurring.
+
+**Small cracks** can be filled with beeswax or a food-safe wood filler, then oiled. Cracks that go right through are a hygiene problem and usually mean replacement.
+
+**Warping** from uneven moisture can sometimes be corrected by damping the concave side and leaving the board flat with weight on it for a few days. It is not always successful.
+
+**Splitting along a glue line** means the board was poorly made or has been soaked. Replace it.
+
+## When to replace
+
+Replace a board when:
+
+- A crack goes through the full thickness.
+- There are deep grooves you cannot sand out.
+- The board smells sour even after cleaning.
+- Glue lines have opened.
+
+For the buying side — end grain versus edge grain, and which woods are suitable — see [how to choose a cutting board](/how-to-choose-a-cutting-board/).
+
+## A monthly routine that works
+
+| Frequency | Task |
+|---|---|
+| After every use | Wash, dry, stand on edge |
+| Weekly | Lemon and salt if smells develop |
+| Every 3-4 weeks | Oil, leave overnight, wipe |
+| Twice a year | Light sand, then oil |
+| As needed | Baking soda paste for stains |
+
+That is ten minutes a month, and it keeps a board usable for decades.
+
+## One habit that saves boards
+
+Do not cut on a board that is wet from the previous wash. Water on the surface is absorbed into the fibres, and a board that is never allowed to dry fully between uses will split along its weakest line.
+
+Dry it, stack it on edge, and use the other face if you need to cut immediately.

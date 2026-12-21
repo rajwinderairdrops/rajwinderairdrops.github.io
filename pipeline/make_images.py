@@ -170,12 +170,21 @@ def make_default_og(w: int = 1200, h: int = 630) -> Image.Image:
 
 
 def make_logo(size: int = 512) -> Image.Image:
+    """Rounded-square badge: diagonal blade stroke, accent arc, accent spark."""
     img = Image.new("RGB", (size, size), INK)
     d = ImageDraw.Draw(img)
-    s = size / 32
-    d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(7 * s), fill=INK)
-    d.polygon([(5 * s, 25 * s), (16 * s, 16 * s), (20 * s, 20 * s), (11 * s, 32 * s)], fill=(226, 112, 63))
-    d.polygon([(15 * s, 14 * s), (27 * s, 2 * s), (30 * s, 5 * s), (18 * s, 17 * s)], fill=PAPER)
+    s = size / 40
+    d.rounded_rectangle([0, 0, size - 1, size - 1], radius=int(10 * s), fill=INK)
+
+    # blade: thick diagonal stroke with rounded caps
+    d.line([(11 * s, 29 * s), (24 * s, 16 * s)], fill=PAPER, width=int(3.6 * s))
+    for cx, cy in ((11 * s, 29 * s), (24 * s, 16 * s)):
+        r = 1.8 * s
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=PAPER)
+
+    # spark
+    r = 3.1 * s
+    d.ellipse([28 * s - r, 12 * s - r, 28 * s + r, 12 * s + r], fill=(226, 112, 63))
     return img
 
 

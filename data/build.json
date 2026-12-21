@@ -1,23 +1,23 @@
 {
-  "builtAt": "2026-12-21T13:10:03.267Z",
+  "builtAt": "2026-12-21T13:17:11.515Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 35,
+  "publishedPosts": 45,
   "pages": 7,
   "categories": [
     {
       "slug": "knives",
       "name": "Knives & Sharpening",
-      "count": 9
+      "count": 13
     },
     {
       "slug": "carbon-steel",
       "name": "Carbon Steel",
-      "count": 8
+      "count": 9
     },
     {
       "slug": "cast-iron",
       "name": "Cast Iron",
-      "count": 8
+      "count": 10
     },
     {
       "slug": "stainless-steel",
@@ -27,12 +27,12 @@
     {
       "slug": "buying-guides",
       "name": "Buying Guides",
-      "count": 6
+      "count": 7
     },
     {
       "slug": "care-repair",
       "name": "Care & Repair",
-      "count": 3
+      "count": 5
     },
     {
       "slug": "techniques",
@@ -40,7 +40,7 @@
       "count": 0
     }
   ],
-  "tags": 59,
+  "tags": 71,
   "warnings": [],
   "posts": [
     {
@@ -94,12 +94,32 @@
       "hasSources": true
     },
     {
+      "slug": "carbon-steel-vs-stainless-steel-knife",
+      "title": "Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 895,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "cast-iron-on-induction-and-glass-tops",
       "title": "Cast Iron on Induction and Glass Tops: What to Know",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1290,
       "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "cast-iron-vs-non-stick-pan",
+      "title": "Cast Iron vs Non-Stick: Which Pan Should You Actually Own?",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 930,
+      "category": "buying-guides",
       "hasImage": true,
       "hasSources": true
     },
@@ -134,6 +154,16 @@
       "hasSources": true
     },
     {
+      "slug": "how-to-care-for-a-wooden-cutting-board",
+      "title": "How to Care for a Wooden Cutting Board (Oil, Wash, and Repair)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 821,
+      "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "best-carbon-steel-pan",
       "title": "How to Choose a Carbon Steel Pan: A Buying Framework",
       "published": "2026-12-21",
@@ -164,12 +194,52 @@
       "hasSources": true
     },
     {
+      "slug": "how-to-clean-a-cast-iron-skillet",
+      "title": "How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 936,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "how-to-clean-stainless-steel-pans",
       "title": "How to Clean Stainless Steel Pans (Without Scratching Them)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
       "words": 1027,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-deglaze-a-pan",
+      "title": "How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 861,
+      "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-hold-a-knife",
+      "title": "How to Hold a Knife Properly (The Pinch Grip, Explained)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 778,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-make-a-cast-iron-pan-non-stick",
+      "title": "How to Make a Cast Iron Pan Non-Stick (For Real, Not by Magic)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 839,
+      "category": "cast-iron",
       "hasImage": true,
       "hasSources": true
     },
@@ -214,6 +284,26 @@
       "hasSources": true
     },
     {
+      "slug": "how-to-sharpen-a-knife-without-a-whetstone",
+      "title": "How to Sharpen a Knife Without a Whetstone (What Actually Works)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 888,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-sharpen-a-serrated-knife",
+      "title": "How to Sharpen a Serrated Knife (Without Wrecking the Teeth)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 883,
+      "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "how-to-store-kitchen-knives",
       "title": "How to Store Kitchen Knives So the Edges Stay Sharp",
       "published": "2026-12-21",
@@ -250,6 +340,16 @@
       "updated": "2026-12-21",
       "words": 1145,
       "category": "knives",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-tell-if-cast-iron-is-ruined",
+      "title": "How to Tell If Cast Iron Is Ruined (And What Can Be Saved)",
+      "published": "2026-12-21",
+      "updated": "2026-12-21",
+      "words": 888,
+      "category": "care-repair",
       "hasImage": true,
       "hasSources": true
     },
