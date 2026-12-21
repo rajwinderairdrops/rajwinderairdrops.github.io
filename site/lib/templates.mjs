@@ -415,6 +415,15 @@ export function gearBlock(post, gear) {
     return `${dest}&tag=${encodeURIComponent(prog.tag)}&ascsubtag=${encodeURIComponent(post.slug)}`;
   };
 
+  const fk = gear.programs?.earnkaro_flipkart;
+  const fkQuery = items[0]?.query || items[0]?.name || post.primary_keyword || '';
+  const fkHref = fk?.affid && fkQuery
+    ? `${fk.base}?q=${encodeURIComponent(fkQuery)}&affid=${encodeURIComponent(fk.affid)}&affExtParam2=${encodeURIComponent(fk.earnkaro_id || '')}`
+    : '';
+  const flipkartRow = fkHref
+    ? `<p class="gear__alt">Prefer Flipkart? <a href="${esc(fkHref)}" rel="sponsored nofollow noopener" target="_blank">Search ${esc(fkQuery)} on Flipkart</a>.</p>`
+    : '';
+
   return `<section class="gear" aria-labelledby="gear-title">
   <h2 id="gear-title" class="gear__title">Gear for this job</h2>
   <p class="gear__note">${esc(gear.disclosure)} <a href="/affiliate-disclosure/">Full disclosure</a>.</p>
@@ -428,6 +437,7 @@ export function gearBlock(post, gear) {
       )
       .join('\n    ')}
   </ul>
+  ${flipkartRow}
 </section>`;
 }
 

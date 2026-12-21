@@ -70,5 +70,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:38:54+00:00",
+    "message": "affiliate: per-article click tracking and a URL override layer\n\nTwo changes that make real affiliate URLs a data edit instead of 81 article edits.\n\ndata/affiliate-links.json is merged over affiliates.json at build time. Any\nquery or product name present there replaces the generated Amazon search link\nwith a tracked URL, in both inline gear links and the gear block. Verified with\na temporary override: 2 links rewritten, then reverted to 0.\n\nAmazon links now carry ascsubtag=<article-slug>, so the Associates report shows\nwhich article produced a click. 13 links on a typical article.\n\npromotion/AFFILIATE-LINKS-WANTED.md lists the 30 most-used product queries, so\npasting thirty URLs covers most of the site's affiliate surface.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]

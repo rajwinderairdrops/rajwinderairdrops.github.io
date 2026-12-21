@@ -32,7 +32,10 @@ If a product is included only because it is popular, the article says that too.
 ## Programmes we participate in
 
 - **Amazon Associates** — as an Amazon Associate we earn from qualifying purchases.
+- **Flipkart, through EarnKaro** — some gear sections offer a Flipkart search link as an alternative to Amazon. If you buy through it we may earn a commission.
 - Other programmes are added here before their links go live.
+
+A link carrying `rel="sponsored"` is an affiliate link. Links without it are not.
 
 ## Sponsored content
 

@@ -30,6 +30,15 @@
       "label": "EarnKaro",
       "shared_by": "5873728",
       "note": "EarnKaro has no URL-based link conversion: /redirect, /earn, /deals and /search all 404 or 307. Links are minted per deal inside their app, so 255 products would mean 255 manual conversions. Not usable programmatically."
+    },
+    "earnkaro_flipkart": {
+      "label": "Flipkart via EarnKaro",
+      "base": "https://www.flipkart.com/search",
+      "query_param": "q",
+      "affid": "rohanpouri",
+      "earnkaro_id": "5873728",
+      "sample_link": "https://fktr.in/PCx7rKn",
+      "note": "affid and affExtParam2 are the Flipkart tracking parameters seen in the EarnKaro share link fktr.in/PCx7rKn, which resolves to dl.flipkart.com/?affid=rohanpouri&affExtParam2=5873728. The parameters survive on any flipkart.com/search URL (verified 200), but commission attribution is unconfirmed until a click shows up in the EarnKaro dashboard."
     }
   },
   "active_program": "amazon",

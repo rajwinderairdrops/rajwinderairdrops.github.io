@@ -464,6 +464,9 @@ html[data-theme="dark"] .newsletter { background: #0b0908; }
 .gear__title { margin: 0 0 .5rem; font-size: 1.05rem; }
 .gear__note { margin: 0 0 1rem; font-size: .82rem; line-height: 1.5; color: var(--muted); }
 .gear__note a { color: var(--accent-ink); }
+.gear__alt { margin: 1rem 0 0; padding-top: .85rem; border-top: 1px dashed var(--line);
+  font-size: .87rem; color: var(--muted); }
+.gear__alt a { color: var(--accent-ink); font-weight: 600; }
 .gear__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
 .gear__item { display: flex; flex-direction: column; gap: .15rem; }
 .gear__link {
