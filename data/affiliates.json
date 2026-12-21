@@ -247,5 +247,12 @@
         "query": "heat resistant oven gloves"
       }
     ]
+  },
+  "store_links": {
+    "flipkart": {
+      "url": "https://fktr.in/nly8wM3",
+      "label": "Shop kitchen gear on Flipkart",
+      "note": "Owner-supplied EarnKaro share link. Resolves to dl.flipkart.com with affid=rohanpouri&affExtParam2=5873728. Kept as the owner's exact link so attribution is whatever EarnKaro issued, rather than parameters we reconstructed."
+    }
   }
 }

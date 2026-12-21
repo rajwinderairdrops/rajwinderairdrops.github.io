@@ -44,7 +44,7 @@ function write(relPath, contents) {
 
 function page({ title, description, path: p, content, bodyClass = '', image, type, noindex, extraLd, showNewsletter = true }) {
   const head = seoHead({ config, title, description, path: p, image, type, noindex, extraLd });
-  return layout({ config, head, content, bodyClass, currentPath: p, showNewsletter });
+  return layout({ config, head, content, bodyClass, currentPath: p, showNewsletter, affiliates: AFFILIATES });
 }
 
 /* ------------------------------------------------------------------ home */
@@ -257,7 +257,7 @@ posts.forEach((post, idx) => {
       { label: post.title, href: `/${post.slug}/` },
     ],
   });
-  write(`/${post.slug}/index.html`, layout({ config, head, content, bodyClass: 'article', currentPath: `/${post.slug}/` }));
+  write(`/${post.slug}/index.html`, layout({ config, head, content, bodyClass: 'article', currentPath: `/${post.slug}/`, affiliates: AFFILIATES }));
 });
 
 /* ---------------------------------------------------------- categories */

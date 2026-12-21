@@ -195,6 +195,18 @@ function themeVars(config) {
   return decl.length ? `<style>:root{${decl.join(';')}}</style>` : '';
 }
 
+function footerStore(affiliates) {
+  const links = affiliates?.store_links;
+  if (!links) return '';
+  const rows = Object.values(links)
+    .filter((l) => l?.url)
+    .map(
+      (l) =>
+        ` <a href="${esc(l.url)}" rel="sponsored nofollow noopener" target="_blank">${esc(l.label)}</a>.`,
+    );
+  return rows.length ? ` We also earn from qualifying purchases at partner stores.${rows.join('')}` : '';
+}
+
 export function layout({
   config,
   head,
@@ -202,6 +214,7 @@ export function layout({
   content,
   currentPath = '',
   showNewsletter = true,
+  affiliates = null,
 }) {
   const year = new Date().getFullYear();
   const siteLd = jsonLd({
@@ -312,7 +325,7 @@ ${newsletter}
   </div>
   <div class="wrap footer__legal">
     <p>&copy; ${year} ${esc(config.publisher.legalName)}. All rights reserved.</p>
-    <p>As an Amazon Associate we earn from qualifying purchases.</p>
+    <p>As an Amazon Associate we earn from qualifying purchases.${footerStore(affiliates)}</p>
   </div>
 </footer>
 ${config.features.search ? searchOverlay() : ''}
@@ -420,8 +433,16 @@ export function gearBlock(post, gear) {
   const fkHref = fk?.affid && fkQuery
     ? `${fk.base}?q=${encodeURIComponent(fkQuery)}&affid=${encodeURIComponent(fk.affid)}&affExtParam2=${encodeURIComponent(fk.earnkaro_id || '')}`
     : '';
-  const flipkartRow = fkHref
-    ? `<p class="gear__alt">Prefer Flipkart? <a href="${esc(fkHref)}" rel="sponsored nofollow noopener" target="_blank">Search ${esc(fkQuery)} on Flipkart</a>.</p>`
+  const storeLink = gear.store_links?.flipkart;
+  const storeRow = storeLink?.url
+    ? ` or <a href="${esc(storeLink.url)}" rel="sponsored nofollow noopener" target="_blank">browse the whole kitchen range on Flipkart</a>`
+    : '';
+  const flipkartRow = fkHref || storeRow
+    ? `<p class="gear__alt">Prefer Flipkart?${
+        fkHref
+          ? ` <a href="${esc(fkHref)}" rel="sponsored nofollow noopener" target="_blank">Search ${esc(fkQuery)} on Flipkart</a>`
+          : ''
+      }${fkHref && storeRow ? storeRow : storeRow.replace(/^ or /, ' ')}.</p>`
     : '';
 
   return `<section class="gear" aria-labelledby="gear-title">
