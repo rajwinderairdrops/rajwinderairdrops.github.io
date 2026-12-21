@@ -30,12 +30,6 @@ products:
   - name: "Leather strop"
     why: "Removes the last of the burr and polishes the apex."
     query: "leather knife strop"
-  - name: "Naniwa Chosera 1000"
-    why: "A step up in speed and feel once the basics are comfortable."
-    query: "naniwa chosera 1000 whetstone"
-  - name: "Stone pond or tray"
-    why: "Water stones need soaking, and a tray keeps the worktop dry."
-    query: "whetstone soaking tray"
 image_alt: "A whetstone, honing rod, angle guide and strop laid out as a sharpening kit"
 seo_title: "Best Knife Sharpening Kit for Beginners"
 sources:
@@ -139,7 +133,7 @@ That routine is what professional kitchens do, and it costs one stone and one ro
 
 Upgrade the stone when the current one dishes faster than you want to flatten it, or when you want a faster cut. A {{gear:naniwa chosera 1000 whetstone|Naniwa Chosera 1000}} is the usual next step: faster, harder, and it stays flatter longer.
 
-A {{gear:whetstone soaking tray|soaking tray}} is a small quality-of-life purchase that keeps water off the worktop.
+A {{gear:whetstone holder|soaking tray}} is a small quality-of-life purchase that keeps water off the worktop.
 
 ## What it costs
 

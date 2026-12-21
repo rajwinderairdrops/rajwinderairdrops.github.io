@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "9-Inch & 12-Inch 304 Stainless Steel Kitchen Tongs"
+    why: "The tool for a hot pan."
+    query: "stainless steel kitchen tongs"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "The one product that removes stainless discolouration."
+    query: "bar keepers friend cleanser"
+  - name: "Digital Infrared Thermometer Gun for Cooking"
+    why: "Stainless gives no visual cue - measure it."
+    query: "infrared thermometer cooking"
+  - name: "SOFTSPUN Microfiber Cleaning Cloths"
+    why: "Streak-free drying, no lint in the pan."
+    query: "lint free cloths kitchen"
+  - name: "Dynore Premium Stainless Steel Andhra Dosa Palta Turner – Traditional "
+    why: "Lifts fond without scratching through the base."
+    query: "stainless steel spatula flat"
 image_alt: "Water drops beading and skating in a preheated stainless steel pan"
 seo_title: "Why Food Sticks to Stainless Steel Pans and How to Stop It"
 sources:
@@ -66,7 +82,7 @@ Both depend on temperature. A cold pan gives you neither, which is why the same 
 | Forms beads that skate and merge | Ready | Add fat now |
 | Vapourises instantly with a sharp hiss | Too hot | Lower heat, wait 30 seconds |
 
-When the beads skate, the metal is well above 100 °C and the surface is uniformly hot. Add your fat, let it shimmer, then add dry food.
+When the beads skate, the metal is well above 100 °C (212°F) and the surface is uniformly hot. Add your fat, let it shimmer, then add dry food.
 
 This test is the single most useful habit in stainless cooking. It works on any bare metal pan, including carbon steel.
 

@@ -70,4 +70,4 @@ Affiliate links are disclosed at the top of any article that contains them. Adve
 
 ## Contact
 
-Questions, corrections, or complaints: [hello@honeandseason.com](mailto:hello@honeandseason.com).
+Questions, corrections, or complaints: [tlatest58@gmail.com](mailto:tlatest58@gmail.com).

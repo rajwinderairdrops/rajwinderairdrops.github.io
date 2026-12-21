@@ -12,12 +12,6 @@ status: "published"
 featured: true
 affiliate: true
 products:
-  - name: "Victorinox Fibrox 20cm chef's knife"
-    why: "The one knife most cooking actually needs, and cheap enough to replace."
-    query: "victorinox fibrox 20cm chefs knife"
-  - name: "Victorinox Fibrox paring knife 10cm"
-    why: "The second knife: in-hand work, peeling, small precision cuts."
-    query: "victorinox fibrox paring knife 10cm"
   - name: "Serrated bread knife 21cm"
     why: "The third knife. Nothing else cuts bread without crushing it."
     query: "serrated bread knife 21cm"
@@ -94,7 +88,7 @@ A 20cm blade fits most boards and most hands. Longer is better only if your boar
 
 ### 2. Paring knife, 9-10cm
 
-For work done in the hand: peeling, hulling, trimming, coring. A {{gear:victorinox fibrox paring knife 10cm|10cm paring knife}} with the same handle as the chef's knife is the practical pairing.
+For work done in the hand: peeling, hulling, trimming, coring. A {{gear:3 piece kitchen knife set|10cm paring knife}} with the same handle as the chef's knife is the practical pairing.
 
 People underestimate this knife. It is used constantly and it costs almost nothing.
 

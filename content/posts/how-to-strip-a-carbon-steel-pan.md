@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "Clears discolouration and burnt patches."
+    query: "bar keepers friend cleanser"
+  - name: "Vi-Jon Inc. S0883 Mineral Oil 16 oz"
+    why: "The maintenance coat after every wash."
+    query: "food grade mineral oil"
+  - name: "Sandcastle Wet/Dry Waterproof Sandpaper – 14 Sheets Assorted Grit (150"
+    why: "For pitting and heavy rust before reseasoning."
+    query: "sandpaper 220 320 grit"
+  - name: "Deve Herbes Pure Camellia Oil (Camellia kissi) | Cold Pressed | Natura"
+    why: "Food-safe oil that will not go tacky."
+    query: "camellia oil knife"
+  - name: "Alabrocon Steel Wool Fill Fabric DIY Kit"
+    why: "Removes rust without gouging the surface."
+    query: "steel wool coarse"
+  - name: "SOFTSPUN Microfiber Cleaning Cloths"
+    why: "Leaves no fibres in the oil film."
+    query: "lint free cloths kitchen"
 image_alt: "A carbon steel pan with its seasoning removed showing bare grey steel"
 seo_title: "How to Strip a Carbon Steel Pan (And Start Over)"
 sources:
@@ -154,7 +173,7 @@ Expect a rebuilt pan to improve noticeably over the first two weeks of cooking. 
 The advantage of a full strip is that you control every layer. Three habits make the rebuild stronger than the original seasoning:
 
 1. **Apply thinner layers than feels sensible.** Wipe the oil off after applying it.
-2. **Heat higher than you think.** 240°C in the oven, or until the oil just smokes on the hob.
+2. **Heat higher than you think.** 240°C (464°F) in the oven, or until the oil just smokes on the hob.
 3. **Cook fatty, non-acidic food for the first week.** Eggs, pancakes, fried rice, seared meat. No tomatoes, no vinegar, no simmering.
 
 A pan rebuilt this way typically outperforms one that was seasoned hastily when new, because the layers are uniform and fully polymerised rather than thick and partly set.

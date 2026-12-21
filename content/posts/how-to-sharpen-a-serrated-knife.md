@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Cuisinart C55-12PCER1 Advantage Color Collection 12-Piece Knife Set Bl"
+    why: "Serrated teeth chip against anything hard."
+    query: "knife blade guard set"
+  - name: "GRÄWE Stainless Steel Bread"
+    why: "The reference shape for a serrated edge."
+    query: "serrated bread knife 21cm"
+  - name: "Green Elephant Knife Sharpening Rod"
+    why: "For light realignment between sharpenings."
+    query: "ceramic honing rod fine"
+  - name: "SHARPAL 204N Leather Strop (Genuine Cowhide) 8' x 3' Kit with 2 Oz. Po"
+    why: "Cleans up the flat side of each tooth."
+    query: "leather knife strop"
+  - name: "Amtech Am-Tech Diamond Sharpening File 2-Sided"
+    why: "The right tool for scalloped teeth."
+    query: "diamond sharpening file fine"
 image_alt: "A serrated bread knife with a sharpening rod held against the scalloped edge"
 seo_title: "How to Sharpen a Serrated Knife: Rod and Stone Methods"
 sources:

@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Flat Bottom Carbon Steel Wok Pan - Authentic Hand Hammered Woks and St"
+    why: "Hammered surface holds seasoning better than smooth steel."
+    query: "hand hammered carbon steel wok 32cm"
+  - name: "Carbon Steel Wok Pan"
+    why: "Sits flat on induction and ceramic."
+    query: "flat bottom carbon steel wok"
+  - name: "Wok Utensils for Carbon Steel"
+    why: "The only spatula a wok needs."
+    query: "carbon steel wok spatula metal"
+  - name: "TriPro Triply Stainless Steel 32cm (6.2L) Deep Kadai with Stainless St"
+    why: "Turns the wok into a steamer."
+    query: "wok lid 32cm"
+  - name: "Cuisinart CTG-BAM-BB GreenGourmet Bamboo Basting Brush"
+    why: "Cleans without stripping the patina."
+    query: "bamboo wok brush"
 image_alt: "A carbon steel wok being heated with a thin film of oil on the interior"
 seo_title: "How to Season a Wok: Carbon Steel, Step by Step"
 sources:

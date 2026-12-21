@@ -18,9 +18,6 @@ products:
   - name: "Lodge 26cm skillet with lid"
     why: "The size most recipes assume, and light enough to handle daily."
     query: "lodge cast iron skillet with lid 26cm"
-  - name: "Universal glass lid, 30cm"
-    why: "Cheaper than a cast iron lid, and you can see through it."
-    query: "universal glass lid 30cm"
   - name: "Silicone lid"
     why: "For resting and storing, not for the oven."
     query: "silicone pan lid 30cm"
@@ -99,7 +96,7 @@ See [cast iron Dutch oven](/cast-iron-dutch-oven/) for the other side of that co
 
 **Matching cast iron lid.** Heavy, seals well, oven-safe to any temperature, and hot to handle. The best option for baking and braising, and the heaviest.
 
-**Universal glass lid.** Cheap, lets you see what is happening, oven-safe to roughly 200°C. Good for hob cooking, not for high-heat baking. It will not seal as well.
+**Universal glass lid.** Cheap, lets you see what is happening, oven-safe to roughly 200°C (392°F). Good for hob cooking, not for high-heat baking. It will not seal as well.
 
 **Silicone lid.** For resting and storing only. Not for heat.
 
@@ -113,7 +110,7 @@ For a cast iron lid, a {{gear:dutch oven lid lifter|lid lifter}} is a small purc
 
 **If you are buying new:** a {{gear:lodge cast iron skillet with lid 30cm|30cm lidded skillet}} gives a wide browning surface and enough room for a small loaf or a pan pizza.
 
-**If you want to spend less:** a {{gear:universal glass lid 30cm|universal glass lid}} covers hob braises and costs a fraction. It will not survive high-heat baking.
+**If you want to spend less:** a {{gear:silicone pan lid 30cm|universal glass lid}} covers hob braises and costs a fraction. It will not survive high-heat baking.
 
 **If you only need to stop splatter:** a splatter guard does that better than a lid, because it lets steam out.
 

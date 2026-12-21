@@ -15,9 +15,6 @@ products:
   - name: "King 1000/6000 combination stone"
     why: "Two grits, one stone. The standard beginner purchase."
     query: "king 1000 6000 combination whetstone"
-  - name: "Naniwa Chosera 1000"
-    why: "Faster and harder than King; stays flatter longer."
-    query: "naniwa chosera 1000 whetstone"
   - name: "Diamond plate 400/1000"
     why: "Stays flat, cuts any steel, works without soaking."
     query: "diamond sharpening plate 400 1000"
@@ -27,9 +24,9 @@ products:
   - name: "Stone holder"
     why: "A stable stone is the difference between an edge and a cut."
     query: "whetstone holder non slip base"
-  - name: "Soaking tray"
-    why: "Water stones need 5-15 minutes of soaking."
-    query: "whetstone soaking tray"
+  - name: "SHARPAL 160H 2PCS 2-in-1 Whetstone and Sharpening Stone Holder&Storage"
+    why: "A stone that slides is a cut waiting to happen."
+    query: "whetstone holder"
 image_alt: "A water stone, a diamond plate and a flattening stone on a worktop"
 seo_title: "Knife Sharpening Stone: Grit, Size, Type"
 sources:
@@ -139,7 +136,7 @@ Water stones need 5-15 minutes submerged. The test: when you take it out, the su
 
 Do not store a water stone permanently submerged — it degrades the binder.
 
-A {{gear:whetstone soaking tray|soaking tray}} keeps the worktop dry and makes the habit easy.
+A {{gear:whetstone holder|soaking tray}} keeps the worktop dry and makes the habit easy.
 
 Diamond plates and oil stones need no soaking.
 

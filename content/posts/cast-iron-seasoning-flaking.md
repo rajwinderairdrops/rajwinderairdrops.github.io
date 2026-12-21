@@ -18,9 +18,6 @@ products:
   - name: "Flaxseed oil (small bottle)"
     why: "The classic seasoning oil: hard film, but only in very thin coats."
     query: "flaxseed oil food grade"
-  - name: "Crisco / solid shortening"
-    why: "Forgiving for beginners; less prone to sticky patches than liquid oil."
-    query: "crisco shortening"
   - name: "Steel wool"
     why: "For stripping back to bare iron when the whole layer has failed."
     query: "steel wool coarse"
@@ -78,11 +75,11 @@ Do that four times rather than once with a thick coat.
 
 Oil needs to reach and hold its smoke point to polymerise. Below that, it just gets hot and stays greasy.
 
-Most ovens are off by 10-20°C. A setting of 230°C might be 210°C, and at 210°C many oils never fully cure.
+Most ovens are off by 10-20°C (50-68°F). A setting of 230°C (446°F) might be 210°C (410°F), and at 210°C (410°F) many oils never fully cure.
 
 **The sign:** a surface that is dark but soft, tacky when warm, and comes off on a paper towel.
 
-**The fix:** use an {{gear:oven thermometer stainless|oven thermometer}} to confirm the real temperature, bake at 230-250°C for a full hour, and let the pan cool completely in the oven.
+**The fix:** use an {{gear:oven thermometer stainless|oven thermometer}} to confirm the real temperature, bake at 230-250°C (446-482°F) for a full hour, and let the pan cool completely in the oven.
 
 Cooling slowly matters. Pulling a pan out hot and putting it on a cold surface can crack the film.
 
@@ -131,7 +128,7 @@ Long tomato simmers belong in stainless or enamel. A quick deglaze is fine.
 1. **Scrub.** Warm water, stiff brush, and a {{gear:cast iron chainmail scrubber|chainmail scrubber}} for the loose material. Do not strip the whole pan unless most of it is failing.
 2. **Dry completely** on the hob over medium heat, two minutes, until no moisture remains.
 3. **Oil thin.** A few drops, wiped over the whole surface with a {{gear:lint free cloths kitchen|lint-free cloth}}, then wiped again to remove the excess.
-4. **Bake at 230-250°C** upside down for one hour, with foil on the rack below.
+4. **Bake at 230-250°C (446-482°F)** upside down for one hour, with foil on the rack below.
 5. **Cool in the oven.** Do not rush this.
 6. **Repeat three more times.** Four thin coats beat one thick one, every time.
 
@@ -151,7 +148,7 @@ Full method in [how to strip and reseason cast iron](/how-to-strip-and-reseason-
 ## Preventing it next time
 
 - Always wipe oil off after applying it. The pan should look dry, not shiny.
-- Season at a real 230°C+, confirmed with a thermometer.
+- Season at a real 230°C (446°F)+, confirmed with a thermometer.
 - Use grapeseed, canola or shortening rather than flaxseed or olive oil.
 - Do not simmer acid for more than a few minutes.
 - Dry on the hob after every wash.

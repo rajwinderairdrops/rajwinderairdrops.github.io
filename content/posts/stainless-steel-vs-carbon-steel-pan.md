@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Lodge Lodge L2SP3 Cast Iron Dutch Oven With Lid"
+    why: "Where cast iron earns its place most clearly."
+    query: "lodge cast iron dutch oven"
+  - name: "Carbon Steel Wok Pan"
+    why: "Lighter than cast iron, same browning."
+    query: "flat bottom carbon steel wok"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The default cast iron pan for comparison."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "Either pan needs this eventually."
+    query: "bar keepers friend cleanser"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Because pan claims are only testable with a thermometer."
+    query: "oven thermometer stainless"
 image_alt: "A stainless steel pan and a carbon steel pan side by side on a hob"
 seo_title: "Stainless Steel vs Carbon Steel Pans: Full Comparison"
 sources:

@@ -8,7 +8,7 @@ We read everything, and we answer corrections first.
 
 ## Corrections and factual errors
 
-Email **[hello@honeandseason.com](mailto:hello@honeandseason.com)** with:
+Email **[tlatest58@gmail.com](mailto:tlatest58@gmail.com)** with:
 
 - the page URL
 - the sentence you believe is wrong

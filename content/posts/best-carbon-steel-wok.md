@@ -18,9 +18,6 @@ products:
   - name: "Flat-bottom carbon steel wok 30cm"
     why: "The practical choice for electric, ceramic and induction hobs."
     query: "flat bottom carbon steel wok 30cm"
-  - name: "Wok ring / stand"
-    why: "Stops a round-bottom wok tipping on a flat hob."
-    query: "wok ring stand gas hob"
   - name: "Wok spatula (metal)"
     why: "A thin metal chisel scrapes the wok clean; silicone cannot."
     query: "carbon steel wok spatula metal"
@@ -30,9 +27,6 @@ products:
   - name: "Long bamboo wok brush"
     why: "Cleans without stripping the seasoning."
     query: "bamboo wok brush"
-  - name: "Wok burner ring"
-    why: "Concentrates a domestic flame where a wok needs it."
-    query: "wok burner ring adapter"
 image_alt: "A hand-hammered carbon steel wok on a gas hob with a metal spatula"
 seo_title: "Best Carbon Steel Wok: What to Look For"
 sources:
@@ -160,7 +154,7 @@ A wok left wet rusts overnight. See [how to clean a carbon steel pan](/how-to-cl
 
 ## What to avoid
 
-**Non-stick woks.** Coatings fail above 260°C, and wok cooking is above that. They also cannot be seasoned.
+**Non-stick woks.** Coatings fail above 260°C (500°F), and wok cooking is above that. They also cannot be seasoned.
 
 **Aluminium woks.** React with acid, dent easily, and do not hold seasoning.
 

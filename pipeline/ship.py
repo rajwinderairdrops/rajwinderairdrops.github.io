@@ -87,6 +87,9 @@ def main() -> int:
         run(["git", "-c", f"user.name={GIT_NAME}", "-c", f"user.email={GIT_EMAIL}",
              "commit", "-m", message])
         run(["git", "push", "pages", "main"])
+        # The pages remote only carries the built site. Without this the source
+        # repo silently falls behind and the markdown exists in one place.
+        run(["git", "push", "origin", "main"], check=False)
     else:
         print("\nNothing to commit; deploy step skipped.")
 

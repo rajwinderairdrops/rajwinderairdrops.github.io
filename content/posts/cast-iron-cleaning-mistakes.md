@@ -27,9 +27,6 @@ products:
   - name: "Food-safe mineral oil"
     why: "For the outside of the pan and the handle."
     query: "food grade mineral oil"
-  - name: "Silicone handle cover"
-    why: "The handle after drying on the hob is the hottest thing in the kitchen."
-    query: "cast iron skillet handle cover silicone"
   - name: "Rust eraser"
     why: "Takes surface rust off without a full strip."
     query: "rust eraser for cast iron"
@@ -83,17 +80,17 @@ A {{gear:lint free cloths kitchen|lint-free cloth}} helps, because lint stuck in
 
 **What happens:** oil pools in the low spots. The pooled oil does not fully polymerise — it stays tacky, then goes rancid, then flakes off in patches. The result is a blotchy, sticky surface that grabs food.
 
-**Instead:** apply oil, then wipe it off as if you made a mistake. The layer left behind is the right thickness. Bake at 230°C for an hour, upside down, with foil underneath.
+**Instead:** apply oil, then wipe it off as if you made a mistake. The layer left behind is the right thickness. Bake at 230°C (446°F) for an hour, upside down, with foil underneath.
 
 Thin coats repeated four times beat one thick coat every time.
 
 ## 4. Seasoning at too low a temperature
 
-**What people do:** bake at 180°C for 30 minutes.
+**What people do:** bake at 180°C (356°F) for 30 minutes.
 
 **What happens:** the oil softens and spreads but does not polymerise into a hard layer. The pan comes out greasy rather than glossy.
 
-**Instead:** 230-250°C for an hour. Oil needs to reach its smoke point and stay there to form the hard, bonded layer. Anything below that is just hot oil.
+**Instead:** 230-250°C (446-482°F) for an hour. Oil needs to reach its smoke point and stay there to form the hard, bonded layer. Anything below that is just hot oil.
 
 ## 5. Scrubbing with steel wool every time
 
@@ -117,7 +114,7 @@ There is no version of this that ends well. Never.
 
 **What people do:** finish searing, then run the pan under the tap.
 
-**What happens:** thermal shock. Cast iron is brittle; a sudden temperature difference of 200°C can crack it. Even when it does not crack, the seasoning lifts where the cold water hit.
+**What happens:** thermal shock. Cast iron is brittle; a sudden temperature difference of 200°C (392°F) can crack it. Even when it does not crack, the seasoning lifts where the cold water hit.
 
 **Instead:** let it cool for five minutes, or deglaze deliberately with a small amount of warm liquid while it is still hot. See [how to deglaze a pan](/how-to-deglaze-a-pan/).
 
@@ -171,7 +168,7 @@ Three to five minutes, once per use. That is the entire maintenance cost of cast
 - **Metallic taste:** acid damage. Reseason.
 - **White chalky spots:** hard water minerals. Scrub with vinegar, rinse, dry, oil.
 
-The {{gear:food grade mineral oil|mineral oil}} is for the outside and the handle, which never get hot enough to season themselves. A {{gear:cast iron skillet handle cover silicone|handle cover}} prevents the burn from a handle you have just dried on the hob.
+The {{gear:food grade mineral oil|mineral oil}} is for the outside and the handle, which never get hot enough to season themselves. A {{gear:cut resistant glove kitchen|handle cover}} prevents the burn from a handle you have just dried on the hob.
 
 ## The short version
 
@@ -195,6 +192,6 @@ If your pan looks patchy and brown rather than black, it is under-seasoned, not 
 
 If you left the pan soaking overnight, the damage is usually superficial.
 
-Scrub off any loose black, dry on the hob until fully dry, then apply two thin oil coats and bake at 230°C for an hour. The rust that formed overnight is surface rust and comes off with a rust eraser.
+Scrub off any loose black, dry on the hob until fully dry, then apply two thin oil coats and bake at 230°C (446°F) for an hour. The rust that formed overnight is surface rust and comes off with a rust eraser.
 
 The pan is fine. Cast iron is far more forgiving of a bad night than people fear; it is the repeated habits that cause real damage.

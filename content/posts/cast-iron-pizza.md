@@ -21,12 +21,12 @@ products:
   - name: "Digital kitchen scale"
     why: "Dough is a ratio. Grams beat cups for consistency."
     query: "digital kitchen scale 5kg"
-  - name: "Pizza cutter"
-    why: "Cuts through a crisp pan crust without dragging the toppings."
-    query: "pizza cutter wheel stainless"
-  - name: "Low-moisture mozzarella"
-    why: "Melts without flooding the base, which is the usual cause of a soggy centre."
-    query: "low moisture mozzarella block"
+  - name: "Cast Iron Cleaner kit"
+    why: "Stiff enough to clean, soft enough to leave the seasoning."
+    query: "cast iron scrub brush stiff"
+  - name: "Lodge Rust Eraser"
+    why: "Takes surface rust off without a full strip."
+    query: "rust eraser for cast iron"
 recipe:
   name: "Cast Iron Skillet Pizza"
   category: "Main"
@@ -73,7 +73,7 @@ faq:
     a: "Usually wet sauce, too much cheese, or dough that has not rested. Drain the sauce and use less than you think."
 ---
 
-A home oven tops out around 250-275°C. A pizza oven runs at 450°C. That gap is why home pizza usually disappoints.
+A home oven tops out around 250-275°C (482-527°F). A pizza oven runs at 450°C (842°F). That gap is why home pizza usually disappoints.
 
 Cast iron closes some of it. A heavy pan stores heat and keeps delivering it to the base after the dough goes in, which is the job a pizza stone does — except the pan also holds oil, which fries the bottom edge crisp.
 

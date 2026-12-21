@@ -90,7 +90,7 @@ That is 75% hydration, which is wet. The dough will look wrong — shaggy, stick
 
 **1. Mix.** Combine everything in a bowl. Stir with a spoon until no dry flour remains, about 30 seconds. Do not knead.
 
-**2. Rest.** Cover with a plate or cling film. Leave 12-18 hours at room temperature, roughly 18-21°C.
+**2. Rest.** Cover with a plate or cling film. Leave 12-18 hours at room temperature, roughly 18-21°C (64-70°F).
 
 The dough is ready when the surface is bubbly and it has roughly doubled. In a cold kitchen this takes longer; in a hot one, shorter. Time is a guide, appearance is the test.
 
@@ -98,11 +98,11 @@ The dough is ready when the surface is bubbly and it has roughly doubled. In a c
 
 **4. Second rise.** Put it on parchment, cover, and rest 1-2 hours.
 
-**5. Preheat.** Put the Dutch oven, lid on, into the oven at 230°C for at least 30 minutes. This is not optional. Cold dough in a warm pot gives a flat loaf.
+**5. Preheat.** Put the Dutch oven, lid on, into the oven at 230°C (446°F) for at least 30 minutes. This is not optional. Cold dough in a warm pot gives a flat loaf.
 
 **6. Bake covered.** Lower the dough into the hot pot using the parchment as a sling. Lid on. 30 minutes.
 
-**7. Bake uncovered.** Lid off. 15-20 minutes, until the crust is dark — darker than looks right. The internal temperature should read 95-99°C.
+**7. Bake uncovered.** Lid off. 15-20 minutes, until the crust is dark — darker than looks right. The internal temperature should read 95-99°C (203-210°F).
 
 **8. Cool.** At least one hour. Cutting hot bread ruins the crumb; the inside is still cooking.
 
@@ -138,7 +138,7 @@ That is the entire trick. It is why this recipe produces bakery-style results in
 
 ## Equipment that actually helps
 
-A {{gear:digital kitchen scale 5kg|digital scale}} removes the main source of variation. A {{gear:stainless steel bench scraper dough|bench scraper}} handles the wet dough without adding flour. {{gear:parchment paper baking sheets|Parchment}} is how you get the dough into a 230°C pot safely. An {{gear:instant read meat thermometer|instant-read thermometer}} tells you when the loaf is done.
+A {{gear:digital kitchen scale 5kg|digital scale}} removes the main source of variation. A {{gear:stainless steel bench scraper dough|bench scraper}} handles the wet dough without adding flour. {{gear:parchment paper baking sheets|Parchment}} is how you get the dough into a 230°C (446°F) pot safely. An {{gear:instant read meat thermometer|instant-read thermometer}} tells you when the loaf is done.
 
 The pot itself: a {{gear:lodge cast iron dutch oven 5.7l|5-6 litre cast iron Dutch oven}} is the standard choice. Enamel works too but chips if knocked. See [cast iron Dutch oven](/cast-iron-dutch-oven/) for what to look for.
 
@@ -190,6 +190,6 @@ A simple cross or a single long slash both work. Decorative patterns are for pho
 
 Bread is best the day it is baked. After that, the crust softens and the crumb stales.
 
-Freeze it whole or in slices, well wrapped, on the day it is baked. To revive, sprinkle with water and bake at 180°C for 8-10 minutes. The crust comes back surprisingly well.
+Freeze it whole or in slices, well wrapped, on the day it is baked. To revive, sprinkle with water and bake at 180°C (356°F) for 8-10 minutes. The crust comes back surprisingly well.
 
 Never store bread in the fridge — it stales faster at fridge temperature than at room temperature.

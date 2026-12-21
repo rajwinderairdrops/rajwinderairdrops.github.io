@@ -15,18 +15,18 @@ products:
   - name: "Infrared thermometer"
     why: "Reads the pan surface directly, which is the number that actually matters."
     query: "infrared thermometer cooking"
-  - name: "Lodge 10.25-inch skillet"
-    why: "A lighter pan responds faster, so heat control is easier to learn on."
-    query: "lodge 10.25 inch cast iron skillet"
-  - name: "Grapeseed oil"
-    why: "High smoke point, so it tolerates searing temperatures without burning."
-    query: "grapeseed oil high heat cooking"
-  - name: "Silicone handle cover"
-    why: "At 230C the handle is as hot as the pan and gives no warning."
-    query: "cast iron skillet handle cover silicone"
   - name: "Stiff nylon brush"
     why: "Cleans between temperature changes without stripping seasoning."
     query: "cast iron scrub brush stiff"
+  - name: "Katbite Unbleached Parchment Paper Sheets 200 Counts"
+    why: "Keeps a young seasoning intact under heat."
+    query: "parchment paper baking sheets"
+  - name: "INKBIRD Rubber Instant Read Meat Thermometer IHT-1P for Kitchen"
+    why: "Removes the guesswork from doneness."
+    query: "instant read meat thermometer"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Most ovens are 10-20C off the dial."
+    query: "oven thermometer stainless"
 image_alt: "An infrared thermometer reading the surface temperature of a cast iron skillet"
 seo_title: "Cast Iron Temperature Guide: Heat Settings by Task"
 sources:
@@ -65,14 +65,14 @@ You want the pan hot enough to brown, and the oil rated for that heat.
 
 | Task | Pan surface | How it looks |
 |---|---|---|
-| Eggs, pancakes | 150-170°C | Butter foams gently, no colour |
-| Sautéing onions | 170-190°C | Steady sizzle, slow browning |
-| Frying potatoes | 180-190°C | Active bubbling |
-| Searing meat | 200-230°C | Hard sizzle, faint smoke |
-| Blackening fish | 230-250°C | Light smoke, near-instant crust |
-| Baking cornbread | 220°C oven, pan preheated | Batter sizzles on contact |
+| Eggs, pancakes | 150-170°C (302-338°F) | Butter foams gently, no colour |
+| Sautéing onions | 170-190°C (338-374°F) | Steady sizzle, slow browning |
+| Frying potatoes | 180-190°C (356-374°F) | Active bubbling |
+| Searing meat | 200-230°C (392-446°F) | Hard sizzle, faint smoke |
+| Blackening fish | 230-250°C (446-482°F) | Light smoke, near-instant crust |
+| Baking cornbread | 220°C (428°F) oven, pan preheated | Batter sizzles on contact |
 
-Above 260°C, most oils are burning and seasoning starts to degrade. Nothing in home cooking needs that.
+Above 260°C (500°F), most oils are burning and seasoning starts to degrade. Nothing in home cooking needs that.
 
 ## Reading the pan without a thermometer
 
@@ -80,11 +80,11 @@ The water test is the fastest method and it is accurate enough.
 
 | Water behaviour | Approximate surface |
 |---|---|
-| Evaporates slowly, no sound | Under 120°C |
-| Sizzles and disappears | 120-160°C |
-| Sizzles and leaves a ring | 160-190°C |
-| Beads and skitters, then evaporates | 200°C+ |
-| Beads and skitters for several seconds | 230°C+ |
+| Evaporates slowly, no sound | Under 120°C (248°F) |
+| Sizzles and disappears | 120-160°C (248-320°F) |
+| Sizzles and leaves a ring | 160-190°C (320-374°F) |
+| Beads and skitters, then evaporates | 200°C (392°F)+ |
+| Beads and skitters for several seconds | 230°C (446°F)+ |
 
 The skittering is the Leidenfrost effect: the droplet sits on a layer of its own steam instead of touching the metal. That is the searing zone.
 
@@ -104,12 +104,12 @@ Three consequences:
 
 | Oil | Smoke point (approx) | Use |
 |---|---|---|
-| Butter | 150°C | Eggs, low-heat finishing |
-| Olive oil (extra virgin) | 190°C | Sautéing, not searing |
-| Rapeseed / canola | 205°C | General frying |
-| Grapeseed | 215°C | Searing |
-| Avocado | 270°C | High-heat searing |
-| Refined peanut | 230°C | Stir-frying |
+| Butter | 150°C (302°F) | Eggs, low-heat finishing |
+| Olive oil (extra virgin) | 190°C (374°F) | Sautéing, not searing |
+| Rapeseed / canola | 205°C (401°F) | General frying |
+| Grapeseed | 215°C (419°F) | Searing |
+| Avocado | 270°C (518°F) | High-heat searing |
+| Refined peanut | 230°C (446°F) | Stir-frying |
 
 Butter burns well below searing temperature. If a recipe says "sear in butter", it means sear in oil and add butter at the end.
 
@@ -165,6 +165,6 @@ Cast iron works on induction but heats unevenly compared with a clad pan, becaus
 
 Put a 30cm skillet on medium-high for five minutes. Water skitters. Add oil, wait ten seconds.
 
-The first steak goes in and the pan drops perhaps 30°C on contact. It recovers within a minute. If you add the second steak immediately, the pan drops again and both steaks steam instead of searing.
+The first steak goes in and the pan drops perhaps 30°C (86°F) on contact. It recovers within a minute. If you add the second steak immediately, the pan drops again and both steaks steam instead of searing.
 
 That is why the instruction is always "cook in batches". The pan needs a minute between batches to come back up, and cast iron takes that minute whether you want it to or not.

@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Coninx Magnetic Strip Knife 40 cm - Magnetic Knife Holder Made of Stai"
+    why: "Keeps edges off the worktop and out of a block."
+    query: "magnetic knife strip 40cm"
+  - name: "Aenllosi Hard Carrying Case Replacement for Work Sharp Knife & Tool Sh"
+    why: "The option that survives a bag."
+    query: "hard shell knife case"
+  - name: "Knife Roll"
+    why: "For moving knives without chipping them."
+    query: "canvas knife roll 8 slot"
+  - name: "Universal Knife Block Holder Without Knives for Kitchen Countertop"
+    why: "Holds odd sizes a fixed block will not."
+    query: "universal knife block empty slots"
+  - name: "Knife Guards"
+    why: "Stops the edge touching anything in the drawer."
+    query: "knife saya cover 21cm"
+  - name: "Deve Herbes Pure Camellia Oil (Camellia kissi) | Cold Pressed | Natura"
+    why: "Food-safe protection for carbon steel blades."
+    query: "camellia oil knife"
 image_alt: "A carbon steel knife blade with light rust spots being cleaned with a paste"
 seo_title: "How to Remove Rust From a Knife and Prevent It"
 sources:

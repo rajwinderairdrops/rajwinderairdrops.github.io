@@ -31,7 +31,7 @@ export const config = {
   publisher: {
     name: 'Hone & Season',
     legalName: 'Hone & Season',
-    email: 'hello@honeandseason.com',
+    email: 'tlatest58@gmail.com',
   },
   authors: [
     {

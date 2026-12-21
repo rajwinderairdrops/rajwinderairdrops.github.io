@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Carbon Steel Wok Pan"
+    why: "The shape that works on a domestic hob."
+    query: "flat bottom carbon steel wok"
+  - name: "Wok Utensils for Carbon Steel"
+    why: "Thin edge gets under food without scratching."
+    query: "carbon steel wok spatula metal"
+  - name: "TriPro Triply Stainless Steel 32cm (6.2L) Deep Kadai with Stainless St"
+    why: "For steaming and finishing off the heat."
+    query: "wok lid 32cm"
+  - name: "9-Inch & 12-Inch 304 Stainless Steel Kitchen Tongs"
+    why: "The tool you will reach for most."
+    query: "stainless steel kitchen tongs"
+  - name: "Cuisinart CTG-BAM-BB GreenGourmet Bamboo Basting Brush"
+    why: "Cleans a hot wok with water only."
+    query: "bamboo wok brush"
+  - name: "AGARO Silicone Spatula Set of 3"
+    why: "For eggs and anything delicate."
+    query: "silicone spatula baking"
 image_alt: "Two fried eggs sliding freely in a well seasoned carbon steel pan"
 seo_title: "Carbon Steel Pan for Eggs: Building a Non-Stick Surface"
 sources:
@@ -45,7 +64,7 @@ Two failure modes:
 
 **Thin seasoning.** A new pan has a layer measured in microns. It covers most of the surface but not all of it, and the gaps are where egg bonds.
 
-**Insufficient heat.** Egg protein binds at around 60–70°C. If the pan is not hot enough when the egg goes in, the protein has time to bond before the surface can release it. A hot pan causes the egg to set fast and release cleanly.
+**Insufficient heat.** Egg protein binds at around 60–70°C (140-158°F). If the pan is not hot enough when the egg goes in, the protein has time to bond before the surface can release it. A hot pan causes the egg to set fast and release cleanly.
 
 Most sticking is both at once: a new pan used at medium-low heat.
 
@@ -67,7 +86,7 @@ If your pan is new, the fastest route to an egg-ready surface is oven seasoning,
 1. Scrub the pan clean and dry it thoroughly.
 2. Coat the entire pan — inside, outside, handle if it is oven-safe — with a very thin film of high-smoke-point oil.
 3. Wipe off as much as you can with a dry cloth. What remains is the right thickness.
-4. Bake at 230–250°C for an hour, upside down so oil cannot pool.
+4. Bake at 230–250°C (446-482°F) for an hour, upside down so oil cannot pool.
 5. Let it cool in the oven.
 6. Repeat two or three times.
 
@@ -130,7 +149,7 @@ That is a property of the pan, not a flaw. Steel transfers heat quickly and unev
 
 ## Why low heat causes sticking
 
-Egg protein denatures and bonds to a surface at around 60–70°C. On a hot pan, the outside of the egg sets almost instantly and the steam beneath it lifts the egg free.
+Egg protein denatures and bonds to a surface at around 60–70°C (140-158°F). On a hot pan, the outside of the egg sets almost instantly and the steam beneath it lifts the egg free.
 
 On a cooler pan, the egg sits in contact with the metal for longer while it warms. That gives the protein time to bond to any exposed iron. The result is a thin layer of egg welded to the pan, which then tears when you try to move it.
 

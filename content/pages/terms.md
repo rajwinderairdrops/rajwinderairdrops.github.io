@@ -48,4 +48,4 @@ These terms are governed by the laws applicable at the operator's place of estab
 
 ## 10. Contact
 
-[hello@honeandseason.com](mailto:hello@honeandseason.com)
+[tlatest58@gmail.com](mailto:tlatest58@gmail.com)

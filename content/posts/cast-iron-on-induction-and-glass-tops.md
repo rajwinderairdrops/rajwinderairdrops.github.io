@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Lodge Lodge L2SP3 Cast Iron Dutch Oven With Lid"
+    why: "Heavy enough that induction holds a simmer."
+    query: "lodge cast iron dutch oven"
+  - name: "Silicone Universal Lid for Pots"
+    why: "For the pans that are not induction-ready."
+    query: "silicone pan lid 30cm"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "Flat, magnetic base, no hot spots on induction."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "Lidded cooking works on induction without a flame."
+    query: "lodge cast iron skillet with lid 30cm"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Induction dials are not temperature readouts."
+    query: "oven thermometer stainless"
 image_alt: "A cast iron skillet resting on an induction hob with the control panel visible"
 seo_title: "Cast Iron on Induction and Glass Tops: What to Know"
 sources:

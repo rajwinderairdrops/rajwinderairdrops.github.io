@@ -43,4 +43,4 @@ We do not currently publish sponsored posts. If that changes, sponsored content 
 
 ## Questions
 
-Email [hello@honeandseason.com](mailto:hello@honeandseason.com) if a link or a recommendation looks wrong. We would rather fix it than defend it.
+Email [tlatest58@gmail.com](mailto:tlatest58@gmail.com) if a link or a recommendation looks wrong. We would rather fix it than defend it.

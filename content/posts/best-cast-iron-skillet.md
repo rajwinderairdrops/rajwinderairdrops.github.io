@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Lodge Lodge L2SP3 Cast Iron Dutch Oven With Lid"
+    why: "For bread, stews and anything long and low."
+    query: "lodge cast iron dutch oven"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The size most recipes assume."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "A lid turns a skillet into a braiser."
+    query: "lodge cast iron skillet with lid 30cm"
+  - name: "Katbite Unbleached Parchment Paper Sheets 200 Counts"
+    why: "Stops dough sticking while seasoning is still young."
+    query: "parchment paper baking sheets"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Cast iron runs hotter than the dial says."
+    query: "oven thermometer stainless"
+  - name: "Digital Infrared Thermometer Gun for Cooking"
+    why: "Reads pan surface temperature in a second."
+    query: "infrared thermometer cooking"
 image_alt: "Three cast iron skillets of different sizes and surface finishes side by side"
 seo_title: "Best Cast Iron Skillet: How to Choose One That Lasts"
 sources:
@@ -115,7 +134,7 @@ Two pans — a 25cm and a 30cm — cover almost everything a home kitchen does.
 - **"Pre-seasoned with flaxseed"** as a premium feature; you will season it yourself anyway.
 - **A matching set** before you know which size you use.
 - **A lid** unless you will braise; cast iron lids are heavy and most pans work with a universal lid.
-- **A silicone handle cover** as an included extra; a {{gear:cast iron skillet handle cover silicone|handle cover}} costs very little bought separately.
+- **A silicone handle cover** as an included extra; a {{gear:cut resistant glove kitchen|handle cover}} costs very little bought separately.
 
 ## Checking a pan before you commit
 

@@ -107,11 +107,11 @@ Too little liquid and the base scorches before the meat is done. Too much and yo
 
 ## The temperature
 
-The oven, not the hob. 150°C.
+The oven, not the hob. 150°C (302°F).
 
 A domestic hob has hot spots and cycles. An oven holds a steady air temperature, and a heavy cast iron pot smooths out what variation remains.
 
-Inside the meat, the target is **90-95°C**. At that point collagen has converted and the meat pulls apart with a fork. Below 85°C it is still tough no matter how long you cook it.
+Inside the meat, the target is **90-95°C (194-203°F)**. At that point collagen has converted and the meat pulls apart with a fork. Below 85°C (185°F) it is still tough no matter how long you cook it.
 
 A {{gear:instant read meat thermometer|thermometer}} settles the question. Without one, the test is a fork: it should slide in with no resistance.
 
@@ -125,7 +125,7 @@ A {{gear:instant read meat thermometer|thermometer}} settles the question. Witho
 
 **4. Deglaze.** Add wine or stock and scrape the base with a {{gear:wooden spoon cooking|wooden spoon}}. That brown crust is the flavour of the gravy.
 
-**5. Braise covered.** Return the roast, add stock to halfway, add thyme and bay. Cover. 150°C for 2.5 hours.
+**5. Braise covered.** Return the roast, add stock to halfway, add thyme and bay. Cover. 150°C (302°F) for 2.5 hours.
 
 **6. Add the vegetables late.** Carrots go in for the last 45-60 minutes. Added at the start, they dissolve.
 
@@ -137,7 +137,7 @@ A {{gear:dutch oven lid lifter|lid lifter}} prevents the burn everyone gets once
 
 ## What goes wrong
 
-**Dry meat.** Lean cut, or too hot an oven. Use chuck at 150°C.
+**Dry meat.** Lean cut, or too hot an oven. Use chuck at 150°C (302°F).
 
 **Tough meat.** Under-cooked, not over-cooked. Braises go tough, then tender. Keep going.
 
@@ -155,7 +155,7 @@ The gravy is the point — spoon it over everything, including the potatoes.
 
 ## Leftovers
 
-Pot roast improves overnight. Cool it in the liquid, refrigerate, and lift the solid fat off the top the next day. Reheat gently, covered, at 150°C for 30 minutes.
+Pot roast improves overnight. Cool it in the liquid, refrigerate, and lift the solid fat off the top the next day. Reheat gently, covered, at 150°C (302°F) for 30 minutes.
 
 It freezes well for three months. Freeze in the liquid, not dry.
 

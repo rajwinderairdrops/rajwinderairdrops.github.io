@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Katbite Unbleached Parchment Paper Sheets 200 Counts"
+    why: "Keeps a young seasoning intact under heat."
+    query: "parchment paper baking sheets"
+  - name: "INKBIRD Rubber Instant Read Meat Thermometer IHT-1P for Kitchen"
+    why: "Removes the guesswork from doneness."
+    query: "instant read meat thermometer"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Most ovens are 10-20C off the dial."
+    query: "oven thermometer stainless"
+  - name: "Digital Infrared Thermometer Gun for Cooking"
+    why: "Reads surface temperature instantly."
+    query: "infrared thermometer cooking"
+  - name: "Schwer SlicePro ANSI Cut Resistant Gloves"
+    why: "For handling hot cast iron safely."
+    query: "cut resistant glove kitchen"
 image_alt: "A cast iron skillet on a hob with a portion of food cooking in it"
 seo_title: "Is Cast Iron Safe? Iron, Rust, and Non-Stick Coatings"
 sources:

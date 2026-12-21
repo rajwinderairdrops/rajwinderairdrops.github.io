@@ -16,6 +16,25 @@ updated: 2026-12-21
 status: published
 featured: false
 affiliate: false
+products:
+  - name: "Cast Iron Cleaner kit"
+    why: "Stiff enough to clean, soft enough to leave the seasoning."
+    query: "cast iron scrub brush stiff"
+  - name: "Lodge Rust Eraser"
+    why: "Takes surface rust off without a full strip."
+    query: "rust eraser for cast iron"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "For the stains that soap will not touch."
+    query: "bar keepers friend cleanser"
+  - name: "Vi-Jon Inc. S0883 Mineral Oil 16 oz"
+    why: "Re-oils a dry pan after washing."
+    query: "food grade mineral oil"
+  - name: "Cast Iron Cleaner 6' x 6.3' Premium 316L Stainless Steel Chainmail Scr"
+    why: "Lifts stuck food without taking seasoning with it."
+    query: "chainmail scrubber pan"
+  - name: "Plastic Pan Pot Dish Food Scraper Tool Set"
+    why: "The cheapest fix for a burnt-on patch."
+    query: "cast iron pan scraper"
 image_alt: A cast iron skillet being washed with a small amount of dish soap
 seo_title: Does Soap Ruin Cast Iron? The Myth and the Real Causes
 sources:

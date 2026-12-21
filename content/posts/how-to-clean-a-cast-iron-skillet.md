@@ -26,9 +26,9 @@ products:
   - name: "Stiff nylon brush"
     why: "For daily washing without abrasion."
     query: "cast iron scrub brush stiff"
-  - name: "Lodge handle cover"
-    why: "A hot handle is the most common cast iron burn."
-    query: "cast iron skillet handle cover silicone"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The pan most seasoning guides assume."
+    query: "lodge 12 inch cast iron skillet"
 sources:
   - title: "Cast-iron cookware — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Cast-iron_cookware"
@@ -91,7 +91,7 @@ Four things, in order of how often they cause problems:
 
 **Soaking.** Water in the pan for an hour lifts the layer and starts rust underneath it. This is the single most common mistake.
 
-**Overheating an empty pan.** Above roughly 300°C the polymer itself breaks down and carbonises. A pan left on a high flame to "dry" becomes a pan with a burnt patch.
+**Overheating an empty pan.** Above roughly 300°C (572°F) the polymer itself breaks down and carbonises. A pan left on a high flame to "dry" becomes a pan with a burnt patch.
 
 **Abrasive scrubbing on a young pan.** Steel wool on a well-established layer is fine. On a two-week-old layer it removes what you just built.
 

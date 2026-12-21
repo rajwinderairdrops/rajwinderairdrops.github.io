@@ -36,6 +36,10 @@ function autoInternalLinks(html, posts, currentSlug, limit = 3) {
   const re = /<(h[1-6]|a|code|pre|blockquote|figure|table)\b[\s\S]*?<\/\1>/gi;
   let m;
   while ((m = re.exec(html))) protectedRanges.push([m.index, m.index + m[0].length]);
+  // Gear markers are expanded after this pass and their query becomes a URL, so
+  // linking a phrase inside one writes an anchor into the affiliate href.
+  const marker = /\{\{[\s\S]*?\}\}/g;
+  while ((m = marker.exec(html))) protectedRanges.push([m.index, m.index + m[0].length]);
   const overlaps = (s, e) => protectedRanges.some(([a, b]) => s < b && e > a);
 
   let linked = 0;

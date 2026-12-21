@@ -12,9 +12,6 @@ status: "published"
 featured: true
 affiliate: true
 products:
-  - name: "Victorinox Fibrox 20cm chef's knife"
-    why: "Long enough to make each cut in one motion, which is what keeps the dice even."
-    query: "victorinox fibrox 20cm chefs knife"
   - name: "Large wooden cutting board"
     why: "An onion needs room. A small board makes the claw unsafe."
     query: "large wooden cutting board 45cm"
@@ -27,6 +24,9 @@ products:
   - name: "Airtight container"
     why: "Cut onion keeps two days and its smell travels. Seal it."
     query: "glass food storage container airtight"
+  - name: "MITSUMOTO SAKARI Gyuto Japanese Chef Knife"
+    why: "The Japanese answer to a chef's knife."
+    query: "gyuto 21cm japanese knife"
 image_alt: "Hands dicing a halved onion with a chef's knife on a wooden board"
 seo_title: "How to Cut an Onion: Dice Without Tears"
 sources:

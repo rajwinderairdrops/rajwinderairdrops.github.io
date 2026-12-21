@@ -12,9 +12,6 @@ status: "published"
 featured: true
 affiliate: true
 products:
-  - name: "Victorinox Fibrox 20cm chef's knife"
-    why: "The standard beginner knife: sharp, cheap, comfortable, replaceable."
-    query: "victorinox fibrox 20cm chefs knife"
   - name: "Large wooden cutting board"
     why: "Most beginner accidents come from a board that is too small and slides."
     query: "large wooden cutting board"
@@ -27,6 +24,9 @@ products:
   - name: "Honing rod"
     why: "Five strokes before each session keeps the edge usable."
     query: "ceramic honing rod fine"
+  - name: "MITSUMOTO SAKARI Gyuto Japanese Chef Knife"
+    why: "The Japanese answer to a chef's knife."
+    query: "gyuto 21cm japanese knife"
 image_alt: "Hands using the claw grip to slice an onion on a wooden board"
 seo_title: "Knife Skills for Beginners: Five Essential Cuts"
 sources:

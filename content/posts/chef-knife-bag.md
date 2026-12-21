@@ -15,9 +15,6 @@ products:
   - name: "Canvas knife roll, 8 slots"
     why: "Rolls tight, protects edges, cheap. The default answer."
     query: "canvas knife roll 8 slot"
-  - name: "Waxed canvas knife bag"
-    why: "Water-resistant, which matters if the bag lives in a wet kitchen."
-    query: "waxed canvas knife roll"
   - name: "Blade guards, assorted"
     why: "The cheap insurance that makes any bag safe."
     query: "knife blade guard set"
@@ -92,7 +89,7 @@ For most people, a {{gear:canvas knife roll 8 slot|canvas roll}} is the right an
 
 ## The material question
 
-**Canvas** is the standard. It is light, dries quickly, and tolerates being wet. A {{gear:waxed canvas knife roll|waxed canvas}} version resists water better, at the cost of being stiffer and heavier.
+**Canvas** is the standard. It is light, dries quickly, and tolerates being wet. A {{gear:canvas knife roll 8 slot|waxed canvas}} version resists water better, at the cost of being stiffer and heavier.
 
 **Leather** looks better and costs more. It also holds moisture longer, which is a genuine rust risk for carbon steel.
 

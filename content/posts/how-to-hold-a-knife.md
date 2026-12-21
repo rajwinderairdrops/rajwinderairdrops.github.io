@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "9-Inch & 12-Inch 304 Stainless Steel Kitchen Tongs"
+    why: "Fewer fingers near the edge."
+    query: "stainless steel kitchen tongs"
+  - name: "CADONO Flexible Cutting Boards （5 Pack"
+    why: "Stops the board walking under the knife."
+    query: "non slip cutting board mat"
+  - name: "Wood Chop Anti-Bacterial Single Solid Block Wooden Mango Wood Cutting "
+    why: "A big board is a safer board."
+    query: "large wooden cutting board 45cm"
+  - name: "1 PCS Bench Scraper Baking"
+    why: "Moves chopped food without the blade."
+    query: "stainless steel bench scraper"
+  - name: "Schwer SlicePro ANSI Cut Resistant Gloves"
+    why: "For the hand holding the onion, not the knife."
+    query: "cut resistant glove kitchen"
 image_alt: "Hands demonstrating a pinch grip on a chef's knife with a clawed guide hand"
 seo_title: "How to Hold a Knife: Pinch Grip and Claw Guide Hand"
 sources:

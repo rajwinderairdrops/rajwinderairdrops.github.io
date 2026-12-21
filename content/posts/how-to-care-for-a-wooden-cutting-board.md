@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "John Boos Prestige Maple Wood Edge Grain Reversible Cutting Board with"
+    why: "Dense, closed grain, easy to keep clean."
+    query: "maple edge grain cutting board"
+  - name: "Mosaic End-Grain Teak Wood Cutting Board with Juice Groove | Luxury Wo"
+    why: "Kindest surface for an edge, with a channel for juices."
+    query: "end grain cutting board juice groove"
+  - name: "Wood Stone® Single‑Piece Walnut Wooden Cutting & Chopping Board | Soli"
+    why: "Keeps liquid off the worktop while carving."
+    query: "cutting board with juice groove"
+  - name: "CADONO Flexible Cutting Boards （5 Pack"
+    why: "Cheap fix for a board that slides."
+    query: "non slip cutting board mat"
+  - name: "Wood Chop Anti-Bacterial Single Solid Block Wooden Mango Wood Cutting "
+    why: "Room to work means fewer rushed cuts."
+    query: "large wooden cutting board 45cm"
+  - name: "Wood Chop - Food Grade White Mineral Oil for Wood Treatment Oil & Cond"
+    why: "The only maintenance a wooden board needs."
+    query: "cutting board oil and wax"
 image_alt: "A wooden cutting board being wiped with oil and a cloth"
 seo_title: "How to Care for a Wooden Cutting Board: Oil, Wash, Repair"
 sources:

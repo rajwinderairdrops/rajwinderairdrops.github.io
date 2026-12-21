@@ -12,24 +12,21 @@ status: "published"
 featured: true
 affiliate: true
 products:
-  - name: "De Buyer Mineral B 28cm"
-    why: "The benchmark carbon steel pan: thick base, oven-safe, takes a hard season."
-    query: "de buyer mineral b 28cm"
-  - name: "Carbon steel pan 26cm"
-    why: "Lighter than cast iron, so it suits daily omelette and vegetable work."
-    query: "carbon steel frying pan 26cm"
-  - name: "Grapeseed oil"
-    why: "High smoke point; the right oil for both cooking and seasoning."
-    query: "grapeseed oil high heat cooking"
   - name: "Chainmail scrubber"
     why: "Cleans without stripping the thin carbon steel seasoning."
     query: "chainmail scrubber pan"
-  - name: "Silicone handle sleeve"
-    why: "Carbon steel handles have no insulation and leave the oven hot."
-    query: "silicone handle sleeve pan"
   - name: "1000 grit stone"
     why: "Pans are not sharpened, but this is what reseasons fastest if stripped."
     query: "king 1000 whetstone"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "Clears discolouration and burnt patches."
+    query: "bar keepers friend cleanser"
+  - name: "Vi-Jon Inc. S0883 Mineral Oil 16 oz"
+    why: "The maintenance coat after every wash."
+    query: "food grade mineral oil"
+  - name: "Sandcastle Wet/Dry Waterproof Sandpaper – 14 Sheets Assorted Grit (150"
+    why: "For pitting and heavy rust before reseasoning."
+    query: "sandpaper 220 320 grit"
 image_alt: "A carbon steel frying pan with a dark even seasoning on a hob"
 seo_title: "Carbon Steel Pans: Pros and Cons"
 sources:
@@ -174,7 +171,7 @@ For the comparison with cast iron specifically, see [carbon steel vs cast iron](
 | 6-8 | Genuinely non-stick for eggs and fish |
 | 3+ months | Dark, glassy, reliable |
 
-Use {{gear:grapeseed oil high heat cooking|grapeseed oil}} for both cooking and seasoning. Clean with a {{gear:chainmail scrubber pan|chainmail scrubber}} rather than steel wool. Use a {{gear:silicone handle sleeve|handle sleeve}} because the handle gets as hot as the pan.
+Use {{gear:grapeseed oil high heat cooking|grapeseed oil}} for both cooking and seasoning. Clean with a {{gear:chainmail scrubber pan|chainmail scrubber}} rather than steel wool. Use a {{gear:cut resistant glove kitchen|handle sleeve}} because the handle gets as hot as the pan.
 
 ## The honest verdict
 

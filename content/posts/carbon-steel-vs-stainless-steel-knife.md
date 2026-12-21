@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "MITSUMOTO SAKARI Gyuto Japanese Chef Knife"
+    why: "The Japanese answer to a chef's knife."
+    query: "gyuto 21cm japanese knife"
+  - name: "HOSHANHO 18CM Nakiri Knife"
+    why: "A vegetable knife that actually works."
+    query: "nakiri 16.5cm japanese knife"
+  - name: "Cuisinart C55-12PCER1 Advantage Color Collection 12-Piece Knife Set Bl"
+    why: "Protects the edges you just paid for."
+    query: "knife blade guard set"
+  - name: "GRÄWE Stainless Steel Bread"
+    why: "The one knife people forget until they need it."
+    query: "serrated bread knife 21cm"
+  - name: "Victorinox Swiss Made Swiss Classic Santoku Knife 17 cm Straight Flute"
+    why: "Shorter blade, easier for most home cooks."
+    query: "santoku 16cm knife"
+  - name: "Victorinox Swiss Made Stainless Steel Swiss Classic Paring Knife Kitch"
+    why: "Enough to cook with, nothing wasted."
+    query: "3 piece kitchen knife set"
 image_alt: "Two chef's knives, one carbon steel and one stainless, on a wooden board"
 seo_title: "Carbon Steel vs Stainless Steel Knife: Edge Retention"
 sources:

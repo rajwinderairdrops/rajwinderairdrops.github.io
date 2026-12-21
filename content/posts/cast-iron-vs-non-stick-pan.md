@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Lodge Lodge L2SP3 Cast Iron Dutch Oven With Lid"
+    why: "Where cast iron earns its place most clearly."
+    query: "lodge cast iron dutch oven"
+  - name: "Carbon Steel Wok Pan"
+    why: "Lighter than cast iron, same browning."
+    query: "flat bottom carbon steel wok"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The default cast iron pan for comparison."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "Either pan needs this eventually."
+    query: "bar keepers friend cleanser"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Because pan claims are only testable with a thermometer."
+    query: "oven thermometer stainless"
 image_alt: "A cast iron skillet and a non-stick frying pan side by side on a hob"
 seo_title: "Cast Iron vs Non-Stick Pan: Honest Comparison"
 sources:
@@ -51,7 +67,7 @@ If you can only own one pan and you cook eggs often, non-stick. If you can only 
 |---|---|---|
 | Release without fat | Poor until well seasoned | Excellent while new |
 | Searing | Excellent | Poor — coatings limit heat |
-| Oven safe | Yes, to any temperature | Usually limited, often 230°C |
+| Oven safe | Yes, to any temperature | Usually limited, often 230°C (446°F) |
 | Weight | Heavy, 2-3 kg for 30cm | Light |
 | Lifespan | Decades, repairable | 2-5 years, then landfill |
 | Metal utensils | Fine | No |
@@ -71,13 +87,13 @@ Over a decade, the arithmetic is not close. One cast iron pan costs less than th
 
 Cast iron's advantage is thermal mass. It holds heat when cold food hits it, so the temperature does not collapse and the surface stays hot enough for a proper sear.
 
-Non-stick pans are thin, and more importantly their coatings have a temperature ceiling. Above roughly 260°C the coating begins to break down, which is below the temperature a good sear wants. A non-stick pan cannot do what a cast iron pan does, by design.
+Non-stick pans are thin, and more importantly their coatings have a temperature ceiling. Above roughly 260°C (500°F) the coating begins to break down, which is below the temperature a good sear wants. A non-stick pan cannot do what a cast iron pan does, by design.
 
 ## Safety, honestly
 
 Non-stick coatings are safe when used as intended. The concern is overheating: above their rated limits, coatings can release fumes that cause flu-like symptoms in people and are lethal to pet birds. This is a real, documented hazard, and it is the reason non-stick pans should never be preheated empty on high heat.
 
-Cast iron has no coating. The risk is the opposite kind: it is heavy, it gets very hot, and a hot handle burns. A {{gear:cast iron skillet handle cover silicone|handle cover}} solves that.
+Cast iron has no coating. The risk is the opposite kind: it is heavy, it gets very hot, and a hot handle burns. A {{gear:cut resistant glove kitchen|handle cover}} solves that.
 
 Both are safe. They fail in different ways.
 

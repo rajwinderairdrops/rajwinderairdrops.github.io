@@ -21,12 +21,12 @@ products:
   - name: "Stainless steel tongs"
     why: "Turn the steak without piercing it, so the juices stay in."
     query: "stainless steel kitchen tongs 12 inch"
-  - name: "Grapeseed or avocado oil"
-    why: "High smoke point, so the pan can be hot enough to sear without the fat burning."
-    query: "grapeseed oil high heat cooking"
   - name: "Basting brush or spoon"
     why: "For spooning foaming butter over the steak in the last minute."
     query: "silicone basting brush"
+  - name: "Cast Iron Cleaner kit"
+    why: "Stiff enough to clean, soft enough to leave the seasoning."
+    query: "cast iron scrub brush stiff"
 recipe:
   name: "Cast Iron Skillet Steak"
   category: "Main"
@@ -124,11 +124,11 @@ Thickness, starting temperature and pan heat all change the timing, so a timer i
 
 | Doneness | Internal temperature |
 |---|---|
-| Rare | 49-52°C |
-| Medium rare | 54-57°C |
-| Medium | 60-63°C |
-| Medium well | 65-68°C |
-| Well done | 71°C+ |
+| Rare | 49-52°C (120-126°F) |
+| Medium rare | 54-57°C (129-135°F) |
+| Medium | 60-63°C (140-145°F) |
+| Medium well | 65-68°C (149-154°F) |
+| Well done | 71°C (160°F)+ |
 
 Pull the steak **3-5°C below** your target. Carryover cooking raises it while it rests.
 
@@ -142,7 +142,7 @@ Resting lets the muscle fibres relax and the juices redistribute. Cut immediatel
 
 **Grey steak.** The pan was not hot enough, or the surface was wet. Both produce steam instead of browning.
 
-**Burnt crust, raw centre.** The pan was too hot and the steak too thick. Sear hard, then finish in a 200°C oven for a few minutes.
+**Burnt crust, raw centre.** The pan was too hot and the steak too thick. Sear hard, then finish in a 200°C (392°F) oven for a few minutes.
 
 **Smoke alarm.** Cast iron at searing temperature smokes. Open a window, use a high-smoke-point oil, and do not use olive oil for the sear.
 
@@ -186,7 +186,7 @@ A 2cm steak and a 4cm steak need different treatment, and no single timing cover
 
 **2.5-3.5cm:** the method above. Sear, baste, rest.
 
-**Over 4cm:** sear both sides, then finish in a 200°C oven until the thermometer reads your target. A thick steak cannot cook through on the hob without burning the crust.
+**Over 4cm:** sear both sides, then finish in a 200°C (392°F) oven until the thermometer reads your target. A thick steak cannot cook through on the hob without burning the crust.
 
 A thermometer removes the guesswork in all three cases.
 

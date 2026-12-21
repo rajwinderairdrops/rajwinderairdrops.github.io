@@ -12,27 +12,21 @@ status: "published"
 featured: true
 affiliate: true
 products:
-  - name: "Lodge 20cm cast iron skillet"
-    why: "One or two eggs, a single cornbread, a small tarte tatin."
-    query: "lodge 20cm cast iron skillet"
-  - name: "Lodge 26cm cast iron skillet"
-    why: "The size most recipes quietly assume. Two chicken thighs, one pizza."
-    query: "lodge 26cm cast iron skillet"
   - name: "Lodge 30cm cast iron skillet"
     why: "Two steaks side by side without crowding, which is what makes a sear work."
     query: "lodge 30cm cast iron skillet"
   - name: "Lodge 35cm cast iron skillet"
     why: "For a family batch, a whole chicken, or four chops at once."
     query: "lodge 36cm cast iron skillet"
-  - name: "Silicone handle cover"
-    why: "A 30cm skillet handle after oven use is the classic burn."
-    query: "cast iron skillet handle cover silicone"
   - name: "Instant-read thermometer"
     why: "Big pans cook unevenly at the edges; temperature tells you the truth."
     query: "instant read meat thermometer"
-  - name: "Cast iron lid 26cm"
-    why: "Turns the everyday pan into a shallow braiser."
-    query: "lodge cast iron lid 26cm"
+  - name: "Lodge Lodge L2SP3 Cast Iron Dutch Oven With Lid"
+    why: "Where cast iron earns its place most clearly."
+    query: "lodge cast iron dutch oven"
+  - name: "Carbon Steel Wok Pan"
+    why: "Lighter than cast iron, same browning."
+    query: "flat bottom carbon steel wok"
 image_alt: "Three cast iron skillets of different sizes side by side on a worktop"
 seo_title: "Cast Iron Skillet Sizes: 20, 25, 30 or 35cm?"
 sources:
@@ -116,13 +110,13 @@ A 35cm skillet is a family pan, a whole-chicken pan, a four-chop pan. It also we
 
 It is worth owning only if you regularly cook four or more portions at once. Otherwise it is a heavy object that lives in a cupboard.
 
-If you do buy one, a {{gear:cast iron skillet handle cover silicone|handle cover}} stops the burn that comes from grabbing a pan that has just left the oven. The handle gives no warning at all.
+If you do buy one, a {{gear:cut resistant glove kitchen|handle cover}} stops the burn that comes from grabbing a pan that has just left the oven. The handle gives no warning at all.
 
 ## The mistake nobody talks about: crowding
 
 Put four chicken thighs in a 26cm pan and what happens is not "slower cooking". It is a different process.
 
-The moisture from the chicken cannot escape. The pan's surface temperature drops below 100°C in the crowded areas. Below 100°C, water does not evaporate — so the skin boils rather than fries. It comes out pale, rubbery, and stuck to the pan.
+The moisture from the chicken cannot escape. The pan's surface temperature drops below 100°C (212°F) in the crowded areas. Below 100°C (212°F), water does not evaporate — so the skin boils rather than fries. It comes out pale, rubbery, and stuck to the pan.
 
 None of that is a seasoning failure. It is the pan being asked to do something it cannot do.
 
@@ -132,7 +126,7 @@ The fix is not a better pan. It is fewer pieces, or a bigger pan, or cooking in 
 
 Yes, and this catches people out.
 
-A larger pan has more mass and more surface area losing heat to the air. The same burner setting that gives a 26cm pan a 200°C surface gives a 35cm pan maybe 170°C.
+A larger pan has more mass and more surface area losing heat to the air. The same burner setting that gives a 26cm pan a 200°C (392°F) surface gives a 35cm pan maybe 170°C (338°F).
 
 So a big pan needs a longer preheat, and often a slightly higher setting. Give a 30cm pan eight minutes on medium rather than five. The [cast iron temperature guide](/cast-iron-temperature-guide/) has the surface temperatures each job needs.
 

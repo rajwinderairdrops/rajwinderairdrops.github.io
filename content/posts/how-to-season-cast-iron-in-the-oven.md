@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The pan most seasoning guides assume."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "Vi-Jon Inc. S0883 Mineral Oil 16 oz"
+    why: "For the handle and the outside, not the cooking face."
+    query: "food grade mineral oil"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Seasoning needs a real 230-260C, not a guess."
+    query: "oven thermometer stainless"
+  - name: "Steel Wool"
+    why: "For spot repairs between full reseasons."
+    query: "fine steel wool 0000"
+  - name: "Carbamide Forte Cold Pressed Flaxseed Oil Omega 3 6 9 Capsules (1000mg"
+    why: "The oil the thin-coat method was written around."
+    query: "flaxseed oil food grade"
+  - name: "Alabrocon Steel Wool Fill Fabric DIY Kit"
+    why: "Only needed if you are stripping back to bare iron."
+    query: "steel wool coarse"
 image_alt: "A cast iron skillet turned upside down on an oven rack during seasoning"
 seo_title: "How to Season Cast Iron in the Oven (Correct Method)"
 sources:

@@ -26,9 +26,9 @@ products:
   - name: "Metal spatula"
     why: "A flat-edged spatula keeps the surface level as seasoning builds."
     query: "stainless steel spatula flat"
-  - name: "Lodge 25cm skillet"
-    why: "A lighter pan heats faster, which makes temperature control easier to learn."
-    query: "lodge 10.25 inch cast iron skillet"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The pan most seasoning guides assume."
+    query: "lodge 12 inch cast iron skillet"
 sources:
   - title: "Seasoning (cookware) — Wikipedia"
     url: "https://en.wikipedia.org/wiki/Seasoning_(cookware)"
@@ -143,6 +143,6 @@ Modern cast iron is sold pre-seasoned, which means you can cook on it the day yo
 
 Two things are worth doing anyway. Wash the pan with hot water to remove factory residue, dry it on the hob, and wipe a thin film of oil around the interior before the first cook. That is not a full seasoning — it is just giving the existing layer something to build on.
 
-If you want a stronger base, one oven cycle at 230°C for an hour with a very thin coat of oil will even out the factory layer. More than one is wasted effort; the pan will not become non-stick in the oven, only through cooking.
+If you want a stronger base, one oven cycle at 230°C (446°F) for an hour with a very thin coat of oil will even out the factory layer. More than one is wasted effort; the pan will not become non-stick in the oven, only through cooking.
 
 A pan bought second-hand, stripped, or rusted is a different matter — that one needs the full treatment, covered in [how to season cast iron in the oven](/how-to-season-cast-iron-in-the-oven/).

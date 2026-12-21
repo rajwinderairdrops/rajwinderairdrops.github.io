@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Carbon Steel Wok Pan"
+    why: "The shape that works on a domestic hob."
+    query: "flat bottom carbon steel wok"
+  - name: "Wok Utensils for Carbon Steel"
+    why: "Thin edge gets under food without scratching."
+    query: "carbon steel wok spatula metal"
+  - name: "TriPro Triply Stainless Steel 32cm (6.2L) Deep Kadai with Stainless St"
+    why: "For steaming and finishing off the heat."
+    query: "wok lid 32cm"
+  - name: "9-Inch & 12-Inch 304 Stainless Steel Kitchen Tongs"
+    why: "The tool you will reach for most."
+    query: "stainless steel kitchen tongs"
+  - name: "Cuisinart CTG-BAM-BB GreenGourmet Bamboo Basting Brush"
+    why: "Cleans a hot wok with water only."
+    query: "bamboo wok brush"
+  - name: "AGARO Silicone Spatula Set of 3"
+    why: "For eggs and anything delicate."
+    query: "silicone spatula baking"
 image_alt: "Water beading and rolling across a preheated carbon steel pan"
 seo_title: "Why Food Sticks to Carbon Steel: Heat, Not Seasoning"
 sources:

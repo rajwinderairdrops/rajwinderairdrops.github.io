@@ -24,9 +24,9 @@ products:
   - name: "Bar Keepers Friend"
     why: "Oxalic acid lifts discolouration and rust stains from steel."
     query: "bar keepers friend cleanser"
-  - name: "de Buyer Mineral B 24cm"
-    why: "A reference pan for what healthy carbon steel seasoning looks like."
-    query: "de buyer mineral b 24cm frying pan"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The pan most seasoning guides assume."
+    query: "lodge 12 inch cast iron skillet"
 image_alt: "A carbon steel frying pan with an uneven black and bronze seasoned surface"
 seo_title: "Why Is My Carbon Steel Pan Black? Three Causes"
 sources:
@@ -55,7 +55,7 @@ There are three distinct things that make these pans dark, and they need opposit
 
 ## 1. Bluing — happens once, on new pans
 
-Heat a new carbon steel pan dry and the surface turns straw yellow, then bronze, then blue, then grey-blue. This is a thin oxide layer forming on bare steel, roughly between 290°C and 320°C.
+Heat a new carbon steel pan dry and the surface turns straw yellow, then bronze, then blue, then grey-blue. This is a thin oxide layer forming on bare steel, roughly between 290°C (554°F) and 320°C (608°F).
 
 **Is it a problem?** No. Bluing is a protective oxide and it is the first step many manufacturers recommend before seasoning. It is even and thin.
 

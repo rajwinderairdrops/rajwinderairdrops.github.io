@@ -174,5 +174,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T19:04:50+00:00",
+    "message": "ops: Search Console setup path, stricter daily gates\n\nsetup_search.sh turns on Search Console verification, GA4 or Cloudflare Web\nAnalytics with one command. The site is generated, so the verification tag has to\nreach every page at build time; the script validates the value's format, stores it\nas a repository variable, redeploys, then prints the curl lines that prove it\nlanded. Validation runs before any GitHub call, so a typo fails without touching\nthe repo.\n\nThe script also falls back to the token in the git remote when the environment's\nGITHUB_TOKEN has gone stale, which is what broke gh in this session.\n\ndaily.yml now runs the content audit, the quality gate, the SEO analyser and a\nbuild after the pipeline, and fails on any fabrication flag. daily.py already\nrefuses to publish when its gate fails; this stops a bad commit as well.\n\ndocs/17 explains the click-by-click, including why URL prefix beats Domain\nverification on github.io and why Cloudflare Web Analytics is the default over\nGA4 (no cookies, no consent banner needed).\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]

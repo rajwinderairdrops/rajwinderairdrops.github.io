@@ -15,21 +15,18 @@ products:
   - name: "Lodge 30cm skillet"
     why: "Wide enough for two steaks or a whole chicken thigh batch."
     query: "lodge 30cm cast iron skillet"
-  - name: "Lodge 26cm skillet"
-    why: "The everyday size for eggs, cornbread and a small pizza."
-    query: "lodge 26cm cast iron skillet"
-  - name: "Grapeseed oil"
-    why: "High smoke point, so it tolerates searing heat without burning."
-    query: "grapeseed oil high heat cooking"
   - name: "Instant-read thermometer"
     why: "Searing and baking both go right or wrong on internal temperature."
     query: "instant read meat thermometer"
   - name: "Stiff nylon brush"
     why: "Cleans between recipes without stripping seasoning."
     query: "cast iron scrub brush stiff"
-  - name: "Silicone handle cover"
-    why: "A skillet handle is 200C+ after a bake and gives no warning."
-    query: "cast iron skillet handle cover silicone"
+  - name: "Lodge Rust Eraser"
+    why: "Takes surface rust off without a full strip."
+    query: "rust eraser for cast iron"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "For the stains that soap will not touch."
+    query: "bar keepers friend cleanser"
 image_alt: "A cast iron skillet holding a golden cornbread with a steak searing alongside"
 seo_title: "Cast Iron Skillet Recipes: Ten That Work"
 sources:
@@ -84,7 +81,7 @@ One pan, no rack, no splatter across the oven.
 
 Cast iron is not non-stick, but a well-seasoned pan at medium-low heat releases eggs cleanly.
 
-The mistake is heat: eggs in cast iron want 150-170°C, not a screaming pan. See [carbon steel pan for eggs](/carbon-steel-pan-for-eggs/) for the same principle in a different pan.
+The mistake is heat: eggs in cast iron want 150-170°C (302-338°F), not a screaming pan. See [carbon steel pan for eggs](/carbon-steel-pan-for-eggs/) for the same principle in a different pan.
 
 ## 6. Smashed potatoes
 
@@ -118,11 +115,11 @@ The same applies to wine braises and anything with a lot of citrus.
 
 | Dish | Setting | Surface temp |
 |---|---|---|
-| Eggs, pancakes | Medium-low | 150-170°C |
-| Sautéing | Medium | 170-190°C |
-| Frying potatoes | Medium | 180-190°C |
-| Steak, fish | Medium-high | 200-230°C |
-| Pizza, cornbread | Hot oven | 220-250°C |
+| Eggs, pancakes | Medium-low | 150-170°C (302-338°F) |
+| Sautéing | Medium | 170-190°C (338-374°F) |
+| Frying potatoes | Medium | 180-190°C (356-374°F) |
+| Steak, fish | Medium-high | 200-230°C (392-446°F) |
+| Pizza, cornbread | Hot oven | 220-250°C (428-482°F) |
 
 Preheat on medium, not high. High heat heats the surface faster than the body of the metal, which creates a hot centre that scorches. Full explanation in [cast iron temperature guide](/cast-iron-temperature-guide/).
 
@@ -156,7 +153,7 @@ If you only own one size, buy the 30cm and cook smaller batches in it. Too much 
 
 Cast iron reheats well because it holds heat, which makes it good for dishes that go back to the table twice.
 
-Reheat a braise or a bake covered at 150°C for 15 minutes rather than in a microwave. The pan distributes the heat evenly and the texture survives.
+Reheat a braise or a bake covered at 150°C (302°F) for 15 minutes rather than in a microwave. The pan distributes the heat evenly and the texture survives.
 
 For bread and cornbread, a splash of water on the crust and five minutes in a hot pan brings it back.
 

@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "9-Inch & 12-Inch 304 Stainless Steel Kitchen Tongs"
+    why: "The tool for a hot pan."
+    query: "stainless steel kitchen tongs"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "The one product that removes stainless discolouration."
+    query: "bar keepers friend cleanser"
+  - name: "Digital Infrared Thermometer Gun for Cooking"
+    why: "Stainless gives no visual cue - measure it."
+    query: "infrared thermometer cooking"
+  - name: "SOFTSPUN Microfiber Cleaning Cloths"
+    why: "Streak-free drying, no lint in the pan."
+    query: "lint free cloths kitchen"
+  - name: "Dynore Premium Stainless Steel Andhra Dosa Palta Turner – Traditional "
+    why: "Lifts fond without scratching through the base."
+    query: "stainless steel spatula flat"
 image_alt: "Liquid being poured into a hot pan with browned bits on the base"
 seo_title: "How to Deglaze a Pan: Wine, Stock, or Water"
 sources:

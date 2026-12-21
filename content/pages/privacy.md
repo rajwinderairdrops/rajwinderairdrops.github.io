@@ -6,11 +6,11 @@ slug: "privacy"
 
 Last updated: 21 December 2026
 
-This policy covers honeandseason.com. It is written in plain language on purpose. It describes what the site actually does, not what a template says it might do.
+This policy covers this website, published at rajwinderairdrops.github.io. It is written in plain language on purpose. It describes what the site actually does, not what a template says it might do.
 
 ## Who is responsible
 
-Hone & Season ("we", "us") operates this website. Contact: [hello@honeandseason.com](mailto:hello@honeandseason.com).
+Hone & Season ("we", "us") operates this website. Contact: [tlatest58@gmail.com](mailto:tlatest58@gmail.com).
 
 ## What we collect
 
@@ -37,7 +37,7 @@ Where the GDPR applies: analytics and security logging rely on our legitimate in
 
 ## Your rights
 
-You can ask us to access, correct, export, or delete your personal data, and you can object to processing or withdraw consent at any time. Email [hello@honeandseason.com](mailto:hello@honeandseason.com) and we will respond within 30 days.
+You can ask us to access, correct, export, or delete your personal data, and you can object to processing or withdraw consent at any time. Email [tlatest58@gmail.com](mailto:tlatest58@gmail.com) and we will respond within 30 days.
 
 ## Retention
 

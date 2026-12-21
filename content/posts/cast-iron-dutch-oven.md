@@ -15,18 +15,18 @@ products:
   - name: "Lodge 5.7L cast iron dutch oven"
     why: "The reference pot: heavy, cheap for what it is, and oven-safe to any home temperature."
     query: "lodge cast iron dutch oven 5.7l"
-  - name: "Enamelled cast iron dutch oven"
-    why: "No seasoning to maintain, and safe for acidic braises and tomato sauces."
-    query: "enamelled cast iron dutch oven 5l"
   - name: "Lid lifter"
     why: "A hot cast iron lid has no handle that stays cool. This is the cheap fix."
     query: "dutch oven lid lifter"
-  - name: "Silicone lid knob"
-    why: "Replaces a metal knob that gets too hot to touch bare-handed."
-    query: "dutch oven silicone knob"
   - name: "Chainmail scrubber"
     why: "Clears stuck braise from a bare cast iron pot without stripping seasoning."
     query: "cast iron chainmail scrubber"
+  - name: "Lodge Lodge L2SP3 Cast Iron Dutch Oven With Lid"
+    why: "For bread, stews and anything long and low."
+    query: "lodge cast iron dutch oven"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The size most recipes assume."
+    query: "lodge 12 inch cast iron skillet"
 image_alt: "A cast iron dutch oven with its lid off, showing a braise inside"
 seo_title: "Cast Iron Dutch Oven: Uses, Sizes and Care"
 sources:
@@ -66,7 +66,7 @@ That combination — sealed, heavy, hot — is why braising works in a Dutch ove
 
 ## Braising: the main use
 
-Braising is sear, then simmer low with liquid, covered, for a long time. Collagen in tough cuts breaks down into gelatine somewhere between 70°C and 90°C over two to four hours.
+Braising is sear, then simmer low with liquid, covered, for a long time. Collagen in tough cuts breaks down into gelatine somewhere between 70°C (158°F) and 90°C (194°F) over two to four hours.
 
 A Dutch oven holds that temperature band steadily. A skillet cannot, because the liquid evaporates and the exposed top dries.
 
@@ -84,7 +84,7 @@ The method is the same every time: brown the meat hard in batches, soften the ar
 
 A Dutch oven is the best home bread oven most people will ever own.
 
-Preheat the pot to 230°C. Drop the dough in. The sealed pot traps the steam the dough releases, which keeps the crust soft long enough for the loaf to expand fully. After 20 minutes you take the lid off, and the dry heat sets a dark, crisp crust.
+Preheat the pot to 230°C (446°F). Drop the dough in. The sealed pot traps the steam the dough releases, which keeps the crust soft long enough for the loaf to expand fully. After 20 minutes you take the lid off, and the dry heat sets a dark, crisp crust.
 
 A domestic oven cannot do this, because it vents steam. See [no-knead Dutch oven bread](/dutch-oven-no-knead-bread/) for the full method.
 
@@ -169,7 +169,7 @@ A new bare cast iron Dutch oven arrives with a factory seasoning that is adequat
 1. Wash with hot water and a brush, no soap needed.
 2. Dry thoroughly on the hob.
 3. Rub a very thin film of oil over every surface, inside and out.
-4. Bake upside down at 230°C for an hour, with a tray underneath to catch drips.
+4. Bake upside down at 230°C (446°F) for an hour, with a tray underneath to catch drips.
 5. Let it cool in the oven.
 
 Repeat two or three times. Full method in [how to season cast iron in the oven](/how-to-season-cast-iron-in-the-oven/).

@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "KING Whetstone Starter Set Include 1000/6000 Grit Combination Whetston"
+    why: "One stone covers repair and finishing."
+    query: "king 1000 6000 combination whetstone"
+  - name: "SHARPAL 160H 2PCS 2-in-1 Whetstone and Sharpening Stone Holder&Storage"
+    why: "A stone that slides is a cut waiting to happen."
+    query: "whetstone holder"
+  - name: "SHARPAL 204N Leather Strop (Genuine Cowhide) 8' x 3' Kit with 2 Oz. Po"
+    why: "Removes the last of the burr."
+    query: "leather knife strop"
+  - name: "Angerstone Dual Grit Coarse/Fine Flattening Stone Set - Two Sharpening"
+    why: "A dished stone cannot sharpen straight."
+    query: "whetstone flattening plate"
+  - name: "Diamond Brows"
+    why: "Cuts faster than waterstone on hard steel."
+    query: "diamond sharpening plate 400 1000"
+  - name: "SHARPAL 196N Angle Pyramid Whetstone Knife Blade Sharpener Sharpening "
+    why: "Holds the bevel while you learn the feel."
+    query: "knife sharpening angle guide"
 image_alt: "Three sharpening stones of different grits side by side with water droplets on them"
 seo_title: "Whetstone Grits Explained: Which Grit Do You Need?"
 sources:

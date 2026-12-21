@@ -40,4 +40,4 @@ Affiliate commissions on some product links, and display advertising once traffi
 
 ## Corrections
 
-If something here is wrong, we want to fix it. Email [hello@honeandseason.com](mailto:hello@honeandseason.com) with the page and the problem. Substantive corrections are noted on the article with an update date.
+If something here is wrong, we want to fix it. Email [tlatest58@gmail.com](mailto:tlatest58@gmail.com) with the page and the problem. Substantive corrections are noted on the article with an update date.

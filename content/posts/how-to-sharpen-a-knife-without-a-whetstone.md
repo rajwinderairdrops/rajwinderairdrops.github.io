@@ -11,6 +11,22 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "SHARPAL 160H 2PCS 2-in-1 Whetstone and Sharpening Stone Holder&Storage"
+    why: "Keeps the stone still while you work."
+    query: "whetstone holder"
+  - name: "Green Elephant Knife Sharpening Rod"
+    why: "Finer than steel and does not scrape the edge."
+    query: "ceramic honing rod fine"
+  - name: "SHARPAL 119N Diamond Knife Sharpener Sharpening Rod"
+    why: "For harder steels that a smooth steel cannot touch."
+    query: "diamond honing rod"
+  - name: "SHARPAL 204N Leather Strop (Genuine Cowhide) 8' x 3' Kit with 2 Oz. Po"
+    why: "The step most people skip, and the one that lasts longest."
+    query: "leather knife strop"
+  - name: "Lantana Knife Sharpener Smart Sharp"
+    why: "The honest shortcut when a stone is not an option."
+    query: "manual knife sharpener ceramic carbide"
 image_alt: "A kitchen knife being drawn across the unglazed base of a ceramic mug"
 seo_title: "How to Sharpen a Knife Without a Whetstone: 5 Real Options"
 sources:

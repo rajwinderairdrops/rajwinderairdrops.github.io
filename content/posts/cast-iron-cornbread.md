@@ -12,21 +12,21 @@ status: "published"
 featured: false
 affiliate: true
 products:
-  - name: "Lodge 25cm cast iron skillet"
-    why: "The preheated pan is the entire technique. A tin cannot hold the heat."
-    query: "lodge 10.25 inch cast iron skillet"
-  - name: "Medium-grind cornmeal"
-    why: "Coarse grind gives grit; fine grind gives cake. Medium is the balance."
-    query: "medium grind cornmeal"
-  - name: "Balloon whisk"
-    why: "Combines the dry ingredients evenly so the soda is distributed."
-    query: "stainless balloon whisk"
   - name: "Digital kitchen scale"
     why: "Baking ratios go wrong in cups. Grams do not."
     query: "digital kitchen scale 5kg"
   - name: "Silicone spatula"
     why: "Folds the batter without developing gluten."
     query: "silicone spatula baking"
+  - name: "Cast Iron Cleaner kit"
+    why: "Stiff enough to clean, soft enough to leave the seasoning."
+    query: "cast iron scrub brush stiff"
+  - name: "Lodge Rust Eraser"
+    why: "Takes surface rust off without a full strip."
+    query: "rust eraser for cast iron"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "For the stains that soap will not touch."
+    query: "bar keepers friend cleanser"
 recipe:
   name: "Cast Iron Cornbread"
   category: "Bread"
@@ -110,7 +110,7 @@ The flour is not negotiable if you want slices that hold together. The sugar is 
 
 ## The method
 
-1. **Preheat the oven to 220°C** with a 25cm cast iron skillet inside, containing a tablespoon of butter or bacon fat. Ten minutes minimum.
+1. **Preheat the oven to 220°C (428°F)** with a 25cm cast iron skillet inside, containing a tablespoon of butter or bacon fat. Ten minutes minimum.
 2. **Mix the dry ingredients** in one bowl with a {{gear:stainless balloon whisk|balloon whisk}}.
 3. **Mix the wet ingredients** in another.
 4. **Combine** with a few strokes. Lumps are fine. Overmixing develops gluten and makes it tough.
@@ -147,7 +147,7 @@ Cornbread is best within an hour of baking. After that it dries.
 
 To revive a stale piece: split it, butter the cut faces, and toast it cut-side down in a dry pan. It comes back surprisingly well.
 
-It freezes well, sliced and wrapped. Reheat in a 180°C oven for eight minutes.
+It freezes well, sliced and wrapped. Reheat in a 180°C (356°F) oven for eight minutes.
 
 ## Care afterwards
 

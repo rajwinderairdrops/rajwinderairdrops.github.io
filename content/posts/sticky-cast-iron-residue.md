@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "Cast Iron Cleaner kit"
+    why: "Stiff enough to clean, soft enough to leave the seasoning."
+    query: "cast iron scrub brush stiff"
+  - name: "Lodge Rust Eraser"
+    why: "Takes surface rust off without a full strip."
+    query: "rust eraser for cast iron"
+  - name: "11626 26 Oz Bar Keepers Friend Liquid Cleanser"
+    why: "For the stains that soap will not touch."
+    query: "bar keepers friend cleanser"
+  - name: "Vi-Jon Inc. S0883 Mineral Oil 16 oz"
+    why: "Re-oils a dry pan after washing."
+    query: "food grade mineral oil"
+  - name: "Cast Iron Cleaner 6' x 6.3' Premium 316L Stainless Steel Chainmail Scr"
+    why: "Lifts stuck food without taking seasoning with it."
+    query: "chainmail scrubber pan"
+  - name: "Plastic Pan Pot Dish Food Scraper Tool Set"
+    why: "The cheapest fix for a burnt-on patch."
+    query: "cast iron pan scraper"
 image_alt: "A cast iron skillet with a glossy tacky patch visible on the cooking surface"
 seo_title: "Sticky Cast Iron Residue: Why and How to Fix It"
 sources:
@@ -85,7 +104,7 @@ Steel wool works but is aggressive; use it on the affected patch, not the whole 
 
 Once the surface is dry and no longer tacky:
 
-1. Heat the oven to 240°C.
+1. Heat the oven to 240°C (464°F).
 2. Apply a few drops of oil and wipe it across the whole surface.
 3. Wipe it all off with a clean cloth.
 4. Bake upside down for an hour.
@@ -111,7 +130,7 @@ The single habit that prevents sticky cast iron: **wipe the oil off after applyi
 
 Other habits that help:
 
-- Season at 230–250°C, not 180°C.
+- Season at 230–250°C (446-482°F), not 180°C (356°F).
 - Use an oil with a moderate-to-high smoke point.
 - Season a clean pan, not one with food residue.
 - Let the pan cool in the oven rather than on the hob.

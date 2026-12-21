@@ -11,6 +11,25 @@ updated: 2026-12-21
 status: "published"
 featured: false
 affiliate: false
+products:
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The pan most seasoning guides assume."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "Vi-Jon Inc. S0883 Mineral Oil 16 oz"
+    why: "For the handle and the outside, not the cooking face."
+    query: "food grade mineral oil"
+  - name: "Taylor 3506 Stainless Steel Precision Oven Dial Thermometer"
+    why: "Seasoning needs a real 230-260C, not a guess."
+    query: "oven thermometer stainless"
+  - name: "Steel Wool"
+    why: "For spot repairs between full reseasons."
+    query: "fine steel wool 0000"
+  - name: "Carbamide Forte Cold Pressed Flaxseed Oil Omega 3 6 9 Capsules (1000mg"
+    why: "The oil the thin-coat method was written around."
+    query: "flaxseed oil food grade"
+  - name: "Alabrocon Steel Wool Fill Fabric DIY Kit"
+    why: "Only needed if you are stripping back to bare iron."
+    query: "steel wool coarse"
 image_alt: "A diagram style illustration of oil molecules cross linking on an iron surface"
 seo_title: "How Seasoning Works: The Chemistry of a Non-Stick Pan"
 sources:
@@ -43,7 +62,7 @@ Understanding the chemistry explains nearly every rule you have heard about cast
 
 **1. Oil spreads on the iron.** Triglycerides — the fat molecules in cooking oil — coat the surface.
 
-**2. Heat breaks the molecules apart.** Above roughly 200°C, and with oxygen present, the fatty acid chains begin to oxidise and split into reactive fragments.
+**2. Heat breaks the molecules apart.** Above roughly 200°C (392°F), and with oxygen present, the fatty acid chains begin to oxidise and split into reactive fragments.
 
 **3. The fragments link together.** These fragments bond to each other into long, cross-linked chains. This is polymerisation, the same process that turns linseed oil into linoleum.
 
@@ -77,7 +96,7 @@ The fix — wipe the oil off until the pan looks dry — is not fussiness. It's 
 
 Four mechanisms, and each maps to a piece of advice you have heard.
 
-Overheating is the fastest. Above roughly 300°C the polymer itself begins to break down and carbonise, so a pan left empty on a high flame burns its seasoning off. That is where the warning about heating a dry pan comes from.
+Overheating is the fastest. Above roughly 300°C (572°F) the polymer itself begins to break down and carbonise, so a pan left empty on a high flame burns its seasoning off. That is where the warning about heating a dry pan comes from.
 
 Acid is the most common cause in a normal kitchen. It catalyses hydrolysis of the polymer chains and breaks them apart, so a tomato sauce simmered for an hour in a cast iron pan will strip a thin seasoning. A well-established layer survives a short exposure.
 

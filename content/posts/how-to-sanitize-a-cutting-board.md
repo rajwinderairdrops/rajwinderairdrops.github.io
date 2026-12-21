@@ -12,12 +12,6 @@ status: "published"
 featured: true
 affiliate: true
 products:
-  - name: "Large wooden cutting board"
-    why: "Wood is naturally antimicrobial; the grain pulls bacteria away from the surface."
-    query: "large wooden cutting board acacia"
-  - name: "Plastic cutting board set"
-    why: "Dishwasher-safe, and cheap enough to replace when deeply scored."
-    query: "plastic cutting board set colour coded"
   - name: "Food-safe mineral oil"
     why: "Oiling closes the grain and stops water and juice soaking in."
     query: "food grade mineral oil cutting board"
@@ -27,12 +21,12 @@ products:
   - name: "Coarse salt"
     why: "The abrasive half of the lemon-and-salt scrub."
     query: "coarse sea salt cooking"
-  - name: "Stiff board brush"
-    why: "Gets into knife grooves that a cloth skates over."
-    query: "cutting board scrub brush stiff"
   - name: "Dilute white vinegar spray bottle"
     why: "A cheap sanitiser for wood, where bleach is a bad idea."
     query: "vinegar spray bottle kitchen"
+  - name: "John Boos Prestige Maple Wood Edge Grain Reversible Cutting Board with"
+    why: "Dense, closed grain, easy to keep clean."
+    query: "maple edge grain cutting board"
 image_alt: "A wooden cutting board being scrubbed with salt and lemon before drying on edge"
 seo_title: "How to Sanitize a Cutting Board Properly"
 sources:
@@ -77,9 +71,9 @@ That does not make wood self-cleaning. It means wood is more forgiving than plas
 
 ### The lemon and salt scrub
 
-For everyday sanitising of a {{gear:large wooden cutting board acacia|wooden board}}:
+For everyday sanitising of a {{gear:large wooden cutting board 45cm|wooden board}}:
 
-1. Rinse with hot water and scrub with a {{gear:cutting board scrub brush stiff|stiff brush}} along the grain.
+1. Rinse with hot water and scrub with a {{gear:cast iron scrub brush stiff|stiff brush}} along the grain.
 2. Sprinkle {{gear:coarse sea salt cooking|coarse salt}} over the surface.
 3. Rub with half a lemon, cut side down, working the salt into the grain.
 4. Leave two minutes.
@@ -112,7 +106,7 @@ Plastic is dishwasher-safe, cheap, and colour-codable. It is also the material t
 
 Plastic boards should go through the dishwasher at least weekly. The heat and detergent do what hand washing cannot: reach into shallow scores.
 
-But check the board regularly. When the surface is deeply scored — you can feel grooves with a fingernail — the board is no longer cleanable and should be replaced. A {{gear:plastic cutting board set colour coded|colour-coded set}} makes that cheap, and colour coding keeps raw meat separate from salad.
+But check the board regularly. When the surface is deeply scored — you can feel grooves with a fingernail — the board is no longer cleanable and should be replaced. A {{gear:non slip cutting board mat|colour-coded set}} makes that cheap, and colour coding keeps raw meat separate from salad.
 
 ### Chemical sanitising for plastic
 
