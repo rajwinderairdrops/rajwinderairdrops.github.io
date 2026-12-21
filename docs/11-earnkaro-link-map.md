@@ -1,0 +1,46 @@
+# EarnKaro short links: what each one resolves to
+
+Every link shared so far follows one shape:
+
+```
+<merchant>.in/<shareid>
+  -> trackingv3.linkredirect.in/visitretailer/<store>?id=5873728&shareid=<shareid>
+  -> merchant page
+```
+
+`id=5873728` is the EarnKaro user id. The `shareid` is minted per offer inside
+the app, so it cannot be generated for an arbitrary product. That is why the
+links have to be copied by hand.
+
+## Resolved so far
+
+| Short link | Retailer | Category | Usable here? |
+|---|---|---|---|
+| `fktr.in/PCx7rKn` | Flipkart | General store | Yes - exposed `affid=rohanpouri` and `affExtParam2=5873728`, now applied to every Flipkart search link |
+| `myntr.it/CD2NqRQ` | Myntra | Fashion | No |
+| `ajiio.in/lUyr5jq` | AJIO | Fashion | No |
+| `bitli.in/1JCm9ds` | AGEasy | Senior care | No |
+| `bitli.in/8meWNob` | Wondergifts | Gifting | No |
+
+## Why the fashion and gifting links stay out
+
+The site is cast iron, carbon steel, knife care and cutting boards. A Myntra or
+AJIO link has nothing to buy that the article discussed, so a reader clicking it
+lands on clothing. That is a bounce, and Google and AdSense both read an
+off-topic outbound link as a quality problem. A link that earns nothing but
+costs trust is worth less than no link.
+
+## What is actually needed
+
+Product-level links for cookware and knives:
+
+1. Open the EarnKaro app or site
+2. Search the product, for example `lodge cast iron skillet`
+3. Open the product page, tap Share, copy the link
+4. It resolves to a `visitproduct/...` URL rather than a store URL, which is the
+   difference between a link that converts and a link that dumps the reader on a
+   homepage
+
+Or use `data/affiliate-links.json`, where the key is the product query used in
+the article and the value is the tracked URL. One entry then applies to every
+article that uses that product.

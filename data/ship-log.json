@@ -78,5 +78,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:45:29+00:00",
+    "message": "affiliate: add Flipkart as a second merchant on all 81 articles\n\nThe EarnKaro share link fktr.in/PCx7rKn resolves to\ndl.flipkart.com/?affid=rohanpouri&affExtParam2=5873728, which exposes the\ntracking parameters. Those parameters survive on any flipkart.com/search URL\n(verified 200), so each article's gear block now ends with one Flipkart search\nlink for that article's main product, carrying both parameters.\n\nOne extra earning link per article rather than one per item, so the block stays\nreadable: 705 sponsored links total, 81 of them Flipkart.\n\nThe affiliate disclosure page now names Flipkart via EarnKaro. Attribution is\nnot assumed: the parameters are recorded in data/affiliates.json with a note\nthat commission credit is unconfirmed until a click appears in the dashboard.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
