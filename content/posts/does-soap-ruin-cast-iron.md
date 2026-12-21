@@ -53,13 +53,13 @@ Older soap was made by saponifying fat with **lye** — sodium hydroxide. Lye is
 
 So when someone's grandmother said "never use soap on the skillet", she was protecting a seasoning layer from a genuinely caustic substance. The advice was correct for her soap.
 
-Modern dish soap is a different product. It is a blend of synthetic surfactants, formulated to lift grease from dishes without attacking cured films. It is not strongly alkaline, and a 30-second wash does not dissolve a polymer layer that took months to build.
+Modern dish soap is a different product. It's a blend of synthetic surfactants, formulated to lift grease from dishes without attacking cured films. It's not strongly alkaline, and a 30-second wash does not dissolve a polymer layer that took months to build.
 
 ## What soap actually does to a seasoned pan
 
 Very little, if the seasoning is sound.
 
-A properly cured layer is a cross-linked polymer bonded to the iron. It is not a film of grease. Dish soap removes grease; it does not break polymer bonds in the time it takes to wash a pan.
+A properly cured layer is a cross-linked polymer bonded to the iron. It's not a film of grease. Dish soap removes grease; it does not break polymer bonds in the time it takes to wash a pan.
 
 The exceptions worth knowing:
 

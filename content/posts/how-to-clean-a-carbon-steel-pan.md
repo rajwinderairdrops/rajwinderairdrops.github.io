@@ -31,7 +31,7 @@ faq:
 
 Cleaning carbon steel is faster than cleaning a non-stick pan, and the rules are simpler than the internet makes them sound: **hot water, a brush, dry it on the stove, wipe on a film of oil.**
 
-The one thing that genuinely damages seasoning is not soap. It is water sitting on the pan for a long time.
+The one thing that genuinely damages seasoning is not soap. It's water sitting on the pan for a long time.
 
 ## The daily routine (about 90 seconds)
 
@@ -64,7 +64,7 @@ Two levels of problem, two solutions.
 
 **Burnt-on carbon:** add about a centimetre of water, put the pan on medium heat, and let it simmer for a minute. Then scrape with a wooden spatula or a metal spatula held at a shallow angle. The steam plus heat releases the bond.
 
-If that fails, make a paste of baking soda and water, spread it on the burnt area, leave for 15 minutes, and scrub. It is mildly abrasive and alkaline, which helps break down carbonised food.
+If that fails, make a paste of baking soda and water, spread it on the burnt area, leave for 15 minutes, and scrub. It's mildly abrasive and alkaline, which helps break down carbonised food.
 
 If even that fails, the area is no longer seasoning but carbon, and it needs to come off — see the stripping method in [how to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/). Localised stripping with steel wool is fine; you can reseason just that patch.
 

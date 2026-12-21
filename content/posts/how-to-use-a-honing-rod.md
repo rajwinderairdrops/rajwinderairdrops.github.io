@@ -100,7 +100,7 @@ Most people inherit whatever rod came with a knife block. If you are buying one,
 
 **Surface.** Smooth steel for maintenance, grooved steel for slightly more abrasion, ceramic for fine sharpening. Most home cooks need smooth.
 
-**Handle and guard.** A guard between handle and rod protects your hand if the knife slips. It is not decorative.
+**Handle and guard.** A guard between handle and rod protects your hand if the knife slips. It's not decorative.
 
 Avoid very coarse diamond rods for daily use. They remove metal fast, which shortens the knife's life for no benefit in a domestic kitchen.
 

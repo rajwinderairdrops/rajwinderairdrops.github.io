@@ -43,7 +43,7 @@ Put a fridge magnet against the base of the pan.
 | Sticks weakly, slides easily | Marginal; may heat poorly or not at all |
 | Does not stick | Not induction compatible |
 
-Do this before buying, in the shop, on any pan you are unsure about. It is more reliable than the label.
+Do this before buying, in the shop, on any pan you are unsure about. It's more reliable than the label.
 
 ## What the base is actually made of
 

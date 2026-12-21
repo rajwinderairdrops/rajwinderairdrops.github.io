@@ -59,13 +59,13 @@ That trade-off explains most of the practical advice you will read. A Western kn
 
 A Western chef's knife has a curved belly and a pointed tip, designed for a rocking chop and for slicing.
 
-A Japanese gyuto — the closest equivalent — is flatter along the edge with a thinner tip, designed for a push cut or a draw slice. It is a slicing knife that can chop, rather than a chopping knife that can slice.
+A Japanese gyuto — the closest equivalent — is flatter along the edge with a thinner tip, designed for a push cut or a draw slice. It's a slicing knife that can chop, rather than a chopping knife that can slice.
 
 If your cooking is mostly rocking through herbs and onions, the Western curve is more natural. If it is precise slicing of protein and vegetables, the Japanese profile is better suited.
 
 ## The handle
 
-Western handles are usually riveted scales on a full tang, with a bolster. They are robust, easy to clean, and comfortable for large hands.
+Western handles are usually riveted scales on a full tang, with a bolster. They are solid, easy to clean, and comfortable for large hands.
 
 Japanese handles are often a simple wooden or ho-wood oval friction-fitted onto a partial tang. They are lighter, shift the balance forward toward the blade, and feel different in use. They also require more care — water can loosen the fit if the handle is not sealed.
 

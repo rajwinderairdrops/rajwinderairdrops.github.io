@@ -31,7 +31,7 @@ faq:
 
 Cast iron skillets are close to interchangeable in performance. The differences that matter are physical and measurable: how flat the base is, how heavy the pan is, how long the handle is, and how smooth the cooking surface is.
 
-I have not tested these skillets hands-on, and this page does not pretend to rank them. It is a framework for choosing, with the trade-offs stated.
+I have not tested these skillets hands-on, and this page does not pretend to rank them. It's a framework for choosing, with the trade-offs stated.
 
 ## What makes the best cast iron skillet
 

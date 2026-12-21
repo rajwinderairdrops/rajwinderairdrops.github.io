@@ -31,7 +31,7 @@ faq:
 
 Carbon steel pans look similar and behave very differently. The differences that matter are measurable, and none of them appear in marketing copy.
 
-I have not tested these pans hands-on, and this page does not pretend to rank them. It is a framework: the specifications that determine how a pan performs, and what to look for.
+I have not tested these pans hands-on, and this page does not pretend to rank them. It's a framework: the specifications that determine how a pan performs, and what to look for.
 
 ## The six specifications that matter
 
@@ -53,11 +53,11 @@ For a first pan, 2.5–3mm is the sweet spot. Below 2mm, thin pans develop hot s
 
 **5. Base flatness.** A pan that is not flat will wobble and heat unevenly. Some manufacturers machine the base flat; others do not. This is where cheap pans fail first.
 
-**6. Pre-seasoning.** A factory-applied seasoning saves an hour of work. It is usually thin and will need building up. Do not pay a large premium for it.
+**6. Pre-seasoning.** A factory-applied seasoning saves an hour of work. It's usually thin and will need building up. Do not pay a large premium for it.
 
 ## What the pan is made of
 
-Carbon steel cookware is typically around 1% carbon — enough to harden and hold an edge-like surface, low enough to be formable. It is the same family of steel as a wok or a French frying pan.
+Carbon steel cookware is typically around 1% carbon — enough to harden and hold an edge-like surface, low enough to be formable. It's the same family of steel as a wok or a French frying pan.
 
 The surface is bare, uncoated iron-carbon. It rusts if left wet and takes a seasoning layer the same way cast iron does, but it is thinner, lighter and responds to heat changes much faster.
 
@@ -114,7 +114,7 @@ For the seasoning method, see [how to season a carbon steel pan](/how-to-season-
 
 ## Where carbon steel pans come from
 
-The pan most people picture is the French style: a shallow, sloped-sided pan with a long handle, used for omelettes, fish and searing. It is the pan that made carbon steel common in professional kitchens.
+The pan most people picture is the French style: a shallow, sloped-sided pan with a long handle, used for omelettes, fish and searing. It's the pan that made carbon steel common in professional kitchens.
 
 Variations worth knowing:
 

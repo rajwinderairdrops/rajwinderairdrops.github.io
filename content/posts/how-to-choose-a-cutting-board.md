@@ -57,7 +57,7 @@ Both are wood; the difference is how the board is cut.
 
 **End grain** boards are cut so the surface is the ends of the fibres, like a butcher block. The fibres stand vertically, so the knife edge slips *between* them rather than cutting across them. This is why butchers use them: the board closes up behind the cut and the edge lasts longer.
 
-End grain costs more, weighs more, needs more oil, and must be thicker. It is also more prone to cracking if neglected.
+End grain costs more, weighs more, needs more oil, and must be thicker. It's also more prone to cracking if neglected.
 
 For home cooking, edge grain is a sensible compromise. For heavy daily knife use, end grain earns its price.
 
@@ -69,7 +69,7 @@ Avoid "acacia" boards sold cheaply — they look good but are often poorly dried
 
 ## Bamboo
 
-Bamboo is grass, not wood, and it is bonded with adhesive into a board. It is cheap, light, and widely sold.
+Bamboo is grass, not wood, and it is bonded with adhesive into a board. It's cheap, light, and widely sold.
 
 Two issues:
 

@@ -39,7 +39,7 @@ The process is simple, but it fails in predictable ways. Here is the full method
 
 ## What seasoning actually is
 
-Seasoning is not a coating of oil sitting on the metal. It is oil that has **polymerised** — cross-linked into a hard, dry, plastic-like film bonded to the iron.
+Seasoning is not a coating of oil sitting on the metal. It's oil that has **polymerised** — cross-linked into a hard, dry, plastic-like film bonded to the iron.
 
 That transformation needs two things: a very thin layer of oil, and enough heat to push the oil past its smoke point. Too much oil and the layer never fully cures; it stays gummy. Too little heat and nothing happens at all.
 
@@ -47,7 +47,7 @@ This is why the instruction "rub the pan with oil and heat it" fails for so many
 
 ## Step 0: Remove the factory coating
 
-New carbon steel ships with a protective layer — often beeswax, sometimes a petroleum-based oil. It is there to stop rust in transit, not to cook on.
+New carbon steel ships with a protective layer — often beeswax, sometimes a petroleum-based oil. It's there to stop rust in transit, not to cook on.
 
 1. Wash the pan in hot water with a small amount of dish soap and a non-scratch scrubber.
 2. Scrub the whole surface, inside and out, until water sheets evenly rather than beading.
@@ -66,7 +66,7 @@ This is the method to use for a first seasoning, because the heat is even and th
 5. **Turn the oven off and let the pan cool inside.** Sudden cooling can warp thin steel.
 6. **Repeat three or four times.** Each round adds a layer. Do not try to build thickness with one heavy coat.
 
-After four rounds the pan will be amber to brown, dry to the touch, and slightly glossy. It is ready to cook on.
+After four rounds the pan will be amber to brown, dry to the touch, and slightly glossy. It's ready to cook on.
 
 ## Method B: the stovetop (faster, less even)
 
@@ -126,7 +126,7 @@ If it is patchy, cook with it. Frying, sautéing, and shallow-frying all add sea
 - Wash with hot water and a brush or scrubber. A little mild soap is fine; the polymer layer is not as fragile as folklore suggests.
 - Dry on the stove over low heat for a minute. Never put it away damp.
 - Wipe a barely visible film of oil on before storage if you live somewhere humid.
-- If rust appears, scrub it off with steel wool, dry, and reseason the spot. It is a surface problem, not a fatal one.
+- If rust appears, scrub it off with steel wool, dry, and reseason the spot. It's a surface problem, not a fatal one.
 
 ## When to start over
 

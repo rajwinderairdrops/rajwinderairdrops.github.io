@@ -67,7 +67,7 @@ A carbon steel pan is roughly half the weight for the same diameter. That matter
 - Your wrist does not hate you after a stir-fry
 - It fits in a drawer without a dedicated shelf
 
-If you have wrist or shoulder issues, this is not a minor detail. It is the whole decision.
+If you have wrist or shoulder issues, this is not a minor detail. It's the whole decision.
 
 ## Heat response vs heat retention
 

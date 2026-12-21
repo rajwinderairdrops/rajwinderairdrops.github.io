@@ -43,7 +43,7 @@ Three things, easily confused.
 | Orange or red-brown, powdery, on the surface | Surface rust | No, cosmetic and fixable |
 | Dark pits with rough edges, orange around them | Pitting corrosion | Yes, permanent damage |
 
-Carbon steel knives form patina quickly and that is desirable. It is a thin, stable oxide layer that slows further corrosion and reduces reactivity with food.
+Carbon steel knives form patina quickly and that is desirable. It's a thin, stable oxide layer that slows further corrosion and reduces reactivity with food.
 
 Rust is the unstable form: flaky, orange, and growing. It appears where moisture sat too long.
 
@@ -97,7 +97,7 @@ Accept that abrasive removal changes the finish. A brushed or satin blade will s
 
 A rusted-through tool can be cleaned by electrolysis — suspending the blade in a washing-soda solution with a sacrificial anode and a low-voltage supply.
 
-This works, and it is the wrong answer for a kitchen knife. It is fiddly, it produces hydrogen gas, and the equipment cost exceeds the value of most knives. It belongs in tool restoration, not kitchen maintenance.
+This works, and it is the wrong answer for a kitchen knife. It's fiddly, it produces hydrogen gas, and the equipment cost exceeds the value of most knives. It belongs in tool restoration, not kitchen maintenance.
 
 ## After cleaning: the important part
 

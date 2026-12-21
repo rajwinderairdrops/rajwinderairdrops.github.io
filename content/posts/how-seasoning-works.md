@@ -59,7 +59,7 @@ Oils high in polyunsaturated fat polymerise faster and harder, because their mol
 | Butter, lard | Poorly | Contains saturated fat and, for butter, milk solids that burn |
 | Coconut oil | Poorly | Highly saturated |
 
-That is the whole reason for the "use flaxseed or grapeseed" advice. It is not tradition; it is molecular structure.
+That is the whole reason for the "use flaxseed or grapeseed" advice. It's not tradition; it is molecular structure.
 
 ## Why the layer must be thin
 
@@ -67,7 +67,7 @@ Polymerisation happens at the oil-air interface, where oxygen is available. A th
 
 This is exactly why a sticky pan happens: the surface has set, the layer beneath has not, and the result is a tacky film that traps food.
 
-The fix — wipe the oil off until the pan looks dry — is not fussiness. It is ensuring the entire film is thin enough to polymerise through its full depth.
+The fix — wipe the oil off until the pan looks dry — is not fussiness. It's ensuring the entire film is thin enough to polymerise through its full depth.
 
 ## Why seasoning fails
 
@@ -139,13 +139,13 @@ Every cooking session is a small seasoning event.
 
 Fat is heated, some of it polymerises onto the existing layer, and the layer thickens slightly. Food that sticks and burns adds carbon, which is either scrubbed away or incorporated.
 
-This is why a pan used daily for frying becomes non-stick faster than one used occasionally for boiling. It is also why the advice to "just cook on it" is basically correct, provided you are cooking the right things.
+This is why a pan used daily for frying becomes non-stick faster than one used occasionally for boiling. It's also why the advice to "just cook on it" is basically correct, provided you are cooking the right things.
 
 The things that do not build seasoning: boiling water, simmering acidic sauces, steaming vegetables. Water and acid both work against the layer.
 
 ## Seasoning and food safety
 
-A sound seasoning layer is inert. It is polymerised oil, chemically similar to a food-safe plastic coating, and it does not react with food.
+A sound seasoning layer is inert. It's polymerised oil, chemically similar to a food-safe plastic coating, and it does not react with food.
 
 The safety questions that do arise are about the iron underneath, not the seasoning — covered in [is cast iron safe](/is-cast-iron-safe/).
 

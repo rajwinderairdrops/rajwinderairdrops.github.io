@@ -100,7 +100,7 @@ Never soak a wok. Never put it in a dishwasher. Never leave it wet.
 
 ## Seasoning versus a non-stick coating
 
-A seasoned wok is not non-stick in the way a coated pan is. It is "less sticky", and it becomes genuinely slick with use and technique.
+A seasoned wok is not non-stick in the way a coated pan is. It's "less sticky", and it becomes genuinely slick with use and technique.
 
 The technique matters as much as the surface: heat the wok until a wisp of smoke rises, add cold oil, swirl, then add food. That sequence — hot pan, cold oil — is what stops protein bonding to the steel.
 

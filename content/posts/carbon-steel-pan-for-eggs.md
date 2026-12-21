@@ -104,7 +104,7 @@ Thickness matters too. A 2.5–3mm pan holds heat evenly and resists warping. Ve
 
 There is an honest case for keeping one non-stick pan for eggs, especially if you cook them at low heat for scrambling or French omelettes.
 
-Carbon steel is better for fried eggs, high-heat cooking, and anything where you want a crust. It is worse for delicate low-temperature egg work, where a coated pan is genuinely more forgiving.
+Carbon steel is better for fried eggs, high-heat cooking, and anything where you want a crust. It's worse for delicate low-temperature egg work, where a coated pan is genuinely more forgiving.
 
 Most cooks who use carbon steel daily still keep one small non-stick pan. That is not a failure of technique; it is matching the pan to the job.
 

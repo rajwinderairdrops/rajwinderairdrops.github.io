@@ -57,7 +57,7 @@ Iron poisoning from cookware is not a realistic concern. Acute iron toxicity req
 
 ## Rust
 
-Rust is iron oxide. It is not toxic. Eating a small amount of it will not harm you.
+Rust is iron oxide. It's not toxic. Eating a small amount of it will not harm you.
 
 It does taste metallic and it damages the seasoning, so the practical answer is to remove it: scrub with an abrasive, dry thoroughly, and re-oil. See [how to fix a rusty cast iron pan](/how-to-fix-a-rusty-cast-iron-pan/).
 
@@ -76,7 +76,7 @@ Practical guidance:
 - **Never use a pan that was used for melting scrap, fishing weights or paint.** Those are not cookware.
 - **Enamel-coated vintage pans** from unknown sources can also have lead in the enamel glaze.
 
-This is not a reason to fear cast iron. It is a reason to know where a pan came from.
+This is not a reason to fear cast iron. It's a reason to know where a pan came from.
 
 ## Enamel coatings
 
@@ -130,7 +130,7 @@ The caveats are the same as for anyone else:
 - **Premature or low-birth-weight infants** should not be given iron-supplemented food without medical advice, but cooking in cast iron is not supplementation.
 - **Vitamin C helps absorption** of the iron the pan releases; calcium and tannins in tea reduce it.
 
-The general guidance from nutrition bodies is that cast iron is a reasonable cooking surface for families. It is not a treatment for anaemia, and it should not be used instead of medical advice.
+The general guidance from nutrition bodies is that cast iron is a reasonable cooking surface for families. It's not a treatment for anaemia, and it should not be used instead of medical advice.
 
 ## What about the seasoning itself?
 

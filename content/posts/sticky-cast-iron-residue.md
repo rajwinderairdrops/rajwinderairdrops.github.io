@@ -29,7 +29,7 @@ faq:
     a: "Uneven oil application or uneven heat. The sticky patch is where oil pooled or where the pan was cooler during seasoning."
 ---
 
-Sticky cast iron is not a ruined pan. It is a pan with a layer of oil that polymerised on the surface but stayed liquid underneath.
+Sticky cast iron is not a ruined pan. It's a pan with a layer of oil that polymerised on the surface but stayed liquid underneath.
 
 The fix is straightforward: remove the tacky layer, then re-season thinly at a higher temperature.
 
@@ -127,9 +127,9 @@ For the full seasoning method, see [how to season cast iron in the oven](/how-to
 
 Two surface problems get confused, and they need different fixes.
 
-**Sticky** feels tacky, like dried varnish over syrup. It is partially polymerised oil. The fix is to remove the tacky layer and re-season thinner.
+**Sticky** feels tacky, like dried varnish over syrup. It's partially polymerised oil. The fix is to remove the tacky layer and re-season thinner.
 
-**Rough** feels bumpy and gritty, like fine sandpaper. It is carbonised food trapped in the seasoning. The fix is to scrub it back to a smooth surface, which may mean removing more of the layer.
+**Rough** feels bumpy and gritty, like fine sandpaper. It's carbonised food trapped in the seasoning. The fix is to scrub it back to a smooth surface, which may mean removing more of the layer.
 
 A pan can be both: rough patches with sticky areas around them, usually where food burned and then oil pooled.
 
@@ -158,7 +158,7 @@ The sequence:
 3. Coarse salt and oil as an abrasive paste.
 4. If still tacky: strip with lye or mechanical abrasion, then rebuild.
 
-Stripping feels drastic, and it is the right answer when the whole surface is affected. It is faster than repeated spot repairs and produces a better result.
+Stripping feels drastic, and it is the right answer when the whole surface is affected. It's faster than repeated spot repairs and produces a better result.
 
 ## Cooking on a repaired pan
 

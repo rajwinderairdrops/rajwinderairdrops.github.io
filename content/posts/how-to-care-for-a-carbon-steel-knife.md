@@ -46,7 +46,7 @@ That is the whole routine. The people who have trouble with carbon steel are alm
 
 ## What patina is, and why you want it
 
-Patina is a thin, stable oxide layer that forms as the steel reacts with food, air and moisture. It is not rust. It is the carbon steel equivalent of a seasoned pan: a barrier that slows further corrosion and reduces reactivity.
+Patina is a thin, stable oxide layer that forms as the steel reacts with food, air and moisture. It's not rust. It's the carbon steel equivalent of a seasoned pan: a barrier that slows further corrosion and reduces reactivity.
 
 It develops in patches and colours — blue, grey, brown, occasionally near-black — and it will look uneven at first. That unevenness is normal and settles over months of use.
 
@@ -113,7 +113,7 @@ A new carbon steel knife behaves differently from a broken-in one. Expect visibl
 
 Two things to avoid in the first week: leaving the knife wet, and scrubbing the patina off because it looks uneven. The unevenness is the layer forming.
 
-If you want a more even patina from the start, wrap the blade in a paper towel soaked in vinegar for ten minutes, then rinse and dry. It accelerates the reaction and produces a uniform grey. It is cosmetic, but it stops the "is my knife broken" worry.
+If you want a more even patina from the start, wrap the blade in a paper towel soaked in vinegar for ten minutes, then rinse and dry. It accelerates the reaction and produces a uniform grey. It's cosmetic, but it stops the "is my knife broken" worry.
 
 ## Handle care
 

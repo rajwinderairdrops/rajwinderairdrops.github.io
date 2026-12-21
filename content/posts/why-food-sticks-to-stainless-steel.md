@@ -110,7 +110,7 @@ Stainless is tough but not indestructible.
 
 ## When stainless is the wrong pan
 
-Stainless is excellent for searing, deglazing, pan sauces, and anything acidic. It is a poor choice for:
+Stainless is excellent for searing, deglazing, pan sauces, and anything acidic. It's a poor choice for:
 
 - **Eggs**, unless you are practiced with the technique
 - **Delicate fish**, where a carbon steel or non-stick pan is more forgiving

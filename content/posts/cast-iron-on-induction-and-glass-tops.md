@@ -43,7 +43,7 @@ This is also why cast iron heats faster on induction than on most other hob type
 
 ## The glass surface
 
-Induction hobs are topped with glass ceramic. It is tough but softer than iron, and it scratches.
+Induction hobs are topped with glass ceramic. It's tough but softer than iron, and it scratches.
 
 | Risk | Cause | Prevention |
 |---|---|---|
@@ -144,7 +144,7 @@ The weight matters when you set the pan down. Lower it gently rather than droppi
 
 A carbon steel pan is lighter and usually has a smoother machined base, so it is gentler on glass. A clad stainless pan with a flat base is gentler still.
 
-That is a reason to prefer carbon steel if you have a glass hob and cook with a heavy hand. It is not a reason to avoid cast iron, which millions of households use on induction without issue.
+That is a reason to prefer carbon steel if you have a glass hob and cook with a heavy hand. It's not a reason to avoid cast iron, which millions of households use on induction without issue.
 
 ## When the hob does not detect the pan
 

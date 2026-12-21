@@ -126,7 +126,7 @@ Most people find two or three of these apply. Fix the board and the storage firs
 
 Steel choice sets the ceiling on edge retention, but it is rarely the reason a home knife goes dull quickly.
 
-Hardness is the headline number. Harder steel — 58–64 HRC, typical of Japanese knives — resists abrasive wear and holds an edge longer. It is also more brittle, so it chips instead of rolling when it meets something hard.
+Hardness is the headline number. Harder steel — 58–64 HRC, typical of Japanese knives — resists abrasive wear and holds an edge longer. It's also more brittle, so it chips instead of rolling when it meets something hard.
 
 Softer steel — 54–57 HRC, typical of Western kitchen knives — loses its edge sooner but deforms rather than breaks. That is why it responds so well to a honing rod: you can push a rolled edge back into line repeatedly.
 

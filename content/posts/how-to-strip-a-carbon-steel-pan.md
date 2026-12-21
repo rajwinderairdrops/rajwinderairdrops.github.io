@@ -48,7 +48,7 @@ Flaking is the clearest signal. Polymerised oil that has lifted from the steel w
 
 ## Method 1: Lye (the thorough way)
 
-Sodium hydroxide dissolves polymerised oil without touching the iron. It is the same chemistry as oven cleaner and the traditional cast iron stripping method.
+Sodium hydroxide dissolves polymerised oil without touching the iron. It's the same chemistry as oven cleaner and the traditional cast iron stripping method.
 
 1. Work outdoors or in a well-ventilated space, wearing gloves and eye protection.
 2. Put the pan in a sealed container or heavy bag.

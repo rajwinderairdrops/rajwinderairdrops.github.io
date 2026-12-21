@@ -31,7 +31,7 @@ faq:
 
 There is no single best whetstone, because the right stone depends on what you are sharpening and how often. What follows is a framework for choosing, with the criteria that actually change how a stone performs.
 
-I have not tested these stones hands-on, and this page does not pretend otherwise. It is a specification guide: here is what to look for, and why.
+I have not tested these stones hands-on, and this page does not pretend otherwise. It's a specification guide: here is what to look for, and why.
 
 ## The short answer
 
@@ -61,7 +61,7 @@ That is one object, one purchase, and it covers sharpening, refinement, and mino
 | Material | Unspecified | Aluminium oxide | Natural stone |
 | Base | None | Non-slip base included | Angled holder with water tray |
 
-The right-hand column is not "bad". It is "you will not notice the difference until you have sharpened a hundred knives".
+The right-hand column is not "bad". It's "you will not notice the difference until you have sharpened a hundred knives".
 
 ## Things worth paying slightly more for
 
@@ -114,7 +114,7 @@ Then sharpen. See [how to sharpen a knife on a whetstone](/how-to-sharpen-a-knif
 
 ## How to know you are ready for a finer stone
 
-The signal is not time or money. It is consistency.
+The signal is not time or money. It's consistency.
 
 You are ready to add a finer stone when you can do all three of these:
 

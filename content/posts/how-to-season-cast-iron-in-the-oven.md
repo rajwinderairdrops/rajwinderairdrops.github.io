@@ -82,7 +82,7 @@ Stovetop works for touch-ups and for the cooking surface only.
 3. Heat until it just smokes.
 4. Cool and repeat.
 
-It is faster and good for maintenance, but it does not season the outside or the upper sides, and it heats unevenly on electric hobs.
+It's faster and good for maintenance, but it does not season the outside or the upper sides, and it heats unevenly on electric hobs.
 
 ## Maintaining the layer
 

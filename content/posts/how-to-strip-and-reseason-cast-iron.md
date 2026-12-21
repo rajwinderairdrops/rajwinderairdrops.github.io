@@ -31,7 +31,7 @@ faq:
     a: "No. A stainless anode can release chromium compounds into the bath. Use graphite or plain steel."
 ---
 
-Stripping cast iron means removing the old seasoning down to bare metal, then building a new layer from scratch. It is the nuclear option, and it is the right one less often than the internet suggests.
+Stripping cast iron means removing the old seasoning down to bare metal, then building a new layer from scratch. It's the nuclear option, and it is the right one less often than the internet suggests.
 
 This guide covers when stripping is actually warranted, four methods with their real costs, and how to reseason afterwards.
 

@@ -61,7 +61,7 @@ Two stones, or one combination stone with two sides.
 
 **A 1000-grit medium stone** does the sharpening. If you own only one stone, own this one.
 
-**A 3000-grit finishing stone** refines and deburrs. It is the difference between an edge that cuts and an edge that glides.
+**A 3000-grit finishing stone** refines and deburrs. It's the difference between an edge that cuts and an edge that glides.
 
 That is it. A 400-grit stone is useful for repairing chips, which is rare. A 6000+ stone is a hobby. Buying a five-stone progression before you can hold a consistent angle on one stone is the most common way people waste money on sharpening.
 
@@ -131,9 +131,9 @@ A flattening plate costs less than a new stone and extends the life of every sto
 
 If you want a setup that covers everything without waste:
 
-**Stone 1: 1000 grit, 200mm × 70mm × 25mm, aluminium oxide, with a base.** This does all your sharpening. It is the stone you will use 90% of the time.
+**Stone 1: 1000 grit, 200mm × 70mm × 25mm, aluminium oxide, with a base.** This does all your sharpening. It's the stone you will use 90% of the time.
 
-**Stone 2: 3000 or 5000 grit, same dimensions.** This refines and deburrs. It is what turns a working edge into a clean one.
+**Stone 2: 3000 or 5000 grit, same dimensions.** This refines and deburrs. It's what turns a working edge into a clean one.
 
 **A flattening plate.** Not glamorous, but it keeps both stones true.
 

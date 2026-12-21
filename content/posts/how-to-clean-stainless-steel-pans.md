@@ -71,14 +71,14 @@ Avoid metal scrapers on a polished pan. A razor scraper works on a commercial ki
 
 ## Removing heat tint
 
-Heat tint is a thin chromium oxide layer that forms when the pan gets very hot, especially if it was heated empty. It is not dirt and it does not affect cooking.
+Heat tint is a thin chromium oxide layer that forms when the pan gets very hot, especially if it was heated empty. It's not dirt and it does not affect cooking.
 
 Two ways to remove it:
 
 - **Vinegar** — wipe on, leave a few minutes, rinse. Works on light tint.
 - **Oxalic-acid cleanser** (the bar-keeper type powders sold for cookware) — dampen the pan, sprinkle, rub with a damp cloth, rinse thoroughly. This removes tint and water spots in seconds.
 
-Follow any oxalic cleanser with a soap wash and a thorough rinse. It is acidic and not meant to stay on the surface.
+Follow any oxalic cleanser with a soap wash and a thorough rinse. It's acidic and not meant to stay on the surface.
 
 ## Removing hard-water spots
 
