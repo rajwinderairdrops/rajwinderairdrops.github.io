@@ -452,19 +452,18 @@ export function gearBlock(post, gear) {
 
   const fk = gear.programs?.earnkaro_flipkart;
   const fkQuery = items[0]?.query || items[0]?.name || post.primary_keyword || '';
-  const fkHref = fk?.affid && fkQuery
-    ? `${fk.base}?q=${encodeURIComponent(fkQuery)}&affid=${encodeURIComponent(fk.affid)}&affExtParam2=${encodeURIComponent(fk.earnkaro_id || '')}`
-    : '';
-  const storeLink = gear.store_links?.flipkart;
-  const storeRow = storeLink?.url
-    ? ` or <a href="${esc(storeLink.url)}" rel="sponsored nofollow noopener" target="_blank">browse the whole kitchen range on Flipkart</a>`
-    : '';
-  const flipkartRow = fkHref || storeRow
-    ? `<p class="gear__alt">Prefer Flipkart?${
-        fkHref
-          ? ` <a href="${esc(fkHref)}" rel="sponsored nofollow noopener" target="_blank">Search ${esc(fkQuery)} on Flipkart</a>`
-          : ''
-      }${fkHref && storeRow ? storeRow : storeRow.replace(/^ or /, ' ')}.</p>`
+  const altLinks = [];
+  if (fk?.affid && fkQuery) {
+    const href = `${fk.base}?q=${encodeURIComponent(fkQuery)}&affid=${encodeURIComponent(fk.affid)}&affExtParam2=${encodeURIComponent(fk.earnkaro_id || '')}`;
+    altLinks.push(`<a href="${esc(href)}" rel="sponsored nofollow noopener" target="_blank">Search ${esc(fkQuery)} on Flipkart</a>`);
+  }
+  for (const store of Object.values(gear.store_links || {})) {
+    if (store?.url) {
+      altLinks.push(`<a href="${esc(store.url)}" rel="sponsored nofollow noopener" target="_blank">${esc(store.label)}</a>`);
+    }
+  }
+  const alternativeRow = altLinks.length
+    ? `<p class="gear__alt">Also sold at: ${altLinks.join(' <span aria-hidden="true">·</span> ')}.</p>`
     : '';
 
   return `<section class="gear" aria-labelledby="gear-title">
@@ -480,7 +479,7 @@ export function gearBlock(post, gear) {
       )
       .join('\n    ')}
   </ul>
-  ${flipkartRow}
+  ${alternativeRow}
 </section>`;
 }
 

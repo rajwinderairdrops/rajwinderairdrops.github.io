@@ -118,5 +118,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:55:07+00:00",
+    "message": "adsense: four reserved ad slots, off until a publisher id exists\n\nArticle top (below the table of contents), article mid (on the section boundary\nafter the second H2), article end (before the FAQ) and one on the /articles/\narchive. Each is a real AdSense unit when ADSENSE_CLIENT and a slot id are set,\nand renders nothing at all when they are not - no empty boxes on the page.\n\nEvery slot carries a min-height so the browser accounts for the ad before it\narrives. That is the difference between adding ads and losing the speed score:\nwithout it the ad lands late and shoves the article down, which is Cumulative\nLayout Shift.\n\nADSENSE_PREVIEW=1 renders labelled placeholders in the real positions and\nheights, so the layout can be judged before the account is approved. Verified:\nthree placeholders in preview, zero ad boxes when unconfigured.\n\nads.txt is generated at build time from the publisher id. The Pages workflow now\npasses the client and slot ids through repository variables.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]
