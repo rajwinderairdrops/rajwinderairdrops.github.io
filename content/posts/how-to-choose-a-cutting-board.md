@@ -123,21 +123,21 @@ Some cooks add a third small board for garlic, chilli and strong flavours so the
 
 ## How to check a board before you buy it
 
-You cannot test a board in a shop the way you test a knife, but a few checks catch most bad ones.
+You cannot test a board in a shop the way you test a knife, but a handful of checks catch most bad ones.
 
-**Press the middle.** A board that flexes or creaks is too thin or badly jointed. It will warp.
+Press the middle of the board with your thumbs. If it flexes or creaks, it is too thin or badly jointed, and it will warp the first time one side gets wetter than the other.
 
-**Look at the end of the board.** Straight, tight glue lines mean a properly jointed block. Gaps and misaligned strips mean it will split along those lines.
+Look at the end of the board. Straight, tight glue lines mean a properly jointed block; gaps and misaligned strips mean it will split along exactly those lines in a year or two.
 
-**Feel for raised grain.** Run a fingernail across the surface. If you can feel ridges, the surface was sanded unevenly and will stay rough.
+Run a fingernail across the surface. Ridges you can feel mean the surface was sanded unevenly and will stay rough, catching fibres and never quite wiping clean.
 
-**Check the feet.** Rubber feet should be inset, not screwed proud where they will catch a cloth. No feet means you need a damp towel.
+Check the feet. Rubber feet should be inset rather than screwed on proud, where they catch a cloth and tear it. A board with no feet at all needs a damp towel underneath, every time.
 
-**Weigh it.** A board that is light for its size is thin or hollow. Both mean it will move while you cut.
+Weigh it in your hand. A board that feels light for its size is thin or hollow, and both mean it will slide while you cut.
 
-**Smell it.** A strong chemical smell suggests a fresh, cheap finish. Food-safe oil smells faintly of nothing much.
+Smell it. A strong chemical smell suggests a fresh, cheap finish rather than oil.
 
-**Ask what it is finished with.** Food-safe mineral oil and beeswax are correct. Varnish and lacquer are not, because a knife will cut through them into the wood.
+Then ask what it is finished with. Food-safe mineral oil and beeswax are correct. Varnish and lacquer are not, because the first knife stroke will cut through the coating and leave a raw, unfinished patch that drinks water.
 
 ## What to buy first
 

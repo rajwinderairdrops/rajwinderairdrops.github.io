@@ -54,23 +54,19 @@ A wall-mounted magnetic strip, usually wood with magnets set behind it.
 
 ## In-drawer inserts
 
-A shallow tray with slots or a soft-lined channel.
+A shallow tray with slots, or a soft-lined channel, keeps knives hidden and separated. Wooden inserts with angled slots hold each knife flat, and the drawer keeps them away from steam, which matters more than most people expect in a kitchen where a kettle lives nearby.
 
-**Good:** knives are hidden, protected from light, and separated. Wooden inserts with angled slots hold each knife flat. The drawer keeps them away from steam.
+The catch is fit. The drawer has to be dedicated, and the insert deep enough that a blade does not touch the drawer above. Close the drawer with a knife in it and listen: a rattle means the insert is wrong, and a knife that shifts every time the drawer moves will eventually find its edge against something.
 
-**Bad:** the drawer must be dedicated, and the insert must be deep enough that the blade does not touch the drawer above. If a knife rattles when the drawer closes, the insert is wrong.
-
-**Best for:** kitchens with a spare shallow drawer, and anyone who dislikes visible knives.
+Best for kitchens with a spare shallow drawer, or anyone who dislikes the sight of knives on a wall.
 
 ## Blade guards and sayas
 
-A plastic or felt-lined guard, or a wooden saya for Japanese knives.
+A plastic guard, or a wooden saya for a Japanese knife, is the cheapest protection that actually works. It lets you store knives loose in a drawer, or carry one in a bag, without the edge touching anything else. Felt-lined guards will not scratch a polished blade.
 
-**Good:** the cheapest protection that works. A guard lets you store knives loose in a drawer or throw one in a bag without the edge touching anything. A felt-lined guard will not scratch.
+The mistake is putting a knife away damp. A guard that traps moisture against steel is worse than no guard at all, and the rust appears at the edge first, where it does the most damage.
 
-**Bad:** moisture trapped inside a guard is worse than no guard at all. Never put a knife away damp.
-
-**Best for:** every kitchen, as a complement to whatever else you use. Even with a magnetic strip, a guard is what you use for transport.
+Every kitchen should have a few guards regardless of what else it uses. Even with a magnetic strip, a guard is what you reach for when a knife leaves the house.
 
 ## Knife blocks
 

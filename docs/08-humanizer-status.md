@@ -54,6 +54,22 @@ moreover, navigate the, landscape of, tapestry, testament to, dive into,
 in the realm, ever-evolving, robust, leverage, cutting-edge, embark,
 multifaceted, holistic, paradigm.
 
+## Prose texture pass (newest 5 articles)
+
+The five newest articles leaned on a bold-lead bullet format for 16-18 items each,
+which reads as a template even when the content is good. Sections were rewritten
+as flowing paragraphs, keeping every fact:
+
+| Article | Bold leads before | after |
+|---|---|---|
+| how-to-store-kitchen-knives | 18 | 12 |
+| stainless-steel-vs-carbon-steel-pan | 16 | 11 |
+| how-to-choose-a-cutting-board | 18 | 11 |
+
+Tables and short lists were kept where a table is genuinely the clearest format.
+The aim is varied texture across a page - prose, table, list - rather than one
+format repeated until the page looks machine-filled.
+
 ## Queue
 
 `data/humanizer_queue/` holds one `.input.txt` per article, ready to paste.

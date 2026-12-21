@@ -56,15 +56,13 @@ Stainless steel is unreactive, indifferent to acid, and completely non-non-stick
 
 ## Where carbon steel wins
 
-**Eggs and anything delicate.** A seasoned carbon steel pan releases eggs and fish in a way stainless never will. This is the single strongest argument for carbon steel.
+The strongest argument for carbon steel is eggs. A seasoned pan releases them, and fish, and anything else delicate, in a way stainless simply never will. Anyone who cooks eggs most mornings and is tired of scraping will feel the difference on the first attempt.
 
-**Searing at high heat.** Thin carbon steel responds to heat changes almost instantly. Take it off the heat and the cooking stops.
+Then there is speed. A thin carbon steel pan responds to heat almost instantly, so lifting it off the burner actually stops the cooking rather than letting it coast. That responsiveness is why woks are carbon steel.
 
-**Weight.** A 26 cm carbon steel frying pan weighs roughly half what a comparable clad stainless pan does. For anyone with wrist or shoulder issues, that matters daily.
+Weight matters more than buyers expect. A 26 cm carbon steel frying pan weighs roughly half what a comparable clad stainless pan does, and for anyone with wrist or shoulder trouble that difference is felt every single day, not once at purchase.
 
-**Price.** A good carbon steel pan costs less than a good clad stainless one.
-
-**Durability.** There is nothing to delaminate. A carbon steel pan can be re-seasoned after almost any abuse.
+It is also cheaper, and there is nothing to delaminate. A carbon steel pan that has been abused, rusted or stripped can be cleaned and re-seasoned, and it comes back.
 
 ## Where stainless wins
 
