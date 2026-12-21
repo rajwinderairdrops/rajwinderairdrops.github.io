@@ -38,5 +38,13 @@
     "urls_ok": 95,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T17:15:46+00:00",
+    "message": "content: close the last gaps, plus a Pinterest launch guide\n\nTwo articles finish the autocomplete gap list:\n\n- chef knife bag (1151w) - roll versus case, what a slot must actually do,\n  and the moisture problem that ruins knives in transit\n- cutting board holder (1094w) - why flat storage is the entire cause of\n  warping, four storage methods compared, and how to rescue a cupped board\n\npromotion/PINTEREST.md is a step-by-step launch guide: account, website claim,\nfive board names with descriptions, the first fifteen pins in priority order,\nand the rules that get accounts suspended. It asks for one thing I cannot do\nmyself - the p:domain_verify meta tag - and explains where to get it.\n\n79 -> 81 articles.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]

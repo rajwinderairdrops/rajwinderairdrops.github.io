@@ -143,3 +143,5 @@ Scratches are cosmetic. Deep grooves that hold water are not.
 If the surface feels fuzzy or water stops beading even after oiling, a light sanding with 220 then 320 grit restores it. Sand along the grain, wipe off the dust, and re-oil with two or three coats.
 
 A board can be resurfaced several times before it becomes too thin to be stable.
+
+How you store a board turns out to matter as much as how you wash it — [cutting board holder](/cutting-board-holder/) explains why flat storage warps it.

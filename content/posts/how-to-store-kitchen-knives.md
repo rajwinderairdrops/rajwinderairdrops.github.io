@@ -135,3 +135,5 @@ That setup protects an edge as well as a magnetic strip. It just takes thirty se
 Storage protects an edge but does not restore it, so the [complete sharpening guide](/knife-sharpening-complete-guide/) covers that side of maintenance.
 
 The full routine, daily to monthly, is in [knife care instructions](/knife-care-instructions/).
+
+If the knives need to travel rather than store, [chef knife bag](/chef-knife-bag/) covers what actually protects an edge in transit.

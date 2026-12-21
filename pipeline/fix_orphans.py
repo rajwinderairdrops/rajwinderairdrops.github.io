@@ -69,6 +69,12 @@ LINKS = [
      "If yours has gone black unevenly, "
      "[why is my carbon steel pan black](/why-is-my-carbon-steel-pan-black/) explains "
      "what the colour means."),
+    ("chef-knife-bag", "how-to-store-kitchen-knives",
+     "If the knives need to travel rather than store, "
+     "[chef knife bag](/chef-knife-bag/) covers what actually protects an edge in transit."),
+    ("cutting-board-holder", "how-to-care-for-a-wooden-cutting-board",
+     "How you store a board turns out to matter as much as how you wash it — "
+     "[cutting board holder](/cutting-board-holder/) explains why flat storage warps it."),
 ]
 
 
