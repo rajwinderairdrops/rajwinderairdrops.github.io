@@ -1,0 +1,74 @@
+{
+  "enabled": true,
+  "disclosure": "These are affiliate links. If you buy through them we may earn a commission at no extra cost to you. Items are chosen on specification, availability and spare-part support, not on commission rate. We have not hands-on tested every item; where we have not, we say so.",
+  "programs": {
+    "amazon": {
+      "label": "Amazon Associates",
+      "base": "https://www.amazon.in/s",
+      "query_param": "k",
+      "tag_param": "tag",
+      "tag": "",
+      "note": "Set tag to your Associates tracking ID after approval. Until then links are plain searches and earn nothing."
+    },
+    "flipkart": {
+      "label": "Flipkart Affiliate",
+      "base": "https://www.flipkart.com/search",
+      "query_param": "q",
+      "tag_param": "affid",
+      "tag": "",
+      "note": "Flipkart affiliate now runs through Cuelinks or EarnKaro. Paste the affid here."
+    }
+  },
+  "active_program": "amazon",
+  "categories": {
+    "cast-iron": [
+      { "name": "Lodge 12-inch cast iron skillet", "why": "The most widely supported entry point: pre-seasoned, cheap, and spares are universal.", "query": "lodge 12 inch cast iron skillet" },
+      { "name": "Lodge 10.25-inch skillet", "why": "The lighter everyday size. Better for eggs and single portions than a 12-inch.", "query": "lodge 10.25 inch cast iron skillet" },
+      { "name": "Lodge cast iron Dutch oven", "why": "Oven work, bread, braises. The lid doubles as a second skillet.", "query": "lodge cast iron dutch oven" },
+      { "name": "Chainmail scrubber", "why": "Removes carbon without taking seasoning with it. The single best accessory for cast iron.", "query": "cast iron chainmail scrubber" },
+      { "name": "Cast iron handle cover", "why": "A hot cast iron handle is the most common kitchen burn. Cheap insurance.", "query": "cast iron skillet handle cover silicone" }
+    ],
+    "carbon-steel": [
+      { "name": "de Buyer Mineral B 24cm", "why": "Thick 2.5mm steel, oven safe, widely available spares. A sensible first carbon steel pan.", "query": "de buyer mineral b 24cm frying pan" },
+      { "name": "Matfer Bourgeat Black Steel 26cm", "why": "The restaurant-standard option: rivet-free interior, very even heat.", "query": "matfer bourgeat black steel frying pan 26cm" },
+      { "name": "Flat-bottom carbon steel wok", "why": "Works on induction and domestic hobs where a round-bottom wok does not sit.", "query": "flat bottom carbon steel wok" },
+      { "name": "Chainmail scrubber", "why": "Same job as on cast iron: strip carbon, keep the polymer layer.", "query": "carbon steel chainmail scrubber" },
+      { "name": "Mineral oil and beeswax blend", "why": "For storage and post-wash protection. Food-safe and does not go rancid.", "query": "mineral oil beeswax cutting board conditioner" }
+    ],
+    "knives": [
+      { "name": "Victorinox Fibrox 20cm chef's knife", "why": "The standard recommendation for a first serious knife: cheap, tough, easy to sharpen.", "query": "victorinox fibrox 20cm chefs knife" },
+      { "name": "Tojiro DP gyuto 21cm", "why": "A genuine step up in geometry without the price of a hand-forged blade.", "query": "tojiro dp gyuto 21cm" },
+      { "name": "King 1000/6000 combination stone", "why": "One stone that covers sharpening and refining. The usual first whetstone.", "query": "king 1000 6000 combination whetstone" },
+      { "name": "Naniwa Chosera 1000", "why": "A faster-cutting, slower-dishing step up once the basics are learned.", "query": "naniwa chosera 1000 whetstone" },
+      { "name": "Ceramic honing rod", "why": "Gentler than steel, and it realigns rather than removes metal.", "query": "ceramic honing rod fine" }
+    ],
+    "stainless-steel": [
+      { "name": "All-Clad D3 10-inch fry pan", "why": "The reference tri-ply: even heat, oven safe, and it responds well to deglazing.", "query": "all clad d3 10 inch fry pan" },
+      { "name": "Tramontina Tri-Ply 12-inch", "why": "Most of the performance of clad cookware at a fraction of the price.", "query": "tramontina tri ply clad 12 inch fry pan" },
+      { "name": "Bar Keepers Friend", "why": "Oxalic acid cleaner that removes heat tint and polymerised stains from stainless.", "query": "bar keepers friend cleanser" },
+      { "name": "Stainless steel scrubber", "why": "For burnt-on residue that a sponge will not move, without scratching the pan.", "query": "stainless steel scouring pad" },
+      { "name": "Instant-read thermometer", "why": "The cheapest way to stop guessing at pan temperature and doneness.", "query": "instant read meat thermometer" }
+    ],
+    "care-repair": [
+      { "name": "Food-grade mineral oil", "why": "The correct oil for wood and for storing carbon steel. Cheap and stable.", "query": "food grade mineral oil" },
+      { "name": "Camellia oil", "why": "Traditional blade oil: light, food-safe, does not gum on a knife.", "query": "camellia oil knife" },
+      { "name": "Rust eraser", "why": "Abrasive block that lifts surface rust without removing good metal.", "query": "rust eraser knife" },
+      { "name": "Fine steel wool", "why": "The workhorse for rust and flaking seasoning on iron.", "query": "fine steel wool 0000" },
+      { "name": "Beeswax board conditioner", "why": "Seals wooden boards and slows the moisture cycling that causes cracks.", "query": "beeswax cutting board conditioner" }
+    ],
+    "buying-guides": [
+      { "name": "Lodge 12-inch cast iron skillet", "why": "The default first pan. Cheap enough to try, good enough to keep.", "query": "lodge 12 inch cast iron skillet" },
+      { "name": "Victorinox Fibrox 20cm chef's knife", "why": "The default first knife. Tough, cheap, easy to sharpen.", "query": "victorinox fibrox 20cm chefs knife" },
+      { "name": "King 1000/6000 combination stone", "why": "One purchase that keeps both of the above working.", "query": "king 1000 6000 combination whetstone" },
+      { "name": "Food-grade mineral oil", "why": "Needed by wood, carbon steel and cast iron alike.", "query": "food grade mineral oil" },
+      { "name": "Instant-read thermometer", "why": "The tool that improves cooking more than any pan upgrade.", "query": "instant read meat thermometer" }
+    ],
+    "techniques": [
+      { "name": "Instant-read thermometer", "why": "Takes the guesswork out of heat control, which is what every technique depends on.", "query": "instant read meat thermometer" },
+      { "name": "Stainless steel tongs", "why": "Turning food without piercing it is most of good searing.", "query": "stainless steel kitchen tongs 12 inch" },
+      { "name": "Fish spatula", "why": "Thin, flexible, and the right tool for releasing anything that sticks.", "query": "fish spatula thin flexible" },
+      { "name": "Splatter guard", "why": "Deglazing and searing both throw fat. This keeps it off the hob.", "query": "splatter guard 12 inch" },
+      { "name": "Heat-resistant gloves", "why": "Oven work with cast iron needs more protection than a cloth.", "query": "heat resistant oven gloves" }
+    ]
+  }
+}

@@ -310,7 +310,35 @@ export function tocBlock(toc) {
 </nav>`;
 }
 
-export function articleTemplate({ config, post, html, toc, related, prev, next, crumbs, author }) {
+
+export function gearBlock(post, gear) {
+  if (!gear || !gear.enabled) return '';
+  const items = gear.categories?.[post.category] || gear.categories?.['buying-guides'] || [];
+  if (!items.length) return '';
+  const prog = gear.programs?.[gear.active_program] || {};
+  const link = (item) => {
+    const base = prog.base || 'https://www.amazon.in/s';
+    const qp = prog.query_param || 'k';
+    const url = `${base}?${qp}=${encodeURIComponent(item.query || item.name)}`;
+    return prog.tag ? `${url}&${prog.tag_param || 'tag'}=${encodeURIComponent(prog.tag)}` : url;
+  };
+  return `<section class="gear" aria-labelledby="gear-title">
+  <h2 id="gear-title" class="gear__title">Gear for this job</h2>
+  <p class="gear__note">${esc(gear.disclosure)} <a href="/affiliate-disclosure/">Full disclosure</a>.</p>
+  <ul class="gear__list">
+    ${items
+      .map(
+        (i) => `<li class="gear__item">
+      <a class="gear__link" href="${esc(link(i))}" rel="sponsored nofollow noopener" target="_blank">${esc(i.name)}</a>
+      <span class="gear__why">${esc(i.why)}</span>
+    </li>`,
+      )
+      .join('\n    ')}
+  </ul>
+</section>`;
+}
+
+export function articleTemplate({ config, post, html, toc, related, prev, next, crumbs, author, gear }) {
   const shareUrl = encodeURIComponent(`${config.url}/${post.slug}/`);
   const shareTitle = encodeURIComponent(post.title);
   const faqHtml = post.faq?.length
@@ -379,6 +407,7 @@ ${html}
     </div>
   </footer>
   ${commentsBlock(config, post)}
+  ${gearBlock(post, gear)}
   <nav class="post__pager" aria-label="More articles">
     ${prev ? `<a class="pager__item" href="/${esc(prev.slug)}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}
     ${next ? `<a class="pager__item pager__item--next" href="/${esc(next.slug)}/"><span>Next</span>${esc(next.title)}</a>` : '<span></span>'}

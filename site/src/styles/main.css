@@ -451,3 +451,24 @@ html[data-theme="dark"] .newsletter { background: #0b0908; }
   body { background: #fff; color: #000; font-size: 11pt; }
   .post { max-width: none; }
 }
+
+/* Affiliate gear block */
+.gear {
+  margin-block: 2.5rem 0;
+  padding: 1.25rem 1.35rem;
+  border: 1px solid var(--rule);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--paper-2);
+}
+.gear__title { margin: 0 0 .5rem; font-size: 1.05rem; }
+.gear__note { margin: 0 0 1rem; font-size: .82rem; line-height: 1.5; color: var(--muted); }
+.gear__note a { color: var(--accent-ink); }
+.gear__list { list-style: none; margin: 0; padding: 0; display: grid; gap: .8rem; }
+.gear__item { display: flex; flex-direction: column; gap: .15rem; }
+.gear__link {
+  font-weight: 600; color: var(--ink);
+  text-decoration: underline; text-decoration-color: var(--rule-strong); text-underline-offset: 3px;
+}
+.gear__link:hover { color: var(--accent); text-decoration-color: var(--accent); }
+.gear__why { font-size: .88rem; line-height: 1.45; color: var(--muted); }
