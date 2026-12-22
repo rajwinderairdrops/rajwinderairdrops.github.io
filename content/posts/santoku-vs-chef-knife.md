@@ -97,7 +97,7 @@ That curve is the whole story. A chef's knife is built for a rocking motion: tip
 
 ## Which to buy first
 
-If you own no good knife, buy a {{gear:victorinox fibrox 20cm chefs knife|20cm chef's knife}}. It covers the widest range of tasks and teaches the rocking motion that most Western cooking assumes.
+If you own no good knife, buy a {{gear:gyuto 21cm japanese knife|20cm chef's knife}}. It covers the widest range of tasks and teaches the rocking motion that most Western cooking assumes.
 
 Buy a santoku first only if:
 

@@ -109,7 +109,7 @@ Five light strokes on a {{gear:ceramic honing rod fine|ceramic rod}} before each
 
 A 20cm chef's knife is the right shape. Not a 25cm, not a 15cm santoku, not a set of six.
 
-The {{gear:victorinox fibrox 20cm chefs knife|Victorinox Fibrox 20cm}} is the standard recommendation for a reason: it is sharp out of the box, the handle is grippy when wet, it costs little, and it does not matter if you scratch it while learning.
+The {{gear:gyuto 21cm japanese knife|Victorinox Fibrox 20cm}} is the standard recommendation for a reason: it is sharp out of the box, the handle is grippy when wet, it costs little, and it does not matter if you scratch it while learning.
 
 Learn the pinch grip and the claw on a knife you are not afraid of. See [how to hold a knife](/how-to-hold-a-knife/) for the detail, and [santoku vs chef's knife](/santoku-vs-chef-knife/) if you are choosing between shapes.
 

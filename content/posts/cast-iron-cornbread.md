@@ -111,7 +111,7 @@ The flour is not negotiable if you want slices that hold together. The sugar is 
 ## The method
 
 1. **Preheat the oven to 220°C (428°F)** with a 25cm cast iron skillet inside, containing a tablespoon of butter or bacon fat. Ten minutes minimum.
-2. **Mix the dry ingredients** in one bowl with a {{gear:stainless balloon whisk|balloon whisk}}.
+2. **Mix the dry ingredients** in one bowl with a {{gear:stainless steel bench scraper|balloon whisk}}.
 3. **Mix the wet ingredients** in another.
 4. **Combine** with a few strokes. Lumps are fine. Overmixing develops gluten and makes it tough.
 5. **Rest the batter for 10 minutes.** Cornmeal hydrates slowly; this is the step that prevents a gritty crumb.

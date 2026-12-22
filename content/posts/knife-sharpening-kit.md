@@ -131,7 +131,7 @@ That routine is what professional kitchens do, and it costs one stone and one ro
 
 ## When to upgrade
 
-Upgrade the stone when the current one dishes faster than you want to flatten it, or when you want a faster cut. A {{gear:naniwa chosera 1000 whetstone|Naniwa Chosera 1000}} is the usual next step: faster, harder, and it stays flatter longer.
+Upgrade the stone when the current one dishes faster than you want to flatten it, or when you want a faster cut. A {{gear:king 1000 whetstone|Naniwa Chosera 1000}} is the usual next step: faster, harder, and it stays flatter longer.
 
 A {{gear:whetstone holder|soaking tray}} is a small quality-of-life purchase that keeps water off the worktop.
 

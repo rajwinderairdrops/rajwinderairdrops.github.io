@@ -106,7 +106,7 @@ Test with a drop of water. It should bead and skitter across the surface. If it 
 
 ## Step 3: Sear, and leave it alone
 
-Add a thin film of {{gear:grapeseed oil high heat cooking|high-smoke-point oil}}, then the steak. It should sizzle hard.
+Add a thin film of {{gear:flaxseed oil food grade|high-smoke-point oil}}, then the steak. It should sizzle hard.
 
 Now the hard part: **do not move it**. Two minutes, untouched. The meat releases on its own when a browned crust has formed. Move it early and you tear the crust off and leave it in the pan.
 

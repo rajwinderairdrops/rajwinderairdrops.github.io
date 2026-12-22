@@ -131,9 +131,9 @@ Do not wash with soap and then leave it wet. Do not soak it. A {{gear:silicone h
 
 ## The pans worth owning
 
-Two sizes cover almost everything: a {{gear:lodge 26cm cast iron skillet|26cm}} for eggs, cornbread and small pizzas, and a {{gear:lodge 30cm cast iron skillet|30cm}} for steak, chicken and anything for two people.
+Two sizes cover almost everything: a {{gear:lodge 30cm cast iron skillet|26cm}} for eggs, cornbread and small pizzas, and a {{gear:lodge 30cm cast iron skillet|30cm}} for steak, chicken and anything for two people.
 
-{{gear:grapeseed oil high heat cooking|Grapeseed oil}} for searing, because it does not burn at the temperatures these recipes need. An {{gear:instant read meat thermometer|instant-read thermometer}} because searing and baking both depend on internal temperature rather than time.
+{{gear:flaxseed oil food grade|Grapeseed oil}} for searing, because it does not burn at the temperatures these recipes need. An {{gear:instant read meat thermometer|instant-read thermometer}} because searing and baking both depend on internal temperature rather than time.
 
 ## The pattern behind all ten
 

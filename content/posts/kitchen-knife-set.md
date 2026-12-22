@@ -82,7 +82,7 @@ You are paying for eleven items that live in a drawer.
 
 ### 1. Chef's knife, 20cm
 
-This is 80% of all cutting. A {{gear:victorinox fibrox 20cm chefs knife|20cm chef's knife}} with a grippy handle is the standard recommendation because it is sharp, cheap, comfortable wet, and you will not cry when it gets scratched.
+This is 80% of all cutting. A {{gear:gyuto 21cm japanese knife|20cm chef's knife}} with a grippy handle is the standard recommendation because it is sharp, cheap, comfortable wet, and you will not cry when it gets scratched.
 
 A 20cm blade fits most boards and most hands. Longer is better only if your board is large.
 

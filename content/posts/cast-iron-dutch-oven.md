@@ -131,7 +131,7 @@ Buy the 5-6 litre. Smaller pots overflow when you brown in batches; larger ones 
 
 **Enamel:** hand wash, no metal utensils, no thermal shock. Do not heat an empty enamelled pot hard; the enamel can craze.
 
-**The lid:** a cast iron lid is heavy and hot. A {{gear:dutch oven lid lifter|lid lifter}} or a {{gear:dutch oven silicone knob|silicone knob}} prevents the burn that everyone gets once.
+**The lid:** a cast iron lid is heavy and hot. A {{gear:dutch oven lid lifter|lid lifter}} or a {{gear:dutch oven lid lifter|silicone knob}} prevents the burn that everyone gets once.
 
 ## Do you need one?
 

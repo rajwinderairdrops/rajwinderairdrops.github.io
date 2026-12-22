@@ -98,7 +98,7 @@ Oils differ in how well they polymerise.
 
 Flaxseed is popular in seasoning guides because it produces the hardest film. It is also the most unforgiving: too thick and it flakes in sheets.
 
-A {{gear:flaxseed oil food grade|flaxseed oil}} works well in genuinely thin coats. If you are starting out, {{gear:crisco shortening|solid shortening}} is more forgiving.
+A {{gear:flaxseed oil food grade|flaxseed oil}} works well in genuinely thin coats. If you are starting out, {{gear:food grade mineral oil|solid shortening}} is more forgiving.
 
 Never use olive oil or butter to season. They smoke, go sticky, and never cure hard.
 

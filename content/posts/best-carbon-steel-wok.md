@@ -68,7 +68,7 @@ It does work. It just needs the right three decisions: shape, gauge, and handle.
 | Ceramic / glass top | Flat bottom |
 | Induction | Flat bottom, magnetic base |
 
-A round wok on a flat hob touches only a small ring, heats unevenly, and slides. A {{gear:wok ring stand gas hob|wok ring}} helps on gas with a small burner, but it cannot fix a round wok on induction.
+A round wok on a flat hob touches only a small ring, heats unevenly, and slides. A {{gear:wok lid 32cm|wok ring}} helps on gas with a small burner, but it cannot fix a round wok on induction.
 
 If you have gas and want the real thing, buy round. If you have anything else, buy flat and stop worrying about authenticity.
 
@@ -139,7 +139,7 @@ The reason restaurant stir-fry tastes different is heat, not ingredients. A dome
 - **A metal wok spatula.** Silicone cannot scrape the wok, and scraping is how you keep the surface clean and seasoned. See {{gear:carbon steel wok spatula metal|metal spatula}}.
 - **A wok lid.** For steaming and for finishing. {{gear:wok lid 32cm|Lid}}.
 - **A bamboo brush.** For cleaning without stripping. {{gear:bamboo wok brush|Brush}}.
-- **A wok ring** on gas with a small burner. {{gear:wok burner ring adapter|Ring}}.
+- **A wok ring** on gas with a small burner. {{gear:flat bottom carbon steel wok 30cm|Ring}}.
 
 ## Cleaning without wrecking it
 

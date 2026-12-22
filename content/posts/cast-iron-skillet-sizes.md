@@ -80,7 +80,7 @@ Notice the gap between the stated size and the actual cooking surface. That 3-5c
 
 If a recipe says "a skillet" without a size, it usually means 25-26cm. That is the default because it fits on a normal hob burner, it is light enough to lift one-handed, and it holds two portions without crowding.
 
-A {{gear:lodge 26cm cast iron skillet|26cm skillet}} is also the sweet spot for oven use: it fits in almost every domestic oven, and it holds enough heat to sear properly.
+A {{gear:lodge 30cm cast iron skillet|26cm skillet}} is also the sweet spot for oven use: it fits in almost every domestic oven, and it holds enough heat to sear properly.
 
 The limitation: it is too small for a family batch. Four chicken thighs in a 26cm pan overlap, the pan drops temperature, and the skin steams instead of crisping. That is not a seasoning problem or a technique problem. It is arithmetic.
 
@@ -102,7 +102,7 @@ A small skillet is not a starter pan. It is a specialist, and it earns its place
 
 Eggs in a 30cm pan spread into a thin sheet and overcook at the edges while the middle is still wet. In a 20cm pan, two eggs sit close together, cook evenly, and slide out in one piece.
 
-Same for a single cornbread, a small tarte tatin, a batch of two pancakes, or a quick garlic-and-chilli oil. A {{gear:lodge 20cm cast iron skillet|20cm skillet}} heats in three minutes and takes almost no space to store.
+Same for a single cornbread, a small tarte tatin, a batch of two pancakes, or a quick garlic-and-chilli oil. A {{gear:lodge 12 inch cast iron skillet|20cm skillet}} heats in three minutes and takes almost no space to store.
 
 ## The 35cm: for the batch cook
 
@@ -134,7 +134,7 @@ So a big pan needs a longer preheat, and often a slightly higher setting. Give a
 
 Two pans the same diameter can have different depths. A shallower pan is better for searing and eggs; a deeper one holds more and splatters less.
 
-For most people the difference is minor. It matters if you want to shallow-braise, in which case a deeper pan and a {{gear:lodge cast iron lid 26cm|lid}} do the job of a small Dutch oven. See [cast iron skillet with lid](/cast-iron-skillet-with-lid/) for when a lid changes the result.
+For most people the difference is minor. It matters if you want to shallow-braise, in which case a deeper pan and a {{gear:lodge cast iron skillet with lid 26cm|lid}} do the job of a small Dutch oven. See [cast iron skillet with lid](/cast-iron-skillet-with-lid/) for when a lid changes the result.
 
 ## Matching sizes to a hob
 

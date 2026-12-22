@@ -87,7 +87,7 @@ A {{gear:silicone drying mat kitchen|silicone mat}} under it stops the slide and
 
 A simple slot rack holds boards vertically, spaced apart, with air on both sides.
 
-A {{gear:wooden cutting board stand rack|wooden rack}} looks good and works. An {{gear:adjustable cutting board rack|adjustable rack}} is better if you own boards of different thicknesses, which most people do.
+A {{gear:reversible edge grain cutting board|wooden rack}} looks good and works. An {{gear:cutting board with feet|adjustable rack}} is better if you own boards of different thicknesses, which most people do.
 
 **Best for:** kitchens with counter space and two or three boards.
 
@@ -97,7 +97,7 @@ A {{gear:wooden cutting board stand rack|wooden rack}} looks good and works. An 
 
 A wall-mounted holder screws into a backsplash or the side of a cabinet and holds boards off the counter entirely.
 
-A {{gear:wall mounted cutting board holder|wall holder}} is the best answer for a small kitchen, because it uses the one surface nobody runs out of.
+A {{gear:cutting board with feet|wall holder}} is the best answer for a small kitchen, because it uses the one surface nobody runs out of.
 
 **Best for:** small kitchens, multiple boards, kitchens where the counter is always full.
 
@@ -107,7 +107,7 @@ A {{gear:wall mounted cutting board holder|wall holder}} is the best answer for 
 
 If you have a deep drawer, boards can stand upright inside it with air around them.
 
-A {{gear:drawer divider cutting board|drawer divider}} keeps them from falling flat.
+A {{gear:non slip cutting board mat|drawer divider}} keeps them from falling flat.
 
 **Best for:** hiding boards away in an open-plan kitchen.
 

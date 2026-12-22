@@ -79,7 +79,7 @@ A well-seasoned pan is genuinely non-stick — as good as cast iron and often be
 
 No plastic handle on the good ones. It goes from hob to oven at any domestic temperature, and it costs less than a comparable cast iron pan.
 
-A {{gear:de buyer mineral b 28cm|De Buyer 28cm}} is the benchmark, and it costs a fraction of a good stainless pan.
+A {{gear:infrared thermometer cooking|De Buyer 28cm}} is the benchmark, and it costs a fraction of a good stainless pan.
 
 ### 5. It is honest about its imperfections
 
@@ -171,7 +171,7 @@ For the comparison with cast iron specifically, see [carbon steel vs cast iron](
 | 6-8 | Genuinely non-stick for eggs and fish |
 | 3+ months | Dark, glassy, reliable |
 
-Use {{gear:grapeseed oil high heat cooking|grapeseed oil}} for both cooking and seasoning. Clean with a {{gear:chainmail scrubber pan|chainmail scrubber}} rather than steel wool. Use a {{gear:cut resistant glove kitchen|handle sleeve}} because the handle gets as hot as the pan.
+Use {{gear:flaxseed oil food grade|grapeseed oil}} for both cooking and seasoning. Clean with a {{gear:chainmail scrubber pan|chainmail scrubber}} rather than steel wool. Use a {{gear:cut resistant glove kitchen|handle sleeve}} because the handle gets as hot as the pan.
 
 ## The honest verdict
 

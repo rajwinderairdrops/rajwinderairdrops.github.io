@@ -153,11 +153,11 @@ They are not a beginner purchase. Synthetic stones are more consistent, cheaper,
 | 1000/6000 combination stone, 18-20cm | Sharpens and refines |
 | {{gear:whetstone holder non slip base\|Holder}} | Stops it sliding |
 | {{gear:whetstone flattening stone\|Flattening stone}} | Keeps it flat |
-| {{gear:whetstone soaking tray\|Soaking tray}} | Contains the water |
+| {{gear:whetstone holder non slip base\|Stone holder}} | Keeps the stone still |
 
 That is a complete sharpening setup, and it costs less than a mid-range knife.
 
-Upgrade later to a {{gear:naniwa chosera 1000 whetstone|Naniwa Chosera}} if you sharpen often: it is harder, faster, and holds its shape longer.
+Upgrade later to a {{gear:king 1000 whetstone|Naniwa Chosera}} if you sharpen often: it is harder, faster, and holds its shape longer.
 
 ## Mistakes that make a stone seem broken
 
