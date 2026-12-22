@@ -96,3 +96,13 @@ the next product.
 - Every page has `<meta name="build-id">` and `ship.py` compares it with the live
   homepage. HTTP 200 across the sitemap proved nothing while Pages served a stale
   build; the stamp is what proves the new content is live.
+
+## Paused state (2026-12-21)
+
+Work stopped by the owner, to resume later. Nothing is broken; everything below is committed locally.
+
+- Live site: 81 posts. Local repo: 91 posts, built and passing (`quality_gate` PASS, `tests/test_site.py` 13212 checks).
+- Two unpushed commits: `8054659` (dutch oven, cleaning kit, honing rod, knife block, Japanese knife), `ee23ce8` (wok/skillet accessories, strop, knife care, board care).
+- Push is blocked: the GitHub token in this environment has no scopes (`x-oauth-scopes:` empty), so `git push` returns 403 on both remotes. Re-authorise GitHub with `repo` scope, then run `python3 pipeline/ship.py "message"`.
+- The 10 new pages already have 5-6 resolved Amazon cards each with live ratings, plus inbound links from 14 existing articles.
+- Blog automation is disabled on purpose: its runs failed with "Git provider authentication failed" for the same token reason.
