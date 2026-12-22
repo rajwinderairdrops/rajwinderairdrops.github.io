@@ -170,3 +170,5 @@ If you have one knife and limited space, the santoku is the easier choice. It is
 If you have room for two, buy the chef's knife first and the santoku second. The chef's knife covers more ground; the santoku is a pleasure once the basics are handled.
 
 If you are buying a set rather than one knife, [kitchen knife set](/kitchen-knife-set/) explains which pieces are worth paying for.
+
+If you are buying rather than comparing, the [first Japanese knife guide](/best-japanese-knife/) covers steel, grind and handle.

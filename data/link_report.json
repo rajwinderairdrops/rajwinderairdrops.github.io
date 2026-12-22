@@ -1,8 +1,228 @@
 {
-  "internal_total": 201,
-  "external_total": 88,
+  "internal_total": 212,
+  "external_total": 89,
   "broken_internal": [],
   "external_problems": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Aluminium_oxide",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bamboo",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Blade",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Braising",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Bread_knife",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Carbon_steel",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Chef%27s_knife",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cleaver",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Collagen",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cookware_and_bakeware",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cornbread",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cornmeal",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cross-link",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Cutting_board",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dry-aged_beef",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Drying_oil",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Fond",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Food_safety",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grind",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Grindstone",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/High-density_polyethylene",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Honing_steel",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Iron",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Iron_poisoning",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Japanese_kitchen_knife",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Knife_sharpening",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Lachrymatory_agent",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Leidenfrost_effect",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mineral_oil",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Passivation",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Per-_and_polyfluoroalkyl_substances",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polymerization",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Santoku",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Serrated_blade",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Smoke_point",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Strop",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Thermal_conductivity",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Thermal_mass",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wok",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wood_drying",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wood_finishing",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wood_grain",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Wood_warping",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Yeast",
+      "status": "blocked",
+      "code": 429
+    },
     {
       "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
       "status": "blocked",
@@ -12,6 +232,11 @@
       "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
       "status": "blocked",
       "code": 403
+    },
+    {
+      "url": "https://www.korin.com/sharpening-stones",
+      "status": "broken",
+      "code": 404
     }
   ]
 }

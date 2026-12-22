@@ -161,6 +161,11 @@ CLUSTERS: dict[str, list[tuple[str, str]]] = {
 
 # slug -> cluster
 ASSIGN: dict[str, str] = {
+    "best-cast-iron-dutch-oven": "cast_iron_cook",
+    "cast-iron-cleaning-kit": "cast_iron_care",
+    "best-honing-rod": "knife_hone",
+    "best-knife-block": "knife_care",
+    "best-japanese-knife": "knife_buy",
     "best-carbon-steel-pan": "carbon_steel_cook",
     "best-cast-iron-skillet": "cast_iron_cook",
     "best-whetstone-for-beginners": "knife_sharpen",

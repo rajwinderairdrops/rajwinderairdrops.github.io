@@ -183,3 +183,5 @@ That matters for two reasons: lifting it in and out of a hot oven is a real haza
 Enamelled pots of the same size weigh slightly less but are not light. If weight is a concern, a smaller pot or a stainless one is the practical choice.
 
 Always use two hands, and dry the outside before lifting so it does not slip.
+
+If you are choosing a pot rather than using one, the [Dutch oven buying guide](/best-cast-iron-dutch-oven/) covers size and lid fit.

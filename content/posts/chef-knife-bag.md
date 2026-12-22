@@ -193,3 +193,5 @@ Some people end up storing knives in the roll because they have nowhere else. Th
 A closed roll is a humid pocket. If it is genuinely your only option, leave the roll open on a shelf rather than rolled up, and keep the knives dry and oiled. It is not ideal, but open-and-unrolled is much better than closed-and-damp.
 
 The better answer is a wall strip if there is any wall at all. See how to store kitchen knives.
+
+For storage at home rather than on the move, the [knife block guide](/best-knife-block/) compares blocks, strips and drawer guards.

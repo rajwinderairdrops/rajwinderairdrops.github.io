@@ -352,3 +352,5 @@ What this means in practice: on a double-bevel knife, sharpening maintains an ex
 The same stones sharpen scissors too, at a different angle — see [how to sharpen scissors](/how-to-sharpen-scissors/).
 
 Choosing the stone itself — grit, size, type — is covered in [knife sharpening stone](/knife-sharpening-stone/).
+
+The [honing rod guide](/best-honing-rod/) covers the tool that maintains an edge between sharpenings.

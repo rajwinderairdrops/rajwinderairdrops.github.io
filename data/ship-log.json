@@ -206,5 +206,13 @@
     "urls_ok": 97,
     "urls_failed": [],
     "indexnow_exit": 0
+  },
+  {
+    "at": "2026-12-21T20:02:53+00:00",
+    "message": "ops: make the deploy check able to pass\n\nThe stamp was a build timestamp and then a commit sha. Neither can match: the local build runs before the commit exists, and the publishing repository builds the same content at a different second. It is a hash of the content now, so both builds agree, and a deploy that never serves it fails the ship instead of printing a green line.\n\nCo-authored-by: openhands <openhands@all-hands.dev>",
+    "urls": 97,
+    "urls_ok": 97,
+    "urls_failed": [],
+    "indexnow_exit": 0
   }
 ]

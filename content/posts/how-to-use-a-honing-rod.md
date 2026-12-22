@@ -165,3 +165,5 @@ Keep it dry and out of the dishwasher. A steel rod that lives in a damp drawer w
 Wipe it with an oiled cloth occasionally. It will outlast several knives.
 
 A rod maintains an edge that is already there. When it stops working, the [complete sharpening guide](/knife-sharpening-complete-guide/) explains what comes next.
+
+If you do not own a rod yet, the [honing rod buying guide](/best-honing-rod/) explains ceramic, diamond and steel.

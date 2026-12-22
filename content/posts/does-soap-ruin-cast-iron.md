@@ -170,3 +170,5 @@ Modern washing-up liquid is a surfactant, not a solvent for polymerised oil. It 
 The old advice came from an era of lye-based soap, which did strip seasoning. That soap has not been sold for decades.
 
 A quick wash with a little soap after a greasy meal is fine. What is not fine is soaking, scrubbing with an abrasive pad, or leaving the pan wet.
+
+For the tools that make the routine quick, the [cast iron cleaning kit guide](/cast-iron-cleaning-kit/) lists what is worth buying.
