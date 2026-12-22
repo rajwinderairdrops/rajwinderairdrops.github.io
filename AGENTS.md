@@ -124,3 +124,19 @@ To ship once a token exists:
 `hone-and-season-site.zip` in the repo root is the same build, deployable
 by drag and drop on any static host.
 
+## Checkpoint 2026-12-22 (site live, 111 articles)
+
+Everything below is verified, not assumed:
+
+* 111 articles live, 127 sitemap URLs all 200 with h1 + canonical + JSON-LD.
+* 911 affiliate links, 5-16 per article, all real /dp/ listings.
+* Every article 1,002 words or more; 366 FAQ questions with FAQPage schema.
+* IndexNow returned 200 for 127 URLs (Bing, Yandex, Naver, Seznam).
+* Search Console property verified; the tag is now also a config fallback.
+* Pinterest: 111 pins at /pins/, bulk sheet at /pinterest-bulk.csv.
+
+Not done: GSC sitemap submission, Pinterest bulk upload, AdSense
+application, and indexing itself (nothing ranks yet).
+
+Full resume notes live in `docs/RESUME.md`.
+
