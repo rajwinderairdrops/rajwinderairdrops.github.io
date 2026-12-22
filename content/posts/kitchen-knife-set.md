@@ -177,3 +177,17 @@ Three knives: chef's, paring, bread. Buy them individually. Add a stone.
 A set is only worth it if it is small and honest about what it contains. Anything with fourteen pieces is selling you a block and eleven reasons to feel equipped.
 
 Blade length decides more than brand: [chef knife length guide](/chef-knife-length-guide/).
+
+## Sets that make sense
+
+Three knives cover almost everything: a 20cm chef knife, a 15cm utility or petty knife, and a serrated bread knife.
+
+Add a paring knife if you prep a lot of small items, and a honing rod to keep them working.
+
+Anything beyond that is a preference, not a requirement. A set of fourteen knives usually contains four you will use and ten you will store.
+
+## Buying a set versus buying separately
+
+A set is cheaper per knife and matches on the block. Buying separately costs more but gets you exactly the blades you want.
+
+For a first kitchen, a small set of three is the better buy. For a second kitchen or a gift, buy the chef knife separately and add what is missing.

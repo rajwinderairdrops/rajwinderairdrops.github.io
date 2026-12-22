@@ -170,3 +170,17 @@ Without a burr, you have been polishing the bevel, not sharpening the edge. This
 | Chipped or badly neglected | 20-40 minutes, starting at 400 |
 
 A knife that is sharpened regularly takes minutes. A knife that is sharpened once a year takes an evening.
+
+## A weekly routine that takes a minute
+
+Run the rod down the edge five or six times per side, at the angle the knife already has, before you cook.
+
+That is not sharpening. It is realigning the edge after the last session, and it keeps a knife working for weeks between stones.
+
+Do it on the rod, not the stone. A stone every week removes metal a knife cannot spare.
+
+## When the rod stops helping
+
+If ten passes on the rod leave the knife still dragging on a tomato, the apex is gone and only a stone will bring it back.
+
+That is the honest dividing line between the two tools, and it is why most kitchens need both.

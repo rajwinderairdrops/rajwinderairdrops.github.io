@@ -27,6 +27,9 @@ products:
   - name: "Waxed Canvas Knife Roll, 8 Slot"
     why: "Rolls up small, holds a full kit, survives a bag."
     query: "canvas knife roll 8 slot"
+  - name: "Deve Herbes Pure Camellia Oil (Camellia kissi) | Cold Pressed | Natura"
+    why: "Food-safe protection for carbon steel blades."
+    query: "camellia oil knife"
 image_alt: "A universal knife block, magnetic strip and canvas knife roll side by side"
 seo_title: "Best Knife Block: Storage That Fits the Knives You Own"
 sources:

@@ -27,6 +27,12 @@ products:
   - name: "Stainless Steel Kitchen Tongs, 12 in"
     why: "Tossing noodles and lifting food out of hot oil."
     query: "stainless steel kitchen tongs 12 inch"
+  - name: "Flat Bottom Carbon Steel Wok Pan - Authentic Hand Hammered Woks and St"
+    why: "Hammered surface holds seasoning better than smooth steel."
+    query: "hand hammered carbon steel wok 32cm"
+  - name: "Carbon Steel Wok Pan"
+    why: "Sits flat on induction and ceramic."
+    query: "flat bottom carbon steel wok"
 image_alt: "A carbon steel wok with its lid, bamboo brush and metal spatula beside it"
 seo_title: "Carbon Steel Wok Accessories: Lid, Brush, Spatula"
 sources:

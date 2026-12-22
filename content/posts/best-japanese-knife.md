@@ -30,6 +30,12 @@ products:
   - name: "SHARPAL 196N Angle Pyramid Sharpening Guide"
     why: "Japanese edges are thinner and less forgiving of a wrong angle."
     query: "knife sharpening angle guide"
+  - name: "Cuisinart C55-12PCER1 Advantage Color Collection 12-Piece Knife Set Bl"
+    why: "Protects the edges you just paid for."
+    query: "knife blade guard set"
+  - name: "GR\u00c4WE Stainless Steel Bread"
+    why: "The one knife people forget until they need it."
+    query: "serrated bread knife 21cm"
 image_alt: "A gyuto, santoku and nakiri knife laid out on a wooden board"
 seo_title: "Best Japanese Knife to Buy First: Gyuto, Santoku or Nakiri"
 sources:

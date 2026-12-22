@@ -188,3 +188,19 @@ Pot roast is better on the second day, and the reason is practical rather than r
 Cook it, cool it in the liquid, refrigerate overnight. The next day the fat comes off in a sheet, and reheating takes twenty minutes.
 
 That also makes it a good dish for a crowd: all the work happens the day before.
+
+## The cut of meat decides the timing
+
+Chuck and blade roast the best. Both have enough fat and connective tissue to survive three hours and turn soft.
+
+A lean cut like topside turns dry and stringy no matter how long it cooks, because there is nothing to render.
+
+Size matters less than shape. A thick, compact roast cooks more evenly than a flat one, which overcooks at the edges before the centre is done.
+
+## What to do with the leftovers
+
+Pull the remaining meat apart with two forks, return it to the sauce, and keep it for sandwiches or a ragu.
+
+The sauce thickens overnight in the fridge. Skim the fat cap that forms, then reheat gently with a splash of water.
+
+A 1.5kg roast gives a meal for four and two more meals from the leftovers, which is why it is worth the oven time.

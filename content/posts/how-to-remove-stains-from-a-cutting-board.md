@@ -169,3 +169,17 @@ Set a limit: if two rounds of salt and lemon plus one sanding have not lifted th
 A stained board that is flat, sealed and clean is a working board. Chasing a mark with repeated sanding thins the board and shortens its life more than the stain ever would.
 
 Oil it, use it, and put the strong colours on the plastic board next time.
+
+## What a stain actually tells you
+
+A stain is a sign the surface absorbed something, which means it was not fully sealed.
+
+If a board stains easily, it needs oil. If it stains in the same place every time, that spot has dried out or been sanded thin.
+
+Reading the pattern is more useful than scrubbing harder.
+
+## A monthly habit
+
+Oil the board on the first of the month. Five minutes, a cloth, and a thin coat is enough.
+
+A board that is oiled monthly stains far less, dries more slowly, and lasts years longer than one that is only cleaned.

@@ -161,3 +161,17 @@ They keep for two months and reheat better than most bread.
 A new skillet will stick on the first batch, and that is normal. The seasoning builds through fat and heat, and pancakes are a good way to build it: moderate heat, plenty of fat, no harsh washing.
 
 After ten batches, the pan will release pancakes as well as any non-stick surface, and it will still be working in twenty years.
+
+## The first pancake
+
+The first pancake of any batch is the test one: it tells you whether the pan is hot enough and whether the batter is the right thickness.
+
+Expect it to be pale or blotchy. Adjust: too pale means more heat, too dark means less, spreading too far means a thicker batter.
+
+Do not skip it. A cook who tastes the first pancake cooks the rest correctly.
+
+## Feeding a crowd
+
+Keep finished pancakes in a low oven, loosely covered, while you cook the rest.
+
+Stacking them on a plate steams the bottom ones. A rack in the oven keeps the edges crisp.

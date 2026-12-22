@@ -163,3 +163,17 @@ Do not add acid to a hot pan with the fish still in it: the skin softens.
 A well-seasoned cast iron pan sears fish better than any non-stick pan, because it holds heat. It is also less forgiving: a coated pan will release a wet fillet, and cast iron will not.
 
 Learn on salmon, which forgives, and move to white fish once the technique is reliable.
+
+## Choosing the fish
+
+Firm, oily fish suits cast iron best: salmon, mackerel, trout, sea bass.
+
+Delicate flat fish like sole need a lighter pan and a gentler hand, because the flesh tears before the skin crisps.
+
+Fillets with the skin on are easier than skinless: the skin protects the flesh and releases from the pan once it has browned.
+
+## Cleaning up afterwards
+
+Let the pan cool, then wipe it out with a cloth and hot water. Fish leaves little residue if the pan was hot enough.
+
+If the pan smells of fish, rub it with a cut lemon and rinse. Dry it on the hob, then wipe a drop of oil over the surface.

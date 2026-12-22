@@ -30,6 +30,12 @@ products:
   - name: "Silicone Dish Drying Mat"
     why: "Iron dries on a rack, never in a wet sink."
     query: "silicone drying mat kitchen"
+  - name: "Cast Iron Cleaner kit"
+    why: "Stiff enough to clean, soft enough to leave the seasoning."
+    query: "cast iron scrub brush stiff"
+  - name: "Vi-Jon Inc. S0883 Mineral Oil 16 oz"
+    why: "Re-oils a dry pan after washing."
+    query: "food grade mineral oil"
 image_alt: "A chainmail scrubber, stiff brush and drying mat laid out beside a cast iron pan"
 seo_title: "Cast Iron Cleaning Kit: The Six Things Worth Buying"
 sources:

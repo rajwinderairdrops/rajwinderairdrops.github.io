@@ -13,7 +13,7 @@ featured: false
 affiliate: false
 products:
   - name: "Silicone Handle Cover for Cast Iron"
-    why: "The handle reaches 200°C; your hand does not."
+    why: "The handle reaches 200\u00b0C; your hand does not."
     query: "silicone handle cover"
   - name: "Silicone Pan Lid, 30 cm"
     why: "Turns a skillet into a braiser without a second pan."
@@ -30,6 +30,12 @@ products:
   - name: "Stiff Cast Iron Scrub Brush"
     why: "Reaches the walls and the handle junction where food hides."
     query: "cast iron scrub brush stiff"
+  - name: "Lodge Lodge L2SP3 Cast Iron Dutch Oven With Lid"
+    why: "For bread, stews and anything long and low."
+    query: "lodge cast iron dutch oven"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The size most recipes assume."
+    query: "lodge 12 inch cast iron skillet"
 image_alt: "A cast iron skillet with a silicone handle cover, lid and metal spatula"
 seo_title: "Cast Iron Skillet Accessories: What Earns Counter Space"
 sources:

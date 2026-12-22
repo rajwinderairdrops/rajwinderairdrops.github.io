@@ -30,6 +30,12 @@ products:
   - name: "Lint-Free Microfibre Wipes"
     why: "Spreads oil evenly and dries the rim, where rust starts."
     query: "lint free cloths"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "The size most recipes assume."
+    query: "lodge 12 inch cast iron skillet"
+  - name: "L10CF3 5 Quart Cast Iron Covered Deep Skillet by Lodge"
+    why: "A lid turns a skillet into a braiser."
+    query: "lodge cast iron skillet with lid 30cm"
 image_alt: "A lidded cast iron Dutch oven with the lid lifted to show the seasoned interior"
 seo_title: "Best Cast Iron Dutch Oven: Size, Lid and What to Skip"
 sources:

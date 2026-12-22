@@ -162,3 +162,17 @@ The burr is the proof you have reached the edge. Sharpen one side until a thin r
 Feel for it with a fingertip moving across the edge, never along it. If you feel a slight catch on one side only, the burr has formed there.
 
 Most beginners polish the bevel for twenty minutes without ever forming a burr, then conclude the stone does not work. The burr is the test, not the time.
+
+## What to add later
+
+A flattening plate, a nagura stone and a leather strop are upgrades, not starting equipment.
+
+Add the flattening plate when the stone stops being flat, which shows as a dip in the middle after a year of use.
+
+Add a strop when you want to finish an edge without another grit. A piece of leather on a block with a little compound does the same job for less.
+
+## Storing the kit
+
+Keep stones dry and out of the freezer. A stone that freezes and thaws cracks.
+
+Store the rod upright so it does not bow, and keep the guide in the box so it does not get lost in a drawer.
