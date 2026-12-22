@@ -106,3 +106,21 @@ Work stopped by the owner, to resume later. Nothing is broken; everything below 
 - Push is blocked: the GitHub token in this environment has no scopes (`x-oauth-scopes:` empty), so `git push` returns 403 on both remotes. Re-authorise GitHub with `repo` scope, then run `python3 pipeline/ship.py "message"`.
 - The 10 new pages already have 5-6 resolved Amazon cards each with live ratings, plus inbound links from 14 existing articles.
 - Blog automation is disabled on purpose: its runs failed with "Git provider authentication failed" for the same token reason.
+
+## Deploy blocker (2026-12-22)
+
+The workspace GitHub token is read-only: `git push` returns 403 and the
+REST API returns "Resource not accessible by integration" for both
+`rajwinderairdrops.github.io` and `hone-and-season`. Nothing can be
+published until a token with `Contents: write` is supplied.
+
+State: 111 articles built locally, 888 affiliate links, 81 live.
+Commits waiting to ship: 8054659, ee23ce8, 9d2f453, 65d86bd, 781f598.
+
+To ship once a token exists:
+
+    GITHUB_PUSH_TOKEN=... ./deploy.sh
+
+`hone-and-season-site.zip` in the repo root is the same build, deployable
+by drag and drop on any static host.
+
