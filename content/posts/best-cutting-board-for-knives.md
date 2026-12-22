@@ -178,3 +178,5 @@ Check the weight. A board that feels light for its size is thin or hollow, and i
 Check for cracks at the joints. Glue lines that are opening now will open further with washing.
 
 Run a fingernail across the surface. A board finished with a heavy varnish feels slick; one finished with oil feels like wood. Oil is the better finish because it can be renewed.
+
+A good board still needs feeding: the [cutting board care kit](/cutting-board-care-kit/) covers oil, wax and sanding.

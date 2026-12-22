@@ -166,3 +166,5 @@ Stand it on edge, not flat. Air needs to reach both faces equally or one side sw
 Keep it away from direct heat — a board left next to an oven dries unevenly and splits.
 
 If you store a board in a cupboard, make sure it is completely dry first. A damp board in a dark cupboard grows mould.
+
+The full care routine, including sanding and waxing, is in the [cutting board care kit](/cutting-board-care-kit/).

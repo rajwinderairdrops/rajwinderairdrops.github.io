@@ -189,3 +189,5 @@ The first time a carbon steel wok gets hot with oil, the surface turns blue, the
 That blue is oxide forming on the bare steel. It looks alarming and it is normal. Keep going, keep wiping thin oil, and the colour settles into the black you want.
 
 If the wok never changes colour, the heat is too low. A domestic hob can do this, but it needs the pan empty and the burner at maximum for several minutes.
+
+The tools that go with it — lid, brush and spatula — are covered in the [wok accessories guide](/carbon-steel-wok-accessories/).

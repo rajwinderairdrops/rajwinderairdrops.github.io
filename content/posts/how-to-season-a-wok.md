@@ -183,3 +183,5 @@ A wok with a thick black crust that flakes is over-seasoned. A wok with grey pat
 The honest test is cooking. Heat the wok, add oil, crack an egg into it. If the egg slides, the wok is ready.
 
 For the same principles applied to a skillet, see [how seasoning works](/how-seasoning-works/).
+
+For the tools that protect the surface once it is built, see the [wok accessories guide](/carbon-steel-wok-accessories/).

@@ -149,3 +149,5 @@ Most knives do not state their steel on the blade, so a few practical signs help
 If the blade has developed a mottled grey-blue patina, it is carbon steel, and it has already told you what it needs.
 
 For how each steel behaves on a stone, the [knife sharpening guide](/knife-sharpening-complete-guide/) covers angles and grits by steel type.
+
+Whichever steel you choose, the [knife care kit guide](/knife-care-kit/) covers keeping it dry, covered and sharp.

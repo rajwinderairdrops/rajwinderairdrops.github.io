@@ -183,3 +183,5 @@ The premium you pay for a machined surface buys convenience in the first months,
 Buy for the specifications, season it properly, and the pan will outlive the decision.
 
 Once you own one, [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/) covers the daily routine.
+
+Once the pan is chosen, the [skillet accessories guide](/cast-iron-skillet-accessories/) covers what makes it usable daily.

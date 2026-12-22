@@ -187,3 +187,5 @@ That is the signal to sharpen on a stone. Trying to fix a worn edge with a rod i
 A rod is long and awkward to store. A strop is flat and packs easily.
 
 If you have one drawer and limited space, a small strop plus a stone covers more than a rod plus nothing. The rod is the convenience tool, not the essential one.
+
+If you are buying rather than comparing, the [strop buying guide](/best-knife-strop/) covers leather, balsa and diamond.

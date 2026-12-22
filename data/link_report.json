@@ -1,6 +1,6 @@
 {
-  "internal_total": 212,
-  "external_total": 89,
+  "internal_total": 224,
+  "external_total": 91,
   "broken_internal": [],
   "external_problems": [
     {
@@ -175,6 +175,11 @@
     },
     {
       "url": "https://en.wikipedia.org/wiki/Smoke_point",
+      "status": "blocked",
+      "code": 429
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Spatula",
       "status": "blocked",
       "code": 429
     },
