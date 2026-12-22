@@ -147,3 +147,5 @@ Preheat the empty pan on medium for two to three minutes. Flick water in and wai
 
 - [Why food sticks to carbon steel](/why-food-sticks-to-carbon-steel/) — the same physics with a seasoning layer in play
 - [Carbon steel vs cast iron](/carbon-steel-vs-cast-iron/) — choosing a pan material by task
+
+The full method is in [how to use a stainless steel pan](/how-to-use-a-stainless-steel-pan/).

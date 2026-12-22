@@ -151,3 +151,5 @@ Stainless steel is unforgiving about heat. A dry pan over high heat will bond pr
 Do not scrape at it cold. Add water to cover the base, bring it to a simmer, and hold for five minutes. The water lifts the fond and the pan comes clean with a spatula.
 
 For stubborn marks, a paste of bicarbonate of soda and water left for ten minutes works without scratching. Bar Keepers Friend does the same job faster on heat tint.
+
+A pan that rocks needs more than cleaning: [why stainless steel warps](/why-does-stainless-steel-warp/).

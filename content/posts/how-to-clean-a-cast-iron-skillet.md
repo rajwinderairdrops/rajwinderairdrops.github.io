@@ -155,3 +155,5 @@ None of these damage seasoning, as long as the pan is dried on the hob and re-oi
 - Never use oven cleaner unless you intend to strip the pan completely
 
 If you are deciding what to buy rather than how to clean it, [cast iron skillet sizes](/cast-iron-skillet-sizes/) explains which size does which job.
+
+If the pan smokes more than it should, the [guide to smoking cast iron](/why-does-my-cast-iron-smoke/) explains which smoke means what.

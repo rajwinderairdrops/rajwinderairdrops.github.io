@@ -192,3 +192,5 @@ When the pan arrives, before you season it:
 5. **Diameter and depth** — measure the cooking surface, not the rim.
 
 Then wash off the factory coating and season it. A pan that arrives flat, with a solid handle, is a good pan regardless of brand.
+
+If you are choosing a shape rather than a metal, [wok versus frying pan](/wok-vs-frying-pan/) explains the difference.

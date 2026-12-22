@@ -155,3 +155,5 @@ The practical kitchen has one of each. The non-stick pan gets replaced every two
 | Cast iron | Low to moderate | Decades | One purchase |
 
 That is the argument for cast iron, and it is a good one — as long as you accept that it needs ten minutes of care a month.
+
+The [carbon steel versus non-stick comparison](/carbon-steel-vs-nonstick-pan/) covers the same trade for a lighter pan.

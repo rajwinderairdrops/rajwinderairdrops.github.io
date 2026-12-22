@@ -175,3 +175,5 @@ If an induction hob does not recognise a cast iron pan, check three things:
 3. **Is the base large enough?** A pan much smaller than the ring may fall below the detection threshold.
 
 If all three are fine and it still does not heat, the pan may be enameled with a non-magnetic body, or it may be an aluminium pan with a cast iron look. The magnet test settles it.
+
+Carbon steel behaves differently again on induction: [carbon steel on induction](/carbon-steel-on-induction/).

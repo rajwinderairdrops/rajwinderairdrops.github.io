@@ -202,3 +202,5 @@ Stainless steel is not stain-proof. It contains chromium, which forms a thin oxi
 That layer recovers from damage, but it cannot survive prolonged contact with water, salt or acid. A "stainless" knife left wet will spot, and left wet repeatedly will pit.
 
 So the routine is identical for both steel types. The difference is only in how fast the damage appears.
+
+Rust is the failure to prevent; [how to prevent rust on kitchen tools](/how-to-prevent-rust-on-kitchen-tools/).

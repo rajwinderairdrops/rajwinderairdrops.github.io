@@ -168,3 +168,5 @@ Put a 30cm skillet on medium-high for five minutes. Water skitters. Add oil, wai
 The first steak goes in and the pan drops perhaps 30°C (86°F) on contact. It recovers within a minute. If you add the second steak immediately, the pan drops again and both steaks steam instead of searing.
 
 That is why the instruction is always "cook in batches". The pan needs a minute between batches to come back up, and cast iron takes that minute whether you want it to or not.
+
+A ridged pan needs its own preheat routine; the [grill pan guide](/how-to-use-a-cast-iron-grill-pan/) covers it.

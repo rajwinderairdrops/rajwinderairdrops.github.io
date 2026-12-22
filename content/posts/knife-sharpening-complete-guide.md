@@ -354,3 +354,5 @@ The same stones sharpen scissors too, at a different angle — see [how to sharp
 Choosing the stone itself — grit, size, type — is covered in [knife sharpening stone](/knife-sharpening-stone/).
 
 The [honing rod guide](/best-honing-rod/) covers the tool that maintains an edge between sharpenings.
+
+Not sure when a knife is due? [How often to sharpen a knife](/how-often-to-sharpen-a-knife/).

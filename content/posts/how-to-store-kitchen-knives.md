@@ -160,3 +160,5 @@ Storage protects an edge but does not restore it, so the [complete sharpening gu
 The full routine, daily to monthly, is in [knife care instructions](/knife-care-instructions/).
 
 If the knives need to travel rather than store, [chef knife bag](/chef-knife-bag/) covers what actually protects an edge in transit.
+
+Storage is half of safety; [knife safety in the kitchen](/knife-safety-in-the-kitchen/) covers the rest.

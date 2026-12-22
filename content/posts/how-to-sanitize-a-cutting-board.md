@@ -213,3 +213,5 @@ A towel used to dry a board after raw chicken should go straight into a hot wash
 The stakes change. Use separate boards, wash at the highest safe temperature, and prefer plastic for raw meat because it tolerates bleach.
 
 Wood is still fine for vegetables and bread. It is raw meat where the extra caution is worth it.
+
+For the marks that are cosmetic rather than dirty, [how to remove stains from a cutting board](/how-to-remove-stains-from-a-cutting-board/).

@@ -188,3 +188,5 @@ A cake tin works, but it has two problems: it does not hold heat, and it has no 
 The cast iron pan is preheated with fat until it smokes. The batter hits it and sets instantly at the edges. That is the crust.
 
 A tin cannot do this because it loses its heat the moment cold batter touches it.
+
+For the same pan at breakfast, [pancakes in cast iron](/how-to-cook-pancakes-in-cast-iron/).

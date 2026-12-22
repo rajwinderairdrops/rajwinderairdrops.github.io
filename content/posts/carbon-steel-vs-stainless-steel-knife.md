@@ -151,3 +151,5 @@ If the blade has developed a mottled grey-blue patina, it is carbon steel, and i
 For how each steel behaves on a stone, the [knife sharpening guide](/knife-sharpening-complete-guide/) covers angles and grits by steel type.
 
 Whichever steel you choose, the [knife care kit guide](/knife-care-kit/) covers keeping it dry, covered and sharp.
+
+On patterned blades, [are Damascus knives worth it](/are-damascus-knives-worth-it/) answers the value question.

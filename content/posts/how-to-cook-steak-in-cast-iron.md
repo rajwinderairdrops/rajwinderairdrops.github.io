@@ -195,3 +195,5 @@ A thermometer removes the guesswork in all three cases.
 A 30cm pan holds two steaks comfortably. Three is too many — the pan drops temperature and the steaks steam.
 
 Cook two, rest them, then cook the next two in the same pan. The pan recovers in a minute, and the second batch benefits from the fat and fond left by the first.
+
+The same searing logic works on fish: [how to cook fish in cast iron](/how-to-cook-fish-in-cast-iron/).

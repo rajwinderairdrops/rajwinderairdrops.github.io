@@ -161,6 +161,26 @@ CLUSTERS: dict[str, list[tuple[str, str]]] = {
 
 # slug -> cluster
 ASSIGN: dict[str, str] = {
+    "why-does-my-cast-iron-smoke": "cast_iron_care",
+    "how-to-use-a-cast-iron-grill-pan": "cast_iron_cook",
+    "how-to-blue-a-carbon-steel-pan": "carbon_steel_care",
+    "carbon-steel-vs-nonstick-pan": "cookware_compare",
+    "carbon-steel-on-induction": "induction",
+    "cast-iron-wok-vs-carbon-steel-wok": "wok",
+    "wok-vs-frying-pan": "wok",
+    "how-to-use-a-stainless-steel-pan": "stainless",
+    "why-does-stainless-steel-warp": "stainless",
+    "how-to-cook-bacon-in-cast-iron": "cast_iron_cook",
+    "how-to-cook-pancakes-in-cast-iron": "cast_iron_cook",
+    "how-to-cook-fish-in-cast-iron": "cast_iron_cook",
+    "how-to-prevent-rust-on-kitchen-tools": "knife_care",
+    "how-often-to-sharpen-a-knife": "knife_sharpen",
+    "are-damascus-knives-worth-it": "knife_buy",
+    "how-to-carve-a-chicken": "knife_skills",
+    "knife-safety-in-the-kitchen": "knife_skills",
+    "chef-knife-length-guide": "knife_buy",
+    "bread-knife-vs-chef-knife": "knife_serrated",
+    "how-to-remove-stains-from-a-cutting-board": "board",
     "carbon-steel-wok-accessories": "wok",
     "cast-iron-skillet-accessories": "cast_iron_cook",
     "best-knife-strop": "knife_hone",
@@ -225,7 +245,7 @@ def build_products(cluster: str, picks: dict) -> list[dict]:
         if pick.get("status") != "picked" or not pick.get("link"):
             continue
         rows.append({
-            "name": pick["title"].split(",")[0].strip()[:70],
+            "name": " ".join(pick["title"].split(",")[0].replace('"', "").split())[:70],
             "why": why,
             "query": query,
             "_price": pick.get("price") or 0,
@@ -236,13 +256,18 @@ def build_products(cluster: str, picks: dict) -> list[dict]:
     return rows[:6]
 
 
+def _yaml_safe(value: str) -> str:
+    """Strip characters that break a quoted YAML scalar and collapse whitespace."""
+    return " ".join(str(value).replace('"', "").replace("\\", "/").split())
+
+
 def write_block(text: str, products: list[dict]) -> str:
     lines = text.split("\n")
     block = ["products:"]
     for p in products:
-        block.append(f'  - name: "{p["name"]}"')
-        block.append(f'    why: "{p["why"]}"')
-        block.append(f'    query: "{p["query"]}"')
+        block.append(f'  - name: {json.dumps(_yaml_safe(p["name"]))}')
+        block.append(f'    why: {json.dumps(_yaml_safe(p["why"]))}')
+        block.append(f'    query: {json.dumps(_yaml_safe(p["query"]))}')
 
     start = next((i for i, l in enumerate(lines) if l.startswith("products:")), None)
     if start is not None:

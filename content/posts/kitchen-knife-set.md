@@ -175,3 +175,5 @@ See [how to store kitchen knives](/how-to-store-kitchen-knives/) and [knife skil
 Three knives: chef's, paring, bread. Buy them individually. Add a stone.
 
 A set is only worth it if it is small and honest about what it contains. Anything with fourteen pieces is selling you a block and eleven reasons to feel equipped.
+
+Blade length decides more than brand: [chef knife length guide](/chef-knife-length-guide/).

@@ -142,3 +142,5 @@ A small hand on a large knife is a bad combination, but a small knife is not the
 A 20cm chef's knife with the pinch grip and a clawed guide hand is safer for a beginner than a paring knife held loosely. Supervise, start with soft vegetables, and keep the board still.
 
 Grip and edge work together: a sharp knife needs less pressure, which is why the [complete sharpening guide](/knife-sharpening-complete-guide/) is worth reading alongside this one.
+
+A steady grip matters most when carving: [how to carve a chicken](/how-to-carve-a-chicken/).

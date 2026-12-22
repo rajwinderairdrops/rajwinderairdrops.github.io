@@ -168,3 +168,5 @@ If you are choosing between models, [best carbon steel pan](/best-carbon-steel-p
 The same method works on a wok, with a few differences in [best carbon steel wok](/best-carbon-steel-wok/).
 
 If yours has gone black unevenly, [why is my carbon steel pan black](/why-is-my-carbon-steel-pan-black/) explains what the colour means.
+
+Blueing before seasoning gives a head start; [how to blue a carbon steel pan](/how-to-blue-a-carbon-steel-pan/) covers it.

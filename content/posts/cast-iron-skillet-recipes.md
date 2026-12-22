@@ -164,3 +164,5 @@ If you are cooking several recipes in one session, the pan needs to come back to
 Tip out the food, add a cup of hot water, and put it back on medium heat for a minute. Scrape with a spatula, pour the water away, wipe with a cloth, and the pan is ready. No soap, no scrubbing, no waiting for it to cool.
 
 That single trick is what makes cast iron practical for a full meal rather than one dish.
+
+Bacon is the best first cook in a new pan; [how to cook bacon in cast iron](/how-to-cook-bacon-in-cast-iron/).
