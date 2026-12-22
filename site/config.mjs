@@ -77,7 +77,9 @@ export const config = {
     // Cloudflare Web Analytics: free, cookieless. Paste the token from the dashboard.
     cloudflareToken: process.env.CF_WEB_ANALYTICS_TOKEN || '',
     ga4: process.env.GA4_ID || '',
-    searchConsoleVerification: process.env.GSC_VERIFICATION || '',
+    // Public by design: the value is visible in every page's source.
+    searchConsoleVerification:
+      process.env.GSC_VERIFICATION || 'Q5GH8q9tsP9yQVISvZ-5b46ODKvR2PVyrzs4H-ii78E',
     pinterestVerification:
       process.env.PINTEREST_VERIFICATION || '55ae91781042949c63adca78aed9ce6d',
   },
