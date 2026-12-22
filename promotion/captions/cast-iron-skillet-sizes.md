@@ -1,4 +1,4 @@
-# Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For
+# Cast Iron Skillet Sizes: What 20 to 35cm Are For
 
 https://rajwinderairdrops.github.io/cast-iron-skillet-sizes/
 
@@ -6,7 +6,7 @@ _Category: buying-guides_
 
 ## Pinterest Title
 
-Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For
+Cast Iron Skillet Sizes: What 20 to 35cm Are For
 
 ## Pinterest Desc
 
@@ -14,7 +14,7 @@ Most people buy one skillet and spend years cooking badly in it. The size decide
 
 ## Instagram
 
-Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For
+Cast Iron Skillet Sizes: What 20 to 35cm Are For
 
 Most people buy one skillet and spend years cooking badly in it.
 
@@ -24,7 +24,7 @@ Full guide on the site — link in bio.
 
 ## X
 
-Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For
+Cast Iron Skillet Sizes: What 20 to 35cm Are For
 
 Most people buy one skillet and spend years cooking badly in it.
 
@@ -32,7 +32,7 @@ https://rajwinderairdrops.github.io/cast-iron-skillet-sizes/
 
 ## Facebook
 
-Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For
+Cast Iron Skillet Sizes: What 20 to 35cm Are For
 
 Most people buy one skillet and spend years cooking badly in it.
 
@@ -54,7 +54,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 ## Medium
 
-Cast Iron Skillet Sizes: What 20, 25, 30 and 35cm Are Actually For
+Cast Iron Skillet Sizes: What 20 to 35cm Are For
 
 Most people buy one skillet and spend years cooking badly in it.
 

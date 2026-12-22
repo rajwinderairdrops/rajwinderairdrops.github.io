@@ -1,4 +1,4 @@
-# How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother
+# Strip and Reseason Cast Iron: Lye or Electrolysis?
 
 https://rajwinderairdrops.github.io/how-to-strip-and-reseason-cast-iron/
 
@@ -6,7 +6,7 @@ _Category: cast-iron_
 
 ## Pinterest Title
 
-How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother
+Strip and Reseason Cast Iron: Lye or Electrolysis?
 
 ## Pinterest Desc
 
@@ -14,7 +14,7 @@ Four ways to take cast iron back to bare metal, honestly compared for effort, sa
 
 ## Instagram
 
-How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother
+Strip and Reseason Cast Iron: Lye or Electrolysis?
 
 Four ways to take cast iron back to bare metal, honestly compared for effort, safety, and risk — plus how to know if you need to.
 
@@ -24,7 +24,7 @@ Full guide on the site — link in bio.
 
 ## X
 
-How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother
+Strip and Reseason Cast Iron: Lye or Electrolysis?
 
 Four ways to take cast iron back to bare metal, honestly compared for effort, safety, and risk — plus how to know if you need to.
 
@@ -32,7 +32,7 @@ https://rajwinderairdrops.github.io/how-to-strip-and-reseason-cast-iron/
 
 ## Facebook
 
-How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother
+Strip and Reseason Cast Iron: Lye or Electrolysis?
 
 Four ways to take cast iron back to bare metal, honestly compared for effort, safety, and risk — plus how to know if you need to.
 
@@ -54,7 +54,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 ## Medium
 
-How to Strip and Reseason Cast Iron: Lye, Electrolysis, and When to Bother
+Strip and Reseason Cast Iron: Lye or Electrolysis?
 
 Four ways to take cast iron back to bare metal, honestly compared for effort, safety, and risk — plus how to know if you need to.
 

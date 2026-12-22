@@ -1,4 +1,4 @@
-# Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?
+# Carbon Steel vs Stainless Knives: Which Holds an Edge?
 
 https://rajwinderairdrops.github.io/carbon-steel-vs-stainless-steel-knife/
 
@@ -6,7 +6,7 @@ _Category: knives_
 
 ## Pinterest Title
 
-Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?
+Carbon Steel vs Stainless Knives: Which Holds an Edge?
 
 ## Pinterest Desc
 
@@ -14,7 +14,7 @@ Carbon steel takes a keener edge and stains; stainless resists rust and holds it
 
 ## Instagram
 
-Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?
+Carbon Steel vs Stainless Knives: Which Holds an Edge?
 
 Carbon steel takes a keener edge and stains; stainless resists rust and holds it longer.
 
@@ -24,7 +24,7 @@ Full guide on the site — link in bio.
 
 ## X
 
-Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?
+Carbon Steel vs Stainless Knives: Which Holds an Edge?
 
 Carbon steel takes a keener edge and stains; stainless resists rust and holds it longer.
 
@@ -32,7 +32,7 @@ https://rajwinderairdrops.github.io/carbon-steel-vs-stainless-steel-knife/
 
 ## Facebook
 
-Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?
+Carbon Steel vs Stainless Knives: Which Holds an Edge?
 
 Carbon steel takes a keener edge and stains; stainless resists rust and holds it longer.
 
@@ -54,7 +54,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 ## Medium
 
-Carbon Steel vs Stainless Steel Knives: Which Holds an Edge Better?
+Carbon Steel vs Stainless Knives: Which Holds an Edge?
 
 Carbon steel takes a keener edge and stains; stainless resists rust and holds it longer.
 

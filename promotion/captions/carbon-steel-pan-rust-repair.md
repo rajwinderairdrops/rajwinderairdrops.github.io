@@ -1,4 +1,4 @@
-# Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late
+# Carbon Steel Pan Rust: Repair It or Replace It?
 
 https://rajwinderairdrops.github.io/carbon-steel-pan-rust-repair/
 
@@ -6,7 +6,7 @@ _Category: carbon-steel_
 
 ## Pinterest Title
 
-Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late
+Carbon Steel Pan Rust: Repair It or Replace It?
 
 ## Pinterest Desc
 
@@ -14,7 +14,7 @@ Carbon steel is thinner than cast iron and rusts faster. How to remove rust with
 
 ## Instagram
 
-Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late
+Carbon Steel Pan Rust: Repair It or Replace It?
 
 Carbon steel is thinner than cast iron and rusts faster.
 
@@ -24,7 +24,7 @@ Full guide on the site — link in bio.
 
 ## X
 
-Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late
+Carbon Steel Pan Rust: Repair It or Replace It?
 
 Carbon steel is thinner than cast iron and rusts faster.
 
@@ -32,7 +32,7 @@ https://rajwinderairdrops.github.io/carbon-steel-pan-rust-repair/
 
 ## Facebook
 
-Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late
+Carbon Steel Pan Rust: Repair It or Replace It?
 
 Carbon steel is thinner than cast iron and rusts faster.
 
@@ -54,7 +54,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 ## Medium
 
-Carbon Steel Pan Rust: Repair, Prevention, and When It Is Too Late
+Carbon Steel Pan Rust: Repair It or Replace It?
 
 Carbon steel is thinner than cast iron and rusts faster.
 

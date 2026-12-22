@@ -1,4 +1,4 @@
-# Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet
+# Does Soap Ruin Cast Iron? What Actually Changed
 
 https://rajwinderairdrops.github.io/does-soap-ruin-cast-iron/
 
@@ -6,7 +6,7 @@ _Category: cast-iron_
 
 ## Pinterest Title
 
-Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet
+Does Soap Ruin Cast Iron? What Actually Changed
 
 ## Pinterest Desc
 
@@ -14,7 +14,7 @@ The no-soap rule is real but out of date. What old soap actually did, what moder
 
 ## Instagram
 
-Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet
+Does Soap Ruin Cast Iron? What Actually Changed
 
 The no-soap rule is real but out of date.
 
@@ -24,7 +24,7 @@ Full guide on the site — link in bio.
 
 ## X
 
-Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet
+Does Soap Ruin Cast Iron? What Actually Changed
 
 The no-soap rule is real but out of date.
 
@@ -32,7 +32,7 @@ https://rajwinderairdrops.github.io/does-soap-ruin-cast-iron/
 
 ## Facebook
 
-Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet
+Does Soap Ruin Cast Iron? What Actually Changed
 
 The no-soap rule is real but out of date.
 
@@ -54,7 +54,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 ## Medium
 
-Does Soap Ruin Cast Iron? What Changed Since Your Grandmother's Skillet
+Does Soap Ruin Cast Iron? What Actually Changed
 
 The no-soap rule is real but out of date.
 
