@@ -146,7 +146,167 @@ function sendFollowUp() {
 }
 </pre>
 
-<h2>4. Keep it out of the spam folder</h2>
+<h2>4. The lead machine (15 and 15, replies, orders)</h2>
+<p class="dim">Same idea, one step further: two sends a day, replies marked in the sheet, and an
+order alert to a second email when somebody says yes. Sheet tab must be named <b>Leads</b> with
+columns: business, email, city, category, status, sent_at, replied_at, amount, note.</p>
+<button onclick="copy('leads', this)">Copy the lead machine</button>
+<pre id="leads">/**
+ * Lead machine, free, runs in Google&#x27;s cloud.
+ *
+ * Does four jobs:
+ *   1. sends 15 emails in the morning and 15 in the evening (two triggers)
+ *   2. marks replies in the sheet and emails you the text
+ *   3. when a reply looks like a yes, sends an order alert to your order address
+ *   4. writes one line of status so you can see what happened
+ *
+ * Sheet &quot;Leads&quot;, row 1 headers:
+ *   business | email | city | category | status | sent_at | replied_at | amount | note
+ *
+ * Fill: business, email, city, category. Leave the rest empty.
+ */
+
+const ORDER_EMAIL = &quot;&quot;;               // where order alerts go, e.g. &quot;you.orders@gmail.com&quot;
+const PER_RUN = 15;                   // 15 in the morning, 15 in the evening
+const MOR = 10;                       // morning hour, 0-23
+const EVE = 18;                       // evening hour, 0-23
+const SHEET_NAME = &quot;Leads&quot;;
+const ME = Session.getActiveUser().getEmail();
+
+const SUBJECT = &quot;Your shop&#x27;s website, ready in 2 days — samples inside&quot;;
+
+const BODY = [
+  &quot;Namaste {business} ji,&quot;,
+  &quot;&quot;,
+  &quot;Main Rajwinder. Main chhote business ke liye website banata hoon — ek page, mobile pe&quot;,
+  &quot;fast, aur customer ka phone seedha aapke WhatsApp pe aata hai.&quot;,
+  &quot;&quot;,
+  &quot;Do samples dekhiye, dono live hain:&quot;,
+  &quot;&quot;,
+  &quot;One page sample  (Rs 2,500, live in 2 days)&quot;,
+  &quot;https://rajwinderairdrops.github.io/samples/one-page/&quot;,
+  &quot;&quot;,
+  &quot;Three page sample (Rs 6,000, home + fees + contact)&quot;,
+  &quot;https://rajwinderairdrops.github.io/samples/three-page/&quot;,
+  &quot;&quot;,
+  &quot;Aapki shop ka naam, 5 photo aur rate bhej dijiye — main aapka page bana kar dikha dunga.&quot;,
+  &quot;Pasand aaye to aadha advance, baaki live hone par. Na pasand aaye to koi paisa nahi.&quot;,
+  &quot;&quot;,
+  &quot;Rajwinder&quot;,
+  &quot;https://rajwinderairdrops.github.io/hire/&quot;,
+].join(&quot;\n&quot;);
+
+function sheet_() {
+  const sh = SpreadsheetApp.getActive().getSheetByName(SHEET_NAME);
+  if (!sh) throw new Error(&quot;Add a sheet named &quot; + SHEET_NAME);
+  return sh;
+}
+
+function head_(sh) {
+  return sh.getDataRange().getValues()[0].map((h) =&gt; String(h).trim().toLowerCase());
+}
+
+function sendBatch() {
+  const sh = sheet_();
+  const values = sh.getDataRange().getValues();
+  const rows = values.slice(1);
+  const head = head_(sh);
+  const ci = (n) =&gt; head.indexOf(n);
+
+  let sent = 0;
+  const seen = new Set();
+
+  for (let i = 0; i &lt; rows.length &amp;&amp; sent &lt; PER_RUN; i++) {
+    const email = String(rows[i][ci(&quot;email&quot;)] || &quot;&quot;).trim();
+    const status = String(rows[i][ci(&quot;status&quot;)] || &quot;&quot;).trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) continue;
+    if (status) continue;
+    if (seen.has(email.toLowerCase())) continue;
+    seen.add(email.toLowerCase());
+
+    const business = String(rows[i][ci(&quot;business&quot;)] || &quot;ji&quot;);
+    try {
+      GmailApp.sendEmail(email, SUBJECT, BODY.replace(/\{business\}/g, business), {
+        name: &quot;Rajwinder — website for your shop&quot;,
+        replyTo: ME,
+      });
+      sh.getRange(i + 2, ci(&quot;status&quot;) + 1).setValue(&quot;sent&quot;);
+      sh.getRange(i + 2, ci(&quot;sent_at&quot;) + 1).setValue(new Date());
+      sent++;
+    } catch (e) {
+      sh.getRange(i + 2, ci(&quot;status&quot;) + 1).setValue(&quot;error: &quot; + String(e).slice(0, 60));
+    }
+    Utilities.sleep(2500);
+  }
+
+  if (sent) {
+    MailApp.sendEmail(ME, &quot;Sent &quot; + sent + &quot; today&quot;, sent + &quot; messages went out. &quot; + left_(rows, ci) + &quot; left in the sheet.&quot;);
+  }
+}
+
+function left_(rows, ci) {
+  return rows.filter((r) =&gt; !String(r[ci(&quot;status&quot;)] || &quot;&quot;).trim()).length;
+}
+
+/** Run this every day: finds replies, records them, and alerts you on a yes. */
+function checkReplies() {
+  const sh = sheet_();
+  const values = sh.getDataRange().getValues();
+  const rows = values.slice(1);
+  const head = head_(sh);
+  const ci = (n) =&gt; head.indexOf(n);
+
+  const threads = GmailApp.search(&quot;in:inbox newer_than:3d -from:me&quot;, 0, 50);
+  let hits = 0;
+  const lines = [];
+
+  threads.forEach((t) =&gt; {
+    const last = t.getMessages().pop();
+    const from = (last.getFrom() || &quot;&quot;).toLowerCase();
+    const body = (last.getPlainBody() || &quot;&quot;).slice(0, 400);
+
+    for (let i = 0; i &lt; rows.length; i++) {
+      const email = String(rows[i][ci(&quot;email&quot;)] || &quot;&quot;).trim().toLowerCase();
+      if (!email || !from.includes(email)) continue;
+      if (String(rows[i][ci(&quot;status&quot;)] || &quot;&quot;).toLowerCase() === &quot;replied&quot;) return;
+
+      const yes = /(haan|haa|yes|interested|rate|price|kitna|banao|chahiye|sample|details|kab)/i.test(body);
+      sh.getRange(i + 2, ci(&quot;status&quot;) + 1).setValue(yes ? &quot;hot&quot; : &quot;replied&quot;);
+      sh.getRange(i + 2, ci(&quot;replied_at&quot;) + 1).setValue(new Date());
+      hits++;
+      lines.push(rows[i][ci(&quot;business&quot;)] + &quot; &lt;&quot; + email + &quot;&gt;\n&quot; + body + &quot;\n&quot;);
+
+      if (yes &amp;&amp; ORDER_EMAIL) {
+        MailApp.sendEmail(ORDER_EMAIL, &quot;HOT lead: &quot; + rows[i][ci(&quot;business&quot;)],
+          &quot;Reply below. Send the advance details now, today.\n\n&quot; + body);
+      }
+      return;
+    }
+  });
+
+  if (hits) {
+    MailApp.sendEmail(ME, hits + &quot; replies landed&quot;, lines.join(&quot;\n---\n&quot;) +
+      &quot;\n\nOpen the sheet to see which ones are hot.&quot;);
+  }
+}
+
+/** Call once from the editor: installs the two daily triggers. */
+function installTriggers() {
+  ScriptApp.getProjectTriggers().forEach((t) =&gt; {
+    if ([&quot;sendBatch&quot;, &quot;checkReplies&quot;].includes(t.getHandlerFunction())) ScriptApp.deleteTrigger(t);
+  });
+  ScriptApp.newTrigger(&quot;sendBatch&quot;).timeBased().everyDays(1).atHour(MOR).create();
+  ScriptApp.newTrigger(&quot;sendBatch&quot;).timeBased().everyDays(1).atHour(EVE).create();
+  ScriptApp.newTrigger(&quot;checkReplies&quot;).timeBased().everyHours(3).create();
+  MailApp.sendEmail(ME, &quot;Lead machine installed&quot;,
+    &quot;Sending &quot; + PER_RUN + &quot; at &quot; + MOR + &quot;:00 and &quot; + PER_RUN + &quot; at &quot; + EVE +
+    &quot;:00, replies checked every three hours.&quot;);
+}
+</pre>
+<p class="dim">Set <code>ORDER_EMAIL</code> at the top to the address where orders should land, then
+run <code>installTriggers</code> once.</p>
+
+<h2>5. Keep it out of the spam folder</h2>
 <ul>
 <li>Twenty a day is plenty. More than that from a personal Gmail looks like spam and can lock the account.</li>
 <li>Write the company name in the subject. Never send the same text to fifty addresses.</li>
@@ -154,7 +314,7 @@ function sendFollowUp() {
 <li>Set <code>DRAFT_ONLY = true</code> for the first week and press send yourself, until the text feels right.</li>
 </ul>
 
-<h2>5. The other jobs it can do</h2>
+<h2>6. The other jobs it can do</h2>
 <ul>
 <li><b>Daily summary</b>: read yesterday's numbers from your admin page and email them to you.</li>
 <li><b>Reply watch</b>: look for new replies in Gmail, write "replied" in the sheet, and email you the text.</li>
