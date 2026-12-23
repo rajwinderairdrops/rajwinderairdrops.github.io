@@ -17,6 +17,7 @@ import re
 import sys
 import time
 import urllib.error
+import re
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
@@ -82,7 +83,10 @@ def collect() -> tuple[set[str], dict[str, list[str]]]:
             rel = path.relative_to(DIST)
             html = path.read_text(encoding="utf-8", errors="ignore")
             for target in HTML_HREF.findall(html) + HTML_SRC.findall(html):
-                if target.startswith(("http://", "https://", "#", "mailto:", "data:")):
+                # Any other scheme (tel:, sms:, javascript:) is not a fetchable page.
+                if target.startswith(("http://", "https://", "#", "data:")) or re.match(
+                    r"^[a-z][a-z0-9+.-]*:", target
+                ):
                     continue
                 if target.startswith("/"):
                     internal.add(target)
@@ -94,6 +98,9 @@ def collect() -> tuple[set[str], dict[str, list[str]]]:
 
 
 def internal_ok(target: str) -> bool:
+    # A ${...} fragment is an unexpanded template placeholder in demo markup, not a link.
+    if "${" in target:
+        return True
     clean = target.split("#")[0].split("?")[0]
     if not clean or clean == "/":
         return (DIST / "index.html").exists()

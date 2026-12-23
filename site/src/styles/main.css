@@ -684,6 +684,9 @@ body {
 .ad__placeholder { margin: 0; font-size: 0.8rem; color: var(--muted); text-align: center; }
 .ad .adsbygoogle { width: 100%; }
 @media (min-width: 900px) { .ad--articleTop, .ad--articleMid, .ad--articleEnd { margin: 2.5rem 0; } }
+.ad iframe, .ad img, .ad ins { max-width: 100%; border: 0; display: block; }
+.ad--articleTop, .ad--articleEnd { min-width: 0; }
+@media (max-width: 420px) { .ad iframe { transform-origin: top center; max-width: 100%; } }
 
 .gear__meta {
   display: block;

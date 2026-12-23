@@ -22,14 +22,17 @@ Hone & Season ("we", "us") operates this website. Contact: [tlatest58@gmail.com]
 
 **Server logs.** Our hosting provider (Cloudflare) processes standard request logs for security and abuse prevention.
 
-**We do not** sell personal data, run third-party advertising trackers by default, or build behavioural profiles.
+**Advertising.** Pages carry advertising from third-party networks: currently Adsterra and Monetag, and Google AdSense if the site is approved later. Those networks load their own scripts, which may read your browser's user agent, screen size, and approximate location from your IP address, and may store identifiers in your browser, in order to choose and measure ads. We do not receive your name, email address, or anything else that identifies you from them; we see aggregate counts of impressions and clicks. Each network's own privacy policy governs what it does with that data, and Adsterra, Monetag and Google all publish one.
+
+**We do not** sell personal data or build behavioural profiles of our own.
 
 ## Cookies
 
 The site itself sets no tracking cookies. Two things may use local storage in your browser:
 
 - A dark/light theme preference (`hs-theme`), stored locally on your device and never transmitted.
-- If advertising is enabled in future, the ad network may set cookies; that will be disclosed in a consent banner before it happens.
+
+Advertising scripts from Adsterra and Monetag may set their own cookies or local storage entries, and Google may do the same if AdSense is enabled. Those are set by the networks, not by us, and you can block them in your browser or with an ad blocker without losing access to any article. If you are in the UK, EU, or EEA, a consent notice from the network appears before those cookies are set.
 
 ## Legal bases (GDPR)
 

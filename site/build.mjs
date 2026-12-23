@@ -169,7 +169,7 @@ const trustBlock = `<section class="trust">
   </div>
 </section>`;
 
-const homeContent = `${hero}${startHereBlock}${latestBlock}${categoryBlock}${trustBlock}`;
+const homeContent = `${hero}${startHereBlock}${latestBlock}${ADS.listing}${categoryBlock}${trustBlock}`;
 const homeExtraLd = [
   {
     '@context': 'https://schema.org',
@@ -330,6 +330,7 @@ ${breadcrumbs([{ label: 'Home', href: '/' }, { label: cat.name, ...(n === 1 ? {}
   <p class="section__intro">${esc(cat.description)}</p>
 </header>
 <div class="grid grid--3">${chunk.map((x) => postCard(x)).join('')}</div>
+${ADS.listing}
 ${pager(n, chunks.length, (x) => (x === 1 ? `/category/${cat.slug}/` : `/category/${cat.slug}/page/${x}/`))}
 </div>`;
     write(
@@ -366,6 +367,7 @@ ${breadcrumbs([{ label: 'Home', href: '/' }, { label: 'Tags' }, { label: tag.nam
   <p class="section__intro">${tag.posts.length} ${tag.posts.length === 1 ? 'article' : 'articles'} tagged “${esc(tag.name)}”.</p>
 </header>
 <div class="grid grid--3">${tag.posts.map((p) => postCard(p)).join('')}</div>
+${tag.posts.length >= 3 ? ADS.listing : ''}
 </div>`;
   write(
     `tag/${tag.slug}/index.html`,
@@ -542,6 +544,18 @@ Allow: /
 Sitemap: ${config.url}/sitemap.xml
 `,
 );
+
+// ads.txt exists only when a publisher id does. A file with nothing but comments is not a
+// declaration, and networks treat a malformed ads.txt as worse than a missing one.
+const adsLines = [];
+if (config.adsense.client) {
+  adsLines.push(`google.com, ${config.adsense.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0`);
+}
+if (config.adsterra.publisher) adsLines.push(`adsterra.com, ${config.adsterra.publisher}, DIRECT`);
+if (config.monetag.publisher) adsLines.push(`monetag.com, ${config.monetag.publisher}, DIRECT`);
+if (adsLines.length) {
+  write('ads.txt', `# ${config.name}\n${adsLines.join('\n')}\n`);
+}
 
 const feedPosts = posts.slice(0, 20);
 write(

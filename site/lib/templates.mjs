@@ -213,22 +213,39 @@ function footerStore(affiliates) {
 /**
  * One reserved ad box. The height is fixed in CSS so a late-loading ad cannot
  * push the article down; an empty slot is reserved space, not a gap.
+ *
+ * Adsterra and Monetag each mount once per page: their scripts claim globals, and a second copy
+ * on the same page either does nothing or throws. AdSense fills whatever is left once a slot id
+ * exists. Nothing renders until a real id does, so an unconfigured site ships no dead boxes.
  */
 export function adUnit(config, slotKey, label, minHeight) {
-  const ads = config?.adsense;
-  if (!ads) return '';
-  const slot = ads.slots?.[slotKey];
-  const live = ads.client && slot;
-  if (!live && !ads.preview) return '';
+  const parts = [];
 
-  const inner = live
-    ? `<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ads.client)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>`
-    : `<p class="ad__placeholder">Ad slot: ${esc(label)}</p>`;
+  if (config?.adsterra?.bannerKey && config.adsterra.slots?.includes(slotKey)) {
+    const { bannerKey, width, height } = config.adsterra;
+    parts.push(`<script type="text/javascript">atOptions = {'key':'${esc(bannerKey)}','format':'iframe','height':${Number(height)},'width':${Number(width)},'params':{}};</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/${esc(bannerKey)}/invoke.js"></script>`);
+  }
+
+  if (config?.monetag?.zone && config.monetag.slots?.includes(slotKey)) {
+    const zone = config.monetag.zone;
+    parts.push(`<script src="https://libtl.com/sdk.js" data-zone="${esc(zone)}" data-sdk="show_${esc(zone)}"></script>`);
+  }
+
+  const slot = config?.adsense?.slots?.[slotKey];
+  if (config?.adsense?.client && slot) {
+    parts.push(`<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(config.adsense.client)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>`);
+  }
+
+  if (!parts.length) {
+    if (!config?.adsPreview) return '';
+    parts.push(`<p class="ad__placeholder">Ad slot: ${esc(label)}</p>`);
+  }
 
   return `<aside class="ad ad--${esc(slotKey)}" aria-label="Advertisement" style="min-height:${esc(String(minHeight))}px">
     <p class="ad__label">Advertisement</p>
-    ${inner}
+    ${parts.join('\n    ')}
   </aside>`;
 }
 
@@ -389,7 +406,7 @@ export function breadcrumbs(items) {
 
 export function postCard(post, { featured = false } = {}) {
   const media = post.image
-    ? `<img src="${esc(post.image)}" ${post.imageSmall ? `srcset="${esc(post.imageSmall)} 640w, ${esc(post.image)} 1200w" sizes="(max-width: 720px) 100vw, 400px"` : ''} width="1200" height="630" alt="${esc(post.imageAlt || post.title)}" loading="lazy" decoding="async">`
+    ? `<img src="${esc(post.image)}" ${post.imageSmall ? `srcset="${esc(post.imageSmall)} 640w, ${esc(post.image)} 1200w" sizes="(max-width: 720px) 100vw, 400px"` : ''} width="1200" height="630" alt="" loading="lazy" decoding="async">`
     : '';
   return `<article class="card${featured ? ' card--featured' : ''} card--${esc(post.categorySlug)}">
   <a class="card__media" href="/${esc(post.slug)}/" tabindex="-1" aria-hidden="true">${media}</a>
@@ -605,7 +622,7 @@ function commentsBlock(config, post) {
 </section>`;
 }
 
-export function listingTemplate({ config, title, description, path, posts, crumbs, intro = '', extraLd = [] }) {
+export function listingTemplate({ config, title, description, path, posts, crumbs, intro = '', extraLd = [], ads = null }) {
   return `<div class="wrap">
 ${crumbs}
 <header class="section__header">
@@ -613,5 +630,6 @@ ${crumbs}
   ${intro ? `<p class="section__intro">${esc(intro)}</p>` : ''}
 </header>
 ${posts.length ? `<div class="grid grid--3">${posts.map((p) => postCard(p)).join('')}</div>` : '<p class="muted">Nothing here yet.</p>'}
+${ads?.listing || ''}
 </div>`;
 }

@@ -5,6 +5,20 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+/**
+ * Ad unit ids. They are public by design: every visitor can read them in the page source, so
+ * they live in a committed file instead of CI secrets. Env vars win when present.
+ */
+function loadAds() {
+  try {
+    return JSON.parse(fs.readFileSync(path.join(import.meta.dirname, '../data/ads.json'), 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+const ads = loadAds();
+
 /** Optional operator overrides written by the admin settings page. */
 function loadTheme() {
   try {
@@ -71,7 +85,11 @@ export const config = {
     darkMode: true,
     comments: Boolean(process.env.SUPABASE_URL),
     newsletter: Boolean(process.env.NEWSLETTER_ENDPOINT),
-    ads: Boolean(process.env.ADSENSE_CLIENT),
+    ads: Boolean(
+      process.env.ADSENSE_CLIENT ||
+        ads.adsterra?.bannerKey ||
+        ads.monetag?.zone,
+    ),
   },
   analytics: {
     // Cloudflare Web Analytics: free, cookieless. Paste the token from the dashboard.
@@ -84,18 +102,36 @@ export const config = {
       process.env.PINTEREST_VERIFICATION || '55ae91781042949c63adca78aed9ce6d',
   },
   adsense: {
-    client: process.env.ADSENSE_CLIENT || '',
+    client: process.env.ADSENSE_CLIENT || ads.adsense?.client || '',
     // Ad unit ids from the AdSense dashboard. Empty means that slot is skipped.
     slots: {
-      articleTop: process.env.ADSENSE_SLOT_TOP || '',
-      articleMid: process.env.ADSENSE_SLOT_MID || '',
-      articleEnd: process.env.ADSENSE_SLOT_END || '',
-      listing: process.env.ADSENSE_SLOT_LISTING || '',
+      articleTop: process.env.ADSENSE_SLOT_TOP || ads.adsense?.slots?.articleTop || '',
+      articleMid: process.env.ADSENSE_SLOT_MID || ads.adsense?.slots?.articleMid || '',
+      articleEnd: process.env.ADSENSE_SLOT_END || ads.adsense?.slots?.articleEnd || '',
+      listing: process.env.ADSENSE_SLOT_LISTING || ads.adsense?.slots?.listing || '',
     },
-    // Renders labelled empty boxes instead of real units, for layout review
-    // before the account is approved.
-    preview: process.env.ADSENSE_PREVIEW === '1',
   },
+  /**
+   * Two networks run before AdSense exists: Adsterra banners and a Monetag zone. Each renders
+   * once per page, in one named slot, because both vendors ship a global-scoped script that
+   * misbehaves when it appears twice on the same page.
+   */
+  adsterra: {
+    bannerKey: process.env.ADSTERRA_BANNER_KEY || ads.adsterra?.bannerKey || '',
+    // Adsterra iframe banners are fixed size; 300x250 fits every phone.
+    width: Number(ads.adsterra?.width) || 300,
+    height: Number(ads.adsterra?.height) || 250,
+    // One mount per page: the first slot in this list that exists on the page wins.
+    slots: ads.adsterra?.slots || [ads.adsterra?.slot || 'articleTop', 'listing'],
+    // Adsterra pays the publisher id back in ads.txt; empty means no line is written.
+    publisher: process.env.ADSTERRA_PUBLISHER || ads.adsterra?.publisher || '',
+  },
+  monetag: {
+    zone: process.env.MONETAG_ZONE || ads.monetag?.zone || '',
+    slots: ads.monetag?.slots || [ads.monetag?.slot || 'articleEnd'],
+    publisher: process.env.MONETAG_PUBLISHER || ads.monetag?.publisher || '',
+  },
+  adsPreview: process.env.ADS_PREVIEW === '1' || ads.preview === true,
   newsletter: {
     endpoint: process.env.NEWSLETTER_ENDPOINT || '',
     providerLabel: process.env.NEWSLETTER_PROVIDER || 'our newsletter',
