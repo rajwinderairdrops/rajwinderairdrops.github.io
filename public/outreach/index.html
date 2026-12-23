@@ -146,10 +146,23 @@ function sendFollowUp() {
 }
 </pre>
 
-<h2>4. The lead machine (15 and 15, replies, orders)</h2>
+<h2>4. Five accounts, 150 a day</h2>
+<p class="dim">The script sends from whichever Google account holds it. To use five mailboxes: share
+one sheet with all five, paste the script once in each account, and set <code>ACCOUNT</code> to that
+account's number. Each copy only touches its own rows, so nobody gets the same email twice.</p>
+<table>
+<tr><th>Accounts</th><th>Per account</th><th>A day</th><th>Safe?</th></tr>
+<tr><td>1</td><td>30</td><td>30</td><td>yes</td></tr>
+<tr><td>3</td><td>30</td><td>90</td><td>yes, if warmed up</td></tr>
+<tr><td>5</td><td>30</td><td>150</td><td>possible, but complaints climb</td></tr>
+</table>
+<p class="dim">Thirty from a brand new mailbox is already a lot. Give each account a week at fifteen
+before you push it, or Google will start asking for phone verification.</p>
+
+<h2>5. The lead machine (two sends a day, replies, orders)</h2>
 <p class="dim">Same idea, one step further: two sends a day, replies marked in the sheet, and an
 order alert to a second email when somebody says yes. Sheet tab must be named <b>Leads</b> with
-columns: business, email, city, category, status, sent_at, replied_at, amount, note.</p>
+columns: business, email, city, category, account, status, sent_at, replied_at, note.</p>
 <button onclick="copy('leads', this)">Copy the lead machine</button>
 <pre id="leads">/**
  * Lead machine, free, runs in Google&#x27;s cloud.
@@ -161,13 +174,18 @@ columns: business, email, city, category, status, sent_at, replied_at, amount, n
  *   4. writes one line of status so you can see what happened
  *
  * Sheet &quot;Leads&quot;, row 1 headers:
- *   business | email | city | category | status | sent_at | replied_at | amount | note
+ *   business | email | city | category | account | status | sent_at | replied_at | note
  *
- * Fill: business, email, city, category. Leave the rest empty.
+ * Fill: business, email, city, category, account (1 to 5). Leave the rest empty.
+ *
+ * Five accounts: give all five Google accounts edit access to the same sheet, then paste this
+ * script once inside each account and set ACCOUNT to that account&#x27;s number. Each copy only touches
+ * rows marked with its own number, so the five never email the same shop twice.
  */
 
+const ACCOUNT = 1;                    // 1, 2, 3, 4 or 5 - this copy&#x27;s own number
 const ORDER_EMAIL = &quot;&quot;;               // where order alerts go, e.g. &quot;you.orders@gmail.com&quot;
-const PER_RUN = 15;                   // 15 in the morning, 15 in the evening
+const PER_RUN = 30;                   // per copy; five copies at 30 is 150 a day
 const MOR = 10;                       // morning hour, 0-23
 const EVE = 18;                       // evening hour, 0-23
 const SHEET_NAME = &quot;Leads&quot;;
@@ -219,8 +237,10 @@ function sendBatch() {
   for (let i = 0; i &lt; rows.length &amp;&amp; sent &lt; PER_RUN; i++) {
     const email = String(rows[i][ci(&quot;email&quot;)] || &quot;&quot;).trim();
     const status = String(rows[i][ci(&quot;status&quot;)] || &quot;&quot;).trim().toLowerCase();
+    const owner = String(rows[i][ci(&quot;account&quot;)] || &quot;1&quot;).trim();
     if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) continue;
     if (status) continue;
+    if (owner !== String(ACCOUNT)) continue;
     if (seen.has(email.toLowerCase())) continue;
     seen.add(email.toLowerCase());
 
@@ -240,12 +260,16 @@ function sendBatch() {
   }
 
   if (sent) {
-    MailApp.sendEmail(ME, &quot;Sent &quot; + sent + &quot; today&quot;, sent + &quot; messages went out. &quot; + left_(rows, ci) + &quot; left in the sheet.&quot;);
+    MailApp.sendEmail(ME, &quot;Account &quot; + ACCOUNT + &quot;: sent &quot; + sent,
+      sent + &quot; messages went out from account &quot; + ACCOUNT + &quot;. &quot; +
+      rows.filter((r) =&gt; String(r[ci(&quot;account&quot;)] || &quot;1&quot;).trim() === String(ACCOUNT) &amp;&amp;
+        !String(r[ci(&quot;status&quot;)] || &quot;&quot;).trim()).length + &quot; left for this account.&quot;);
   }
 }
 
 function left_(rows, ci) {
-  return rows.filter((r) =&gt; !String(r[ci(&quot;status&quot;)] || &quot;&quot;).trim()).length;
+  return rows.filter((r) =&gt; String(r[ci(&quot;account&quot;)] || &quot;1&quot;).trim() === String(ACCOUNT) &amp;&amp;
+    !String(r[ci(&quot;status&quot;)] || &quot;&quot;).trim()).length;
 }
 
 /** Run this every day: finds replies, records them, and alerts you on a yes. */
@@ -298,15 +322,15 @@ function installTriggers() {
   ScriptApp.newTrigger(&quot;sendBatch&quot;).timeBased().everyDays(1).atHour(MOR).create();
   ScriptApp.newTrigger(&quot;sendBatch&quot;).timeBased().everyDays(1).atHour(EVE).create();
   ScriptApp.newTrigger(&quot;checkReplies&quot;).timeBased().everyHours(3).create();
-  MailApp.sendEmail(ME, &quot;Lead machine installed&quot;,
-    &quot;Sending &quot; + PER_RUN + &quot; at &quot; + MOR + &quot;:00 and &quot; + PER_RUN + &quot; at &quot; + EVE +
-    &quot;:00, replies checked every three hours.&quot;);
+  MailApp.sendEmail(ME, &quot;Lead machine installed for account &quot; + ACCOUNT,
+    &quot;This copy sends &quot; + PER_RUN + &quot; at &quot; + MOR + &quot;:00 and &quot; + PER_RUN + &quot; at &quot; + EVE +
+    &quot;:00, only to rows marked account &quot; + ACCOUNT + &quot;. Replies are checked every three hours.&quot;);
 }
 </pre>
 <p class="dim">Set <code>ORDER_EMAIL</code> at the top to the address where orders should land, then
 run <code>installTriggers</code> once.</p>
 
-<h2>5. Keep it out of the spam folder</h2>
+<h2>6. Keep it out of the spam folder</h2>
 <ul>
 <li>Twenty a day is plenty. More than that from a personal Gmail looks like spam and can lock the account.</li>
 <li>Write the company name in the subject. Never send the same text to fifty addresses.</li>
@@ -314,7 +338,7 @@ run <code>installTriggers</code> once.</p>
 <li>Set <code>DRAFT_ONLY = true</code> for the first week and press send yourself, until the text feels right.</li>
 </ul>
 
-<h2>6. The other jobs it can do</h2>
+<h2>7. The other jobs it can do</h2>
 <ul>
 <li><b>Daily summary</b>: read yesterday's numbers from your admin page and email them to you.</li>
 <li><b>Reply watch</b>: look for new replies in Gmail, write "replied" in the sheet, and email you the text.</li>
