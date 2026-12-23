@@ -1,0 +1,122 @@
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap');
+:root{--ink:#f2efe9;--dim:#9d968c;--line:rgba(242,239,233,.14);--gold:#c9a227}
+*{box-sizing:border-box}
+body{margin:0;background:#0c0b09;color:var(--ink);font:16px/1.7 Inter,sans-serif}
+h1,h2,h3,.brand{font-family:"Playfair Display",Georgia,serif;letter-spacing:.01em}
+.samplebar{background:#151310;color:#9d968c;font-size:12px;text-align:center;padding:9px 14px}
+.samplebar b{color:var(--gold)}
+header{padding:26px 24px;display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;letter-spacing:.18em;text-transform:uppercase}
+nav a{color:var(--dim);text-decoration:none;font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin-left:22px}
+nav a:hover{color:var(--gold)}
+main{max-width:1080px;margin:0 auto;padding:0 24px 100px}
+.hero{text-align:center;padding:78px 0 54px}
+.hero h1{font-size:58px;line-height:1.08;margin:0 0 16px;font-weight:500}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero p{color:var(--dim);max-width:52ch;margin:0 auto 26px;font-weight:300;font-size:17px}
+.line{width:60px;height:1px;background:var(--gold);margin:26px auto}
+.gallery{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin-top:16px}
+.shot{position:relative;border-radius:4px;overflow:hidden;min-height:190px;display:grid;place-items:end start;
+  padding:14px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);
+  transition:transform .3s ease,filter .3s ease;filter:saturate(.92)}
+.shot:hover{transform:scale(1.015);filter:saturate(1.15)}
+.s1{grid-column:span 4;min-height:340px;background:linear-gradient(140deg,#3b2a1d,#7a5b36 55%,#c9a227)}
+.s2{grid-column:span 2;background:linear-gradient(160deg,#1e2a2b,#3c5a56)}
+.s3{grid-column:span 2;background:linear-gradient(160deg,#2b1d24,#5c3a48)}
+.s4{grid-column:span 2;background:linear-gradient(160deg,#1a1f2b,#3b4761)}
+.s5{grid-column:span 2;background:linear-gradient(160deg,#2d2a1c,#6b6034)}
+h2.sec{font-family:Inter;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);margin:66px 0 8px}
+.sec-title{font-size:38px;margin:0 0 22px;font-weight:500}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.pack{border:1px solid var(--line);padding:26px;transition:border-color .2s ease,background .2s ease}
+.pack:hover{border-color:var(--gold);background:rgba(201,162,39,.04)}
+.pack h3{font-size:21px;margin:0 0 4px}
+.pack .p{font-family:"Playfair Display",serif;font-size:30px;color:var(--gold);margin:8px 0 14px}
+.pack ul{margin:0;padding:0;list-style:none;color:var(--dim);font-size:14px;font-weight:300}
+.pack li{padding:6px 0;border-bottom:1px solid var(--line)}
+.pack li:last-child{border:0}
+.btn{display:inline-block;border:1px solid var(--gold);color:var(--gold);text-decoration:none;padding:13px 24px;
+  font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;transition:background .2s ease,color .2s ease}
+.btn:hover{background:var(--gold);color:#0c0b09}
+.quote{font-family:"Playfair Display",serif;font-size:25px;line-height:1.55;font-weight:500;max-width:34ch;margin:0}
+.quote small{display:block;font-family:Inter;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--dim);margin-top:16px}
+footer{margin-top:70px;padding-top:24px;border-top:1px solid var(--line);color:var(--dim);font-size:12.5px;
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;letter-spacing:.06em}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.hero h1{font-size:36px}.gallery{grid-template-columns:1fr 1fr}
+  .s1{grid-column:span 2;min-height:220px}nav a{display:none}.sec-title{font-size:27px}}
+</style>
+<div class="samplebar">SAMPLE — gradients stand in for photographs. <b>Built by Rajwinder</b></div>
+<header><div class="brand">Aman Kapoor</div>
+<nav><a href="#work">Work</a><a href="#packs">Packages</a><a href="#book">Book</a></nav></header>
+<main>
+<section class="hero">
+  <div class="line"></div>
+  <h1>Weddings, told <em>quietly</em></h1>
+  <p>No stiff poses, no shouting directions. I follow the day and photograph what actually happens.
+  Sixty weddings, one album each, kept honest.</p>
+  <a class="btn" href="#book">Check your date</a>
+  <div class="line"></div>
+</section>
+<div class="gallery">
+  <div class="shot s1 rv">Haldi, morning light</div>
+  <div class="shot s2 rv">Baraat, 6 pm</div>
+  <div class="shot s3 rv">Vidaai</div>
+  <div class="shot s4 rv">Reception</div>
+  <div class="shot s5 rv">Portraits</div>
+</div>
+
+<h2 class="sec" id="packs">Packages</h2>
+<p class="sec-title">Three ways to book</p>
+<div class="packs">
+  <div class="pack rv"><h3>One day</h3><div class="p">Rs 25,000</div>
+    <ul><li>One photographer</li><li>8 hours</li><li>250 edited photos</li><li>Online album</li></ul></div>
+  <div class="pack rv"><h3>Two days</h3><div class="p">Rs 42,000</div>
+    <ul><li>Two photographers</li><li>Both functions</li><li>450 edited photos</li><li>Printed album</li></ul></div>
+  <div class="pack rv"><h3>Full wedding</h3><div class="p">Rs 68,000</div>
+    <ul><li>Two photographers, one video</li><li>Three days</li><li>700 edited photos</li><li>Album and film</li></ul></div>
+</div>
+
+<div id="book" style="margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center">
+  <div><h2 class="sec">Words</h2>
+    <p class="quote">"Hum dono camera se darte the. Aman ne ek photo bhi aisi nahi li jisme hum
+    awkward lagen. Album dekh ke maa ro di."<small>Neha and Karan, November</small></p></div>
+  <div><h2 class="sec">Dates</h2>
+    <p style="color:var(--dim)">November 2027 · 4 dates open<br>
+    December 2027 · 6 dates open<br>January 2028 · full</p>
+    <p style="margin-top:18px"><a class="btn" href="https://wa.me/919000000000">WhatsApp the date</a></p></div>
+</div>
+<footer><span>Aman Kapoor Photography</span><span>Sample layout by Rajwinder</span></footer>
+</main><script>const io = new IntersectionObserver((es) => es.forEach((e) => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: 0.16 });
+document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+document.querySelectorAll('[data-count]').forEach((el) => {
+  const end = Number(el.dataset.count);
+  const io2 = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    let t0 = null;
+    const step = (ts) => {
+      if (!t0) t0 = ts;
+      const p = Math.min((ts - t0) / 1100, 1);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + (el.dataset.suffix || '');
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+    io2.disconnect();
+  }), { threshold: 0.4 });
+  io2.observe(el);
+});
+
+document.querySelectorAll('.faq-q').forEach((q) => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const open = item.classList.contains('open');
+    item.parentElement.querySelectorAll('.faq-item').forEach((i) => i.classList.remove('open'));
+    if (!open) item.classList.add('open');
+  });
+});</script>
