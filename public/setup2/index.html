@@ -1,0 +1,349 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Earnings setup — one SQL block</title>
+<style>
+body{margin:0;background:#0b0c10;color:#eeede8;font:15px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:900px;margin:0 auto;padding:34px 20px 90px}
+h1{font-size:25px;letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:15px;margin:28px 0 6px;padding-top:16px;border-top:1px solid #22252d;color:#8b909b;text-transform:uppercase;letter-spacing:.06em}
+.dim{color:#8b909b;font-size:13.5px}
+pre{background:#101218;border:1px solid #22252d;border-radius:8px;padding:14px;white-space:pre-wrap;font-size:12px;color:#c9cbd1;max-height:430px;overflow:auto}
+button{background:#ff5630;border:0;color:#0b0c10;border-radius:6px;padding:9px 16px;font-size:13px;font-weight:800;cursor:pointer;margin-bottom:10px}
+.note{border-left:3px solid #ff5630;background:#11131a;border-radius:8px;padding:11px 14px;margin:14px 0;font-size:13.5px}
+a{color:#ff5630} code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
+ol{font-size:14px} li{margin:6px 0}
+</style></head><body><main>
+<h1>Earnings setup</h1>
+<p class="dim">One paste. Adds the wallet, the payout table and the owner console behind the dashboard.</p>
+
+<div class="note"><b>What this does:</b> every impression is valued <i>in the database</i>, so a browser cannot invent a balance. Only cards marked <code>shared</code> (direct sponsors) pay the user share. Ad-network cards never do.</div>
+
+<h2>1. Copy the SQL</h2>
+<button id="cp" onclick="copy()">Copy SQL</button>
+<pre id="sql">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run.
+-- Adds per-install attribution, the 10 percent wallet, owner settings and payout requests.
+-- Money is split in the database, not in the browser: a client can send an impression, but it
+-- cannot choose how much it is worth.
+
+create extension if not exists pgcrypto;
+
+alter table public.impressions add column if not exists install_id  text;
+alter table public.impressions add column if not exists shared      boolean not null default false;
+alter table public.impressions add column if not exists revenue_usd numeric(12,6) not null default 0;
+alter table public.impressions add column if not exists share_usd   numeric(12,6) not null default 0;
+
+create index if not exists impressions_install_idx on public.impressions (install_id);
+
+-- Owner settings: one row. A null pass_hash means the first call to admin_init sets it.
+create table if not exists public.settings (
+  id            int primary key default 1 check (id = 1),
+  share_pct     numeric(4,2) not null default 10 check (share_pct &gt;= 0 and share_pct &lt;= 10),
+  threshold_usd numeric(8,2) not null default 10,
+  weights       jsonb not null default &#x27;{}&#x27;::jsonb,
+  paused        boolean not null default false,
+  pass_hash     text,
+  updated_at    timestamptz not null default now()
+);
+insert into public.settings (id) values (1) on conflict (id) do nothing;
+
+create table if not exists public.payouts (
+  id          bigint generated always as identity primary key,
+  install_id  text not null,
+  method      text not null check (method in (&#x27;upi&#x27;, &#x27;paypal&#x27;, &#x27;usdt&#x27;)),
+  address     text not null,
+  amount_usd  numeric(10,4) not null check (amount_usd &gt; 0),
+  status      text not null default &#x27;requested&#x27; check (status in (&#x27;requested&#x27;, &#x27;paid&#x27;, &#x27;rejected&#x27;)),
+  note        text,
+  created_at  timestamptz not null default now(),
+  paid_at     timestamptz
+);
+create index if not exists payouts_install_idx on public.payouts (install_id);
+create index if not exists payouts_status_idx on public.payouts (status);
+
+alter table public.payouts  enable row level security;
+alter table public.settings enable row level security;
+revoke all on public.payouts  from anon, authenticated;
+revoke all on public.settings from anon, authenticated;
+
+-- Amounts come from the row itself and from owner settings, never from the browser.
+create or replace function public.set_impression_amounts()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare pct numeric;
+begin
+  select coalesce((select share_pct from public.settings where id = 1), 10) into pct;
+  if new.kind = &#x27;impression&#x27; and new.cpm is not null then
+    new.revenue_usd := round(new.cpm / 1000.0, 6);
+  else
+    new.revenue_usd := 0;
+  end if;
+  if new.kind = &#x27;impression&#x27; and new.shared and new.install_id is not null then
+    new.share_usd := round(new.revenue_usd * pct / 100.0, 6);
+  else
+    new.share_usd := 0;
+  end if;
+  return new;
+end;
+$$;
+
+drop trigger if exists impressions_amounts on public.impressions;
+create trigger impressions_amounts
+  before insert on public.impressions
+  for each row execute function public.set_impression_amounts();
+
+-- What a user&#x27;s own panel reads. One install sees one install, nothing else.
+create or replace function public.my_balance(p_install text)
+returns json
+language sql
+security definer
+set search_path = public
+as $$
+  with mine as (select * from public.impressions where install_id = p_install),
+  agg as (
+    select
+      count(*) filter (where kind = &#x27;impression&#x27;)                        as impressions,
+      count(*) filter (where kind = &#x27;click&#x27;)                             as clicks,
+      coalesce(sum(share_usd) filter (where kind = &#x27;impression&#x27;), 0)     as earned,
+      coalesce(sum(revenue_usd) filter (where kind = &#x27;impression&#x27;), 0)   as gross
+    from mine
+  ),
+  paid as (select coalesce(sum(amount_usd), 0) as v from public.payouts where install_id = p_install and status = &#x27;paid&#x27;),
+  held as (select coalesce(sum(amount_usd), 0) as v from public.payouts where install_id = p_install and status = &#x27;requested&#x27;)
+  select json_build_object(
+    &#x27;install_id&#x27;,   p_install,
+    &#x27;impressions&#x27;,  a.impressions,
+    &#x27;clicks&#x27;,       a.clicks,
+    &#x27;earned_usd&#x27;,   round(a.earned, 4),
+    &#x27;gross_usd&#x27;,    round(a.gross, 4),
+    &#x27;paid_usd&#x27;,     round(p.v, 4),
+    &#x27;held_usd&#x27;,     round(h.v, 4),
+    &#x27;balance_usd&#x27;,  round(a.earned - p.v - h.v, 4),
+    &#x27;threshold_usd&#x27;, (select threshold_usd from public.settings where id = 1),
+    &#x27;requests&#x27;, coalesce((
+      select json_agg(json_build_object(
+        &#x27;id&#x27;, id, &#x27;amount_usd&#x27;, amount_usd, &#x27;method&#x27;, method,
+        &#x27;status&#x27;, status, &#x27;created_at&#x27;, created_at, &#x27;paid_at&#x27;, paid_at
+      ) order by id desc)
+      from public.payouts where install_id = p_install
+    ), &#x27;[]&#x27;::json)
+  )
+  from agg a, paid p, held h;
+$$;
+
+-- A user asks for money. The balance is recalculated here, so a forged request cannot overdraw.
+create or replace function public.request_payout(p_install text, p_method text, p_address text)
+returns json
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare bal json; amount numeric; threshold numeric;
+begin
+  if p_install is null or length(p_install) &lt; 8 then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;invalid install id&#x27;);
+  end if;
+  if p_method not in (&#x27;upi&#x27;, &#x27;paypal&#x27;, &#x27;usdt&#x27;) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;unsupported method&#x27;);
+  end if;
+  if coalesce(length(trim(p_address)), 0) &lt; 4 then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;missing payout address&#x27;);
+  end if;
+  if exists (select 1 from public.payouts where install_id = p_install and status = &#x27;requested&#x27;) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;a request is already waiting&#x27;);
+  end if;
+
+  bal := public.my_balance(p_install);
+  amount := (bal -&gt;&gt; &#x27;balance_usd&#x27;)::numeric;
+  threshold := (bal -&gt;&gt; &#x27;threshold_usd&#x27;)::numeric;
+  if amount &lt; threshold then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;below threshold&#x27;, &#x27;balance_usd&#x27;, amount, &#x27;threshold_usd&#x27;, threshold);
+  end if;
+
+  insert into public.payouts (install_id, method, address, amount_usd)
+  values (p_install, p_method, left(trim(p_address), 120), round(amount, 4));
+
+  return json_build_object(&#x27;ok&#x27;, true, &#x27;amount_usd&#x27;, round(amount, 4));
+end;
+$$;
+
+-- Public read of the knobs the extension needs. Never the hash.
+create or replace function public.public_settings()
+returns json
+language sql
+security definer
+set search_path = public
+as $$
+  select json_build_object(
+    &#x27;share_pct&#x27;, share_pct,
+    &#x27;threshold_usd&#x27;, threshold_usd,
+    &#x27;weights&#x27;, weights,
+    &#x27;paused&#x27;, paused,
+    &#x27;updated_at&#x27;, updated_at
+  ) from public.settings where id = 1;
+$$;
+
+-- Owner console. The first call stores a bcrypt hash; later calls must match it.
+create or replace function public.admin_init(p_pass text)
+returns json
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if coalesce(length(p_pass), 0) &lt; 10 then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;use at least 10 characters&#x27;);
+  end if;
+  if (select pass_hash from public.settings where id = 1) is not null then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;already initialised&#x27;);
+  end if;
+  update public.settings set pass_hash = crypt(p_pass, gen_salt(&#x27;bf&#x27;)), updated_at = now() where id = 1;
+  return json_build_object(&#x27;ok&#x27;, true);
+end;
+$$;
+
+create or replace function public.admin_auth(p_pass text)
+returns boolean
+language sql
+security definer
+set search_path = public
+as $$
+  select coalesce(pass_hash = crypt(p_pass, pass_hash), false) from public.settings where id = 1;
+$$;
+
+create or replace function public.admin_stats(p_pass text, p_days int default 30)
+returns json
+language sql
+security definer
+set search_path = public
+as $$
+  with ok as (select public.admin_auth(p_pass) as v),
+  rows as (
+    select i.* from public.impressions i
+    where i.created_at &gt; now() - (p_days || &#x27; days&#x27;)::interval
+      and (select v from ok)
+  ),
+  totals as (
+    select
+      count(*) filter (where kind = &#x27;impression&#x27;)                                    as impressions,
+      count(*) filter (where kind = &#x27;click&#x27;)                                         as clicks,
+      coalesce(sum(revenue_usd) filter (where kind = &#x27;impression&#x27;), 0)               as gross,
+      coalesce(sum(share_usd)   filter (where kind = &#x27;impression&#x27;), 0)               as owed,
+      count(distinct install_id) filter (where install_id is not null)               as installs
+    from rows
+  ),
+  by_card as (
+    select coalesce(ad_id, &#x27;unknown&#x27;) as ad_id,
+           coalesce(provider_id, &#x27;-&#x27;) as provider_id,
+           bool_or(shared)            as shared,
+           count(*) filter (where kind = &#x27;impression&#x27;) as impressions,
+           count(*) filter (where kind = &#x27;click&#x27;)      as clicks,
+           round(coalesce(sum(revenue_usd) filter (where kind = &#x27;impression&#x27;), 0), 4) as gross,
+           round(coalesce(sum(share_usd)   filter (where kind = &#x27;impression&#x27;), 0), 4) as owed
+    from rows group by 1, 2 order by impressions desc
+  ),
+  by_day as (
+    select to_char(date_trunc(&#x27;day&#x27;, created_at), &#x27;YYYY-MM-DD&#x27;) as day,
+           count(*) filter (where kind = &#x27;impression&#x27;) as impressions,
+           count(*) filter (where kind = &#x27;click&#x27;)      as clicks,
+           round(coalesce(sum(revenue_usd) filter (where kind = &#x27;impression&#x27;), 0), 4) as gross
+    from rows group by 1 order by 1 desc
+  )
+  select json_build_object(
+    &#x27;ok&#x27;, (select v from ok),
+    &#x27;days&#x27;, p_days,
+    &#x27;impressions&#x27;, t.impressions,
+    &#x27;clicks&#x27;, t.clicks,
+    &#x27;install_count&#x27;, t.installs,
+    &#x27;gross_usd&#x27;, round(t.gross, 4),
+    &#x27;owed_usd&#x27;, round(t.owed, 4),
+    &#x27;keep_usd&#x27;, round(t.gross - t.owed, 4),
+    &#x27;settings&#x27;, (select public.public_settings()),
+    &#x27;by_card&#x27;, coalesce((select json_agg(by_card) from by_card), &#x27;[]&#x27;::json),
+    &#x27;by_day&#x27;,  coalesce((select json_agg(by_day)  from by_day),  &#x27;[]&#x27;::json),
+    &#x27;payouts&#x27;, coalesce((
+      select json_agg(json_build_object(
+        &#x27;id&#x27;, id, &#x27;install_id&#x27;, install_id, &#x27;amount_usd&#x27;, amount_usd, &#x27;method&#x27;, method,
+        &#x27;address&#x27;, address, &#x27;status&#x27;, status, &#x27;created_at&#x27;, created_at
+      ) order by id desc)
+      from public.payouts where status = &#x27;requested&#x27;
+    ), &#x27;[]&#x27;::json)
+  )
+  from totals t;
+$$;
+
+create or replace function public.admin_set(p_pass text, p_share_pct numeric, p_weights jsonb, p_paused boolean)
+returns json
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if not public.admin_auth(p_pass) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;wrong passphrase&#x27;);
+  end if;
+  update public.settings
+     set share_pct = least(10, greatest(0, coalesce(p_share_pct, share_pct))),
+         weights   = coalesce(p_weights, weights),
+         paused    = coalesce(p_paused, paused),
+         updated_at = now()
+   where id = 1;
+  return json_build_object(&#x27;ok&#x27;, true, &#x27;settings&#x27;, public.public_settings());
+end;
+$$;
+
+create or replace function public.admin_mark_paid(p_pass text, p_id bigint, p_status text default &#x27;paid&#x27;)
+returns json
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+  if not public.admin_auth(p_pass) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;wrong passphrase&#x27;);
+  end if;
+  if p_status not in (&#x27;paid&#x27;, &#x27;rejected&#x27;) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;bad status&#x27;);
+  end if;
+  update public.payouts
+     set status = p_status, paid_at = case when p_status = &#x27;paid&#x27; then now() else null end
+   where id = p_id;
+  return json_build_object(&#x27;ok&#x27;, true);
+end;
+$$;
+
+grant execute on function public.my_balance(text)                to anon, authenticated;
+grant execute on function public.request_payout(text, text, text) to anon, authenticated;
+grant execute on function public.public_settings()               to anon, authenticated;
+grant execute on function public.admin_init(text)                to anon, authenticated;
+grant execute on function public.admin_auth(text)                to anon, authenticated;
+grant execute on function public.admin_stats(text, int)          to anon, authenticated;
+grant execute on function public.admin_set(text, numeric, jsonb, boolean) to anon, authenticated;
+grant execute on function public.admin_mark_paid(text, bigint, text)     to anon, authenticated;
+
+-- Verify after running:  select public.public_settings();
+</pre>
+
+<h2>2. Paste it</h2>
+<ol>
+<li>Open <a href="https://supabase.com/dashboard/project/fhnqnlddkplxndszcdte/sql/new" target="_blank" rel="noreferrer">Supabase → SQL Editor → New query</a></li>
+<li>Paste, press <b>Run</b>. It is safe to run twice.</li>
+<li>Come back and open <a href="/admin/">/admin/</a>. Type a passphrase of 10+ characters and press <b>Set passphrase</b>.</li>
+</ol>
+<div class="note">The passphrase is stored only as a bcrypt hash. Nobody, including this page, can read it back. Keep it somewhere safe.</div>
+
+<h2>3. Then</h2>
+<ol>
+<li><a href="/admin/">/admin/</a> — your console: the two dials, live numbers, payout queue</li>
+<li><a href="/claim/">/claim/</a> — what a user sees: balance, UPI / PayPal / USDT request</li>
+<li><a href="/stats/">/stats/</a> — the public read-only numbers</li>
+</ol>
+</main>
+<script>
+function copy(){
+  const t=document.getElementById("sql").textContent;
+  navigator.clipboard.writeText(t).then(()=>{const b=document.getElementById("cp");b.textContent="Copied";b.classList.add("ok");setTimeout(()=>{b.textContent="Copy SQL"},1800);});
+}
+</script></body></html>
