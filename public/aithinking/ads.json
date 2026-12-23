@@ -203,6 +203,17 @@
       "body": "No page injection, no prompt reading, no account. The rules page spells out every limit.",
       "cta": "Read the rules",
       "url": "https://rajwinderairdrops.github.io/aithinking/rules.html"
+    },
+    {
+      "id": "net-monetag",
+      "providerId": "direct",
+      "weight": 4,
+      "cpm": 5,
+      "sponsor": "Sponsored",
+      "headline": "Sponsored offer",
+      "body": "A paid placement from our ad partner. One card, clearly labelled, only while your AI is writing.",
+      "cta": "Open",
+      "url": "https://uplcm.com/4/12553699"
     }
   ]
 }
