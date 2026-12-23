@@ -157,7 +157,7 @@ Full routine in [how to care for a wooden cutting board](/how-to-care-for-a-wood
 
 If you want a holder, a wall mount uses no counter and an adjustable rack handles mixed thicknesses. Skip flat storage entirely — it is the one thing guaranteed to warp a good board.
 
-For choosing the board itself, see [cutting board designs](/cutting-board-designs/) and [how to sanitize a cutting board](/how-to-sanitize-a-cutting-board/).
+For choosing the board itself, see [cutting board designs](/cutting-board-designs/) and [how to disinfect a cutting board](/how-to-sanitize-a-cutting-board/).
 
 ## How much warp is too much
 

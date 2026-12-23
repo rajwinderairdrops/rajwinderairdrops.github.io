@@ -138,7 +138,7 @@ A board is finished when it cracks through the thickness, when the glue line ope
 
 Stains are cosmetic. A deeply stained board that is flat, oiled and intact is still a good board, and some cooks prefer the marks.
 
-[How to choose a cutting board](/how-to-choose-a-cutting-board/) covers materials that stain less, and [how to sanitize a cutting board](/how-to-sanitize-a-cutting-board/) covers hygiene rather than appearance.
+[How to choose a cutting board](/how-to-choose-a-cutting-board/) covers materials that stain less, and [how to disinfect a cutting board](/how-to-sanitize-a-cutting-board/) covers hygiene rather than appearance.
 
 ## Plastic boards
 

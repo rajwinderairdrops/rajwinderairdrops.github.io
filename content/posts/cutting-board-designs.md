@@ -163,7 +163,7 @@ Any wooden board needs oil to keep working. An unoiled board absorbs liquid, swe
 
 Use a {{gear:food grade mineral oil cutting board|food-safe mineral oil}} monthly, and dry the board on edge after every wash. Never in the dishwasher.
 
-Full routine in [how to care for a wooden cutting board](/how-to-care-for-a-wooden-cutting-board/) and [how to sanitize a cutting board](/how-to-sanitize-a-cutting-board/).
+Full routine in [how to care for a wooden cutting board](/how-to-care-for-a-wooden-cutting-board/) and [how to disinfect a cutting board](/how-to-sanitize-a-cutting-board/).
 
 ## The short answer
 

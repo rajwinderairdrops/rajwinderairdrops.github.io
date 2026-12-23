@@ -1,8 +1,8 @@
 ---
-title: "How to Sanitize a Cutting Board (Wood, Plastic and Bamboo)"
-description: "Soap and water do not kill everything. What actually sanitises each board material, what damages them, and the two-minute routine that works."
+title: "How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)"
+description: "How to disinfect a cutting board: what kills bacteria on wood, plastic and bamboo, why vinegar is not enough, and the dilution that actually works."
 slug: "how-to-sanitize-a-cutting-board"
-primary_keyword: "how to sanitize a cutting board"
+primary_keyword: "how to disinfect a cutting board"
 category: "care-repair"
 tags: ["cutting board", "food safety", "sanitation", "cleaning", "wood"]
 author: "editorial-team"
@@ -27,19 +27,19 @@ products:
   - name: "John Boos Prestige Maple Wood Edge Grain Reversible Cutting Board with"
     why: "Dense, closed grain, easy to keep clean."
     query: "maple edge grain cutting board"
-image_alt: "A wooden cutting board being scrubbed with salt and lemon before drying on edge"
-seo_title: "How to Sanitize a Cutting Board Properly"
+image_alt: "A wooden cutting board disinfected with a salt and lemon scrub, drying on edge"
+seo_title: "How to Disinfect a Cutting Board: What Kills Bacteria"
 sources:
-  - title: "Cutting board — Wikipedia"
-    url: "https://en.wikipedia.org/wiki/Cutting_board"
-  - title: "Food safety — Wikipedia"
-    url: "https://en.wikipedia.org/wiki/Food_safety"
-  - title: "Hypochlorite — Wikipedia"
-    url: "https://en.wikipedia.org/wiki/Hypochlorite"
   - title: "Michigan State University Extension — wood vs plastic cutting boards"
     url: "https://www.canr.msu.edu/news/wood_vs_plastic_cutting_boards"
-  - title: "All-Clad — cookware care and use"
-    url: "https://www.all-clad.com/care-use"
+  - title: "USDA FSIS — clean and sanitize your kitchen"
+    url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/clean-and-sanitize"
+  - title: "EPA — selected EPA-registered disinfectants (List N)"
+    url: "https://www.epa.gov/pesticide-registration/selected-epa-registered-disinfectants"
+  - title: "FDA — Food Code 2022, chemical sanitising of food-contact surfaces"
+    url: "https://www.fda.gov/food/fda-food-code/food-code-2022"
+  - title: "Centers for Disease Control — cleaning and disinfecting your home"
+    url: "https://www.cdc.gov/hygiene/about/cleaning-and-disinfecting-your-home.html"
 faq:
   - q: "Does vinegar sanitise a cutting board?"
     a: "Vinegar reduces bacteria but is not a certified sanitiser. It is a reasonable low-odour option for wood, where bleach damages the grain."
@@ -47,11 +47,37 @@ faq:
     a: "No. Heat and prolonged water swell the wood, split the glue lines and warp the board."
   - q: "How often should I sanitise a cutting board?"
     a: "After every raw meat, poultry or fish contact, and weekly for boards used only for vegetables."
+  - q: "What is the difference between disinfecting and sanitising a cutting board?"
+    a: "Sanitising reduces bacteria to a level public health codes accept. Disinfecting kills nearly all of them, which is a higher bar. In a home kitchen the routine is the same: wash, then treat the surface, then dry it completely."
+  - q: "How do you disinfect a cutting board with bleach?"
+    a: "Wash the board first, because bleach does not work through food residue. Then apply a chlorine solution in the 50 to 100 parts per million range that the FDA Food Code sets for food-contact surfaces, made to the dilution on the bleach label, leave it a minute, and rinse. Bleach is for plastic and glass, not wood."
+  - q: "Does hydrogen peroxide disinfect a cutting board?"
+    a: "Yes. Three per cent hydrogen peroxide, the pharmacy strength, is effective against bacteria and leaves no chlorine taste. Spray, wait a minute, then rinse and dry. It darkens some woods if left wet, so use it sparingly on wood."
+  - q: "Can I disinfect a cutting board with vinegar?"
+    a: "Vinegar reduces bacteria but does not meet the standard for a sanitiser on its own. It is a reasonable regular wipe for wood, which bleach damages, but after raw meat use a proper sanitiser."
 ---
 
 The cutting board is the most contaminated object in most kitchens, and it is the one people clean least carefully. Sponges get replaced, counters get wiped, and the board gets a quick rinse and put away wet.
 
 That rinse does almost nothing. What follows is what actually works, by material, and why some common advice makes things worse.
+
+## How to disinfect a cutting board: the short answer
+
+Wash the board with hot water and dish soap, because a sanitiser cannot reach bacteria sitting under a film of fat. Then treat the surface:
+
+- **Plastic or glass:** dilute chlorine bleach to the strength on the label, in the 50 to 100 parts per million range the FDA Food Code uses for food-contact surfaces. A minute of contact, then rinse.
+- **Wood or bamboo:** no bleach. Salt and lemon, or 3% hydrogen peroxide, then rinse and dry on edge.
+- **Anything that just held raw meat:** use a sanitiser that is rated for food-contact surfaces rather than vinegar, and do not put cooked food back on the board until it is dry.
+
+Drying matters as much as the chemical. A wet board is a bacterial incubator, whatever you sprayed on it.
+
+## Disinfect, sanitise, sterilise: the words people mix up
+
+The three words get used as synonyms and they are not.
+
+**Sanitising** means reducing bacteria to a level a public health code accepts. **Disinfecting** means killing nearly all of them, which is a harder target. **Sterilising** means killing everything, spores included, and it is a hospital and laboratory procedure, not a kitchen one.
+
+For a board in a home kitchen the practical difference is small. Both start with washing, both need contact time, and both fail if the board is left wet. If you are looking up how to disinfect a cutting board, the routine below is the answer.
 
 ## Why the board matters more than the counter
 
@@ -112,11 +138,11 @@ But check the board regularly. When the surface is deeply scored — you can fee
 
 A dilute bleach solution is appropriate here, because plastic tolerates it:
 
-- 1 teaspoon of household bleach per litre of water
-- Pour over, leave one minute
+- About a quarter teaspoon of 5% household bleach per litre of cool water, which lands near 60 parts per million available chlorine
+- Pour over, leave one minute of contact
 - Rinse thoroughly and dry
 
-Do not exceed that concentration, and never mix bleach with vinegar or other acids.
+Never mix bleach with vinegar or any other acid. That releases chlorine gas, and it is the one mistake on this page that can put someone in hospital. Bleach also loses strength as it sits, so a bottle open for a year is not the strength on the label.
 
 ## Bamboo: wood's fussier cousin
 
@@ -150,7 +176,7 @@ Never put cooked food on a board that held raw meat, even briefly.
 | Scrape off residue | ✅ | ✅ |
 | Hot water + brush | ✅ | ✅ |
 | Salt and lemon scrub | ✅ Weekly | Optional |
-| Dilute bleach | ❌ | ✅ Weekly |
+| Dilute bleach | ❌ (damages grain) | ✅ Weekly |
 | Vinegar spray | ✅ Optional | ✅ Optional |
 | Dry on edge | ✅ Essential | ✅ Air dry |
 | Oil | ✅ Monthly | ❌ |
@@ -163,7 +189,7 @@ A board put away damp grows mould in the grain and smells musty within days.
 
 Dry on edge in open air. Not flat on the counter, not against a wall, not in a cupboard.
 
-If a board already smells musty, scrub with salt and lemon, rinse, and dry in sunlight for an hour. Sunlight is a genuinely effective disinfectant for wood.
+If a board already smells musty, scrub with salt and lemon, rinse, and dry it on edge in the open air. Ultraviolet light does damage bacteria, so an hour outside in direct sun does no harm, but the drying is what does most of the work.
 
 ## When to throw a board away
 
