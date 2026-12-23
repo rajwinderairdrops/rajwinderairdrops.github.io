@@ -14,8 +14,8 @@ a{color:#ff5630}
 code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
 ol{font-size:14px}
 li{margin:6px 0}</style></head><body><main>
-<h1>Earnings setup <span style="font-size:12px;background:#1c4a35;color:#4ade80;border-radius:99px;padding:3px 10px;vertical-align:middle">v4</span></h1>
-<p class="dim" style="color:#ff9c42"><b>v4 check:</b> three blocks below. Run only the ones you have not run yet.</p>
+<h1>Earnings setup <span style="font-size:12px;background:#1c4a35;color:#4ade80;border-radius:99px;padding:3px 10px;vertical-align:middle">v5</span></h1>
+<p class="dim" style="color:#ff9c42"><b>v5 check:</b> four blocks below. Run only the ones you have not run yet.</p>
 
 <div class="note"><b>Where you are:</b> block 1 and block 2 are already done. If the console shows two wallets, block 3 is done too.</div>
 
@@ -545,6 +545,48 @@ notify pgrst, &#x27;reload schema&#x27;;
 
 -- Verify after running:
 --   select public.admin_wallet(&#x27;&lt;your passphrase&gt;&#x27;, 3650);
+</pre><h2>4. Block 4 - One-click release</h2>
+<button onclick="copy('sql4', this)">Copy block 4</button>
+<pre id="sql4">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run. Safe to run twice.
+-- One-click release: marks waiting payouts as paid, either a list of ids or every waiting one.
+
+create or replace function public.admin_release(p_pass text, p_ids bigint[] default null)
+returns json
+language plpgsql
+security definer
+set search_path = public, extensions
+as $$
+declare n int; total numeric;
+begin
+  if not public.admin_auth(p_pass) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;wrong passphrase&#x27;);
+  end if;
+
+  select coalesce(sum(amount_usd), 0)
+    into total
+    from public.payouts
+   where status = &#x27;requested&#x27;
+     and (p_ids is null or id = any(p_ids));
+
+  update public.payouts
+     set status = &#x27;paid&#x27;, paid_at = now()
+   where status = &#x27;requested&#x27;
+     and (p_ids is null or id = any(p_ids));
+
+  get diagnostics n = row_count;
+
+  if n = 0 then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;nothing waiting to release&#x27;);
+  end if;
+
+  return json_build_object(&#x27;ok&#x27;, true, &#x27;released&#x27;, n, &#x27;total_usd&#x27;, round(total, 4));
+end;
+$$;
+
+grant execute on function public.admin_release(text, bigint[]) to anon, authenticated;
+
+-- check: this must print one row
+select proname from pg_proc where proname = &#x27;admin_release&#x27;;
 </pre>
 
 <h2>How to run a block</h2>
