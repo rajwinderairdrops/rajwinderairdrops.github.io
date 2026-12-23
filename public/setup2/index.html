@@ -1,26 +1,26 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Earnings setup</title>
-<style>
-body{margin:0;background:#0b0c10;color:#eeede8;font:15px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+<style>body{margin:0;background:#0b0c10;color:#eeede8;font:15px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
 main{max-width:920px;margin:0 auto;padding:34px 20px 90px}
 h1{font-size:25px;letter-spacing:-.02em;margin:0 0 6px}
 h2{font-size:15px;margin:28px 0 6px;padding-top:16px;border-top:1px solid #22252d;color:#8b909b;text-transform:uppercase;letter-spacing:.06em}
 .dim{color:#8b909b;font-size:13.5px}
-pre{background:#101218;border:1px solid #22252d;border-radius:8px;padding:14px;white-space:pre-wrap;font-size:11.5px;color:#c9cbd1;max-height:340px;overflow:auto}
+pre{background:#101218;border:1px solid #22252d;border-radius:8px;padding:14px;white-space:pre-wrap;font-size:11.5px;color:#c9cbd1;max-height:300px;overflow:auto}
 button{background:#ff5630;border:0;color:#0b0c10;border-radius:6px;padding:9px 16px;font-size:13px;font-weight:800;cursor:pointer;margin-bottom:10px}
 button.ok{background:#1c4a35;color:#4ade80}
 .note{border-left:3px solid #ff5630;background:#11131a;border-radius:8px;padding:11px 14px;margin:14px 0;font-size:13.5px}
-a{color:#ff5630} code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
-ol{font-size:14px} li{margin:6px 0}
-</style></head><body><main>
-<h1>Earnings setup <span style="font-size:12px;background:#1c4a35;color:#4ade80;border-radius:99px;padding:3px 10px;vertical-align:middle">v3</span></h1>
-<p class="dim" style="color:#ff9c42"><b>v3 check:</b> this page must show <b>two</b> SQL blocks — "Core" and "Wallet per user". If it shows one, press Ctrl+Shift+R.</p>
+a{color:#ff5630}
+code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
+ol{font-size:14px}
+li{margin:6px 0}</style></head><body><main>
+<h1>Earnings setup <span style="font-size:12px;background:#1c4a35;color:#4ade80;border-radius:99px;padding:3px 10px;vertical-align:middle">v4</span></h1>
+<p class="dim" style="color:#ff9c42"><b>v4 check:</b> three blocks below. Run only the ones you have not run yet.</p>
 
-<div class="note"><b>Already ran the core block?</b> Then run only the second block ("Wallet per user"). It adds the per-install table with the Release button.</div>
+<div class="note"><b>Where you are:</b> block 1 and block 2 are already done. If the console shows two wallets, block 3 is done too.</div>
 
-<h2>1. Core — wallet, payouts, owner login</h2>
-<button onclick="copy('sql1',this)">Copy block 1</button>
+<h2>1. Block 1 - Core wallet, payouts, owner login</h2>
+<button onclick="copy('sql1', this)">Copy block 1</button>
 <pre id="sql1">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run.
 -- Adds per-install attribution, the 10 percent wallet, owner settings and payout requests.
 -- Money is split in the database, not in the browser: a client can send an impression, but it
@@ -329,10 +329,8 @@ grant execute on function public.admin_mark_paid(text, bigint, text)     to anon
 notify pgrst, &#x27;reload schema&#x27;;
 
 -- Verify after running:  select public.public_settings();
-</pre>
-
-<h2>2. Wallet per user — one row per install</h2>
-<button onclick="copy('sql2',this)">Copy block 2</button>
+</pre><h2>2. Block 2 - One row per install</h2>
+<button onclick="copy('sql2', this)">Copy block 2</button>
 <pre id="sql2">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run. Safe to run twice.
 -- One row per install for the owner console: what it saw, what it earned, what it is owed,
 -- and whether a payout is waiting for the Release button.
@@ -433,28 +431,144 @@ notify pgrst, &#x27;reload schema&#x27;;
 
 -- Verify after running:
 --   select public.admin_installs(&#x27;&lt;your passphrase&gt;&#x27;, 30);
+</pre><h2>3. Block 3 - Two wallets and internal transfer</h2>
+<button onclick="copy('sql3', this)">Copy block 3</button>
+<pre id="sql3">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run. Safe to run twice.
+-- Two buckets, and a ledger of internal transfers between them.
+--   user wallet : the sponsor share reserved for installs (10 percent by default)
+--   my wallet   : everything else
+-- A transfer only moves bookkeeping. It never moves money, and it cannot push the user wallet
+-- below zero, because that money is already promised to somebody.
+
+create table if not exists public.wallet_transfers (
+  id         bigint generated always as identity primary key,
+  from_bucket text not null check (from_bucket in (&#x27;user&#x27;, &#x27;owner&#x27;)),
+  to_bucket   text not null check (to_bucket in (&#x27;user&#x27;, &#x27;owner&#x27;)),
+  amount_usd  numeric(12,6) not null check (amount_usd &gt; 0),
+  note        text,
+  created_at  timestamptz not null default now(),
+  check (from_bucket &lt;&gt; to_bucket)
+);
+
+alter table public.wallet_transfers enable row level security;
+revoke all on public.wallet_transfers from anon, authenticated;
+
+create or replace function public.admin_wallet(p_pass text, p_days int default 3650)
+returns json
+language sql
+security definer
+set search_path = public, extensions
+as $$
+  with ok as (select public.admin_auth(p_pass) as v),
+  rows as (
+    select * from public.impressions
+    where kind = &#x27;impression&#x27;
+      and created_at &gt; now() - (p_days || &#x27; days&#x27;)::interval
+      and (select v from ok)
+  ),
+  rev as (
+    select
+      coalesce(sum(revenue_usd), 0)                                as gross,
+      coalesce(sum(revenue_usd) filter (where shared), 0)           as sponsor_gross,
+      coalesce(sum(revenue_usd) filter (where not shared), 0)       as network_gross,
+      coalesce(sum(share_usd), 0)                                  as user_pool
+    from rows
+  ),
+  pay as (select coalesce(sum(amount_usd) filter (where status = &#x27;paid&#x27;), 0) as paid from public.payouts),
+  tr as (
+    select
+      coalesce(sum(amount_usd) filter (where from_bucket = &#x27;user&#x27;), 0)  as out_user,
+      coalesce(sum(amount_usd) filter (where to_bucket = &#x27;user&#x27;), 0)    as in_user
+    from public.wallet_transfers
+  )
+  select json_build_object(
+    &#x27;ok&#x27;, (select v from ok),
+    &#x27;gross_usd&#x27;,         round(r.gross, 4),
+    &#x27;sponsor_gross_usd&#x27;, round(r.sponsor_gross, 4),
+    &#x27;network_gross_usd&#x27;, round(r.network_gross, 4),
+    &#x27;user_pool_usd&#x27;,     round(r.user_pool, 4),
+    &#x27;paid_out_usd&#x27;,      round(p.paid, 4),
+    &#x27;moved_to_owner_usd&#x27;, round(t.out_user, 4),
+    &#x27;moved_to_user_usd&#x27;,  round(t.in_user, 4),
+    &#x27;user_wallet_usd&#x27;,   round(r.user_pool - p.paid - t.out_user + t.in_user, 4),
+    &#x27;my_wallet_usd&#x27;,     round(r.gross - r.user_pool + t.out_user - t.in_user, 4),
+    &#x27;transfers&#x27;, coalesce((
+      select json_agg(json_build_object(
+        &#x27;id&#x27;, id, &#x27;from_bucket&#x27;, from_bucket, &#x27;to_bucket&#x27;, to_bucket,
+        &#x27;amount_usd&#x27;, round(amount_usd, 4), &#x27;note&#x27;, note, &#x27;created_at&#x27;, created_at
+      ) order by id desc) from public.wallet_transfers
+    ), &#x27;[]&#x27;::json)
+  )
+  from rev r, pay p, tr t;
+$$;
+
+create or replace function public.admin_transfer(p_pass text, p_from text, p_to text, p_amount numeric, p_note text default null)
+returns json
+language plpgsql
+security definer
+set search_path = public, extensions
+as $$
+declare w json; available numeric;
+begin
+  if not public.admin_auth(p_pass) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;wrong passphrase&#x27;);
+  end if;
+  if p_from = p_to or p_from not in (&#x27;user&#x27;, &#x27;owner&#x27;) or p_to not in (&#x27;user&#x27;, &#x27;owner&#x27;) then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;pick two different wallets&#x27;);
+  end if;
+  if coalesce(p_amount, 0) &lt;= 0 then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;amount must be positive&#x27;);
+  end if;
+
+  w := public.admin_wallet(p_pass, 3650);
+  available := case when p_from = &#x27;user&#x27;
+                    then (w -&gt;&gt; &#x27;user_wallet_usd&#x27;)::numeric
+                    else (w -&gt;&gt; &#x27;my_wallet_usd&#x27;)::numeric end;
+
+  -- The user wallet holds money already promised to installs, so it can never go negative.
+  if p_amount &gt; available then
+    return json_build_object(&#x27;ok&#x27;, false, &#x27;error&#x27;, &#x27;not enough in that wallet&#x27;,
+                             &#x27;available_usd&#x27;, round(available, 4));
+  end if;
+
+  insert into public.wallet_transfers (from_bucket, to_bucket, amount_usd, note)
+  values (p_from, p_to, round(p_amount, 6), nullif(left(coalesce(p_note, &#x27;&#x27;), 160), &#x27;&#x27;));
+
+  return json_build_object(&#x27;ok&#x27;, true, &#x27;wallet&#x27;, public.admin_wallet(p_pass, 3650));
+end;
+$$;
+
+grant execute on function public.admin_wallet(text, int)              to anon, authenticated;
+grant execute on function public.admin_transfer(text, text, text, numeric, text) to anon, authenticated;
+
+notify pgrst, &#x27;reload schema&#x27;;
+
+-- Verify after running:
+--   select public.admin_wallet(&#x27;&lt;your passphrase&gt;&#x27;, 3650);
 </pre>
 
-<h2>3. Paste</h2>
+<h2>How to run a block</h2>
 <ol>
-<li>Open <a href="https://supabase.com/dashboard/project/fhnqnlddkplxndszcdte/sql/new" target="_blank" rel="noreferrer">Supabase → SQL Editor → New query</a></li>
-<li>Paste a block, press <b>Run</b>, expect <b>Success. No rows returned</b>.</li>
-<li>Click <b>+ New query</b> again for the second block. Never paste both into one window.</li>
+<li>Open <a href="https://supabase.com/dashboard/project/fhnqnlddkplxndszcdte/sql/new" target="_blank" rel="noreferrer">Supabase, SQL Editor, New query</a></li>
+<li>Paste one block, press <b>Run</b>. Expect <b>Success. No rows returned</b>.</li>
+<li>Click <b>+ New query</b> for the next block. Never paste two blocks into one window.</li>
 </ol>
 
-<h2>4. Then</h2>
+<h2>Then</h2>
 <ol>
-<li><a href="/admin/">/admin/</a> — wallet, users, dials, release button</li>
-<li><a href="/claim/">/claim/</a> — what a user sees</li>
-<li><a href="/stats/">/stats/</a> — public numbers</li>
+<li><a href="/admin/">/admin/</a> - two wallets, transfer, users, release</li>
+<li><a href="/claim/">/claim/</a> - what a user sees</li>
+<li><a href="/stats/">/stats/</a> - public numbers</li>
 </ol>
 </main>
 <script>
-function copy(id, btn){
+function copy(id, btn) {
   const t = document.getElementById(id).textContent;
-  navigator.clipboard.writeText(t).then(()=>{
-    const was = btn.textContent; btn.textContent = "Copied"; btn.classList.add("ok");
-    setTimeout(()=>{ btn.textContent = was; btn.classList.remove("ok"); }, 1800);
+  navigator.clipboard.writeText(t).then(() => {
+    const was = btn.textContent;
+    btn.textContent = "Copied";
+    btn.classList.add("ok");
+    setTimeout(() => { btn.textContent = was; btn.classList.remove("ok"); }, 1800);
   });
 }
 </script></body></html>
