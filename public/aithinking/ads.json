@@ -143,6 +143,66 @@
       "cta": "See offers",
       "url": "https://auctionr.org/4/64e1084ef906d11790bb778c2a6a5ef8",
       "cpm": 4
+    },
+    {
+      "id": "direct-paid",
+      "providerId": "direct",
+      "house": false,
+      "weight": 8,
+      "cpm": 4,
+      "sponsor": "Sponsored",
+      "headline": "Offer of the moment",
+      "body": "A rotating paid offer. Clicking it supports the extension and credits your share.",
+      "cta": "Open offer",
+      "url": "https://auctionr.org/4/64e1084ef906d11790bb778c2a6a5ef8"
+    },
+    {
+      "id": "direct-pack",
+      "providerId": "direct",
+      "house": false,
+      "weight": 1,
+      "cpm": 12,
+      "sponsor": "RAJU369 Tools",
+      "headline": "All twelve tools in one download",
+      "body": "Screenshots, AI chat export, read aloud, word count, site blocker and seven more. Source included.",
+      "cta": "Download the pack",
+      "url": "https://github.com/rajwinderairdrops/rajwinderairdrops.github.io/releases/download/v1.0.0/extension-pack-all.zip"
+    },
+    {
+      "id": "direct-rewards",
+      "providerId": "direct",
+      "house": false,
+      "weight": 1,
+      "cpm": 6,
+      "sponsor": "Your share",
+      "headline": "You keep 10 percent of every card",
+      "body": "The share is capped in code, not in a policy. See the balance and what it unlocks.",
+      "cta": "See the rewards",
+      "url": "https://rajwinderairdrops.github.io/earn/"
+    },
+    {
+      "id": "direct-hire",
+      "providerId": "direct",
+      "house": false,
+      "weight": 1,
+      "cpm": 8,
+      "sponsor": "RAJU369",
+      "headline": "Need a custom extension built?",
+      "body": "Small browser tools, side panels, exporters. Built and tested before it ships.",
+      "cta": "Talk to the builder",
+      "url": "https://github.com/rajwinderairdrops"
+    },
+    {
+      "id": "direct-how",
+      "providerId": "direct",
+      "house": false,
+      "weight": 1,
+      "cpm": 4,
+      "sponsor": "AIThinking AI",
+      "headline": "What the panel does and does not do",
+      "body": "No page injection, no prompt reading, no account. The rules page spells out every limit.",
+      "cta": "Read the rules",
+      "url": "https://rajwinderairdrops.github.io/aithinking/rules.html"
     }
   ]
 }
