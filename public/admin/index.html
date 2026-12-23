@@ -97,9 +97,9 @@ input[type=checkbox]{width:16px;height:16px;accent-color:var(--ok)}
   </div>
   <p class="sub" id="w-line" style="margin:10px 0 0">…</p>
 
-  <h2>Auto payouts</h2>
+  <h2>Auto payout — only users who reached the limit</h2>
   <div class="card">
-    <p class="sub" style="margin:0 0 10px">Only installs with a saved UPI, PayPal or USDT address appear here. Tick some, or release everything at once.</p>
+    <p class="sub" style="margin:0 0 10px">Only an install that reached the payout limit and saved a UPI, PayPal or USDT address appears here. Everybody below the limit stays out of this list and cannot be paid by mistake.</p>
     <table><thead><tr><th style="width:34px"><input type="checkbox" id="all-ready" title="select all"></th><th>Install</th><th>Amount</th><th>Method + address</th><th>Last seen</th></tr></thead><tbody id="ready"></tbody></table>
     <div class="row" style="margin-top:14px">
       <button id="release-selected">Release selected</button>
@@ -115,20 +115,30 @@ input[type=checkbox]{width:16px;height:16px;accent-color:var(--ok)}
     <div class="msg" id="msg3"></div>
   </div>
 
-  <h2>Internal transfer — bookkeeping only</h2>
+  <h2>Money set aside — view only</h2>
   <div class="card">
-    <p class="sub" style="margin:0 0 10px">This moves numbers between two views, never money, and it never touches a user's balance. Each install's balance is worked out from its own impressions, so a transfer cannot reduce what anybody is owed.</p>
-    <div class="row">
-      <select id="t-from" style="flex:1;min-width:180px">
-        <option value="user">User wallet to My wallet</option>
-        <option value="owner">My wallet to User wallet</option>
-      </select>
-      <input id="t-amount" type="number" step="0.01" min="0" placeholder="amount $" style="flex:1;min-width:120px">
-      <button id="t-go">Transfer</button>
-    </div>
-    <input id="t-note" type="text" placeholder="note (optional)" style="margin-top:10px">
-    <div class="msg" id="msg4"></div>
-    <table style="margin-top:12px"><thead><tr><th>#</th><th>Direction</th><th>Amount</th><th>Note</th><th>When</th></tr></thead><tbody id="transfers"></tbody></table>
+    <p class="sub" style="margin:0 0 4px">Just a mirror of the two wallets above, so you can see how much of the total is kept aside for users and how much is free. Nothing here pays anybody. The only place that pays is the Auto payout list.</p>
+    <table><thead><tr><th>Wallet</th><th>Amount</th><th>What it means</th></tr></thead><tbody>
+      <tr><td><b style="color:var(--b)">User wallet</b></td><td><b id="v-user">$0</b></td><td class="sub">set aside for payouts, cannot go negative</td></tr>
+      <tr><td><b style="color:var(--ok)">My wallet</b></td><td><b id="v-mine">$0</b></td><td class="sub">free to keep</td></tr>
+      <tr><td>Total earned</td><td id="v-gross">$0</td><td class="sub">sponsor + network cards</td></tr>
+      <tr><td>Already paid</td><td id="v-paid">$0</td><td class="sub">money that has left your account</td></tr>
+    </tbody></table>
+    <details style="margin-top:14px">
+      <summary class="sub" style="cursor:pointer">Optional: move the bookkeeping between the two wallets</summary>
+      <div class="row" style="margin-top:10px">
+        <select id="t-from" style="flex:1;min-width:180px">
+          <option value="user">User wallet to My wallet</option>
+          <option value="owner">My wallet to User wallet</option>
+        </select>
+        <input id="t-amount" type="number" step="0.01" min="0" placeholder="amount $" style="flex:1;min-width:120px">
+        <button id="t-go">Move</button>
+      </div>
+      <input id="t-note" type="text" placeholder="note (optional)" style="margin-top:10px">
+      <p class="sub" style="margin:8px 0 0">A move changes only the two numbers above. It never changes any user's balance, so nobody loses what they earned.</p>
+      <div class="msg" id="msg4"></div>
+    </details>
+    <table style="margin-top:14px"><thead><tr><th>#</th><th>Direction</th><th>Amount</th><th>Note</th><th>When</th></tr></thead><tbody id="transfers"></tbody></table>
   </div>
 
   <h2>The two dials</h2>
@@ -233,6 +243,10 @@ async function loadWallet() {
       + " · 10% pool " + money(w.user_pool_usd)
       + " · moved to me " + money(w.moved_to_owner_usd)
       + " · moved to users " + money(w.moved_to_user_usd);
+    $("v-user").textContent = money(w.user_wallet_usd);
+    $("v-mine").textContent = money(w.my_wallet_usd);
+    $("v-gross").textContent = money(w.gross_usd);
+    $("v-paid").textContent = money(w.paid_out_usd);
     $("transfers").innerHTML = (w.transfers || []).map((t) => `<tr>
         <td>${t.id}</td><td>${t.from_bucket === "user" ? "user to me" : "me to user"}</td>
         <td>${money(t.amount_usd)}</td><td class="sub">${t.note || "-"}</td>
