@@ -52,15 +52,30 @@ input.w{width:76px}
 </div>
 
 <section id="panel" class="hidden">
-  <h2>Wallet</h2>
+  <h2>Two wallets</h2>
   <div class="kpis">
+    <div class="kpi" style="border-color:#6b3a18"><b id="w-user" style="color:#ff9c42">$0</b><span>user wallet (payouts)</span></div>
+    <div class="kpi" style="border-color:#1c5a3c"><b id="w-mine" style="color:#4ade80">$0</b><span>my wallet (mine)</span></div>
     <div class="kpi"><b id="w-gross">$0</b><span>total earned</span></div>
-    <div class="kpi"><b id="w-users">$0</b><span>users' 10%</span></div>
     <div class="kpi"><b id="w-paid">$0</b><span>paid out</span></div>
-    <div class="kpi"><b id="w-avail">$0</b><span>yours available</span></div>
-    <div class="kpi"><b id="w-owed">$0</b><span>still owed</span></div>
   </div>
-  <p class="dim" style="margin:8px 0 0">total earned = every card. users' 10% = the slice reserved for installs. yours available = what is left after that slice and after everything already sent.</p>
+  <p class="dim" style="margin:8px 0 0" id="w-line">loading the split…</p>
+
+  <h2>Internal transfer</h2>
+  <div class="card">
+    <p class="dim" style="margin:0 0 10px">Bookkeeping only, no money moves. Moving out of the user wallet lowers what you can still pay, and it stops at zero.</p>
+    <div class="row">
+      <select id="t-from" style="flex:1;min-width:160px">
+        <option value="user">User wallet to My wallet</option>
+        <option value="owner">My wallet to User wallet</option>
+      </select>
+      <input id="t-amount" type="number" step="0.01" min="0" placeholder="amount $" style="flex:1;min-width:120px">
+      <button id="t-go">Transfer</button>
+    </div>
+    <input id="t-note" type="text" placeholder="note (optional)" style="margin-top:10px">
+    <div class="msg" id="msg4"></div>
+    <table style="margin-top:12px"><thead><tr><th>#</th><th>Direction</th><th>Amount</th><th>Note</th><th>When</th></tr></thead><tbody id="transfers"></tbody></table>
+  </div>
 
   <h2>Users — one row per install</h2>
   <div class="card">
@@ -180,16 +195,34 @@ function render(d) {
   $("days").innerHTML = (d.by_day || []).map((r) => `<tr><td>${r.day}</td><td>${r.impressions}</td><td>${r.clicks}</td><td>${money(r.gross)}</td></tr>`).join("") || `<tr><td colspan="4" class="dim">Nothing yet.</td></tr>`;
 }
 
+async function loadWallet() {
+  try {
+    const w = await rpc("admin_wallet", { p_pass: pass(), p_days: 3650 });
+    if (!w.ok) return;
+    $("w-user").textContent = money(w.user_wallet_usd);
+    $("w-mine").textContent = money(w.my_wallet_usd);
+    $("w-gross").textContent = money(w.gross_usd);
+    $("w-paid").textContent = money(w.paid_out_usd);
+    $("w-line").textContent =
+      "sponsor cards " + money(w.sponsor_gross_usd) +
+      " | network cards " + money(w.network_gross_usd) +
+      " | 10% pool " + money(w.user_pool_usd) +
+      " | moved to me " + money(w.moved_to_owner_usd) +
+      " | moved to users " + money(w.moved_to_user_usd);
+    $("transfers").innerHTML = (w.transfers || []).map((t) => `<tr>
+        <td>${t.id}</td>
+        <td>${t.from_bucket === "user" ? "user to me" : "me to user"}</td>
+        <td>${money(t.amount_usd)}</td>
+        <td class="dim">${t.note || "-"}</td>
+        <td class="dim">${(t.created_at || "").slice(0, 10)}</td>
+      </tr>`).join("") || `<tr><td colspan="5" class="dim">No transfers yet.</td></tr>`;
+  } catch (e) { say("msg4", e.message, "err"); }
+}
+
 async function loadUsers() {
   try {
     const d = await rpc("admin_installs", { p_pass: pass(), p_days: 30 });
     if (!d.ok) return;
-    const w = d.wallet || {};
-    $("w-gross").textContent = money(w.gross_usd);
-    $("w-users").textContent = money(w.user_share_usd);
-    $("w-paid").textContent = money(w.paid_out_usd);
-    $("w-avail").textContent = money(w.owner_available_usd);
-    $("w-owed").textContent = money(w.at_most_owed_usd);
 
     $("users").innerHTML = (d.installs || []).map((u) => {
       const status = u.request_id
@@ -219,7 +252,7 @@ async function loadUsers() {
 
 async function load() {
   if (!pass()) return say("msg", "Type the passphrase first.", "err");
-  try { render(await rpc("admin_stats", { p_pass: pass(), p_days: 30 })); loadUsers(); }
+  try { render(await rpc("admin_stats", { p_pass: pass(), p_days: 30 })); loadWallet(); loadUsers(); }
   catch (e) { say("msg", e.message, "err"); }
 }
 
@@ -246,6 +279,20 @@ $("payouts").onclick = async (ev) => {
     say("msg2", d.ok ? "Updated. Send the money, then this stays recorded." : d.error, d.ok ? "good" : "err");
     load();
   } catch (e) { say("msg2", e.message, "err"); }
+};
+
+$("t-go").onclick = async () => {
+  const from = $("t-from").value;
+  const to = from === "user" ? "owner" : "user";
+  const amount = Number($("t-amount").value);
+  if (!(amount > 0)) return say("msg4", "Enter an amount.", "err");
+  try {
+    const d = await rpc("admin_transfer", { p_pass: pass(), p_from: from, p_to: to, p_amount: amount, p_note: $("t-note").value.trim() || null });
+    if (!d.ok) return say("msg4", d.error + (d.available_usd !== undefined ? " (available " + money(d.available_usd) + ")" : ""), "err");
+    say("msg4", "Moved " + money(amount) + ".", "good");
+    $("t-amount").value = ""; $("t-note").value = "";
+    loadWallet();
+  } catch (e) { say("msg4", e.message, "err"); }
 };
 
 $("users").onclick = async (ev) => {
