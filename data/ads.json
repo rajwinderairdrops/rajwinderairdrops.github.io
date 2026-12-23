@@ -5,12 +5,18 @@
     "bannerKey": "",
     "width": 300,
     "height": 250,
-    "slots": ["articleTop", "listing"],
+    "slots": [
+      "articleTop",
+      "listing"
+    ],
     "publisher": ""
   },
   "monetag": {
-    "zone": "",
-    "slots": ["articleEnd"],
+    "zone": "6305601",
+    "slots": [
+      "articleEnd",
+      "listing"
+    ],
     "publisher": ""
   },
   "adsense": {
