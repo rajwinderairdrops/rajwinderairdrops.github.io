@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Lead file — 690 shops</title>
+<style>
+body{margin:0;background:#0b0c10;color:#eeede8;font:15.5px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:880px;margin:0 auto;padding:38px 20px 90px}
+h1{font-size:29px;letter-spacing:-.03em;margin:0 0 6px}
+h2{font-size:12.5px;margin:30px 0 8px;color:#8b909b;text-transform:uppercase;letter-spacing:.08em}
+.dim{color:#8b909b;font-size:13.5px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.kpi{background:#12141b;border:1px solid #22252d;border-radius:14px;padding:16px}
+.kpi b{display:block;font-size:26px;background:linear-gradient(135deg,#ff5630,#ff9c42);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kpi span{font-size:11px;color:#8b909b;text-transform:uppercase;letter-spacing:.07em}
+a.btn{display:inline-block;background:linear-gradient(135deg,#ff5630,#ff9c42);color:#0b0c10;font-weight:800;
+  padding:13px 22px;border-radius:11px;text-decoration:none;margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid #22252d}
+th{color:#8b909b;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+ol,ul{font-size:14.5px}li{margin:7px 0}
+.note{border-left:3px solid #ff5630;background:#11131a;border-radius:8px;padding:11px 14px;margin:16px 0;font-size:13.5px;color:#c9cbd1}
+code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
+</style></head><body><main>
+<h1>Lead file</h1>
+<p class="dim">Real shops with a real phone number, pulled from OpenStreetMap. Free, no key, nothing
+to sign. Google Maps gives more, this gives enough to start today.</p>
+
+<div class="kpis">
+  <div class="kpi"><b>690</b><span>shops</span></div>
+  <div class="kpi"><b>310</b><span>no website at all</span></div>
+  <div class="kpi"><b>269</b><span>email already known</span></div>
+</div>
+
+<a class="btn" href="/leads/osm-punjab.csv" download>Download the CSV</a>
+
+<h2>By city</h2>
+<table><thead><tr><th>City</th><th>Shops</th></tr></thead><tbody><tr><td>Chandigarh</td><td>303</td></tr><tr><td>Ludhiana</td><td>158</td></tr><tr><td>Amritsar</td><td>115</td></tr><tr><td>Jalandhar</td><td>114</td></tr></tbody></table>
+
+<h2>How to work it</h2>
+<ol>
+<li>Open the CSV in Google Sheets, or paste it into your Leads sheet.</li>
+<li>Sort by <code>note</code>, so <b>no website</b> comes first. Those are the only ones worth your morning.</li>
+<li>Every row has a phone. Ten WhatsApp messages, then a break.</li>
+<li>Rows with an email go into the bot instead. Do not send both to the same shop on the same day.</li>
+</ol>
+
+<div class="note"><b>Check before you send.</b> This data is collected by volunteers, so a number can
+be old. Open the shop on Maps, see if it is still open, then message. Twenty verified shops beat two
+hundred guesses.</div>
+
+<h2>Want more, and fresher?</h2>
+<p class="dim">Google Maps has ten times this data. The setup is documented in
+<a href="/outreach/" style="color:#ff9c42">/outreach/</a>, section 8: one API key, one function call
+per city, and the sheet fills itself. It needs a card on the Google account, with a monthly credit
+that covers thousands of searches.</p>
+
+<h2>Refresh the file</h2>
+<p class="dim">Both tools live in the project:<br>
+<code>python3 tools/osm-leads.py --cities "Ludhiana,Patiala,Chandigarh"</code><br>
+<code>GOOGLE_MAPS_KEY=... python3 tools/lead-finder.py --city "Ludhiana" --categories "gym,salon"</code></p>
+</main></body></html>
