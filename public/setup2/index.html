@@ -1,27 +1,27 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Earnings setup — one SQL block</title>
+<title>Earnings setup</title>
 <style>
 body{margin:0;background:#0b0c10;color:#eeede8;font:15px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:900px;margin:0 auto;padding:34px 20px 90px}
+main{max-width:920px;margin:0 auto;padding:34px 20px 90px}
 h1{font-size:25px;letter-spacing:-.02em;margin:0 0 6px}
 h2{font-size:15px;margin:28px 0 6px;padding-top:16px;border-top:1px solid #22252d;color:#8b909b;text-transform:uppercase;letter-spacing:.06em}
 .dim{color:#8b909b;font-size:13.5px}
-pre{background:#101218;border:1px solid #22252d;border-radius:8px;padding:14px;white-space:pre-wrap;font-size:12px;color:#c9cbd1;max-height:430px;overflow:auto}
+pre{background:#101218;border:1px solid #22252d;border-radius:8px;padding:14px;white-space:pre-wrap;font-size:11.5px;color:#c9cbd1;max-height:340px;overflow:auto}
 button{background:#ff5630;border:0;color:#0b0c10;border-radius:6px;padding:9px 16px;font-size:13px;font-weight:800;cursor:pointer;margin-bottom:10px}
+button.ok{background:#1c4a35;color:#4ade80}
 .note{border-left:3px solid #ff5630;background:#11131a;border-radius:8px;padding:11px 14px;margin:14px 0;font-size:13.5px}
 a{color:#ff5630} code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
 ol{font-size:14px} li{margin:6px 0}
 </style></head><body><main>
-<h1>Earnings setup <span style="font-size:12px;background:#1c4a35;color:#4ade80;border-radius:99px;padding:3px 10px;vertical-align:middle">v2</span></h1>
-<p class="dim" style="color:#ff9c42"><b>v2 check:</b> the SQL below must contain <code>install_id</code> and <code>notify pgrst</code>. If it does not, press Ctrl+Shift+R.</p>
-<p class="dim">One paste. Adds the wallet, the payout table and the owner console behind the dashboard.</p>
+<h1>Earnings setup <span style="font-size:12px;background:#1c4a35;color:#4ade80;border-radius:99px;padding:3px 10px;vertical-align:middle">v3</span></h1>
+<p class="dim" style="color:#ff9c42"><b>v3 check:</b> this page must show <b>two</b> SQL blocks — "Core" and "Wallet per user". If it shows one, press Ctrl+Shift+R.</p>
 
-<div class="note"><b>What this does:</b> every impression is valued <i>in the database</i>, so a browser cannot invent a balance. Only cards marked <code>shared</code> (direct sponsors) pay the user share. Ad-network cards never do.</div>
+<div class="note"><b>Already ran the core block?</b> Then run only the second block ("Wallet per user"). It adds the per-install table with the Release button.</div>
 
-<h2>1. Copy the SQL</h2>
-<button id="cp" onclick="copy()">Copy SQL</button>
-<pre id="sql">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run.
+<h2>1. Core — wallet, payouts, owner login</h2>
+<button onclick="copy('sql1',this)">Copy block 1</button>
+<pre id="sql1">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run.
 -- Adds per-install attribution, the 10 percent wallet, owner settings and payout requests.
 -- Money is split in the database, not in the browser: a client can send an impression, but it
 -- cannot choose how much it is worth.
@@ -331,24 +331,130 @@ notify pgrst, &#x27;reload schema&#x27;;
 -- Verify after running:  select public.public_settings();
 </pre>
 
-<h2>2. Paste it</h2>
+<h2>2. Wallet per user — one row per install</h2>
+<button onclick="copy('sql2',this)">Copy block 2</button>
+<pre id="sql2">-- Run once in Supabase: SQL Editor -&gt; New query -&gt; paste -&gt; Run. Safe to run twice.
+-- One row per install for the owner console: what it saw, what it earned, what it is owed,
+-- and whether a payout is waiting for the Release button.
+
+create or replace function public.admin_installs(p_pass text, p_days int default 30)
+returns json
+language sql
+security definer
+set search_path = public, extensions
+as $$
+  with ok as (select public.admin_auth(p_pass) as v),
+  win as (
+    select i.* from public.impressions i
+    where i.install_id is not null
+      and i.created_at &gt; now() - (p_days || &#x27; days&#x27;)::interval
+      and (select v from ok)
+  ),
+  per as (
+    select
+      install_id,
+      count(*) filter (where kind = &#x27;impression&#x27;)                        as impressions,
+      count(*) filter (where kind = &#x27;click&#x27;)                             as clicks,
+      round(coalesce(sum(revenue_usd) filter (where kind = &#x27;impression&#x27;), 0), 6) as gross,
+      round(coalesce(sum(share_usd)   filter (where kind = &#x27;impression&#x27;), 0), 6) as earned,
+      max(created_at)                                                    as last_seen,
+      min(created_at)                                                    as first_seen,
+      max(site)                                                          as site
+    from win group by install_id
+  ),
+  money as (
+    select install_id,
+           round(coalesce(sum(amount_usd) filter (where status = &#x27;paid&#x27;), 0), 6)      as paid,
+           round(coalesce(sum(amount_usd) filter (where status = &#x27;requested&#x27;), 0), 6) as held,
+           (array_agg(id) filter (where status = &#x27;requested&#x27;))[1]                     as request_id,
+           (array_agg(method) filter (where status = &#x27;requested&#x27;))[1]                 as request_method,
+           (array_agg(address) filter (where status = &#x27;requested&#x27;))[1]                as request_address
+    from public.payouts group by install_id
+  ),
+  joined as (
+    select p.install_id, p.impressions, p.clicks, p.gross, p.earned, p.last_seen, p.site,
+           coalesce(m.paid, 0) as paid,
+           coalesce(m.held, 0) as held,
+           round(p.earned - coalesce(m.paid, 0) - coalesce(m.held, 0), 6) as balance,
+           m.request_id, m.request_method, m.request_address
+    from per p left join money m using (install_id)
+  ),
+  rows as (
+    select j.*, (select threshold_usd from public.settings where id = 1) as threshold
+    from joined j
+    order by j.balance desc, j.impressions desc
+  ),
+  wallet as (
+    select
+      coalesce(sum(gross), 0)  as gross,
+      coalesce(sum(earned), 0) as owed,
+      coalesce(sum(paid), 0)   as paid_out
+    from joined
+  )
+  select json_build_object(
+    &#x27;ok&#x27;, (select v from ok),
+    &#x27;days&#x27;, p_days,
+    &#x27;wallet&#x27;, json_build_object(
+      &#x27;gross_usd&#x27;,    round(w.gross, 4),
+      &#x27;user_share_usd&#x27;, round(w.owed, 4),
+      &#x27;owner_usd&#x27;,    round(w.gross - w.owed, 4),
+      &#x27;paid_out_usd&#x27;, round(w.paid_out, 4),
+      &#x27;owner_available_usd&#x27;, round(w.gross - w.owed - w.paid_out, 4),
+      &#x27;at_most_owed_usd&#x27;, round(w.owed - w.paid_out, 4)
+    ),
+    &#x27;installs&#x27;, coalesce((
+      select json_agg(json_build_object(
+        &#x27;install_id&#x27;, install_id,
+        &#x27;short_id&#x27;, left(install_id, 8),
+        &#x27;impressions&#x27;, impressions,
+        &#x27;clicks&#x27;, clicks,
+        &#x27;gross_usd&#x27;, round(gross, 4),
+        &#x27;earned_usd&#x27;, round(earned, 4),
+        &#x27;paid_usd&#x27;, round(paid, 4),
+        &#x27;held_usd&#x27;, round(held, 4),
+        &#x27;balance_usd&#x27;, round(balance, 4),
+        &#x27;threshold_usd&#x27;, threshold,
+        &#x27;reached&#x27;, balance &gt;= threshold,
+        &#x27;request_id&#x27;, request_id,
+        &#x27;request_method&#x27;, request_method,
+        &#x27;request_address&#x27;, request_address,
+        &#x27;last_seen&#x27;, last_seen,
+        &#x27;site&#x27;, site
+      ) order by balance desc, impressions desc)
+      from rows
+    ), &#x27;[]&#x27;::json)
+  )
+  from wallet w;
+$$;
+
+grant execute on function public.admin_installs(text, int) to anon, authenticated;
+
+notify pgrst, &#x27;reload schema&#x27;;
+
+-- Verify after running:
+--   select public.admin_installs(&#x27;&lt;your passphrase&gt;&#x27;, 30);
+</pre>
+
+<h2>3. Paste</h2>
 <ol>
 <li>Open <a href="https://supabase.com/dashboard/project/fhnqnlddkplxndszcdte/sql/new" target="_blank" rel="noreferrer">Supabase → SQL Editor → New query</a></li>
-<li>Paste, press <b>Run</b>. It is safe to run twice.</li>
-<li>Come back and open <a href="/admin/">/admin/</a>. Type a passphrase of 10+ characters and press <b>Set passphrase</b>.</li>
+<li>Paste a block, press <b>Run</b>, expect <b>Success. No rows returned</b>.</li>
+<li>Click <b>+ New query</b> again for the second block. Never paste both into one window.</li>
 </ol>
-<div class="note">The passphrase is stored only as a bcrypt hash. Nobody, including this page, can read it back. Keep it somewhere safe.</div>
 
-<h2>3. Then</h2>
+<h2>4. Then</h2>
 <ol>
-<li><a href="/admin/">/admin/</a> — your console: the two dials, live numbers, payout queue</li>
-<li><a href="/claim/">/claim/</a> — what a user sees: balance, UPI / PayPal / USDT request</li>
-<li><a href="/stats/">/stats/</a> — the public read-only numbers</li>
+<li><a href="/admin/">/admin/</a> — wallet, users, dials, release button</li>
+<li><a href="/claim/">/claim/</a> — what a user sees</li>
+<li><a href="/stats/">/stats/</a> — public numbers</li>
 </ol>
 </main>
 <script>
-function copy(){
-  const t=document.getElementById("sql").textContent;
-  navigator.clipboard.writeText(t).then(()=>{const b=document.getElementById("cp");b.textContent="Copied";b.classList.add("ok");setTimeout(()=>{b.textContent="Copy SQL"},1800);});
+function copy(id, btn){
+  const t = document.getElementById(id).textContent;
+  navigator.clipboard.writeText(t).then(()=>{
+    const was = btn.textContent; btn.textContent = "Copied"; btn.classList.add("ok");
+    setTimeout(()=>{ btn.textContent = was; btn.classList.remove("ok"); }, 1800);
+  });
 }
 </script></body></html>
