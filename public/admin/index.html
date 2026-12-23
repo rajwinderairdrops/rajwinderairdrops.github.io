@@ -111,7 +111,17 @@ input[type=checkbox]{width:16px;height:16px;accent-color:var(--ok)}
 
   <h2>Users — every install</h2>
   <div class="card">
+    <div class="row" style="margin-bottom:6px">
+      <input id="u-search" type="text" placeholder="search install id" style="flex:1;min-width:180px">
+      <select id="u-filter" style="flex:1;min-width:170px">
+        <option value="all">All installs</option>
+        <option value="ready">Ready to pay</option>
+        <option value="below">Below the limit</option>
+      </select>
+      <span class="sub" id="u-count"></span>
+    </div>
     <table><thead><tr><th>Install</th><th>Seen</th><th>Clicks</th><th>Earned</th><th>Balance</th><th>Status</th><th></th></tr></thead><tbody id="users"></tbody></table>
+    <div class="row" style="margin-top:12px"><button class="ghost small" id="u-more">Show 100 more</button></div>
     <div class="msg" id="msg3"></div>
   </div>
 
@@ -293,24 +303,45 @@ async function doRelease(ids) {
 $("release-selected").onclick = () => doRelease([...document.querySelectorAll("#ready .pick:checked")].map((c) => Number(c.dataset.id)));
 $("release-all").onclick = () => doRelease(null);
 
+let allInstalls = [];
+let shownUsers = 100;
+
+function paintUsers() {
+  const q = $("u-search").value.trim().toLowerCase();
+  const mode = $("u-filter").value;
+  let rows = allInstalls;
+  if (q) rows = rows.filter((u) => String(u.install_id).toLowerCase().includes(q) || String(u.short_id).toLowerCase().includes(q));
+  if (mode === "ready") rows = rows.filter((u) => u.request_id);
+  if (mode === "below") rows = rows.filter((u) => !u.request_id);
+  $("u-count").textContent = rows.length + " of " + allInstalls.length;
+  const slice = rows.slice(0, shownUsers);
+  $("u-more").style.display = rows.length > shownUsers ? "" : "none";
+  $("users").innerHTML = slice.map((u) => {
+    const status = u.request_id
+      ? `<span class="tag ready">ready to release</span>`
+      : u.reached
+        ? `<span class="tag near">reached, no address</span>`
+        : `<span class="tag">below threshold</span>`;
+    const button = u.request_id
+      ? `<button class="small" data-release="${u.request_id}">Release</button>`
+      : `<button class="small ghost" disabled>—</button>`;
+    const note = u.request_address ? `<div class="sub" style="font-size:11.5px">${u.request_method}: ${u.request_address}</div>` : "";
+    return `<tr><td><b>${u.short_id}</b>${note}</td><td>${u.impressions}</td><td>${u.clicks}</td>
+      <td>${money(u.earned_usd)}</td><td><b>${money(u.balance_usd)}</b></td><td>${status}</td><td>${button}</td></tr>`;
+  }).join("") || `<tr><td colspan="7" class="sub">No installs match. Cards report in as soon as the extension runs.</td></tr>`;
+}
+
+$("u-search").oninput = () => { shownUsers = 100; paintUsers(); };
+$("u-filter").onchange = () => { shownUsers = 100; paintUsers(); };
+$("u-more").onclick = () => { shownUsers += 100; paintUsers(); };
+
 async function loadUsers() {
   try {
     const d = await rpc("admin_installs", { p_pass: pass(), p_days: 3650 });
     if (!d.ok) return;
-    paintReady(d.installs);
-    $("users").innerHTML = (d.installs || []).map((u) => {
-      const status = u.request_id
-        ? `<span class="tag ready">ready to release</span>`
-        : u.reached
-          ? `<span class="tag near">reached, no address</span>`
-          : `<span class="tag">below threshold</span>`;
-      const button = u.request_id
-        ? `<button class="small" data-release="${u.request_id}">Release</button>`
-        : `<button class="small ghost" disabled>—</button>`;
-      const note = u.request_address ? `<div class="sub" style="font-size:11.5px">${u.request_method}: ${u.request_address}</div>` : "";
-      return `<tr><td><b>${u.short_id}</b>${note}</td><td>${u.impressions}</td><td>${u.clicks}</td>
-        <td>${money(u.earned_usd)}</td><td><b>${money(u.balance_usd)}</b></td><td>${status}</td><td>${button}</td></tr>`;
-    }).join("") || `<tr><td colspan="7" class="sub">No installs have reported yet.</td></tr>`;
+    allInstalls = d.installs || [];
+    paintReady(allInstalls);
+    paintUsers();
   } catch (e) { say("msg3", e.message, "err"); }
 }
 
