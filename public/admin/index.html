@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Owner console — AIThinking AI</title>
+<style>
+:root{--bg:#0b0c10;--card:#12141b;--line:#22252d;--ink:#eeede8;--dim:#8b909b;--accent:#ff5630;--accent2:#ff9c42;--ok:#4ade80;--bad:#ff6b5a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:900px;margin:0 auto;padding:30px 18px 100px}
+h1{font-size:25px;letter-spacing:-.02em;margin:0 0 4px}
+h2{font-size:14px;margin:26px 0 10px;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.dim{color:var(--dim);font-size:13.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+label{display:block;font-size:12.5px;color:var(--dim);margin:12px 0 5px;text-transform:uppercase;letter-spacing:.05em}
+input[type=password],input[type=number],input[type=text]{width:100%;background:#0f1116;border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:10px 12px;font-size:14px;font-family:inherit}
+button{background:var(--accent);border:0;color:#0b0c10;border-radius:8px;padding:10px 16px;font-size:13.5px;font-weight:800;cursor:pointer}
+button.ghost{background:#1a1d25;color:var(--ink);border:1px solid var(--line)}
+button.small{padding:5px 10px;font-size:12px}
+button:disabled{opacity:.45;cursor:not-allowed}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
+.kpi{background:#0f1116;border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi b{display:block;font-size:20px;letter-spacing:-.02em}
+.kpi span{font-size:11.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--dim);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.slider{display:flex;align-items:center;gap:14px}
+input[type=range]{flex:1;accent-color:var(--accent);height:26px}
+.big{font-size:26px;font-weight:800;letter-spacing:-.02em;min-width:74px}
+.msg{margin-top:12px;padding:10px 13px;border-radius:9px;font-size:13px;display:none}
+.msg.show{display:block}
+.msg.err{background:#2a1310;border:1px solid #6b2a1e;color:#ffb4a2}
+.msg.good{background:#0f2a1e;border:1px solid #1c5a3c;color:var(--ok)}
+.hidden{display:none}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.tag{font-size:11px;padding:2px 7px;border-radius:99px;border:1px solid var(--line);color:var(--dim)}
+.tag.shared{color:var(--accent2);border-color:#6b3a18}
+input.w{width:76px}
+</style></head><body><main>
+<h1>Owner console</h1>
+<p class="dim">Everything below is computed in the database from real rows. Nothing here is a mock.</p>
+
+<div class="card" style="margin-top:16px">
+  <label for="pass">Passphrase</label>
+  <input id="pass" type="password" placeholder="10 or more characters, first time sets it" autocomplete="current-password">
+  <div class="row" style="margin-top:12px">
+    <button id="unlock">Unlock</button>
+    <button class="ghost" id="init">Set passphrase (first time)</button>
+    <span class="dim" id="state"></span>
+  </div>
+  <div class="msg" id="msg"></div>
+</div>
+
+<section id="panel" class="hidden">
+  <h2>Last 30 days</h2>
+  <div class="kpis">
+    <div class="kpi"><b id="k-imp">0</b><span>impressions</span></div>
+    <div class="kpi"><b id="k-clk">0</b><span>clicks</span></div>
+    <div class="kpi"><b id="k-ins">0</b><span>installs</span></div>
+    <div class="kpi"><b id="k-gross">$0</b><span>gross</span></div>
+    <div class="kpi"><b id="k-owed">$0</b><span>owed to users</span></div>
+    <div class="kpi"><b id="k-keep">$0</b><span>yours</span></div>
+  </div>
+
+  <h2>The two dials</h2>
+  <div class="card">
+    <label for="share">User share (hard ceiling 10%)</label>
+    <div class="slider">
+      <input id="share" type="range" min="0" max="10" step="0.5" value="10">
+      <span class="big" id="share-v">10%</span>
+    </div>
+    <p class="dim" style="margin:6px 0 0">Applies to direct sponsor cards only. Third-party networks are never shared.</p>
+
+    <label style="margin-top:16px">Card weights (0 removes a card from rotation)</label>
+    <table><thead><tr><th>Card</th><th>Network</th><th>Seen</th><th>Gross</th><th>Weight</th></tr></thead><tbody id="cards"></tbody></table>
+
+    <div class="row" style="margin-top:14px">
+      <button id="save">Save dials</button>
+      <label class="tag" style="margin:0;text-transform:none;letter-spacing:0"><input type="checkbox" id="paused" style="width:auto;margin-right:6px">Pause all cards</label>
+    </div>
+    <div class="msg" id="msg2"></div>
+  </div>
+
+  <h2>Payout requests</h2>
+  <div class="card"><table><thead><tr><th>#</th><th>Install</th><th>Amount</th><th>Method</th><th>Address</th><th></th></tr></thead><tbody id="payouts"></tbody></table></div>
+
+  <h2>Daily</h2>
+  <div class="card"><table><thead><tr><th>Day</th><th>Impressions</th><th>Clicks</th><th>Gross</th></tr></thead><tbody id="days"></tbody></table></div>
+</section>
+</main>
+<script src="/assets/supa.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const money = (n) => "$" + Number(n || 0).toFixed(4);
+const say = (el, text, kind = "err") => { const n = $(el); n.className = "msg show " + kind; n.textContent = text; };
+const rpc = async (fn, body) => {
+  const r = await fetch(`${SUPA.url}/rest/v1/rpc/${fn}`, {
+    method: "POST", headers: { "Content-Type": "application/json", apikey: SUPA.key },
+    body: JSON.stringify(body || {}),
+  });
+  const text = await r.text();
+  let data; try { data = JSON.parse(text); } catch { data = text; }
+  if (!r.ok) throw new Error(typeof data === "string" ? data : (data.message || "request failed"));
+  return data;
+};
+const pass = () => sessionStorage.getItem("aithinking_admin_pass") || "";
+
+$("init").onclick = async () => {
+  const p = $("pass").value;
+  if (p.length < 10) return say("msg", "Use at least 10 characters.", "err");
+  try {
+    const d = await rpc("admin_init", { p_pass: p });
+    if (!d.ok) return say("msg", d.error, "err");
+    sessionStorage.setItem("aithinking_admin_pass", p);
+    say("msg", "Passphrase stored as a bcrypt hash. Keep it safe.", "good");
+    load();
+  } catch (e) { say("msg", e.message, "err"); }
+};
+
+$("unlock").onclick = () => {
+  const p = $("pass").value;
+  if (!p) return say("msg", "Type the passphrase.", "err");
+  sessionStorage.setItem("aithinking_admin_pass", p);
+  load();
+};
+
+let weights = {};
+
+function render(d) {
+  if (!d.ok) { $("panel").classList.add("hidden"); return say("msg", "Wrong passphrase.", "err"); }
+  $("state").textContent = "unlocked";
+  say("msg", "", "good"); $("msg").className = "msg";
+  $("panel").classList.remove("hidden");
+  $("k-imp").textContent = d.impressions; $("k-clk").textContent = d.clicks;
+  $("k-ins").textContent = d.install_count;
+  $("k-gross").textContent = money(d.gross_usd);
+  $("k-owed").textContent = money(d.owed_usd);
+  $("k-keep").textContent = money(d.keep_usd);
+
+  const s = d.settings || {};
+  $("share").value = s.share_pct ?? 10;
+  $("share-v").textContent = ($("share").value) + "%";
+  $("paused").checked = !!s.paused;
+  weights = Object.assign({}, s.weights || {});
+
+  $("cards").innerHTML = (d.by_card || []).map((c) => {
+    const w = weights[c.ad_id] !== undefined ? weights[c.ad_id] : 1;
+    return `<tr>
+      <td>${c.ad_id} ${c.shared ? '<span class="tag shared">shared</span>' : ""}</td>
+      <td class="dim">${c.provider_id}</td>
+      <td>${c.impressions}</td>
+      <td>${money(c.gross)}</td>
+      <td><input class="w" type="number" min="0" max="20" value="${w}" data-id="${c.ad_id}"></td>
+    </tr>`;
+  }).join("") || `<tr><td colspan="5" class="dim">No impressions yet.</td></tr>`;
+
+  $("payouts").innerHTML = (d.payouts || []).map((p) => `<tr>
+      <td>${p.id}</td><td class="dim">${String(p.install_id).slice(0, 10)}…</td><td>${money(p.amount_usd)}</td>
+      <td>${p.method}</td><td class="dim" style="max-width:190px;overflow:hidden;text-overflow:ellipsis">${p.address}</td>
+      <td class="row"><button class="small" data-paid="${p.id}">Paid</button><button class="small ghost" data-reject="${p.id}">Reject</button></td>
+    </tr>`).join("") || `<tr><td colspan="6" class="dim">No requests waiting.</td></tr>`;
+
+  $("days").innerHTML = (d.by_day || []).map((r) => `<tr><td>${r.day}</td><td>${r.impressions}</td><td>${r.clicks}</td><td>${money(r.gross)}</td></tr>`).join("") || `<tr><td colspan="4" class="dim">Nothing yet.</td></tr>`;
+}
+
+async function load() {
+  if (!pass()) return say("msg", "Type the passphrase first.", "err");
+  try { render(await rpc("admin_stats", { p_pass: pass(), p_days: 30 })); }
+  catch (e) { say("msg", e.message, "err"); }
+}
+
+$("share").oninput = () => { $("share-v").textContent = $("share").value + "%"; };
+
+$("save").onclick = async () => {
+  document.querySelectorAll("#cards input.w").forEach((el) => {
+    const v = Number(el.value);
+    if (Number.isFinite(v)) weights[el.dataset.id] = v;
+  });
+  try {
+    const d = await rpc("admin_set", { p_pass: pass(), p_share_pct: Number($("share").value), p_weights: weights, p_paused: $("paused").checked });
+    if (!d.ok) return say("msg2", d.error, "err");
+    say("msg2", "Saved. Live cards pick this up on their next refresh.", "good");
+    load();
+  } catch (e) { say("msg2", e.message, "err"); }
+};
+
+$("payouts").onclick = async (ev) => {
+  const paid = ev.target.dataset.paid, rej = ev.target.dataset.reject;
+  if (!paid && !rej) return;
+  try {
+    const d = await rpc("admin_mark_paid", { p_pass: pass(), p_id: Number(paid || rej), p_status: paid ? "paid" : "rejected" });
+    say("msg2", d.ok ? "Updated. Send the money, then this stays recorded." : d.error, d.ok ? "good" : "err");
+    load();
+  } catch (e) { say("msg2", e.message, "err"); }
+};
+
+$("pass").addEventListener("keydown", (e) => { if (e.key === "Enter") $("unlock").click(); });
+if (pass()) { $("pass").value = pass(); load(); }
+</script>
+</body></html>
