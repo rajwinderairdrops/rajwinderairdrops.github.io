@@ -13,7 +13,8 @@ button{background:#ff5630;border:0;color:#0b0c10;border-radius:6px;padding:9px 1
 a{color:#ff5630} code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
 ol{font-size:14px} li{margin:6px 0}
 </style></head><body><main>
-<h1>Earnings setup</h1>
+<h1>Earnings setup <span style="font-size:12px;background:#1c4a35;color:#4ade80;border-radius:99px;padding:3px 10px;vertical-align:middle">v2</span></h1>
+<p class="dim" style="color:#ff9c42"><b>v2 check:</b> the SQL below must contain <code>install_id</code> and <code>notify pgrst</code>. If it does not, press Ctrl+Shift+R.</p>
 <p class="dim">One paste. Adds the wallet, the payout table and the owner console behind the dashboard.</p>
 
 <div class="note"><b>What this does:</b> every impression is valued <i>in the database</i>, so a browser cannot invent a balance. Only cards marked <code>shared</code> (direct sponsors) pay the user share. Ad-network cards never do.</div>
@@ -323,6 +324,9 @@ grant execute on function public.admin_auth(text)                to anon, authen
 grant execute on function public.admin_stats(text, int)          to anon, authenticated;
 grant execute on function public.admin_set(text, numeric, jsonb, boolean) to anon, authenticated;
 grant execute on function public.admin_mark_paid(text, bigint, text)     to anon, authenticated;
+
+-- Ask PostgREST to rebuild its schema cache so the new columns exist at once.
+notify pgrst, &#x27;reload schema&#x27;;
 
 -- Verify after running:  select public.public_settings();
 </pre>
