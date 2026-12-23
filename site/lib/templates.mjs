@@ -243,8 +243,18 @@ export function adUnit(config, slotKey, label, minHeight) {
     parts.push(`<p class="ad__placeholder">Ad slot: ${esc(label)}</p>`);
   }
 
-  return `<aside class="ad ad--${esc(slotKey)}" aria-label="Advertisement" style="min-height:${esc(String(minHeight))}px">
-    <p class="ad__label">Advertisement</p>
+  // Only a banner unit fills the box. Monetag's in-page push renders its own floating element
+  // elsewhere on the page, so reserving height here would leave a blank gap and a stranded label.
+  const fillsBox = Boolean(
+    (config?.adsterra?.bannerKey && config.adsterra.slots?.includes(slotKey)) ||
+      (config?.adsense?.client && config.adsense.slots?.[slotKey]) ||
+      config?.adsPreview,
+  );
+  const box = fillsBox
+    ? ` style="min-height:${Number(minHeight)}px"\n    >\n    <p class="ad__label">Advertisement</p>`
+    : '>';
+
+  return `<aside class="ad ad--${esc(slotKey)}" aria-label="Advertisement"${box}
     ${parts.join('\n    ')}
   </aside>`;
 }
