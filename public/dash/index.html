@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIThinking AI — Owner Console</title>
+<style>
+:root{color-scheme:dark;--bg:#0b0c10;--panel:#14161c;--line:#22252e;--text:#eeede8;--dim:#9aa0ab;--accent:#ff5630;--ok:#35c46a;--warn:#f0b429}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+#gate{position:fixed;inset:0;background:var(--bg);display:flex;align-items:center;justify-content:center;z-index:50}
+#gate .box{width:340px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+#gate h1{margin:0 0 6px;font-size:18px}
+#gate p{margin:0 0 16px;color:var(--dim);font-size:12px}
+input,select,button,textarea{font:inherit;color:var(--text)}
+input,select,textarea{width:100%;background:#0e1015;border:1px solid var(--line);border-radius:9px;padding:9px 11px}
+button{background:var(--accent);border:none;color:#fff;border-radius:9px;padding:9px 14px;font-weight:600;cursor:pointer}
+button.ghost{background:#1c1f27;border:1px solid var(--line);color:var(--text)}
+button.mini{background:#1c1f27;border:1px solid var(--line);color:var(--text);padding:5px 9px;font-size:12px;font-weight:500}
+button.danger{background:#2a1414;border:1px solid #4a1f1f;color:#ff8a7a}
+.layout{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+nav{border-right:1px solid var(--line);padding:18px 14px;position:sticky;top:0;height:100vh}
+nav .brand{display:flex;align-items:center;gap:9px;margin-bottom:18px}
+nav .dot{width:22px;height:22px;border-radius:6px;background:var(--accent);display:grid;place-items:center;font-size:11px;font-weight:700}
+nav a{display:block;padding:8px 10px;border-radius:8px;color:var(--dim);text-decoration:none;font-size:13px;margin-bottom:2px;cursor:pointer}
+nav a.active{background:#191c23;color:var(--text)}
+nav a:hover{color:var(--text)}
+main{padding:22px 26px 60px;max-width:1180px}
+h2{margin:0 0 4px;font-size:20px;letter-spacing:-.01em}
+.sub{color:var(--dim);font-size:13px;margin:0 0 20px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:22px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px}
+.kpi span{display:block;color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;margin-bottom:6px}
+.kpi b{font-size:22px;letter-spacing:-.02em}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.card h3{margin:0 0 12px;font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th{text-align:left;color:var(--dim);font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:.06em;padding:8px 6px;border-bottom:1px solid var(--line)}
+td{padding:10px 6px;border-bottom:1px solid rgba(34,37,46,.6);vertical-align:middle}
+tr:last-child td{border-bottom:none}
+.badge{display:inline-block;font-size:11px;padding:2px 7px;border-radius:5px;background:#1c1f27;border:1px solid var(--line);color:var(--dim)}
+.badge.ok{color:var(--ok);border-color:#1f3b2a;background:#12211a}
+.badge.off{color:var(--warn);border-color:#3d3117;background:#221c0f}
+.row{display:flex;gap:10px;align-items:end;flex-wrap:wrap}
+.row .field{flex:1 1 160px}
+label{display:block;color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:5px}
+.hint{color:var(--dim);font-size:12px;margin:8px 0 0}
+.bars{display:flex;align-items:flex-end;gap:8px;height:120px;margin:10px 0 4px}
+.bars div{flex:1;background:linear-gradient(180deg,#ff5630,#a83518);border-radius:4px 4px 0 0;min-height:3px}
+.bars small{display:block;text-align:center;color:var(--dim);font-size:10px;margin-top:4px}
+.chart{display:flex;gap:8px}
+.chart .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:120px}
+.inline{display:inline-flex;gap:6px;align-items:center}
+.warn{background:#221c0f;border:1px solid #3d3117;color:#f0c46a;border-radius:9px;padding:10px 12px;font-size:12px;margin-bottom:14px}
+.good{background:#12211a;border:1px solid #1f3b2a;color:#7ee2a8}
+.hidden{display:none!important}
+
+@media (max-width: 760px) {
+  body { font-size: 15px; }
+  nav { display: flex; overflow-x: auto; gap: 6px; padding: 10px 12px; -webkit-overflow-scrolling: touch; }
+  nav a { white-space: nowrap; padding: 8px 12px; }
+  main { padding: 14px 12px 60px; }
+  .row { flex-wrap: wrap; gap: 8px; }
+  .stat { flex: 1 1 45%; }
+  .field input, .field select, .field textarea { font-size: 16px; }
+  table { display: block; overflow-x: auto; white-space: nowrap; }
+  .card { padding: 14px; }
+  button.ghost, button.mini { min-height: 40px; }
+}
+</style></head>
+<body>
+<div style="position:sticky;top:0;z-index:99;background:#3a1d0a;border-bottom:1px solid #7c3a1d;color:#fbbf24;font:13px/1.5 -apple-system,system-ui,sans-serif;padding:9px 16px;text-align:center">
+<b>No live data yet.</b> The extension does not report impressions, so every number below is a
+layout placeholder, not traffic. Connect a free report endpoint to fill it.
+</div>
+
+
+<div id="gate"><div class="box">
+  <h1>AIThinking AI · Owner Console</h1>
+  <p>Enter the owner passcode. Default is <b>raju369</b>; change it in Settings.</p>
+  <input id="passInput" type="password" placeholder="Passcode" autofocus>
+  <p></p>
+  <button id="passGo" style="width:100%">Unlock</button>
+  <p id="passErr" style="color:#ff8a7a;margin:10px 0 0"></p>
+</div></div>
+
+<div class="layout hidden" id="app">
+  <nav>
+    <div class="brand"><div class="dot">T</div><b>AIThinking</b></div>
+    <a data-view="overview" class="active">Overview</a>
+    <a data-view="users">Users &amp; earnings</a>
+    <a data-view="payouts">Payouts</a>
+    <a data-view="ads">Ads</a>
+    <a data-view="providers">Ad sources</a>
+    <a data-view="feed">Ad feed</a>
+    <a data-view="networks">Networks</a>
+    <a data-view="rules">Rules & draw</a>
+    <a data-view="settings">Settings</a>
+    <a data-view="backup">Backup &amp; connect</a>
+  </nav>
+  <main id="view"></main>
+</div>
+
+<script>
+"use strict";
+const KEY = "aithinking.admin.v1";
+const PASS = "aithinking.pass";
+const MAX_SHARE = 0.1;
+
+const money = (n) => "$" + (Number(n) || 0).toFixed(2);
+const today = () => new Date().toISOString().slice(0, 10);
+const uid = () => Math.random().toString(36).slice(2, 9);
+
+// BEGIN NETWORKS
+const NETWORKS = [
+  {
+    "id": "house",
+    "name": "House ads (your own)",
+    "kind": "house",
+    "signup": "",
+    "needs": [
+      "nothing"
+    ],
+    "payout": "you keep everything",
+    "approval": "none",
+    "fill": "infinite",
+    "note": "The floor. Always stocked, so a user never sees an empty slot."
+  },
+  {
+    "id": "direct",
+    "name": "Direct sponsors",
+    "kind": "direct",
+    "signup": "",
+    "needs": [
+      "sponsor creative",
+      "sponsor link"
+    ],
+    "payout": "monthly invoice",
+    "approval": "none",
+    "fill": "as many as you sell",
+    "note": "The highest paying. One sponsor at 25 USD CPM beats every network below."
+  },
+  {
+    "id": "adsterra",
+    "name": "Adsterra",
+    "kind": "network",
+    "signup": "https://adsterra.com/publishers/",
+    "needs": [
+      "publisher ID",
+      "direct link or zone"
+    ],
+    "payout": "5 USD minimum, weekly",
+    "approval": "instant to a day",
+    "fill": "high",
+    "note": "Direct-link units work as a card link. Pays per impression and click."
+  },
+  {
+    "id": "monetag",
+    "name": "Monetag",
+    "kind": "network",
+    "signup": "https://monetag.com/",
+    "needs": [
+      "publisher ID",
+      "zone ID"
+    ],
+    "payout": "5 USD minimum",
+    "approval": "instant",
+    "fill": "high",
+    "note": "Direct link and in-page formats. Free to start."
+  },
+  {
+    "id": "propellerads",
+    "name": "PropellerAds",
+    "kind": "network",
+    "signup": "https://propellerads.com/publishers/",
+    "needs": [
+      "publisher ID",
+      "zone ID"
+    ],
+    "payout": "5 USD minimum",
+    "approval": "same day",
+    "fill": "very high",
+    "note": "Direct link ads fit a card without any script."
+  },
+  {
+    "id": "admaven",
+    "name": "AdMaven",
+    "kind": "network",
+    "signup": "https://admaven.com/publishers",
+    "needs": [
+      "publisher ID",
+      "direct link"
+    ],
+    "payout": "5 USD minimum",
+    "approval": "instant",
+    "fill": "high",
+    "note": "Accepts most traffic, direct links available."
+  },
+  {
+    "id": "hilltopads",
+    "name": "HilltopAds",
+    "kind": "network",
+    "signup": "https://hilltopads.com/publishers/",
+    "needs": [
+      "publisher ID",
+      "zone"
+    ],
+    "payout": "20 USD minimum",
+    "approval": "same day",
+    "fill": "high",
+    "note": "Good CPM on developer traffic."
+  },
+  {
+    "id": "clickadu",
+    "name": "Clickadu",
+    "kind": "network",
+    "signup": "https://clickadu.com/publishers",
+    "needs": [
+      "publisher ID",
+      "zone"
+    ],
+    "payout": "10 USD minimum",
+    "approval": "same day",
+    "fill": "medium",
+    "note": "Direct link support."
+  },
+  {
+    "id": "evadav",
+    "name": "Evadav",
+    "kind": "network",
+    "signup": "https://evadav.com/publishers",
+    "needs": [
+      "publisher ID",
+      "zone"
+    ],
+    "payout": "10 USD minimum",
+    "approval": "same day",
+    "fill": "medium",
+    "note": "Extra fill when the big three run dry for a region."
+  },
+  {
+    "id": "adcash",
+    "name": "Adcash",
+    "kind": "network",
+    "signup": "https://adcash.com/publishers/",
+    "needs": [
+      "publisher ID",
+      "zone"
+    ],
+    "payout": "5 USD minimum",
+    "approval": "same day",
+    "fill": "medium",
+    "note": "Strong on global traffic."
+  },
+  {
+    "id": "trafficstars",
+    "name": "TrafficStars",
+    "kind": "network",
+    "signup": "https://trafficstars.com/publishers/",
+    "needs": [
+      "publisher ID",
+      "campaign"
+    ],
+    "payout": "50 USD minimum",
+    "approval": "a few days",
+    "fill": "medium",
+    "note": "Higher CPM, slower approval."
+  },
+  {
+    "id": "gumroad",
+    "name": "Gumroad products (your own)",
+    "kind": "affiliate",
+    "signup": "https://gumroad.com",
+    "needs": [
+      "product link"
+    ],
+    "payout": "instant, yours",
+    "approval": "none",
+    "fill": "as many products as you ship",
+    "note": "100 percent of the sale is yours. The best earning per impression you have."
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon Associates",
+    "kind": "affiliate",
+    "signup": "https://affiliate-program.amazon.com/",
+    "needs": [
+      "associate tag"
+    ],
+    "payout": "10 USD minimum",
+    "approval": "needs 3 sales in 180 days",
+    "fill": "high",
+    "note": "Good for gear and book recommendations in developer content."
+  },
+  {
+    "id": "earnkaro",
+    "name": "EarnKaro",
+    "kind": "affiliate",
+    "signup": "https://earnkaro.com/",
+    "needs": [
+      "affiliate ID"
+    ],
+    "payout": "India friendly",
+    "approval": "instant",
+    "fill": "high",
+    "note": "India-focused offers, useful for Hindi traffic."
+  },
+  {
+    "id": "cuelinks",
+    "name": "Cuelinks",
+    "kind": "affiliate",
+    "signup": "https://cuelinks.com/",
+    "needs": [
+      "channel ID"
+    ],
+    "payout": "India friendly",
+    "approval": "instant",
+    "fill": "high",
+    "note": "Converts normal store links into affiliate links automatically."
+  },
+  {
+    "id": "hostinger",
+    "name": "Hostinger affiliates",
+    "kind": "affiliate",
+    "signup": "https://www.hostinger.com/affiliates",
+    "needs": [
+      "affiliate link"
+    ],
+    "payout": "high ticket",
+    "approval": "a day or two",
+    "fill": "one offer, big payout",
+    "note": "Developers buy hosting. One sale beats a week of impressions."
+  },
+  {
+    "id": "course",
+    "name": "Course affiliates (Udemy, Scrimba)",
+    "kind": "affiliate",
+    "signup": "https://www.udemy.com/affiliate/",
+    "needs": [
+      "affiliate link"
+    ],
+    "payout": "varies",
+    "approval": "instant to days",
+    "fill": "high",
+    "note": "Fits the audience exactly: people waiting for AI to finish code."
+  }
+];
+// END NETWORKS
+
+function seed() {
+  const days = [];
+  for (let i = 6; i >= 0; i -= 1) {
+    const d = new Date(Date.now() - i * 86400000).toISOString().slice(0, 10);
+    days.push([d, Math.round(900 + Math.random() * 2600)]);
+  }
+  const users = [
+    { id: "u1", name: "Aarav", email: "aarav@example.com", impressions: 12480, clicks: 61, earned: 9.98, balance: 4.98, paid: 5.0, status: "active", joined: "2026-12-02" },
+    { id: "u2", name: "Meera", email: "meera@example.com", impressions: 8210, clicks: 33, earned: 6.57, balance: 6.57, paid: 0, status: "active", joined: "2026-12-06" },
+    { id: "u3", name: "Rohit", email: "rohit@example.com", impressions: 2310, clicks: 9, earned: 1.85, balance: 1.85, paid: 0, status: "active", joined: "2026-12-12" },
+    { id: "u4", name: "Sara", email: "sara@example.com", impressions: 15200, clicks: 88, earned: 12.16, balance: 2.16, paid: 10.0, status: "active", joined: "2026-11-28" },
+    { id: "u5", name: "Vikram", email: "vikram@example.com", impressions: 640, clicks: 1, earned: 0.51, balance: 0.51, paid: 0, status: "active", joined: "2026-12-18" }
+  ];
+  const payouts = [
+    { id: "p1", userId: "u5", userName: "Vikram", amount: 0.5, method: "PayPal", status: "pending", at: today() },
+    { id: "p2", userId: "u2", userName: "Meera", amount: 6.57, method: "UPI", status: "pending", at: today() }
+  ];
+  return {
+    users, payouts,
+    ads: [
+      { id: "house-pack", sponsor: "RAJU369 Tools", headline: "Ten Chrome extensions, one pack", body: "Screenshots, AI chat export, read aloud and six more. Source included.", cta: "Browse the pack", url: "https://gumroad.com/l/extension-pack", providerId: "house", weight: 3, cpm: 12, house: true, status: "live" },
+      { id: "house-pro", sponsor: "RAJU369 Tools", headline: "Shorts Blocker Pro", body: "Block YouTube Shorts only during work hours.", cta: "See it", url: "https://gumroad.com/l/shorts-blocker-pro", providerId: "house", weight: 2, cpm: 8, house: true, status: "live" },
+      { id: "house-export", sponsor: "RAJU369 Tools", headline: "Save AI chats as Markdown", body: "ChatGPT, Claude and Gemini conversations to a clean file you own.", cta: "See it", url: "https://gumroad.com/l/ai-chat-export", providerId: "house", weight: 2, cpm: 6, house: true, status: "live" },
+      { id: "house-hire", sponsor: "RAJU369 Tools", headline: "Need a custom extension built?", body: "Small tools built and delivered.", cta: "See the pack", url: "https://gumroad.com/l/extension-pack", providerId: "house", weight: 1, cpm: 4, house: true, status: "live" },
+      { id: "aff-hostinger", sponsor: "Hosting affiliate", headline: "Cheap hosting for side projects", body: "Paste your affiliate link to switch this slot on.", cta: "Open", url: "", providerId: "affiliate", weight: 1, cpm: 15, needsLink: true, status: "needs link" },
+      { id: "aff-course", sponsor: "Course affiliate", headline: "Learn to ship an AI product", body: "Paste your affiliate link to switch this slot on.", cta: "Open", url: "", providerId: "affiliate", weight: 1, cpm: 20, needsLink: true, status: "needs link" },
+      { id: "aff-tools", sponsor: "Dev tool affiliate", headline: "APIs and credits for your next build", body: "Paste your affiliate link to switch this slot on.", cta: "Open", url: "", providerId: "affiliate", weight: 1, cpm: 18, needsLink: true, status: "needs link" },
+      { id: "aff-store", sponsor: "Marketplace affiliate", headline: "Buy the gadget, fund the servers", body: "Paste your affiliate link to switch this slot on.", cta: "Open", url: "", providerId: "affiliate", weight: 1, cpm: 10, needsLink: true, status: "needs link" },
+      { id: "direct-a", sponsor: "Your sponsor", headline: "Sponsor slot A", body: "Sold when a company pays for a month.", cta: "Open", url: "", providerId: "direct", weight: 1, cpm: 25, needsLink: true, status: "needs link" },
+      { id: "direct-b", sponsor: "Your sponsor", headline: "Sponsor slot B", body: "Sold when a company pays for a month.", cta: "Open", url: "", providerId: "direct", weight: 1, cpm: 25, needsLink: true, status: "needs link" }
+    ],
+    providers: NETWORKS.map((n) => {
+      const priority = n.kind === "direct" ? 1 : n.kind === "affiliate" ? 2 : n.kind === "house" ? 99 : 3;
+      return {
+        id: n.id,
+        name: n.name,
+        status: n.kind === "house" || n.kind === "direct" || n.kind === "affiliate" ? "connected" : "not_connected",
+        enabled: n.kind !== "network",
+        priority,
+        note: n.note,
+      };
+    }),
+    settings: {
+      userShare: 0.1, eCPM: 8, capPerHour: 20, minPayout: 5, days,
+      feedUrl: "", reportUrl: "",
+      drawEnabled: true, drawPrize: 0.5, drawMinutes: 60, intensity: 3, minGapMs: 60000,
+      rulesText: "Users keep 10 percent of card revenue. The payout floor is 5 USD. Rewards are real products. Cash unlocks once revenue is live. No bots, no automated clicks, one impression per real wait."
+    },
+    draws: [],
+    log: []
+  };
+}
+
+function load() {
+  const base = seed();
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (!raw) return base;
+    const saved = JSON.parse(raw);
+    return {
+      ...base,
+      ...saved,
+      settings: { ...base.settings, ...(saved.settings || {}) },
+      draws: saved.draws || [],
+    };
+  } catch (e) {
+    return base;
+  }
+}
+let state = load();
+function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+
+function clampShare(v) {
+  const n = Number(v);
+  if (!Number.isFinite(n)) return MAX_SHARE;
+  return Math.min(MAX_SHARE, Math.max(0, n));
+}
+function note(text) {
+  state.log.unshift({ at: new Date().toISOString(), text });
+  state.log = state.log.slice(0, 200);
+}
+
+/* ---------- actions the tests and the UI both call ---------- */
+
+const actions = {
+  /** One ticket per impression; the prize comes out of the platform share, never the user's own earnings. */
+  drawWinner() {
+    if (!state.settings.drawEnabled) return null;
+    const eligible = state.users.filter((u) => u.status !== "blocked" && (u.impressions || 0) > 0);
+    if (!eligible.length) return null;
+    const tickets = eligible.reduce((sum, u) => sum + (u.impressions || 1), 0);
+    let roll = Math.random() * tickets;
+    let winner = eligible[eligible.length - 1];
+    for (const u of eligible) {
+      roll -= (u.impressions || 1);
+      if (roll <= 0) { winner = u; break; }
+    }
+    const prize = Number(state.settings.drawPrize) || 0;
+    winner.balance = Number((winner.balance + prize).toFixed(4));
+    winner.earned = Number((winner.earned + prize).toFixed(4));
+    state.draws = [{ id: `d${Date.now()}`, userId: winner.id, name: winner.name, prize, at: new Date().toISOString() }, ...state.draws].slice(0, 50);
+    note(`Draw: ${winner.name} won ${money(prize)}`);
+    save();
+    return state.draws[0];
+  },
+  setRules(patch) {
+    Object.assign(state.settings, patch);
+    save();
+    return state.settings;
+  },
+  setShare(value) {
+    state.settings.userShare = clampShare(value);
+    save();
+    return state.settings.userShare;
+  },
+  credit(userId, amount, reason) {
+    const user = state.users.find((u) => u.id === userId);
+    if (!user) return null;
+    const amt = Number(amount) || 0;
+    user.balance = Math.max(0, user.balance + amt);
+    user.earned = Math.max(0, user.earned + (amt > 0 ? amt : 0));
+    note(`${amt >= 0 ? "Credit" : "Debit"} ${money(Math.abs(amt))} for ${user.name}: ${reason || "manual adjustment"}`);
+    save();
+    return user.balance;
+  },
+  approvePayout(payoutId) {
+    const p = state.payouts.find((x) => x.id === payoutId);
+    if (!p || p.status !== "pending") return false;
+    const user = state.users.find((u) => u.id === p.userId);
+    p.status = "paid";
+    p.at = today();
+    if (user) {
+      user.balance = Math.max(0, user.balance - p.amount);
+      user.paid += p.amount;
+    }
+    note(`Payout approved ${money(p.amount)} to ${p.userName} via ${p.method}`);
+    save();
+    return true;
+  },
+  rejectPayout(payoutId) {
+    const p = state.payouts.find((x) => x.id === payoutId);
+    if (!p || p.status !== "pending") return false;
+    p.status = "rejected";
+    note(`Payout rejected ${money(p.amount)} for ${p.userName}`);
+    save();
+    return true;
+  },
+  requestPayout(userId, amount, method) {
+    const user = state.users.find((u) => u.id === userId);
+    if (!user) return false;
+    const amt = Math.min(Number(amount) || 0, user.balance);
+    if (amt <= 0) return false;
+    state.payouts.unshift({ id: uid(), userId, userName: user.name, amount: amt, method: method || "PayPal", status: "pending", at: today() });
+    note(`Payout requested ${money(amt)} by ${user.name}`);
+    save();
+    return true;
+  },
+  setAdLink(adId, url) {
+    const ad = state.ads.find((a) => a.id === adId);
+    if (!ad) return false;
+    const clean = String(url || "").trim();
+    if (clean.length < 9 || !/^https?:\/\//i.test(clean)) return false;
+    ad.url = clean;
+    ad.needsLink = false;
+    ad.status = "live";
+    note(`Link set on ${ad.headline}`);
+    save();
+    return true;
+  },
+  needsLink() { return state.ads.filter((a) => !a.url).length; },
+  addAd(ad) {
+    const record = Object.assign({ id: uid(), weight: 1, status: "live", house: ad.providerId === "house" }, ad);
+    state.ads.unshift(record);
+    note(`Ad added: ${record.headline}`);
+    save();
+    return record.id;
+  },
+  removeAd(adId) {
+    state.ads = state.ads.filter((a) => a.id !== adId);
+    note(`Ad removed: ${adId}`);
+    save();
+  },
+  toggleProvider(providerId) {
+    const p = state.providers.find((x) => x.id === providerId);
+    if (!p) return null;
+    if (p.status !== "connected") { p.status = "connected"; p.enabled = true; }
+    else { p.enabled = !p.enabled; }
+    note(`Source ${p.name}: ${p.enabled ? "on" : "off"}`);
+    save();
+    return p.enabled;
+  },
+  setPriority(providerId, priority) {
+    const p = state.providers.find((x) => x.id === providerId);
+    if (!p) return null;
+    p.priority = Number(priority) || 99;
+    save();
+    return p.priority;
+  },
+  totals() {
+    const t = state.users.reduce((acc, u) => {
+      acc.impressions += u.impressions;
+      acc.clicks += u.clicks;
+      acc.userEarned += u.earned;
+      acc.balance += u.balance;
+      acc.paid += u.paid;
+      return acc;
+    }, { impressions: 0, clicks: 0, userEarned: 0, balance: 0, paid: 0 });
+    const share = state.settings.userShare || MAX_SHARE;
+    t.revenue = t.userEarned / share;
+    t.platformEarned = t.revenue - t.userEarned;
+    t.users = state.users.length;
+    t.share = share;
+    return t;
+  },
+  exportJson() {
+    // The settings block is what makes the console an operating tool: the extension applies the
+    // intensity and cap from here on its next feed refresh, with no release needed.
+    return JSON.stringify({ settings: {
+      intensity: state.settings.intensity || 3,
+      capPerHour: state.settings.capPerHour || 20,
+      minPayout: state.settings.minPayout || 5,
+      drawEnabled: state.settings.drawEnabled !== false,
+      drawPrize: state.settings.drawPrize ?? 0.5,
+      drawMinutes: state.settings.drawMinutes ?? 60
+    }, ads: state.ads.map((a) => ({
+      id: a.id, sponsor: a.sponsor, headline: a.headline, body: a.body, cta: a.cta,
+      url: a.url, providerId: a.providerId, weight: a.weight, cpm: a.cpm,
+      house: Boolean(a.house), needsLink: Boolean(a.needsLink)
+    })) }, null, 2);
+  },
+  reset() { state = seed(); save(); }
+};
+window.TAD = { actions, get state() { return state; }, clampShare, MAX_SHARE, save };
+
+/* ---------- rendering ---------- */
+const el = (id) => document.getElementById(id);
+let view = "overview";
+
+function nav(viewName) {
+  view = viewName;
+  document.querySelectorAll("nav a").forEach((a) => a.classList.toggle("active", a.dataset.view === viewName));
+  render();
+}
+
+function kpi(label, value) {
+  return `<div class="kpi"><span>${label}</span><b>${value}</b></div>`;
+}
+
+function renderOverview() {
+  const t = actions.totals();
+  const max = Math.max(...state.settings.days.map((d) => d[1]), 1);
+  const bars = state.settings.days.map(([d, n]) => {
+    const h = Math.max(3, Math.round((n / max) * 110));
+    return `<div class="col"><div class="bars" style="height:110px;align-items:flex-end;display:flex"><div style="height:${h}px;width:100%"></div></div>
+      <small style="text-align:center;color:var(--dim);font-size:10px">${d.slice(5)}</small></div>`;
+  }).join("");
+  return `
+    <h2>Overview</h2>
+    <p class="sub">Everything the extension does, and where the money goes.</p>
+    <div class="kpis">
+      ${kpi("Users", t.users)}
+      ${kpi("Impressions", t.impressions.toLocaleString())}
+      ${kpi("Gross revenue", money(t.revenue))}
+      ${kpi("Users' share (" + Math.round(t.share * 100) + "%)", money(t.userEarned))}
+      ${kpi("Your share (upgrades)", money(t.platformEarned))}
+      ${kpi("Pending payouts", money(state.payouts.filter((p) => p.status === "pending").reduce((s, p) => s + p.amount, 0)))}
+    </div>
+    <div class="card"><h3>Impressions, last seven days</h3><div class="chart">${bars}</div>
+      <p class="hint">Numbers are seeded demo data until the extension reports real traffic into the console.</p></div>
+    <div class="card"><h3>Recent activity</h3>
+      <table><tbody>${state.log.slice(0, 8).map((l) => `<tr><td style="color:var(--dim);white-space:nowrap">${l.at.slice(11, 16)}</td><td>${l.text}</td></tr>`).join("") || '<tr><td class="hint">Nothing yet.</td></tr>'}</tbody></table>
+    </div>`;
+}
+
+function renderUsers() {
+  const rows = state.users.map((u) => `
+    <tr>
+      <td><b>${u.name}</b><br><span class="hint">${u.email}</span></td>
+      <td>${u.impressions.toLocaleString()}</td>
+      <td>${money(u.earned)}</td>
+      <td><b>${money(u.balance)}</b></td>
+      <td>${money(u.paid)}</td>
+      <td><span class="badge ${u.status === "active" ? "ok" : "off"}">${u.status}</span></td>
+      <td class="inline">
+        <button class="mini" data-credit="${u.id}">+ / −</button>
+        <button class="mini" data-payout="${u.id}">Payout</button>
+        <button class="mini" data-toggle-user="${u.id}">${u.status === "active" ? "Block" : "Unblock"}</button>
+      </td>
+    </tr>`).join("");
+  return `
+    <h2>Users &amp; earnings</h2>
+    <p class="sub">Set any balance up or down, with a reason kept in the log.</p>
+    <div class="card"><table>
+      <thead><tr><th>User</th><th>Impressions</th><th>Earned</th><th>Balance</th><th>Paid</th><th>Status</th><th></th></tr></thead>
+      <tbody>${rows}</tbody></table></div>`;
+}
+
+function renderPayouts() {
+  const rows = state.payouts.map((p) => `
+    <tr><td><b>${p.userName}</b></td><td>${money(p.amount)}</td><td>${p.method}</td>
+      <td><span class="badge ${p.status === "paid" ? "ok" : p.status === "pending" ? "off" : ""}">${p.status}</span></td>
+      <td>${p.at}</td>
+      <td class="inline">${p.status === "pending"
+        ? `<button class="mini" data-approve="${p.id}">Approve</button><button class="mini danger" data-reject="${p.id}">Reject</button>`
+        : ""}</td></tr>`).join("");
+  return `
+    <h2>Payouts</h2>
+    <p class="sub">The threshold is ${money(state.settings.minPayout)}. Approving subtracts from the user's balance and records what they were paid.</p>
+    <div class="card"><table>
+      <thead><tr><th>User</th><th>Amount</th><th>Method</th><th>Status</th><th>Date</th><th></th></tr></thead>
+      <tbody>${rows || '<tr><td class="hint">No payout requests yet.</td></tr>'}</tbody></table></div>`;
+}
+
+function renderAds() {
+  const rows = state.ads.map((a) => `
+    <tr><td><b>${a.headline}</b><br><span class="hint">${a.body}</span></td>
+      <td>${a.sponsor}</td><td>${a.providerId}</td><td>${a.weight ?? 1}</td><td>${a.cpm ? "$" + a.cpm : "—"}</td>
+      <td><span class="badge ${a.status === "live" ? "ok" : "off"}">${a.status}</span></td>
+      <td class="inline">${a.url ? "" : `<button class="mini" data-paste-link="${a.id}">Paste link</button>`}
+        <button class="mini danger" data-remove-ad="${a.id}">Remove</button></td></tr>`).join("");
+  return `
+    <h2>Ads</h2>
+    <p class="sub">House ads are yours, so there is always something to show. Add a sponsor ad the moment a deal is signed.</p>
+    ${actions.needsLink() ? `<div class="warn">${actions.needsLink()} slots wait for your link. A slot never serves until it has one, and house ads cover the gap meanwhile.</div>` : ""}
+    <div class="card"><h3>Add an ad</h3>
+      <div class="row">
+        <div class="field"><label>Sponsor</label><input id="adSponsor" placeholder="Company name"></div>
+        <div class="field"><label>Headline</label><input id="adHeadline" placeholder="One clear line"></div>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <div class="field"><label>Body</label><input id="adBody" placeholder="What it does, in one sentence"></div>
+        <div class="field"><label>Link</label><input id="adUrl" placeholder="https://"></div>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <div class="field"><label>Source</label><select id="adProvider">${state.providers.map((p) => `<option value="${p.id}">${p.name}</option>`).join("")}</select></div>
+        <div class="field"><label>Button text</label><input id="adCta" value="Open"></div>
+        <div class="field"><label>CPM (USD per 1000)</label><input id="adCpm" type="number" min="0" step="1" value="12"></div>
+        <button id="addAdBtn">Add ad</button>
+      </div>
+    </div>
+    <div class="card"><table>
+      <thead><tr><th>Creative</th><th>Sponsor</th><th>Source</th><th>Weight</th><th>CPM</th><th>Status</th><th></th></tr></thead>
+      <tbody>${rows}</tbody></table>
+      <p class="hint">Export writes <code>ads.json</code> that the extension reads.</p>
+      <button class="ghost" id="exportAds">Download ads.json</button>
+    </div>`;
+}
+
+function renderProviders() {
+  const rows = state.providers.map((p) => `
+    <tr><td><b>${p.name}</b><br><span class="hint">${p.note}</span></td>
+      <td><span class="badge ${p.status === "connected" ? (p.enabled ? "ok" : "off") : ""}">${p.status === "connected" ? (p.enabled ? "on" : "paused") : "not connected"}</span></td>
+      <td><input style="width:70px" type="number" value="${p.priority}" data-priority="${p.id}"></td>
+      <td><button class="mini" data-toggle-provider="${p.id}">${p.status === "connected" ? (p.enabled ? "Pause" : "Resume") : "Connect"}</button></td></tr>`).join("");
+  return `
+    <h2>Ad sources</h2>
+    <p class="sub">The engine walks this list from the lowest priority number upwards. House ads sit last, which is why the slot never runs dry.</p>
+    <div class="warn">A source only serves ads once you have its credentials and its own terms allow browser-UI inventory. Connecting here records the decision; it does not create an account for you.</div>
+    <div class="card"><table>
+      <thead><tr><th>Source</th><th>Status</th><th>Priority</th><th></th></tr></thead>
+      <tbody>${rows}</tbody></table></div>`;
+}
+
+function renderFeed() {
+  const s = state.settings;
+  const live = state.ads.filter((a) => a.url);
+  return `
+    <h2>Ad feed</h2>
+    <p class="sub">The feed is one JSON file you host for free. Point the extension at it and any new
+    sponsor, affiliate link or network creative appears in every user's panel within 30 minutes, with
+    no new release and no store review.</p>
+    <div class="card"><h3>1. Host the file</h3>
+      <p class="hint">GitHub Pages costs nothing: create a public repo, add <code>ads.json</code>, then turn on
+      Pages in Settings. Your feed URL looks like
+      <code>https://YOURNAME.github.io/aithinking-feed/ads.json</code>. Cloudflare Pages and Netlify free
+      tiers work the same way.</p>
+      <button class="ghost" id="exportFeed">Download ads.json (${live.length} live creatives)</button>
+    </div>
+    <div class="card"><h3>2. Point the extension at it</h3>
+      <div class="row">
+        <div class="field"><label>Feed URL</label><input id="feedUrl" value="${s.feedUrl || ""}" placeholder="https://yourname.github.io/aithinking-feed/ads.json"></div>
+        <div class="field"><label>Report endpoint (optional)</label><input id="reportUrl" value="${s.reportUrl || ""}" placeholder="https://script.google.com/macros/s/.../exec"></div>
+        <button id="saveFeed">Save</button>
+      </div>
+      <p class="hint">The report endpoint receives one small JSON post per impression, so your own wallet has a
+      record it did not have to trust a user's browser for. A Google Apps Script web app is free and writes
+      straight into a spreadsheet.</p>
+    </div>
+    <div class="card"><h3>3. What the feed must look like</h3>
+      <pre style="overflow:auto;background:#0e1015;border:1px solid var(--line);border-radius:9px;padding:12px;font-size:12px">{
+  "ads": [
+    {
+      "id": "sponsor-a",
+      "sponsor": "Company name",
+      "headline": "One clear line",
+      "body": "One sentence about the offer.",
+      "cta": "Open",
+      "url": "https://example.com/?ref=you",
+      "providerId": "direct",
+      "cpm": 25,
+      "weight": 1
+    }
+  ]
+}</pre>
+      <p class="hint">Only https links are accepted. Headlines are trimmed to 90 characters. Up to 50 feed
+      entries are used, and every entry is merged with the bundled house ads, so the slot still never runs dry.</p>
+    </div>`;
+}
+
+function renderNetworks() {
+  const byId = (id) => state.ads.filter((a) => a.providerId === id && a.url);
+  const paidLive = state.providers.filter((p) => p.id !== "house" && p.enabled).reduce((n, p) => n + byId(p.id).length, 0);
+  const houseLive = byId("house").length + state.ads.filter((a) => a.house && a.url).length;
+  const verdict = paidLive > 0
+    ? `${paidLive} paid creatives live. The floor is still there, so the slot cannot be empty.`
+    : houseLive > 0
+      ? `No paid source yet, so house ads fill every slot. ${houseLive} house creatives ready. Nothing is ever empty.`
+      : "Nothing live. Add one creative or connect one network before launch.";
+
+  const rows = NETWORKS.map((n) => {
+    const provider = state.providers.find((p) => p.id === n.id);
+    const live = byId(n.id).length + (n.kind === "house" ? state.ads.filter((a) => a.house && a.url).length : 0);
+    const status = provider?.status || "not_connected";
+    return `<tr>
+      <td><b>${n.name}</b><div class="hint">${n.note}</div></td>
+      <td>${n.kind}</td>
+      <td class="hint">${n.approval}<br>payout: ${n.payout}<br>needs: ${(n.needs || []).join(", ")}</td>
+      <td>${live}</td>
+      <td>
+        <select data-net-status="${n.id}">
+          ${["connected", "pending", "not_connected", "rejected"].map((v) => `<option value="${v}" ${status === v ? "selected" : ""}>${v.replace("_", " ")}</option>`).join("")}
+        </select>
+      </td>
+      <td>${n.signup ? `<a class="mini" href="${n.signup}" target="_blank" rel="noreferrer">Sign up</a>` : `<span class="hint">yours</span>`}</td>
+    </tr>`;
+  }).join("");
+
+  const plan = [1, 2, 3, 4, 5].map((lv) => ({ lv, cap: [4, 8, 20, 36, 60][lv - 1] }));
+  const current = state.settings.intensity || 3;
+
+  return `
+    <h2>Networks</h2>
+    <p class="sub">Seventeen sources. Direct sponsors first, then the networks, then your own products,
+    with house ads as the floor. Connect as many as you like; the slot is never empty because the floor
+    cannot run out.</p>
+
+    <div class="card"><h3>Fill right now</h3>
+      <p class="sub">${verdict}</p>
+      <div class="row">
+        <div class="stat"><b>${paidLive}</b><span>paid live</span></div>
+        <div class="stat"><b>${houseLive}</b><span>house live</span></div>
+        <div class="stat"><b>${state.providers.filter((p) => p.status === "connected").length}</b><span>connected</span></div>
+      </div>
+    </div>
+
+    <div class="card"><h3>Ad intensity</h3>
+      <p class="hint">Fewer ads available today? Turn this down. More stock than usual? Turn it up. The
+      extension reads this from the published feed within thirty minutes, so no new release is needed.</p>
+      <div class="row">
+        ${plan.map((p) => `<button class="mini${p.lv === current ? " on" : ""}" data-net-intensity="${p.lv}">${p.lv} · ${p.cap}/hr</button>`).join("")}
+      </div>
+      <p class="hint">Current: level ${current}, cap ${state.settings.capPerHour || plan[current - 1].cap} per hour,
+      gap ${Math.round((state.settings.minGapMs || 60000) / 1000)}s between cards.</p>
+    </div>
+
+    <table>
+      <thead><tr><th>Source</th><th>Kind</th><th>Approval and payout</th><th>Live</th><th>Status</th><th>Link</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <p class="hint">Signing up is free on every network listed. Nothing needs a card. When a network approves
+    you, paste its link into a creative under Ads, set the status here, then publish the feed.</p>`;
+}
+
+function renderRules() {
+  const s = state.settings;
+  const winners = state.draws.slice(0, 5);
+  const tickets = state.users.reduce((sum, u) => sum + (u.impressions || 0), 0);
+  return `
+    <h2>Rules & draw</h2>
+    <p class="sub">Everything a user could ask about how they earn, what they can spend, and when cash
+    arrives. The draw is the Kickbacks trick: a small prize every interval, funded by the platform share.</p>
+
+    <div class="card"><h3>Payout rule</h3>
+      <div class="row">
+        <div class="field"><label>Minimum payout (USD)</label><input id="setMin" type="number" min="0" step="1" value="${s.minPayout}"></div>
+        <div class="field"><label>User share (max 10%)</label><input id="setSharePct" type="number" min="0" max="10" step="0.5" value="${(s.userShare * 100).toFixed(1)}"></div>
+        <button id="saveRules">Save</button>
+      </div>
+      <p class="hint">Cash is only paid out once revenue exists. Until then the balance is spent on rewards.</p>
+    </div>
+
+    <div class="card"><h3>Hourly draw</h3>
+      <div class="row">
+        <div class="field"><label>Enabled</label><select id="drawEnabled"><option value="true" ${s.drawEnabled ? "selected" : ""}>yes</option><option value="false" ${!s.drawEnabled ? "selected" : ""}>no</option></select></div>
+        <div class="field"><label>Prize (USD)</label><input id="drawPrize" type="number" min="0" step="0.5" value="${s.drawPrize}"></div>
+        <div class="field"><label>Every (minutes)</label><input id="drawMinutes" type="number" min="1" step="15" value="${s.drawMinutes}"></div>
+        <button id="runDraw">Run a draw now</button>
+      </div>
+      <p class="hint">${tickets} tickets in play. One ticket per impression, weighted the way attention is:
+      a user who saw 400 cards has 400 chances. Each draw credits the winner's balance and is logged below.</p>
+      ${winners.length ? `<table><thead><tr><th>When</th><th>Winner</th><th>Prize</th></tr></thead><tbody>
+        ${winners.map((w) => `<tr><td>${new Date(w.at).toLocaleString()}</td><td>${w.name}</td><td>${money(w.prize)}</td></tr>`).join("")}
+      </tbody></table>` : `<p class="hint">No draws yet.</p>`}
+    </div>
+
+    <div class="card"><h3>Public rules text</h3>
+      <p class="hint">This is what the published rules page shows and what the panel links to. Keep it honest:
+      no promise of earnings, no timing claims.</p>
+      <textarea id="rulesText" rows="6" style="width:100%;background:#0e1015;border:1px solid var(--line);border-radius:9px;color:var(--text);padding:12px;font:13px/1.6 inherit">${s.rulesText}</textarea>
+      <button id="saveRulesText" style="margin-top:10px">Save rules text</button>
+    </div>`;
+}
+
+function renderSettings() {
+  const s = state.settings;
+  return `
+    <h2>Settings</h2>
+    <p class="sub">Controls the extension obeys. The user share is capped at 10 percent in code, so a typo cannot promise more.</p>
+    <div class="card"><h3>Money</h3>
+      <div class="row">
+        <div class="field"><label>User share (%)</label><input id="setShare" type="number" min="0" max="10" step="0.5" value="${(s.userShare * 100).toFixed(1)}"></div>
+        <div class="field"><label>Assumed eCPM (USD)</label><input id="setECpm" type="number" min="0" step="0.5" value="${s.eCPM}"></div>
+        <div class="field"><label>Payout threshold (USD)</label><input id="setMin" type="number" min="0" step="1" value="${s.minPayout}"></div>
+        <div class="field"><label>Cards per hour cap</label><input id="setCap" type="number" min="1" step="1" value="${s.capPerHour}"></div>
+      </div>
+      <button id="saveSettings" style="margin-top:12px">Save</button>
+      <p class="hint">Gross revenue is split by this share; the rest is your platform share for upgrades.</p>
+    </div>
+    <div class="card"><h3>Owner passcode</h3>
+      <div class="row"><div class="field"><label>New passcode</label><input id="newPass" type="password" placeholder="At least 4 characters"></div>
+        <button id="savePass">Update</button></div>
+      <p class="hint">This console is a local app: the passcode guards the screen, not a server. Moving it online needs the Supabase step in Backup &amp; connect.</p>
+    </div>`;
+}
+
+function renderBackup() {
+  return `
+    <h2>Backup &amp; connect</h2>
+    <p class="sub">Everything lives in this browser until a server is connected. Export often.</p>
+    <div class="card"><h3>Export</h3>
+      <button class="ghost" id="exportAll">Download full backup (JSON)</button>
+      <button class="ghost" id="exportAds2">Download ads.json</button>
+    </div>
+    <div class="card"><h3>Import</h3>
+      <textarea id="importBox" rows="5" placeholder="Paste a backup JSON here"></textarea>
+      <button id="importBtn" style="margin-top:10px">Import</button>
+    </div>
+    <div class="card"><h3>Connect Supabase (next step)</h3>
+      <div class="row"><div class="field"><label>Project URL</label><input id="sbUrl" placeholder="https://xxxx.supabase.co"></div>
+        <div class="field"><label>Anon key</label><input id="sbKey" placeholder="eyJ..."></div></div>
+      <p class="hint">Stored locally only. Real multi-device control needs tables for users, impressions and payouts, plus a server that owns the ledger — local storage can be edited by the user, so it cannot decide who is owed money.</p>
+    </div>
+    <div class="card"><h3>Danger zone</h3><button class="danger" id="resetAll">Reset to demo data</button></div>`;
+}
+
+const views = { overview: renderOverview, users: renderUsers, payouts: renderPayouts, ads: renderAds, providers: renderProviders, networks: renderNetworks, feed: renderFeed, rules: renderRules, settings: renderSettings, backup: renderBackup };
+
+function render() {
+  el("view").innerHTML = views[view]();
+  wire();
+}
+
+function download(name, text) {
+  const blob = new Blob([text], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = name;
+  a.click();
+}
+
+function wire() {
+  el("view").querySelectorAll("[data-credit]").forEach((b) => b.onclick = () => {
+    const id = b.dataset.credit;
+    const amount = prompt("Amount in USD. Use a minus sign to subtract, for example -0.50");
+    if (amount === null) return;
+    const reason = prompt("Reason (kept in the log)") || "manual adjustment";
+    actions.credit(id, amount, reason);
+    render();
+  });
+  el("view").querySelectorAll("[data-payout]").forEach((b) => b.onclick = () => {
+    const id = b.dataset.payout;
+    const user = state.users.find((u) => u.id === id);
+    const amount = prompt(`Payout amount for ${user.name} (balance ${money(user.balance)})`, Math.min(user.balance, state.settings.minPayout).toFixed(2));
+    if (amount === null) return;
+    const method = prompt("Method: PayPal or UPI", "PayPal") || "PayPal";
+    actions.requestPayout(id, amount, method);
+    render();
+  });
+  el("view").querySelectorAll("[data-toggle-user]").forEach((b) => b.onclick = () => {
+    const u = state.users.find((x) => x.id === b.dataset.toggleUser);
+    u.status = u.status === "active" ? "blocked" : "active";
+    save(); render();
+  });
+  el("view").querySelectorAll("[data-approve]").forEach((b) => b.onclick = () => { actions.approvePayout(b.dataset.approve); render(); });
+  el("view").querySelectorAll("[data-reject]").forEach((b) => b.onclick = () => { actions.rejectPayout(b.dataset.reject); render(); });
+  el("view").querySelectorAll("[data-paste-link]").forEach((b) => b.onclick = () => {
+    const url = prompt("Paste your affiliate or sponsor link (https://...)");
+    if (url === null) return;
+    if (!actions.setAdLink(b.dataset.pasteLink, url)) alert("That does not look like a link.");
+    render();
+  });
+  el("view").querySelectorAll("[data-remove-ad]").forEach((b) => b.onclick = () => { actions.removeAd(b.dataset.removeAd); render(); });
+  el("view").querySelectorAll("[data-toggle-provider]").forEach((b) => b.onclick = () => { actions.toggleProvider(b.dataset.toggleProvider); render(); });
+  el("view").querySelectorAll("[data-priority]").forEach((i) => i.onchange = () => { actions.setPriority(i.dataset.priority, i.value); render(); });
+  if (el("addAdBtn")) el("addAdBtn").onclick = () => {
+    const headline = el("adHeadline").value.trim();
+    const url = el("adUrl").value.trim();
+    if (!headline || !url) { alert("Headline and link are required."); return; }
+    actions.addAd({
+      sponsor: el("adSponsor").value.trim() || "Your sponsor",
+      headline, body: el("adBody").value.trim(), cta: el("adCta").value.trim() || "Open",
+      url, providerId: el("adProvider").value,
+      cpm: Number(el("adCpm").value) || 0
+    });
+    render();
+  };
+  if (el("exportFeed")) el("exportFeed").onclick = () => download("ads.json", actions.exportJson());
+  document.querySelectorAll("[data-net-status]").forEach((sel) => sel.onchange = () => {
+    const provider = state.providers.find((p) => p.id === sel.dataset.netStatus);
+    if (provider) {
+      provider.status = sel.value;
+      provider.enabled = sel.value === "connected";
+      note(`Network ${provider.name}: ${sel.value}`);
+      save();
+      render();
+    }
+  });
+  document.querySelectorAll("[data-net-intensity]").forEach((btn) => btn.onclick = () => {
+    const lv = Number(btn.dataset.netIntensity);
+    const plan = { 1: [4, 240000], 2: [8, 150000], 3: [20, 60000], 4: [36, 30000], 5: [60, 15000] }[lv];
+    actions.setRules({ intensity: lv, capPerHour: plan[0], minGapMs: plan[1] });
+    render();
+  });
+  if (el("saveRules")) el("saveRules").onclick = () => {
+    actions.setRules({ minPayout: Number(el("setMin").value) || 5, userShare: (Number(el("setSharePct").value) || 10) / 100 });
+    render();
+  };
+  if (el("saveRulesText")) el("saveRulesText").onclick = () => {
+    actions.setRules({ rulesText: el("rulesText").value });
+    render();
+  };
+  if (el("runDraw")) el("runDraw").onclick = () => {
+    actions.setRules({
+      drawEnabled: el("drawEnabled").value === "true",
+      drawPrize: Number(el("drawPrize").value) || 0.5,
+      drawMinutes: Number(el("drawMinutes").value) || 60,
+    });
+    const won = actions.drawWinner();
+    if (!won) alert("No eligible users yet: a draw needs at least one impression.");
+    render();
+  };
+  if (el("saveFeed")) el("saveFeed").onclick = () => {
+    state.settings.feedUrl = el("feedUrl").value.trim();
+    state.settings.reportUrl = el("reportUrl").value.trim();
+    note(`Feed saved: ${state.settings.feedUrl || "none"}`);
+    save(); render();
+  };
+  if (el("exportAds")) el("exportAds").onclick = () => download("ads.json", actions.exportJson());
+  if (el("exportAds2")) el("exportAds2").onclick = () => download("ads.json", actions.exportJson());
+  if (el("exportAll")) el("exportAll").onclick = () => download("aithinking-backup.json", JSON.stringify(state, null, 2));
+  if (el("saveSettings")) el("saveSettings").onclick = () => {
+    state.settings.userShare = clampShare(Number(el("setShare").value) / 100);
+    state.settings.eCPM = Math.max(0, Number(el("setECpm").value) || 0);
+    state.settings.minPayout = Math.max(0, Number(el("setMin").value) || 0);
+    state.settings.capPerHour = Math.max(1, Number(el("setCap").value) || 1);
+    note(`Settings saved: share ${Math.round(state.settings.userShare * 100)}%, cap ${state.settings.capPerHour}/hour`);
+    save(); render();
+  };
+  if (el("savePass")) el("savePass").onclick = () => {
+    const v = el("newPass").value;
+    if (v.length < 4) { alert("Use at least 4 characters."); return; }
+    localStorage.setItem(PASS, v);
+    alert("Passcode updated.");
+  };
+  if (el("importBtn")) el("importBtn").onclick = () => {
+    try {
+      const next = JSON.parse(el("importBox").value);
+      if (!next.users || !next.settings) throw new Error("missing fields");
+      state = next; save(); render();
+    } catch (e) { alert("That does not look like a AIThinking backup."); }
+  };
+  if (el("resetAll")) el("resetAll").onclick = () => { if (confirm("Reset everything to demo data?")) { actions.reset(); render(); } };
+}
+
+/* ---------- gate ---------- */
+function unlock() {
+  const expected = localStorage.getItem(PASS) || "raju369";
+  if (el("passInput").value === expected) {
+    el("gate").classList.add("hidden");
+    el("app").classList.remove("hidden");
+    render();
+  } else {
+    el("passErr").textContent = "Wrong passcode.";
+  }
+}
+el("passGo").onclick = unlock;
+el("passInput").addEventListener("keydown", (e) => { if (e.key === "Enter") unlock(); });
+document.querySelectorAll("nav a").forEach((a) => a.onclick = () => nav(a.dataset.view));
+</script>
+</body></html>
