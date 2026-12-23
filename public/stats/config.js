@@ -1,8 +1,7 @@
-// Filled in with the owner's own Supabase project. The anon key is a public key by design:
-// it can only insert into the impressions table, never read it. The read path is the stats()
-// function, which returns aggregates and no rows.
+// The owner's own Supabase project. The publishable key can only insert into impressions and
+// read the stats() function, so shipping it in a static page exposes nothing.
 window.AITHINKING_STATS = {
-  url: "",   // https://xxxxxxxxxxxx.supabase.co
-  key: "",   // eyJhbGciOi... (anon, public)
+  url: "https://fhnqnlddkplxndszcdte.supabase.co",
+  key: "sb_publishable_wqDUL-QC3HbudQEJoek0Vw_NtJrDDGP",
   days: 30,
 };
