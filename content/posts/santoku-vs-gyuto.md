@@ -1,6 +1,6 @@
 ---
 title: "Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen"
-description: "Santoku vs gyuto: Both are all-purpose Japanese knives, but they cut differently."
+description: "Santoku vs gyuto: both are all-purpose Japanese knives, but one chops and scoops while the other rocks and slices. Blade shape, height, and which suits your cooking."
 slug: "santoku-vs-gyuto"
 primary_keyword: "santoku vs gyuto"
 category: "knives"

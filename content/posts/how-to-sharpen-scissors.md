@@ -1,6 +1,6 @@
 ---
 title: "How to Sharpen Scissors at Home (Kitchen Shears Too)"
-description: "How to sharpen scissors: Scissors are two single-bevel blades that only cut when they meet."
+description: "How to sharpen scissors at home: two single-bevel blades that only cut when they meet. Foil, sandpaper and stone methods, plus kitchen shears with a serrated edge."
 slug: "how-to-sharpen-scissors"
 primary_keyword: "how to sharpen scissors"
 category: "knives"
@@ -176,5 +176,3 @@ Pinking shears have serrated blades that cut a zigzag. They cannot be sharpened 
 Most manufacturers offer a sharpening service for pinking shears, and it is usually worth it. A badly sharpened pair of pinking shears is scrap.
 
 The same applies to scalloping shears, buttonhole scissors and any pair with a shaped blade.
-
-*Related reading: [How Often Should You Sharpen a Knife? Signs It Is Due](/how-often-to-sharpen-a-knife/) - Sharpening frequency depends on use, board and steel, not a calendar. The four tests that tell you an edge needs a stone, and how to avoid over-sharpening.*

@@ -1,6 +1,6 @@
 ---
 title: "How to Tell If Cast Iron Is Ruined (And What Can Be Saved)"
-description: "Is my cast iron ruined: Rust, cracks, warping and flaking seasoning look like the end of a pan."
+description: "Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not. What can be saved, what cannot, and how to test each fault."
 slug: "how-to-tell-if-cast-iron-is-ruined"
 primary_keyword: "is my cast iron ruined"
 category: "care-repair"

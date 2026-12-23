@@ -1,6 +1,6 @@
 ---
 title: "How to Sharpen a Serrated Knife (Without Wrecking the Teeth)"
-description: "How to sharpen a serrated knife: Serrated edges are sharpened on the flat side, not the teeth."
+description: "How to sharpen a serrated knife without wrecking the teeth: work the flat side with a rod or fine stone, never the scallops, and know when the teeth are past saving."
 slug: "how-to-sharpen-a-serrated-knife"
 primary_keyword: "how to sharpen a serrated knife"
 category: "knives"

@@ -1,6 +1,6 @@
 ---
 title: "How to Remove Rust From a Knife (and Stop It Coming Back)"
-description: "How to remove rust from a knife: Surface rust lifts in minutes with household items. Pitting does not."
+description: "How to remove rust from a knife: surface rust lifts in minutes with vinegar, baking soda or a cork. Pitting is permanent, and here is how to stop it coming back."
 slug: "how-to-remove-rust-from-a-knife"
 primary_keyword: "how to remove rust from a knife"
 category: "care-repair"
@@ -158,5 +158,3 @@ Some knives are past it:
 For a knife worth keeping, the maintenance routine matters more than any single cleaning method. See [how to care for a carbon steel knife](/how-to-care-for-a-carbon-steel-knife/) for the routine that prevents most of this.
 
 Once the rust is gone the edge usually needs attention too, which the [complete sharpening guide](/knife-sharpening-complete-guide/) covers.
-
-*Related reading: [Knife Care Instructions: The Routine That Keeps an Edge](/knife-care-instructions/) - Daily, weekly and monthly. What to do after every use, what never to do, and how to store a knife so it stays sharp for years.*

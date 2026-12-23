@@ -1,6 +1,6 @@
 ---
 title: "How to Store Kitchen Knives So the Edges Stay Sharp"
-description: "How to store kitchen knives: Magnetic strips, drawer inserts, blocks and blade guards compared."
+description: "How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife."
 slug: "how-to-store-kitchen-knives"
 primary_keyword: "how to store kitchen knives"
 category: "care-repair"

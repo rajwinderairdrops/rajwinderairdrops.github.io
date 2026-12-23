@@ -1,6 +1,6 @@
 ---
 title: "Why Food Sticks to Stainless Steel Pans: The Test"
-description: "Food sticks to stainless steel pan: Stainless has no seasoning to blame, so sticking is pure technique."
+description: "Food sticks to stainless steel pan for one reason: heat, not coating. The water-bead test, the right temperature, and how to release food without scraping it."
 slug: "why-food-sticks-to-stainless-steel"
 primary_keyword: "food sticks to stainless steel pan"
 category: "stainless-steel"

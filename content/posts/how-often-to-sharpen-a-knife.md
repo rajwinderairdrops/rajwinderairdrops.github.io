@@ -1,6 +1,6 @@
 ---
 title: "How Often Should You Sharpen a Knife? Signs It Is Due"
-description: "How often to sharpen a knife: Sharpening frequency depends on use, board and steel, not a calendar."
+description: "How often to sharpen a knife depends on use, board and steel, not the calendar. The signs an edge is due, and a weekly check that takes seconds."
 slug: "how-often-to-sharpen-a-knife"
 primary_keyword: "how often to sharpen a knife"
 category: "knives"

@@ -1,6 +1,6 @@
 ---
 title: "Knife Safety in the Kitchen: Rules That Actually Help"
-description: "Knife safety in the kitchen: Most knife injuries come from three habits, not from sharp blades."
+description: "Knife safety in the kitchen: most injuries come from three habits, not from sharp blades. Grip, board setup, washing and storage rules that actually reduce cuts."
 slug: "knife-safety-in-the-kitchen"
 primary_keyword: "knife safety in the kitchen"
 category: "knives"

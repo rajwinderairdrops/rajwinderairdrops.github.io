@@ -1,6 +1,6 @@
 ---
 title: "Cast Iron vs Non-Stick: Which Pan Should You Actually Own?"
-description: "Cast iron vs non-stick: Non-stick is easier for a year, cast iron is better for thirty."
+description: "Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty. Weight, heat, eggs, cleaning and the one case where non-stick is the right call."
 slug: "cast-iron-vs-non-stick-pan"
 primary_keyword: "cast iron vs non-stick"
 category: "buying-guides"
