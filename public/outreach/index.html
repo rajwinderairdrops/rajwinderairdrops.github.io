@@ -326,6 +326,86 @@ function installTriggers() {
     &quot;This copy sends &quot; + PER_RUN + &quot; at &quot; + MOR + &quot;:00 and &quot; + PER_RUN + &quot; at &quot; + EVE +
     &quot;:00, only to rows marked account &quot; + ACCOUNT + &quot;. Replies are checked every three hours.&quot;);
 }
+
+
+/* ---------------------------------------------------------------------------------------------
+ * WhatsApp, the safe way.
+ *
+ * Never automate a personal WhatsApp with an unofficial library: WhatsApp bans the number, and a
+ * banned number loses every client conversation you had on it. What this does instead is prepare
+ * one tap per shop: a wa.me link with the message already typed. You press send, WhatsApp sees a
+ * human, and the number stays alive.
+ *
+ * Sheet &quot;Leads&quot; needs two more columns: phone | wa_link
+ * ------------------------------------------------------------------------------------------- */
+
+const WA_COUNTRY = &quot;91&quot;;   // India
+
+const WA_TEXT = [
+  &quot;Namaste {business} ji, main Rajwinder.&quot;,
+  &quot;&quot;,
+  &quot;Aapki shop ke liye ek page ki website banata hoon — mobile pe fast, Google pe dikhe,&quot;,
+  &quot;aur customer ka phone seedha aapke WhatsApp pe aaye. Do din me ready, Rs 2,500.&quot;,
+  &quot;&quot;,
+  &quot;Do live sample dekh lijiye:&quot;,
+  &quot;https://rajwinderairdrops.github.io/samples/&quot;,
+  &quot;&quot;,
+  &quot;Pasand aaye to naam aur 5 photo bhej dijiye, main bana kar dikha dunga.&quot;,
+].join(&quot;\n&quot;);
+
+function buildWhatsAppQueue() {
+  const sh = sheet_();
+  const values = sh.getDataRange().getValues();
+  const rows = values.slice(1);
+  const head = head_(sh);
+  const ci = (n) =&gt; head.indexOf(n);
+
+  if (ci(&quot;phone&quot;) &lt; 0) throw new Error(&#x27;Add a column named &quot;phone&quot;&#x27;);
+
+  let made = 0;
+  rows.forEach((r, i) =&gt; {
+    const phone = String(r[ci(&quot;phone&quot;)] || &quot;&quot;).replace(/[^0-9]/g, &quot;&quot;);
+    if (phone.length &lt; 10) return;
+    if (String(r[ci(&quot;status&quot;)] || &quot;&quot;).trim()) return;
+    const owner = String(r[ci(&quot;account&quot;)] || &quot;1&quot;).trim();
+    if (owner !== String(ACCOUNT)) return;
+
+    const full = phone.length === 10 ? WA_COUNTRY + phone : phone;
+    const text = WA_TEXT.replace(/\{business\}/g, String(r[ci(&quot;business&quot;)] || &quot;ji&quot;));
+    const url = &quot;https://wa.me/&quot; + full + &quot;?text=&quot; + encodeURIComponent(text);
+    if (ci(&quot;wa_link&quot;) &gt;= 0) sh.getRange(i + 2, ci(&quot;wa_link&quot;) + 1).setValue(url);
+    made++;
+  });
+
+  if (made) MailApp.sendEmail(ME, made + &quot; WhatsApp links ready&quot;,
+    &quot;Open the sheet, column wa_link, and tap one at a time. Send ten, then stop for an hour. &quot; +
+    &quot;WhatsApp flags numbers that send the same text to many new contacts in a row.&quot;);
+}
+
+/* Optional, only after Meta approves a template and you hold a token.
+ * Cold marketing templates are often rejected, so treat this as a later step, not today.
+ */
+function sendWhatsAppTemplate(phone, templateName, languageCode, token, phoneId, params) {
+  const url = &quot;https://graph.facebook.com/v20.0/&quot; + phoneId + &quot;/messages&quot;;
+  const body = {
+    messaging_product: &quot;whatsapp&quot;,
+    to: String(phone).replace(/[^0-9]/g, &quot;&quot;),
+    type: &quot;template&quot;,
+    template: {
+      name: templateName,
+      language: { code: languageCode || &quot;en&quot; },
+      components: params ? [{ type: &quot;body&quot;, parameters: params.map((t) =&gt; ({ type: &quot;text&quot;, text: t })) }] : [],
+    },
+  };
+  const res = UrlFetchApp.fetch(url, {
+    method: &quot;post&quot;,
+    contentType: &quot;application/json&quot;,
+    headers: { Authorization: &quot;Bearer &quot; + token },
+    payload: JSON.stringify(body),
+    muteHttpExceptions: true,
+  });
+  return res.getContentText();
+}
 </pre>
 <p class="dim">Set <code>ORDER_EMAIL</code> at the top to the address where orders should land, then
 run <code>installTriggers</code> once.</p>
@@ -338,7 +418,123 @@ run <code>installTriggers</code> once.</p>
 <li>Set <code>DRAFT_ONLY = true</code> for the first week and press send yourself, until the text feels right.</li>
 </ul>
 
-<h2>7. The other jobs it can do</h2>
+<h2>7. WhatsApp, without losing the number</h2>
+<div class="note"><b>Read this once.</b> Bulk-sending from a personal WhatsApp with an unofficial tool
+gets the number banned, usually inside a week. The number is the one clients already have. Do not
+risk it.</div>
+<p class="dim">What works: the script prepares a <code>wa.me</code> link per shop with the message
+already typed, you tap and press send. Ten, then a break. The number stays human, and it stays
+alive. Run <code>buildWhatsAppQueue</code> after adding <code>phone</code> and <code>wa_link</code>
+columns to the sheet.</p>
+<button onclick="copy('wa', this)">Copy the WhatsApp kit</button>
+<pre id="wa"># WhatsApp kit
+
+Three rules first, because one mistake here costs you the number everyone already knows.
+
+1. **Never** put your personal WhatsApp on an unofficial bulk sender (whatsapp-web.js, Baileys,
+   wa-automate, &quot;WhatsApp bulk sender&quot; apps). It gets banned, usually within days, and the number
+   cannot be recovered.
+2. Send the first message **by hand, one shop at a time**. Ten, then stop for an hour.
+3. Only message a number that is **published by the business** (their shop board, their Google
+   listing, their Instagram bio). Never a scraped personal number.
+
+## What is safe, in order of speed
+
+| Way | Free | Automatable | Safe |
+|---|---|---|---|
+| One-tap `wa.me` link with the text pre-typed | yes | link prepared by script, send by hand | yes |
+| WhatsApp Business app: quick replies + labels + away message | yes | templates and auto-reply | yes |
+| WhatsApp Cloud API (official) | 1,000 service conversations a month | fully | yes, after Meta approval |
+
+The lead machine prepares the links. You tap and send. That is the whole trick.
+
+## Quick replies to save in WhatsApp Business
+
+Save these under Business tools, Quick replies. Then typing `/` shows them in any chat.
+
+### /price
+&gt; Ek page ka site Rs 2,500. Teen page (home, rates, contact) Rs 6,000. Booking form wala Rs 4,000.
+&gt; Hosting free rakhta hoon, domain aapka ho to aapke naam pe.
+
+### /sample
+&gt; Ye do live sample hain, phone pe kholein:
+&gt; rajwinderairdrops.github.io/samples/
+&gt; Ek dark design, ek light, ek photo wala. Jo pasand aaye wahi aapke liye banata hoon.
+
+### /advance
+&gt; Kaam shuru karne ke liye 50% advance, baaki site live hone par. UPI chalega.
+&gt; Advance ke baad 2 din me pehla version aapke paas hoga.
+
+### /time
+&gt; Ek page: 2 din. Teen page: 3 din. Booking form: 3 din.
+&gt; Photo aur text aap bhej denge to isi hisaab se.
+
+### /change
+&gt; Do baar badlav free hain — text, photo, rate, kuch bhi. Uske baad chhote badlav Rs 200.
+
+### /payment
+&gt; UPI: [apna UPI id daalein]. Payment ke baad receipt WhatsApp pe bhej dunga.
+
+### /hosting
+&gt; Hosting aur SSL free rehta hai, main sambhalta hoon. Domain chahiye to Rs 800 saal ka, aapke naam pe.
+
+### /content
+&gt; Mujhe ye chahiye: shop ka naam, 5 photo, rate list, address, timing, aur ek phone number.
+&gt; Bas itna. Baaki main likh dunga.
+
+### /trust
+&gt; Pehle sample dekh lein, phir advance. Kaam pasand na aaye to advance wapas — ye likh ke de dunga.
+
+### /later
+&gt; Koi jaldi nahi ji. Main 4-5 din baad ek reminder bhej dunga. Tab tak sample dekh lijiye.
+
+## Away message (set once)
+
+&gt; Namaste! Aapka message mil gaya. Main 1-2 ghante me reply karta hoon.
+&gt; Turant baat karni ho to isi number pe call kar lijiye.
+
+## First message that gets a reply
+
+Short, no link dump, one question at the end.
+
+&gt; Namaste {business} ji, main Rajwinder. Aapki shop ka website banata hoon — ek page,
+&gt; mobile pe fast, customer ka phone seedha aapke WhatsApp pe.
+&gt;
+&gt; Do din me ready, Rs 2,500. Aapke jaise ek shop ka sample bana ke dikha dun?
+
+## Answering the hard ones
+
+**&quot;Bahut mehnga hai&quot;**
+&gt; Samajh sakta hoon ji. Ek page ka kaam 2 din ka hai, isliye 2,500. Aap chahein to sirf Google
+&gt; listing wala kaam Rs 1,500 me kar dunga — usme photo, timing aur review link theek ho jayega.
+
+**&quot;Pehle dikhao, phir paisa&quot;**
+&gt; Bilkul. Main ek demo page bana ke bhej dunga, aapke naam ke saath. Pasand aaye to advance,
+&gt; warna koi baat nahi. (Sirf tab jab lead serious lage, warna time waste hota hai.)
+
+**&quot;Baad me batata hoon&quot;**
+&gt; Theek hai ji. Main 4 din baad ek message kar dunga. Tab tak ye sample dekh lijiye.
+
+**&quot;Mera pehle se website hai&quot;**
+&gt; Achhi baat hai ji. Main use dekh ke bata sakta hoon kya theek karna chahiye — free.
+&gt; Zyadatar purane site mobile pe toot rahe hote hain, wahi sabse pehle theek karta hoon.
+
+## When the answer is &quot;haan&quot;
+
+1. Ask for: shop name, 5 photos, rates, address, timing, phone.
+2. Send the UPI id and the amount in writing.
+3. Confirm the delivery date in one message. Do not leave it vague.
+4. After delivery, ask for a review and one referral name.
+
+## What never to write
+
+- &quot;Guaranteed first page on Google&quot; — not true, and it is the fastest way to lose trust.
+- &quot;100% profit&quot; or any income claim.
+- Anything about the client&#x27;s competitors by name.
+- The same copy-pasted paragraph with no shop name in it. People notice.
+</pre>
+
+<h2>8. The other jobs it can do</h2>
 <ul>
 <li><b>Daily summary</b>: read yesterday's numbers from your admin page and email them to you.</li>
 <li><b>Reply watch</b>: look for new replies in Gmail, write "replied" in the sheet, and email you the text.</li>
