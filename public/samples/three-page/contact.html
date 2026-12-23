@@ -1,47 +1,107 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Contact — Sharma Coaching Centre</title>
-<style>:root{--a:#ff5630;--b:#ff9c42;--ink:#0b0c10;--paper:#f7f5f1;--dim:#5c6270;--line:#e3ded6}
+<title>Contact — Bright Smile Dental</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap');
+:root{--ink:#10201c;--dim:#5c6b66;--paper:#fbfaf7;--line:#e5e2da;--a:#0f766e}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-header{position:sticky;top:0;background:rgba(247,245,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
-nav{max-width:1000px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-nav b{font-size:16px;letter-spacing:-.02em}
-nav a{color:var(--dim);text-decoration:none;font-size:13.5px;margin-left:16px}
-.cta{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:800;font-size:13.5px;display:inline-block}
-main{max-width:1000px;margin:0 auto;padding:0 20px 80px}
-.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
-h1{font-size:42px;line-height:1.1;letter-spacing:-.04em;margin:0 0 14px}
-h1 em{font-style:normal;background:linear-gradient(135deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--dim);font-size:17px;max-width:44ch;margin:0 0 22px}
-.hero-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 18px 50px rgba(20,20,30,.07)}
-.hero-card h3{margin:0 0 10px;font-size:15px}
-.hero-card ul{margin:0;padding:0;list-style:none;font-size:13.5px;color:#3d4250}
-.hero-card li{padding:6px 0;border-bottom:1px dashed var(--line)}
-.hero-card li:last-child{border:0}
-h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--dim);margin:44px 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{margin:0 0 6px;font-size:16px}
-.card p{color:var(--dim);font-size:13.5px;margin:0}
-.price{font-size:22px;font-weight:800;letter-spacing:-.03em;margin:8px 0 2px}
-table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
-th{background:#fbfaf7;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim)}
-footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
-.banner{background:#0b0c10;color:#fff;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.02em}
-.banner b{color:#ff9c42}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:34px}h1{font-size:31px}}</style></head><body>
-<div class="banner">SAMPLE PAGE — built by Rajwinder to show the layout. <b>Your name, photos and rates replace this.</b></div><header><nav><b>Sharma Coaching Centre</b>
-<div><a href="index.html">Home</a><a href="courses.html">Courses</a><a href="about.html">About</a><a href="contact.html">Contact</a><a class="cta" href="tel:+919000000000">Call now</a></div></nav></header>
+body{margin:0;background:var(--paper);color:var(--ink);font:16.5px/1.68 Inter,system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em}
+.samplebar{background:var(--ink);color:#cfd6d3;font-size:12px;text-align:center;padding:9px 14px}
+.samplebar b{color:#fbbf24}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:rgba(251,250,247,.94);backdrop-filter:blur(10px);z-index:20}
+nav{max-width:1040px;margin:0 auto;padding:16px 22px;display:flex;justify-content:space-between;align-items:center;gap:18px}
+.brand{font-size:19px;font-weight:700}
+nav a.lnk{color:var(--dim);text-decoration:none;font-size:14px;margin-left:22px}
+nav a.lnk:hover{color:var(--a)}
+nav a.lnk.on{color:var(--a);font-weight:600}
+.btn{display:inline-block;background:var(--a);color:#fff;text-decoration:none;padding:13px 22px;border-radius:10px;
+  font-weight:600;font-size:14.5px;transition:transform .15s ease,background .15s ease}
+.btn:hover{background:#0b5f59;transform:translateY(-1px)}
+.btn.alt{background:#fff;color:var(--a);border:1px solid var(--a)}
+main{max-width:1040px;margin:0 auto;padding:0 22px 90px}
+.hero{padding:64px 0 40px;display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.hero h1{font-size:50px;line-height:1.08;margin:0 0 16px;font-weight:700}
+.hero h1 i{font-style:normal;color:var(--a)}
+.lead{color:var(--dim);font-size:17.5px;max-width:46ch;margin:0 0 24px}
+.frame{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 22px 60px rgba(16,32,28,.07)}
+.frame h4{font-family:Inter;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--dim);margin:0 0 16px}
+.step{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+.step:last-child{border:0}
+.step b{color:var(--a);font-family:Fraunces}
+h2.sec{font-family:Inter;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);margin:56px 0 6px}
+.sec-title{font-size:32px;margin:0 0 24px;font-weight:700}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;transition:box-shadow .2s ease,transform .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(16,32,28,.08)}
+.card h3{font-size:18px;margin:0 0 6px}
+.card p{color:var(--dim);font-size:14.5px;margin:0}
+.price-row{display:flex;justify-content:space-between;padding:17px 0;border-bottom:1px solid var(--line);align-items:baseline;gap:14px}
+.price-row:last-child{border:0}
+.price-row b{font-family:Fraunces;font-size:19px}
+.price-row span{color:var(--dim);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:15px;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+th,td{text-align:left;padding:15px 16px;border-bottom:1px solid var(--line)}
+th{background:#f6f4ef;font-family:Inter;font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--dim)}
+.band{background:var(--ink);color:#eef2f0;border-radius:22px;padding:40px;margin-top:56px;text-align:center}
+.band h2{color:#fff;font-size:30px;margin:0 0 10px}
+.band p{color:#a9b8b3;margin:0 0 22px}
+footer{margin-top:50px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13.5px;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.hero{grid-template-columns:1fr;gap:26px;padding-top:38px}.hero h1{font-size:34px}
+  nav a.lnk{display:none}}
+</style>
+</head><body>
+
+<div class="samplebar">SAMPLE — layout and writing only. Your photos, name and rates go in. <b>Built by Rajwinder</b></div>
+<header><nav>
+  <div class="brand">Bright Smile Dental</div>
+  <div><a class="lnk " href="index.html">Home</a><a class="lnk " href="treatments.html">Treatments</a>
+  <a class="lnk on" href="contact.html">Contact</a></div>
+  <a class="btn" href="tel:+919000000000">Book a slot</a>
+</nav></header>
+
 <main>
-<h1 style="font-size:32px;margin:40px 0 6px">Book a free demo class</h1>
-<p class="lead">Fill this in and it reaches the centre on WhatsApp in a few seconds.</p>
-<div class="card" style="max-width:520px">
-  <h3>Your details</h3>
-  <p style="margin-bottom:14px">Name, class, and a phone number. That is all that is asked.</p>
-  <p><b>Phone:</b> +91 90000 00000<br><b>Address:</b> near the bus stand, your city<br><b>Timing:</b> 7 am to 10 am, 4 pm to 8 pm</p>
-  <p style="margin-top:14px"><a class="cta" href="https://wa.me/+919000000000">Message on WhatsApp</a></p>
+<h1 style="font-size:36px;margin:44px 0 8px">Book a slot</h1>
+<p class="lead">Call, or send a WhatsApp message. Both reach the clinic directly.</p>
+<div class="grid3">
+  <div class="card"><h3>Phone</h3><p>+91 90000 00000<br>10 am to 8 pm, Mon to Sat</p></div>
+  <div class="card"><h3>Address</h3><p>First floor, above the pharmacy,<br>main road, your city</p></div>
+  <div class="card"><h3>Emergency</h3><p>Same day slot for a broken tooth<br>or sudden pain</p></div>
 </div>
-<footer>Sample built to show the layout, speed and mobile view.</footer>
-</main></body></html>
+<div class="band"><h2>Prefer WhatsApp?</h2>
+<p>Send a photo of the problem and get a time back.</p>
+<a class="btn" href="https://wa.me/919000000000">Message the clinic</a></div>
+<footer><span>Bright Smile Dental, your city</span><span>Sample layout by Rajwinder</span></footer>
+</main><script>const io = new IntersectionObserver((es) => es.forEach((e) => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: 0.16 });
+document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+document.querySelectorAll('[data-count]').forEach((el) => {
+  const end = Number(el.dataset.count);
+  const io2 = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    let t0 = null;
+    const step = (ts) => {
+      if (!t0) t0 = ts;
+      const p = Math.min((ts - t0) / 1100, 1);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + (el.dataset.suffix || '');
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+    io2.disconnect();
+  }), { threshold: 0.4 });
+  io2.observe(el);
+});
+
+document.querySelectorAll('.faq-q').forEach((q) => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const open = item.classList.contains('open');
+    item.parentElement.querySelectorAll('.faq-item').forEach((i) => i.classList.remove('open'));
+    if (!open) item.classList.add('open');
+  });
+});</script></body></html>
