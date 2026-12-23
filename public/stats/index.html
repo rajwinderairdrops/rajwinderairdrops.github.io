@@ -1,0 +1,99 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIThinking — live numbers</title>
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;background:#0b0c10;color:#eeede8;font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:940px;margin:0 auto;padding:32px 20px 90px}
+h1{font-size:25px;letter-spacing:-.02em;margin:0 0 4px}
+h2{font-size:15px;margin:30px 0 8px;color:#8b909b;text-transform:uppercase;letter-spacing:.07em}
+.dim{color:#8b909b;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:16px 0}
+.k{border:1px solid #22252d;border-radius:10px;padding:14px 16px;background:#0f1117}
+.k .n{font-size:26px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.k .l{color:#8b909b;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;margin-top:2px}
+table{width:100%;border-collapse:collapse;margin:8px 0;font-size:13.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #22252d}
+th{color:#8b909b;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.msg{border-left:3px solid #ff5630;background:#11131a;border-radius:8px;padding:12px 15px;margin:16px 0;font-size:13.5px}
+code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
+button{background:#1b1e26;border:1px solid #2a2d36;color:#eeede8;border-radius:6px;padding:6px 14px;font-size:12.5px;font-weight:600;cursor:pointer}
+button:hover{border-color:#ff5630}
+a{color:#ff5630}
+.err{color:#f87171} .ok{color:#4ade80}
+</style></head><body><main>
+<h1>Live numbers</h1>
+<p class="dim">Straight from the database the extension reports to. Nothing here is invented: an empty table shows zeros.</p>
+
+<div id="state" class="msg">Loading…</div>
+
+<div class="grid" id="kpis"></div>
+
+<h2>Cards</h2>
+<table id="cards"><thead><tr><th>Card</th><th class="n">Impressions</th><th class="n">Clicks</th><th class="n">CTR</th></tr></thead><tbody></tbody></table>
+
+<h2>Days</h2>
+<table id="days"><thead><tr><th>Day</th><th class="n">Impressions</th><th class="n">Clicks</th></tr></thead><tbody></tbody></table>
+
+<p style="margin-top:26px"><button onclick="load()">Refresh now</button>
+<span class="dim" id="stamp"></span></p>
+
+<script src="config.js"></script>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
+function kpi(n, l) { return `<div class="k"><div class="n">${n}</div><div class="l">${l}</div></div>`; }
+
+async function load() {
+  const cfg = window.AITHINKING_STATS || {};
+  const state = $("#state");
+  if (!cfg.url || !cfg.key) {
+    state.className = "msg";
+    state.innerHTML = "Not connected yet. Paste the Supabase project URL and the anon key into <code>stats/config.js</code>, then reload.";
+    return;
+  }
+  state.className = "msg";
+  state.textContent = "Loading…";
+  try {
+    const res = await fetch(`${cfg.url}/rest/v1/rpc/stats`, {
+      method: "POST",
+      headers: { apikey: cfg.key, Authorization: `Bearer ${cfg.key}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ days: cfg.days || 30 }),
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 120)}`);
+    const d = await res.json();
+    const impressions = d.impressions || 0;
+
+    $("#kpis").innerHTML = [
+      kpi(impressions.toLocaleString(), "impressions"),
+      kpi((d.clicks || 0).toLocaleString(), "clicks"),
+      kpi(`${(d.ctr || 0).toFixed(2)}%`, "click rate"),
+      kpi((d.cards || 0).toLocaleString(), "cards seen"),
+      kpi(`$${Number(d.revenue_usd || 0).toFixed(2)}`, "gross"),
+      kpi(`$${Number(d.user_share_usd || 0).toFixed(2)}`, "owed to users (10%)"),
+    ].join("");
+
+    $("#cards tbody").innerHTML = (d.by_card || []).map((r) =>
+      `<tr><td>${esc(r.ad_id)}</td><td class="n">${r.impressions}</td><td class="n">${r.clicks}</td><td class="n">${r.ctr}%</td></tr>`
+    ).join("") || `<tr><td colspan="4" class="dim">No cards recorded in this window.</td></tr>`;
+
+    $("#days tbody").innerHTML = (d.by_day || []).map((r) =>
+      `<tr><td>${esc(r.day)}</td><td class="n">${r.impressions}</td><td class="n">${r.clicks}</td></tr>`
+    ).join("") || `<tr><td colspan="3" class="dim">No days recorded yet.</td></tr>`;
+
+    state.className = "msg";
+    state.innerHTML = impressions === 0
+      ? "Connected and working. The table is empty, which means no card has been shown on a device that reports yet. That is a traffic problem, not a bug."
+      : `<span class="ok">Connected.</span> ${impressions.toLocaleString()} impressions in the last ${d.days} days.`;
+    $("#stamp").textContent = ` · updated ${new Date().toLocaleTimeString()}`;
+  } catch (e) {
+    state.className = "msg err";
+    state.textContent = `Could not read the numbers: ${e.message}`;
+  }
+}
+load();
+setInterval(load, 60000);
+</script>
+</main></body></html>
