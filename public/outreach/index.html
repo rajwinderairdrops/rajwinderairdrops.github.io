@@ -406,6 +406,104 @@ function sendWhatsAppTemplate(phone, templateName, languageCode, token, phoneId,
   });
   return res.getContentText();
 }
+
+
+/* ---------------------------------------------------------------------------------------------
+ * Finding shops on Google Maps.
+ *
+ * Needs a key from Google Cloud with &quot;Places API (New)&quot; enabled. Google gives a monthly credit
+ * that covers thousands of searches, but a card must be on the account, so this is a step you take
+ * once and then forget. Free alternatives (OpenStreetMap) carry far too little phone data in India.
+ *
+ * Sheet columns used: business | phone | email | website | address | category | city | priority |
+ *                    account | status | sent_at | replied_at | note | wa_link
+ * ------------------------------------------------------------------------------------------- */
+
+const MAPS_KEY = &quot;&quot;;   // paste the key here, once
+
+const PLACES_FIELDS = [
+  &quot;places.displayName&quot;, &quot;places.nationalPhoneNumber&quot;, &quot;places.websiteUri&quot;,
+  &quot;places.formattedAddress&quot;, &quot;places.rating&quot;, &quot;places.userRatingCount&quot;,
+  &quot;places.googleMapsUri&quot;, &quot;places.primaryTypeDisplayName&quot;, &quot;places.businessStatus&quot;, &quot;nextPageToken&quot;,
+].join(&quot;,&quot;);
+
+function findLeads(city, categoriesCsv) {
+  if (!MAPS_KEY) throw new Error(&quot;Paste MAPS_KEY first&quot;);
+  const sh = sheet_();
+  const head = head_(sh);
+  const ci = (n) =&gt; head.indexOf(n);
+  const need = [&quot;business&quot;, &quot;phone&quot;, &quot;email&quot;, &quot;website&quot;, &quot;address&quot;, &quot;category&quot;, &quot;city&quot;, &quot;priority&quot;];
+  need.forEach((n) =&gt; { if (ci(n) &lt; 0) throw new Error(&#x27;Add a column named &quot;&#x27; + n + &#x27;&quot;&#x27;); });
+
+  const have = new Set(sh.getDataRange().getValues().slice(1)
+    .map((r) =&gt; String(r[ci(&quot;business&quot;)] || &quot;&quot;).trim().toLowerCase()).filter(Boolean));
+
+  let added = 0;
+  String(categoriesCsv).split(&quot;,&quot;).map((c) =&gt; c.trim()).filter(Boolean).forEach((cat) =&gt; {
+    let token = &quot;&quot;;
+    for (let page = 0; page &lt; 3; page++) {
+      const payload = { textQuery: cat + &quot; in &quot; + city, pageSize: 20 };
+      if (token) payload.pageToken = token;
+      const res = UrlFetchApp.fetch(&quot;https://places.googleapis.com/v1/places:searchText&quot;, {
+        method: &quot;post&quot;,
+        contentType: &quot;application/json&quot;,
+        headers: { &quot;X-Goog-Api-Key&quot;: MAPS_KEY, &quot;X-Goog-FieldMask&quot;: PLACES_FIELDS },
+        payload: JSON.stringify(payload),
+        muteHttpExceptions: true,
+      });
+      if (res.getResponseCode() !== 200) {
+        Logger.log(&quot;places error: &quot; + res.getContentText().slice(0, 200));
+        break;
+      }
+      const data = JSON.parse(res.getContentText());
+      (data.places || []).forEach((p) =&gt; {
+        const name = ((p.displayName || {}).text || &quot;&quot;).trim();
+        if (!name || have.has(name.toLowerCase())) return;
+        if (p.businessStatus &amp;&amp; p.businessStatus !== &quot;OPERATIONAL&quot;) return;
+        have.add(name.toLowerCase());
+        const hasSite = !!p.websiteUri;
+        const reviews = p.userRatingCount || 0;
+        const priority = !hasSite ? 1 : (reviews &lt; 20 ? 2 : 3);
+        const row = [];
+        row[ci(&quot;business&quot;)] = name;
+        row[ci(&quot;phone&quot;)] = p.nationalPhoneNumber || &quot;&quot;;
+        row[ci(&quot;email&quot;)] = &quot;&quot;;
+        row[ci(&quot;website&quot;)] = p.websiteUri || &quot;&quot;;
+        row[ci(&quot;address&quot;)] = p.formattedAddress || &quot;&quot;;
+        row[ci(&quot;category&quot;)] = ((p.primaryTypeDisplayName || {}).text) || cat;
+        row[ci(&quot;city&quot;)] = city;
+        row[ci(&quot;priority&quot;)] = priority;
+        sh.appendRow(row);
+        added++;
+      });
+      token = data.nextPageToken || &quot;&quot;;
+      if (!token) break;
+      Utilities.sleep(2000);
+    }
+  });
+
+  assignAccounts();
+  if (added) MailApp.sendEmail(ME, added + &quot; new shops found in &quot; + city,
+    &quot;Priority 1 means no website at all. Those are the ones to message first. Accounts were &quot; +
+    &quot;shared out evenly, so each mailbox has its own rows.&quot;);
+}
+
+/** Spreads rows with no account across the five mailboxes, so nobody emails the same shop twice. */
+function assignAccounts() {
+  const sh = sheet_();
+  const values = sh.getDataRange().getValues();
+  const rows = values.slice(1);
+  const head = head_(sh);
+  const ci = (n) =&gt; head.indexOf(n);
+  let n = 0;
+  rows.forEach((r, i) =&gt; {
+    if (String(r[ci(&quot;account&quot;)] || &quot;&quot;).trim()) return;
+    if (!String(r[ci(&quot;email&quot;)] || &quot;&quot;).trim()) return;   // nothing to email yet
+    sh.getRange(i + 2, ci(&quot;account&quot;) + 1).setValue((n % 5) + 1);
+    n++;
+  });
+  if (n) Logger.log(n + &quot; rows given a mailbox&quot;);
+}
 </pre>
 <p class="dim">Set <code>ORDER_EMAIL</code> at the top to the address where orders should land, then
 run <code>installTriggers</code> once.</p>
@@ -534,7 +632,23 @@ Short, no link dump, one question at the end.
 - The same copy-pasted paragraph with no shop name in it. People notice.
 </pre>
 
-<h2>8. The other jobs it can do</h2>
+<h2>8. Finding shops on Google Maps</h2>
+<p class="dim">This is where the list comes from. One search per category per city, twenty shops a
+page, three pages deep. The sheet then fills itself: name, phone, website, address, and a priority.
+<b>Priority 1 means the shop has no website at all</b>, which is the only thing you are selling.</p>
+<ol>
+<li>Open <a href="https://console.cloud.google.com/apis/library/places.googleapis.com" target="_blank" rel="noreferrer">Places API (New)</a> and press Enable.</li>
+<li>Create an API key under Credentials, and restrict it to Places API.</li>
+<li>Paste the key into <code>MAPS_KEY</code> at the top of the script.</li>
+<li>Run <code>findLeads("Ludhiana", "coaching centre,gym,boutique,dentist")</code>.</li>
+</ol>
+<div class="note"><b>Two honest warnings.</b> Google asks for a card even though the monthly credit
+covers thousands of searches, so keep an eye on the billing page for the first week.
+And the key costs money if it leaks, so restrict it and never put it in a public page.</div>
+<p class="dim">No card? Paste shops from Maps by hand, fifteen at a time, into the same sheet. Slower,
+free, and it works from day one.</p>
+
+<h2>9. The other jobs it can do</h2>
 <ul>
 <li><b>Daily summary</b>: read yesterday's numbers from your admin page and email them to you.</li>
 <li><b>Reply watch</b>: look for new replies in Gmail, write "replied" in the sheet, and email you the text.</li>
