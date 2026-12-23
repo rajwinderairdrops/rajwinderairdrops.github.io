@@ -59,7 +59,10 @@ async function load() {
   try {
     const res = await fetch(`${cfg.url}/rest/v1/rpc/stats`, {
       method: "POST",
-      headers: { apikey: cfg.key, Authorization: `Bearer ${cfg.key}`, "Content-Type": "application/json" },
+      headers: Object.assign(
+        { apikey: cfg.key, "Content-Type": "application/json" },
+        cfg.key.startsWith("eyJ") ? { Authorization: `Bearer ${cfg.key}` } : {}
+      ),
       body: JSON.stringify({ days: cfg.days || 30 }),
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}: ${(await res.text()).slice(0, 120)}`);
