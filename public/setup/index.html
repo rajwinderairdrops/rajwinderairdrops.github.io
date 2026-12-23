@@ -1,0 +1,143 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Supabase setup — one SQL block</title>
+<style>
+body{margin:0;background:#0b0c10;color:#eeede8;font:15px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:34px 20px 90px}
+h1{font-size:25px;letter-spacing:-.02em;margin:0 0 6px}
+h2{font-size:16px;margin:28px 0 6px;padding-top:16px;border-top:1px solid #22252d}
+.dim{color:#8b909b;font-size:13.5px}
+pre{background:#101218;border:1px solid #22252d;border-radius:8px;padding:14px;white-space:pre-wrap;font-size:12.5px;color:#c9cbd1;max-height:430px;overflow:auto}
+button{background:#ff5630;border:0;color:#0b0c10;border-radius:6px;padding:8px 16px;font-size:13px;font-weight:700;cursor:pointer;margin-bottom:10px}
+button.ok{background:#1c4a35;color:#4ade80}
+.note{border-left:3px solid #ff5630;background:#11131a;border-radius:8px;padding:11px 14px;margin:14px 0;font-size:13.5px}
+a{color:#ff5630}
+code{background:#16181f;border:1px solid #22252d;border-radius:4px;padding:1px 5px;font-size:12.5px}
+</style></head><body><main>
+<h1>Supabase setup</h1>
+<p class="dim">One paste. Creates the table the extension writes to and the function the dashboard reads.</p>
+
+<div class="note"><b>Why this shape:</b> the extension gets a public key that can only <i>insert</i>. It cannot read a single row. The dashboard reads a function that returns totals only, so no personal data is ever exposed.</div>
+
+<h2>1. Copy this</h2>
+<button id="cp" onclick="copy()">Copy SQL</button>
+<pre id="sql">-- Run this once in Supabase: Dashboard -> SQL Editor -> New query -> paste -> Run.
+-- It creates the table the extension writes to, an insert-only policy so a public key can
+-- write but never read, and one function that returns aggregate numbers and nothing else.
+
+create table if not exists public.impressions (
+  id          bigint generated always as identity primary key,
+  kind        text        not null check (kind in ('impression', 'click')),
+  ad_id       text,
+  provider_id text,
+  cpm         numeric,
+  site        text,
+  country     text,
+  created_at  timestamptz not null default now()
+);
+
+create index if not exists impressions_created_at_idx on public.impressions (created_at desc);
+create index if not exists impressions_ad_idx on public.impressions (ad_id);
+
+alter table public.impressions enable row level security;
+
+-- A public key may insert. It may not select, update or delete: that is what keeps the data
+-- private while still letting a browser extension report into it.
+drop policy if exists "anyone can report" on public.impressions;
+create policy "anyone can report"
+  on public.impressions for insert
+  to anon, authenticated
+  with check (true);
+
+revoke all on public.impressions from anon, authenticated;
+grant insert on public.impressions to anon, authenticated;
+
+-- Aggregates only. No row ever leaves the database through this function.
+create or replace function public.stats(days int default 7)
+returns json
+language sql
+security definer
+set search_path = public
+as $$
+  with window_rows as (
+    select * from public.impressions
+    where created_at > now() - (days || ' days')::interval
+  ),
+  totals as (
+    select
+      count(*) filter (where kind = 'impression')             as impressions,
+      count(*) filter (where kind = 'click')                  as clicks,
+      coalesce(sum(cpm) filter (where kind = 'impression'), 0) as cpm_sum,
+      count(distinct ad_id)                                    as cards,
+      min(created_at)                                          as first_seen
+    from window_rows
+  ),
+  by_card as (
+    select
+      coalesce(ad_id, 'unknown')                                as ad_id,
+      count(*) filter (where kind = 'impression')               as impressions,
+      count(*) filter (where kind = 'click')                    as clicks,
+      round(100.0 * count(*) filter (where kind = 'click')
+            / greatest(count(*) filter (where kind = 'impression'), 1), 2) as ctr
+    from window_rows
+    group by 1
+    order by impressions desc
+  ),
+  by_day as (
+    select
+      to_char(date_trunc('day', created_at), 'YYYY-MM-DD')      as day,
+      count(*) filter (where kind = 'impression')               as impressions,
+      count(*) filter (where kind = 'click')                    as clicks
+    from window_rows
+    group by 1
+    order by 1 desc
+  )
+  select json_build_object(
+    'days', days,
+    'impressions', t.impressions,
+    'clicks', t.clicks,
+    'ctr', round(100.0 * t.clicks / greatest(t.impressions, 1), 2),
+    'cards', t.cards,
+    'first_seen', t.first_seen,
+    'revenue_usd', round(t.cpm_sum / 1000.0, 4),
+    'user_share_usd', round(t.cpm_sum / 1000.0 * 0.10, 4),
+    'by_card', coalesce((select json_agg(by_card) from by_card), '[]'::json),
+    'by_day', coalesce((select json_agg(by_day) from by_day), '[]'::json)
+  )
+  from totals t;
+$$;
+
+grant execute on function public.stats(int) to anon, authenticated;
+
+-- Verify after running:
+--   select public.stats(7);
+</pre>
+
+<h2>2. Paste it in Supabase</h2>
+<p>Supabase dashboard → <b>SQL Editor</b> → <b>New query</b> → paste → <b>Run</b>.</p>
+<p class="dim">Expect “Success. No rows returned”. That is correct: it creates things, it does not select anything.</p>
+
+<h2>3. Check it worked</h2>
+<p>Run this in the same editor:</p>
+<pre>select public.stats(7);</pre>
+<p class="dim">You get one JSON row with zeros in it. Zeros are correct before any traffic.</p>
+
+<h2>4. Send me two values</h2>
+<p>Supabase → <b>Project Settings</b> → <b>API</b>:</p>
+<ul>
+<li><b>Project URL</b> — looks like <code>https://abcdefgh.supabase.co</code></li>
+<li><b>anon public</b> key — the long one starting <code>eyJ</code></li>
+</ul>
+<p class="dim">The anon key is public by design: it ships inside the extension and can only insert. Do <b>not</b> send the <code>service_role</code> key.</p>
+
+<script>
+function copy() {
+  navigator.clipboard.writeText(document.getElementById("sql").textContent).then(() => {
+    const b = document.getElementById("cp");
+    b.textContent = "Copied";
+    b.className = "ok";
+    setTimeout(() => { b.textContent = "Copy SQL"; b.className = ""; }, 2000);
+  });
+}
+</script>
+</main></body></html>
