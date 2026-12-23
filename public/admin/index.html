@@ -52,6 +52,23 @@ input.w{width:76px}
 </div>
 
 <section id="panel" class="hidden">
+  <h2>Wallet</h2>
+  <div class="kpis">
+    <div class="kpi"><b id="w-gross">$0</b><span>total earned</span></div>
+    <div class="kpi"><b id="w-users">$0</b><span>users' 10%</span></div>
+    <div class="kpi"><b id="w-paid">$0</b><span>paid out</span></div>
+    <div class="kpi"><b id="w-avail">$0</b><span>yours available</span></div>
+    <div class="kpi"><b id="w-owed">$0</b><span>still owed</span></div>
+  </div>
+  <p class="dim" style="margin:8px 0 0">total earned = every card. users' 10% = the slice reserved for installs. yours available = what is left after that slice and after everything already sent.</p>
+
+  <h2>Users — one row per install</h2>
+  <div class="card">
+    <p class="dim" style="margin:0 0 8px">Seen = cards shown, Earned = their 10%, Balance = unpaid, Held = a request waiting for you.</p>
+    <table><thead><tr><th>Install</th><th>Seen</th><th>Clicks</th><th>Earned</th><th>Balance</th><th>Thr</th><th>Status</th><th></th></tr></thead><tbody id="users"></tbody></table>
+    <div class="msg" id="msg3"></div>
+  </div>
+
   <h2>Last 30 days</h2>
   <div class="kpis">
     <div class="kpi"><b id="k-imp">0</b><span>impressions</span></div>
@@ -163,9 +180,46 @@ function render(d) {
   $("days").innerHTML = (d.by_day || []).map((r) => `<tr><td>${r.day}</td><td>${r.impressions}</td><td>${r.clicks}</td><td>${money(r.gross)}</td></tr>`).join("") || `<tr><td colspan="4" class="dim">Nothing yet.</td></tr>`;
 }
 
+async function loadUsers() {
+  try {
+    const d = await rpc("admin_installs", { p_pass: pass(), p_days: 30 });
+    if (!d.ok) return;
+    const w = d.wallet || {};
+    $("w-gross").textContent = money(w.gross_usd);
+    $("w-users").textContent = money(w.user_share_usd);
+    $("w-paid").textContent = money(w.paid_out_usd);
+    $("w-avail").textContent = money(w.owner_available_usd);
+    $("w-owed").textContent = money(w.at_most_owed_usd);
+
+    $("users").innerHTML = (d.installs || []).map((u) => {
+      const status = u.request_id
+        ? `<span class="tag" style="color:#4ade80;border-color:#1c5a3c">waiting for release</span>`
+        : u.reached
+          ? `<span class="tag" style="color:#ff9c42;border-color:#6b3a18">reached, no address yet</span>`
+          : `<span class="tag">below threshold</span>`;
+      const button = u.request_id
+        ? `<button class="small" data-release="${u.request_id}">Release</button>`
+        : `<button class="small ghost" disabled>—</button>`;
+      const detail = u.request_address
+        ? `<div class="dim" style="font-size:11.5px">${u.request_method}: ${u.request_address}</div>`
+        : "";
+      return `<tr>
+        <td><b>${u.short_id}</b>${detail}</td>
+        <td>${u.impressions}</td>
+        <td>${u.clicks}</td>
+        <td>${money(u.earned_usd)}</td>
+        <td><b>${money(u.balance_usd)}</b></td>
+        <td class="dim">${money(u.threshold_usd)}</td>
+        <td>${status}</td>
+        <td>${button}</td>
+      </tr>`;
+    }).join("") || `<tr><td colspan="8" class="dim">No installs have reported yet.</td></tr>`;
+  } catch (e) { say("msg3", e.message, "err"); }
+}
+
 async function load() {
   if (!pass()) return say("msg", "Type the passphrase first.", "err");
-  try { render(await rpc("admin_stats", { p_pass: pass(), p_days: 30 })); }
+  try { render(await rpc("admin_stats", { p_pass: pass(), p_days: 30 })); loadUsers(); }
   catch (e) { say("msg", e.message, "err"); }
 }
 
@@ -192,6 +246,17 @@ $("payouts").onclick = async (ev) => {
     say("msg2", d.ok ? "Updated. Send the money, then this stays recorded." : d.error, d.ok ? "good" : "err");
     load();
   } catch (e) { say("msg2", e.message, "err"); }
+};
+
+$("users").onclick = async (ev) => {
+  const id = ev.target.dataset.release;
+  if (!id) return;
+  if (!confirm("Mark this payout as sent? Only press after the money has left your account.")) return;
+  try {
+    const d = await rpc("admin_mark_paid", { p_pass: pass(), p_id: Number(id), p_status: "paid" });
+    say("msg3", d.ok ? "Marked paid. The user's balance dropped by that amount." : d.error, d.ok ? "good" : "err");
+    load();
+  } catch (e) { say("msg3", e.message, "err"); }
 };
 
 $("pass").addEventListener("keydown", (e) => { if (e.key === "Enter") $("unlock").click(); });
