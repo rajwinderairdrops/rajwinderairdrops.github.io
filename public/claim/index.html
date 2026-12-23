@@ -1,0 +1,155 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Your share — AIThinking AI</title>
+<style>
+:root{--bg:#0b0c10;--card:#12141b;--line:#22252d;--ink:#eeede8;--dim:#8b909b;--accent:#ff5630;--accent2:#ff9c42;--ok:#4ade80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 18px 96px}
+h1{font-size:26px;letter-spacing:-.02em;margin:0 0 4px}
+h2{font-size:15px;margin:26px 0 10px;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
+.dim{color:var(--dim);font-size:13.5px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+label{display:block;font-size:12.5px;color:var(--dim);margin:12px 0 5px;text-transform:uppercase;letter-spacing:.05em}
+input,select{width:100%;background:#0f1116;border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:10px 12px;font-size:14px;font-family:inherit}
+input:focus,select:focus{outline:2px solid #ff563055;border-color:var(--accent)}
+button{background:var(--accent);border:0;color:#0b0c10;border-radius:8px;padding:11px 18px;font-size:14px;font-weight:800;cursor:pointer}
+button.ghost{background:#1a1d25;color:var(--ink);border:1px solid var(--line)}
+button:disabled{opacity:.45;cursor:not-allowed}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:14px}
+.kpi{background:#0f1116;border:1px solid var(--line);border-radius:10px;padding:12px}
+.kpi b{display:block;font-size:21px;letter-spacing:-.02em}
+.kpi span{font-size:11.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
+.bar{height:9px;background:#0f1116;border:1px solid var(--line);border-radius:99px;overflow:hidden;margin-top:12px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{color:var(--dim);font-weight:600;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em}
+.msg{margin-top:12px;padding:11px 14px;border-radius:9px;font-size:13.5px;display:none}
+.msg.show{display:block}
+.msg.err{background:#2a1310;border:1px solid #6b2a1e;color:#ffb4a2}
+.msg.good{background:#0f2a1e;border:1px solid #1c5a3c;color:var(--ok)}
+.hidden{display:none}
+</style></head><body><main>
+<h1>Your share</h1>
+<p class="dim">AIThinking AI pays 10% of what a sponsor card actually earns back to the install that showed it. This page shows your balance and lets you ask for it.</p>
+
+<h2>Your install</h2>
+<div class="card">
+  <label for="inst">Install ID</label>
+  <input id="inst" placeholder="Open the panel and click Your share; the ID is in that link" autocomplete="off" spellcheck="false">
+  <p class="dim" style="margin:8px 0 0">A random ID made on your device. No name, no email, no account.</p>
+  <div style="margin-top:14px;display:flex;gap:8px;flex-wrap:wrap">
+    <button id="load">Check balance</button>
+    <button class="ghost" id="paste">Paste from clipboard</button>
+  </div>
+  <div class="msg" id="msg"></div>
+</div>
+
+<section id="dash" class="hidden">
+  <h2>Balance</h2>
+  <div class="card">
+    <div style="font-size:34px;font-weight:800;letter-spacing:-.03em" id="bal">$0.0000</div>
+    <div class="dim" id="thr">Payout unlocks at $10.00</div>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="kpis">
+      <div class="kpi"><b id="k-imp">0</b><span>cards seen</span></div>
+      <div class="kpi"><b id="k-earned">$0</b><span>earned</span></div>
+      <div class="kpi"><b id="k-paid">$0</b><span>paid</span></div>
+      <div class="kpi"><b id="k-held">$0</b><span>in review</span></div>
+    </div>
+  </div>
+
+  <h2>Ask for a payout</h2>
+  <div class="card">
+    <label for="method">How should we send it</label>
+    <select id="method">
+      <option value="upi">UPI (India)</option>
+      <option value="paypal">PayPal (global)</option>
+      <option value="usdt">USDT — TRC20 (Tron)</option>
+    </select>
+    <label for="addr" id="addr-label">UPI ID</label>
+    <input id="addr" placeholder="yourname@okhdfcbank" autocomplete="off" spellcheck="false">
+    <p class="dim" id="addr-hint" style="margin:6px 0 0">Example: name@okhdfcbank or your number@upi</p>
+    <div style="margin-top:14px"><button id="ask">Request payout</button></div>
+    <p class="dim" style="margin:10px 0 0">Requests are paid by hand once a week. Nothing is automatic and nothing is promised beyond the balance you actually hold.</p>
+    <div class="msg" id="msg2"></div>
+  </div>
+
+  <h2>History</h2>
+  <div class="card"><table><thead><tr><th>When</th><th>Amount</th><th>Method</th><th>Status</th></tr></thead><tbody id="hist"></tbody></table></div>
+</section>
+
+<p class="dim" style="margin-top:26px">Only direct sponsor cards count here. Views and clicks on third-party ad networks never do. Balances stay small by nature: a sponsor card pays a fraction of a cent per view.</p>
+</main>
+<script src="/assets/supa.js"></script>
+<script>
+const $ = (id) => document.getElementById(id);
+const rpc = async (fn, body) => {
+  const r = await fetch(`${SUPA.url}/rest/v1/rpc/${fn}`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json", apikey: SUPA.key },
+    body: JSON.stringify(body || {}),
+  });
+  const text = await r.text();
+  let data; try { data = JSON.parse(text); } catch { data = text; }
+  if (!r.ok) throw new Error(typeof data === "string" ? data : (data.message || "request failed"));
+  return data;
+};
+const say = (el, text, kind = "err") => { const n = $(el); n.className = "msg show " + kind; n.textContent = text; };
+const money = (n) => "$" + Number(n || 0).toFixed(4);
+const HINTS = {
+  upi: ["UPI ID", "yourname@okhdfcbank", "Example: name@okhdfcbank or your number@upi"],
+  paypal: ["PayPal email", "you@example.com", "The email on your PayPal account"],
+  usdt: ["USDT TRC20 address", "T...", "Tron address, starts with T. A wrong address cannot be undone."],
+};
+
+function render(d) {
+  $("dash").classList.remove("hidden");
+  $("bal").textContent = money(d.balance_usd);
+  $("thr").textContent = `Payout unlocks at $${Number(d.threshold_usd).toFixed(2)}`;
+  $("prog").style.width = Math.min(100, (Number(d.balance_usd) / Number(d.threshold_usd)) * 100).toFixed(1) + "%";
+  $("k-imp").textContent = d.impressions;
+  $("k-earned").textContent = money(d.earned_usd);
+  $("k-paid").textContent = money(d.paid_usd);
+  $("k-held").textContent = money(d.held_usd);
+  const short = Number(d.balance_usd) < Number(d.threshold_usd);
+  $("ask").disabled = short;
+  $("ask").textContent = short ? "Request payout (not yet)" : "Request payout";
+  $("hist").innerHTML = (d.requests || []).map((r) => `<tr><td>${(r.created_at || "").slice(0, 10)}</td><td>${money(r.amount_usd)}</td><td>${r.method}</td><td>${r.status}</td></tr>`).join("") || `<tr><td colspan="4" class="dim">Nothing yet.</td></tr>`;
+}
+
+async function check() {
+  const id = $("inst").value.trim();
+  if (id.length < 8) return say("msg", "Paste your install ID first.", "err");
+  try {
+    const d = await rpc("my_balance", { p_install: id });
+    render(d);
+    say("msg", "Loaded.", "good");
+    localStorage.setItem("aithinking_install", id);
+    history.replaceState(null, "", "?id=" + encodeURIComponent(id));
+  } catch (e) { say("msg", e.message, "err"); }
+}
+
+$("load").onclick = check;
+$("paste").onclick = async () => {
+  try { $("inst").value = (await navigator.clipboard.readText()).trim(); check(); }
+  catch { say("msg", "Clipboard is blocked here. Paste by hand.", "err"); }
+};
+$("method").onchange = () => {
+  const [label, ph, hint] = HINTS[$("method").value];
+  $("addr-label").textContent = label; $("addr").placeholder = ph; $("addr-hint").textContent = hint;
+};
+$("ask").onclick = async () => {
+  try {
+    const d = await rpc("request_payout", { p_install: $("inst").value.trim(), p_method: $("method").value, p_address: $("addr").value.trim() });
+    if (!d.ok) return say("msg2", d.error + (d.balance_usd !== undefined ? ` (balance ${money(d.balance_usd)})` : ""), "err");
+    say("msg2", `Requested ${money(d.amount_usd)}. It shows as in review until it is paid.`, "good");
+    check();
+  } catch (e) { say("msg2", e.message, "err"); }
+};
+const fromUrl = new URLSearchParams(location.search).get("id") || localStorage.getItem("aithinking_install");
+if (fromUrl) { $("inst").value = fromUrl; check(); }
+</script>
+</body></html>
