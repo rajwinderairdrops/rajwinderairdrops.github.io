@@ -1,83 +1,208 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>One page sample — Sharma Coaching Centre</title>
-<style>:root{--a:#ff5630;--b:#ff9c42;--ink:#0b0c10;--paper:#f7f5f1;--dim:#5c6270;--line:#e3ded6}
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap');
+:root{--ink:#f4f2ef;--dim:#9aa0ad;--line:rgba(255,255,255,.09);--a:#ff4d2d;--b:#ffb347;--glow:0 0 60px rgba(255,77,45,.35)}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-header{position:sticky;top:0;background:rgba(247,245,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:9}
-nav{max-width:1000px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;gap:12px}
-nav b{font-size:16px;letter-spacing:-.02em}
-nav a{color:var(--dim);text-decoration:none;font-size:13.5px;margin-left:16px}
-.cta{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;text-decoration:none;padding:11px 18px;border-radius:10px;font-weight:800;font-size:13.5px;display:inline-block}
-main{max-width:1000px;margin:0 auto;padding:0 20px 80px}
-.hero{padding:56px 0 40px;display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:center}
-h1{font-size:42px;line-height:1.1;letter-spacing:-.04em;margin:0 0 14px}
-h1 em{font-style:normal;background:linear-gradient(135deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--dim);font-size:17px;max-width:44ch;margin:0 0 22px}
-.hero-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 18px 50px rgba(20,20,30,.07)}
-.hero-card h3{margin:0 0 10px;font-size:15px}
-.hero-card ul{margin:0;padding:0;list-style:none;font-size:13.5px;color:#3d4250}
-.hero-card li{padding:6px 0;border-bottom:1px dashed var(--line)}
-.hero-card li:last-child{border:0}
-h2{font-size:13px;text-transform:uppercase;letter-spacing:.09em;color:var(--dim);margin:44px 0 14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
-.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
-.card h3{margin:0 0 6px;font-size:16px}
-.card p{color:var(--dim);font-size:13.5px;margin:0}
-.price{font-size:22px;font-weight:800;letter-spacing:-.03em;margin:8px 0 2px}
-table{width:100%;border-collapse:collapse;font-size:14px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line)}
-th{background:#fbfaf7;font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--dim)}
-footer{margin-top:60px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}
-.banner{background:#0b0c10;color:#fff;font-size:12.5px;text-align:center;padding:8px 14px;letter-spacing:.02em}
-.banner b{color:#ff9c42}
-@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:34px}h1{font-size:31px}}</style></head><body>
-<div class="banner">SAMPLE PAGE — built by Rajwinder to show the layout. <b>Your name, photos and rates replace this.</b></div><header><nav><b>Sharma Coaching Centre</b>
-<div><a href="#classes">Classes</a><a href="#fees">Fees</a><a href="#contact">Contact</a><a class="cta" href="tel:+919000000000">Call now</a></div></nav></header>
+body{margin:0;background:#07070a;color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;
+  background-image:radial-gradient(800px 400px at 12% -6%,rgba(255,77,45,.22),transparent 65%),
+  radial-gradient(700px 420px at 92% 4%,rgba(255,179,71,.16),transparent 62%),
+  radial-gradient(600px 500px at 50% 100%,rgba(120,80,255,.13),transparent 65%)}
+h1,h2,h3,.num,.brand{font-family:Sora,Inter,sans-serif;letter-spacing:-.035em}
+.samplebar{background:#111318;color:#8b909b;font-size:12px;text-align:center;padding:9px 14px;letter-spacing:.02em}
+.samplebar b{color:var(--b)}
+header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(7,7,10,.72);border-bottom:1px solid var(--line)}
+nav{max-width:1080px;margin:0 auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{font-size:17px;font-weight:800}
+.brand span{color:var(--a)}
+nav a.lnk{color:var(--dim);text-decoration:none;font-size:13.5px;margin-left:20px}
+nav a.lnk:hover{color:var(--ink)}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--a),var(--b));color:#0a0a0c;text-decoration:none;
+  padding:13px 22px;border-radius:12px;font-weight:700;font-size:14px;box-shadow:var(--glow);transition:transform .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ink);box-shadow:none}
+main{max-width:1080px;margin:0 auto;padding:0 22px 100px}
+.hero{padding:74px 0 46px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;padding:6px 14px;
+  font-size:12px;color:var(--dim);margin-bottom:20px;background:rgba(255,255,255,.03)}
+.dot{width:7px;height:7px;border-radius:50%;background:#3ddc84;box-shadow:0 0 12px #3ddc84}
+.hero h1{font-size:60px;line-height:1.02;margin:0 0 18px;font-weight:800}
+.hero h1 b{background:linear-gradient(120deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.lead{color:var(--dim);font-size:17.5px;max-width:46ch;margin:0 0 26px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.glass{background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);
+  border-radius:22px;padding:24px;backdrop-filter:blur(10px)}
+.glass h4{margin:0 0 14px;font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--dim);font-family:Inter}
+.row-item{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--line);font-size:14px}
+.row-item:last-child{border:0}
+.row-item b{color:var(--b);font-family:Sora}
+.marquee{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:26px 0 0;
+  mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marquee div{display:flex;gap:44px;padding:15px 0;white-space:nowrap;animation:slide 26s linear infinite;font-size:12.5px;color:var(--dim);letter-spacing:.14em;text-transform:uppercase}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+h2.sec{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--dim);margin:62px 0 8px;font-family:Inter}
+.sec-title{font-size:34px;margin:0 0 26px;font-weight:800}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.015));border:1px solid var(--line);
+  border-radius:20px;padding:24px;transition:transform .18s ease,border-color .18s ease}
+.card:hover{transform:translateY(-4px);border-color:rgba(255,77,45,.45)}
+.card .ico{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;font-size:17px;margin-bottom:14px;color:#0a0a0c;font-weight:800}
+.card h3{font-size:17px;margin:0 0 7px}
+.card p{color:var(--dim);font-size:14px;margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:18px}
+.stat{border:1px solid var(--line);border-radius:18px;padding:20px;background:rgba(255,255,255,.02)}
+.num{font-size:38px;font-weight:800;background:linear-gradient(120deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:12px;color:var(--dim);text-transform:uppercase;letter-spacing:.09em}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:8px}
+th,td{text-align:left;padding:15px 10px;border-bottom:1px solid var(--line)}
+th{font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);font-weight:600}
+tr:hover td{background:rgba(255,255,255,.025)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.quote{border-left:2px solid var(--a);padding-left:20px;color:#d8d5d0;font-size:16.5px;line-height:1.7}
+.quote small{display:block;color:var(--dim);font-size:12.5px;margin-top:10px;letter-spacing:.02em}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{padding:17px 0;cursor:pointer;display:flex;justify-content:space-between;gap:14px;font-weight:600;font-size:15.5px}
+.faq-q::after{content:"+";color:var(--a);font-size:20px;line-height:1}
+.faq-a{max-height:0;overflow:hidden;color:var(--dim);font-size:14.5px;transition:max-height .25s ease}
+.faq-item.open .faq-a{max-height:180px}
+.faq-item.open .faq-q::after{content:"\2013"}
+.cta-band{margin-top:70px;border:1px solid var(--line);border-radius:26px;padding:40px;text-align:center;
+  background:radial-gradient(600px 240px at 50% 0%,rgba(255,77,45,.22),transparent 70%),rgba(255,255,255,.03)}
+.cta-band h2{font-size:32px;margin:0 0 10px;font-weight:800}
+.cta-band p{color:var(--dim);margin:0 0 22px}
+footer{margin-top:54px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:13px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+.sticky{display:none}
+@media(max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:44px;gap:28px}
+  .hero h1{font-size:38px}
+  .two{grid-template-columns:1fr;gap:24px}
+  nav a.lnk{display:none}
+  .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;gap:10px;padding:12px 14px;
+    background:rgba(7,7,10,.94);border-top:1px solid var(--line);backdrop-filter:blur(12px)}
+  .sticky a{flex:1;text-align:center}
+}
+</style>
+<div class="samplebar">SAMPLE — layout and writing only. Your photos, name and rates go in. <b>Built by Rajwinder</b></div>
+<header><nav>
+  <div class="brand">Sharma<span>.</span>Classes</div>
+  <div><a class="lnk" href="#why">Why us</a><a class="lnk" href="#fees">Fees</a><a class="lnk" href="#faq">Questions</a></div>
+  <a class="btn" href="tel:+919000000000">Book free demo</a>
+</nav></header>
 <main>
 <section class="hero">
   <div>
-    <h1>Class 6 to 12, <em>results that speak</em></h1>
-    <p class="lead">Small batches of ten. Doubt clearing after every class. Weekly test with a
-    written report for parents. Two minutes from the bus stand.</p>
-    <a class="cta" href="tel:+919000000000">Book a free demo class</a>
-    <p class="lead" style="font-size:13px;margin-top:14px">Demo class free. No admission fee till the
-    first test.</p>
+    <div class="pill rv"><span class="dot"></span>8 seats left in the Class 10 batch</div>
+    <h1>Marks go up <b>when doubts die.</b></h1>
+    <p class="lead">Batches of ten. Doubt clearing after every class. A written test report for parents
+    every month. Twelve years in the same building, two minutes from the bus stand.</p>
+    <div class="actions">
+      <a class="btn" href="#fees">See fees and batches</a>
+      <a class="btn ghost" href="https://wa.me/919000000000">WhatsApp a question</a>
+    </div>
   </div>
-  <div class="hero-card">
-    <h3>Why parents choose us</h3>
-    <ul>
-      <li>10 students per batch, never more</li>
-      <li>Maths, Science, English</li>
-      <li>Monthly parent meeting</li>
-      <li>Test papers with answer sheets</li>
-      <li>Fee reminder on WhatsApp</li>
-    </ul>
+  <div class="glass rv">
+    <h4>This month at a glance</h4>
+    <div class="row-item"><span>Batches running</span><b>6</b></div>
+    <div class="row-item"><span>Students per batch</span><b>10</b></div>
+    <div class="row-item"><span>Test every</span><b>Saturday</b></div>
+    <div class="row-item"><span>Parent meeting</span><b>1st Sunday</b></div>
+    <div class="row-item"><span>Demo class</span><b>Free</b></div>
   </div>
 </section>
+<div class="marquee"><div>
+  <span>Class 6 to 12</span><span>Maths</span><span>Science</span><span>English</span><span>Board papers</span>
+  <span>Small batches</span><span>Weekly tests</span><span>Parent reports</span>
+  <span>Class 6 to 12</span><span>Maths</span><span>Science</span><span>English</span><span>Board papers</span>
+  <span>Small batches</span><span>Weekly tests</span><span>Parent reports</span>
+</div></div>
 
-<h2 id="classes">Classes we run</h2>
-<div class="grid">
-  <div class="card"><h3>Class 6 to 8</h3><p>Foundation batch, all subjects, five days a week.</p></div>
-  <div class="card"><h3>Class 9 and 10</h3><p>Board focused, weekly tests, previous year papers.</p></div>
-  <div class="card"><h3>Class 11 and 12</h3><p>Science stream, Maths and Physics special batches.</p></div>
+<h2 class="sec" id="why">Why parents stay</h2>
+<p class="sec-title">Three things we never compromise on</p>
+<div class="grid3">
+  <div class="card rv"><div class="ico">10</div><h3>Ten students, no more</h3>
+    <p>Every student answers at least twice in a class. A batch of forty cannot do that.</p></div>
+  <div class="card rv"><div class="ico">%</div><h3>A report, not a guess</h3>
+    <p>Saturday test, checked by Sunday, marks written down. You see the graph, not a feeling.</p></div>
+  <div class="card rv"><div class="ico">?</div><h3>Doubt clearing daily</h3>
+    <p>Twenty minutes after every class, free, no appointment needed.</p></div>
 </div>
 
-<h2 id="fees">Fees, open and clear</h2>
-<table>
-<tr><th>Batch</th><th>Days</th><th>Monthly</th></tr>
-<tr><td>Class 6 to 8</td><td>Mon to Fri</td><td>Rs 1,200</td></tr>
-<tr><td>Class 9 and 10</td><td>Mon to Sat</td><td>Rs 1,800</td></tr>
-<tr><td>Class 11 and 12</td><td>Mon to Sat</td><td>Rs 2,400</td></tr>
+<div class="stats rv">
+  <div class="stat"><div class="num" data-count="94" data-suffix="%">0</div><span>scored above 75%</span></div>
+  <div class="stat"><div class="num" data-count="38">0</div><span>above 90% last year</span></div>
+  <div class="stat"><div class="num" data-count="12">0</div><span>years teaching</span></div>
+  <div class="stat"><div class="num" data-count="6">0</div><span>batches running</span></div>
+</div>
+
+<h2 class="sec" id="fees">Fees, open and clear</h2>
+<p class="sec-title">No admission fee, no hidden charges</p>
+<table class="rv">
+<tr><th>Batch</th><th>Days</th><th>Hours</th><th>Monthly</th></tr>
+<tr><td><b>Class 6 to 8</b></td><td>Mon to Fri</td><td>4 to 6 pm</td><td><b>Rs 1,200</b></td></tr>
+<tr><td><b>Class 9 and 10</b></td><td>Mon to Sat</td><td>6 to 8 pm</td><td><b>Rs 1,800</b></td></tr>
+<tr><td><b>Class 11 and 12</b></td><td>Mon to Sat</td><td>7 to 9 am</td><td><b>Rs 2,400</b></td></tr>
+<tr><td><b>Board crash course</b></td><td>Daily, 3 months</td><td>Flexible</td><td><b>Rs 3,000</b></td></tr>
 </table>
 
-<h2 id="contact">Come and see</h2>
-<div class="card">
-  <h3>Timing</h3>
-  <p>Morning 7:00 to 10:00, evening 4:00 to 8:00. Sunday closed.</p>
-  <p style="margin-top:10px"><b>Phone:</b> +91 90000 00000 &nbsp;·&nbsp; <b>Address:</b> near the bus stand, your city</p>
-  <p style="margin-top:14px"><a class="cta" href="https://wa.me/+919000000000">WhatsApp us</a></p>
+<div class="two" style="margin-top:52px">
+  <div class="rv">
+    <h2 class="sec">In a parent's words</h2>
+    <p class="quote">"Beta maths me 52 se 81 pe aa gaya. Sabse badi cheez ye thi ki sir ne har hafte
+    call karke bataya ki kahan atak raha hai. Humein pata tha paisa kahan ja raha hai."
+    <small>Parent, Class 10 batch</small></p>
+  </div>
+  <div class="rv">
+    <h2 class="sec" id="faq">Questions parents ask</h2>
+    <div class="faq">
+      <div class="faq-item"><div class="faq-q">Demo class ka paisa lagta hai?</div>
+        <div class="faq-a">Nahi. Ek class free hai, poora din nahi. Pasand aaye to admission, warna koi baat nahi.</div></div>
+      <div class="faq-item"><div class="faq-q">Fee kaise deni hoti hai?</div>
+        <div class="faq-a">Mahine ke pehle saptah me, UPI ya cash. Receipt WhatsApp pe milti hai.</div></div>
+      <div class="faq-item"><div class="faq-q">Class miss ho gayi to?</div>
+        <div class="faq-a">Sunday catch-up class, free. Do class lagatar miss ho to hum call karte hain.</div></div>
+    </div>
+  </div>
 </div>
 
-<footer>Sample built to show the layout, speed and mobile view. Your content goes here.</footer>
-</main></body></html>
+<div class="cta-band rv">
+  <h2>A free demo class, this week</h2>
+  <p>Come, sit through one class, then decide. Nothing to pay today.</p>
+  <a class="btn" href="https://wa.me/919000000000">WhatsApp to pick a time</a>
+</div>
+<footer><span>Sharma Classes, near the bus stand</span><span>Sample layout by Rajwinder</span></footer>
+</main>
+<div class="sticky">
+  <a class="btn ghost" href="tel:+919000000000">Call</a>
+  <a class="btn" href="https://wa.me/919000000000">Free demo</a>
+</div>
+<script>const io = new IntersectionObserver((es) => es.forEach((e) => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: 0.16 });
+document.querySelectorAll('.rv').forEach((el) => io.observe(el));
+
+document.querySelectorAll('[data-count]').forEach((el) => {
+  const end = Number(el.dataset.count);
+  const io2 = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    let t0 = null;
+    const step = (ts) => {
+      if (!t0) t0 = ts;
+      const p = Math.min((ts - t0) / 1100, 1);
+      el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))) + (el.dataset.suffix || '');
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+    io2.disconnect();
+  }), { threshold: 0.4 });
+  io2.observe(el);
+});
+
+document.querySelectorAll('.faq-q').forEach((q) => {
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const open = item.classList.contains('open');
+    item.parentElement.querySelectorAll('.faq-item').forEach((i) => i.classList.remove('open'));
+    if (!open) item.classList.add('open');
+  });
+});</script>
