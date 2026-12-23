@@ -1,44 +1,79 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8">
+<!doctype html><html lang="en" data-theme="sunset"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Owner console — AIThinking AI</title>
 <style>
-:root{--bg:#0b0c10;--card:#12141b;--line:#22252d;--ink:#eeede8;--dim:#8b909b;--accent:#ff5630;--accent2:#ff9c42;--ok:#4ade80;--bad:#ff6b5a}
+:root{
+  --bg:#0b0c10; --bg2:#0e1016; --card:#12141b; --line:#22252d; --ink:#eeede8; --dim:#8b909b;
+  --a:#ff5630; --b:#ff9c42; --ok:#4ade80; --bad:#ff6b5a; --glow:0 0 0 rgba(0,0,0,0);
+}
+[data-theme="ocean"]{ --bg:#070d14; --bg2:#0a1220; --card:#0d1723; --line:#1b2a3a; --ink:#e8f1f8; --dim:#7e93a8; --a:#2196f3; --b:#22d3ee; --ok:#34d399; --glow:0 0 26px rgba(34,211,238,.13)}
+[data-theme="forest"]{ --bg:#080d0a; --bg2:#0b120d; --card:#0f1712; --line:#1e2c22; --ink:#e9f3ec; --dim:#7f9788; --a:#22c55e; --b:#a3e635; --ok:#4ade80; --glow:0 0 26px rgba(163,230,53,.12)}
+[data-theme="violet"]{ --bg:#0a0812; --bg2:#0f0b1a; --card:#140f22; --line:#261c3a; --ink:#efe9fb; --dim:#9689b3; --a:#a855f7; --b:#f472b6; --ok:#4ade80; --glow:0 0 26px rgba(168,85,247,.15)}
+[data-theme="rose"]{ --bg:#100a0c; --bg2:#170d11; --card:#1d1116; --line:#33202a; --ink:#fdeef2; --dim:#b08e9b; --a:#f43f5e; --b:#fb923c; --ok:#4ade80; --glow:0 0 26px rgba(244,63,94,.15)}
+[data-theme="amber"]{ --bg:#0d0a05; --bg2:#141008; --card:#1a1409; --line:#2f2611; --ink:#fdf6e3; --dim:#b3a279; --a:#f59e0b; --b:#fbbf24; --ok:#4ade80; --glow:0 0 26px rgba(245,158,11,.14)}
+[data-theme="mono"]{ --bg:#0a0b0d; --bg2:#0d0f12; --card:#111318; --line:#242830; --ink:#eceef2; --dim:#8b909b; --a:#e2e8f0; --b:#94a3b8; --ok:#4ade80; --glow:0 0 0 rgba(0,0,0,0)}
+
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
-main{max-width:900px;margin:0 auto;padding:30px 18px 100px}
-h1{font-size:25px;letter-spacing:-.02em;margin:0 0 4px}
-h2{font-size:14px;margin:26px 0 10px;color:var(--dim);font-weight:600;text-transform:uppercase;letter-spacing:.06em}
-.dim{color:var(--dim);font-size:13.5px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
-label{display:block;font-size:12.5px;color:var(--dim);margin:12px 0 5px;text-transform:uppercase;letter-spacing:.05em}
-input[type=password],input[type=number],input[type=text]{width:100%;background:#0f1116;border:1px solid var(--line);border-radius:8px;color:var(--ink);padding:10px 12px;font-size:14px;font-family:inherit}
-button{background:var(--accent);border:0;color:#0b0c10;border-radius:8px;padding:10px 16px;font-size:13.5px;font-weight:800;cursor:pointer}
-button.ghost{background:#1a1d25;color:var(--ink);border:1px solid var(--line)}
-button.small{padding:5px 10px;font-size:12px}
-button:disabled{opacity:.45;cursor:not-allowed}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(128px,1fr));gap:10px}
-.kpi{background:#0f1116;border:1px solid var(--line);border-radius:10px;padding:12px}
-.kpi b{display:block;font-size:20px;letter-spacing:-.02em}
-.kpi span{font-size:11.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
-th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
-th{color:var(--dim);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.05em}
-.slider{display:flex;align-items:center;gap:14px}
-input[type=range]{flex:1;accent-color:var(--accent);height:26px}
-.big{font-size:26px;font-weight:800;letter-spacing:-.02em;min-width:74px}
-.msg{margin-top:12px;padding:10px 13px;border-radius:9px;font-size:13px;display:none}
+html,body{margin:0}
+body{background:
+   radial-gradient(900px 420px at 8% -8%, color-mix(in srgb, var(--a) 16%, transparent), transparent 70%),
+   radial-gradient(700px 380px at 100% 0%, color-mix(in srgb, var(--b) 12%, transparent), transparent 70%),
+   var(--bg);
+  color:var(--ink);font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+main{max-width:960px;margin:0 auto;padding:26px 18px 110px}
+h1{font-size:26px;letter-spacing:-.03em;margin:0}
+.sub{color:var(--dim);font-size:13.5px;margin:4px 0 0}
+h2{font-size:13px;margin:26px 0 10px;color:var(--dim);font-weight:700;text-transform:uppercase;letter-spacing:.08em}
+.card{background:linear-gradient(180deg, color-mix(in srgb, var(--card) 92%, white 8%), var(--card));
+  border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:var(--glow)}
+label{display:block;font-size:12px;color:var(--dim);margin:12px 0 5px;text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+input,select{width:100%;background:var(--bg2);border:1px solid var(--line);border-radius:10px;color:var(--ink);padding:11px 12px;font-size:14px;font-family:inherit}
+input:focus,select:focus{outline:2px solid color-mix(in srgb, var(--a) 45%, transparent);border-color:var(--a)}
+button{background:linear-gradient(135deg, var(--a), var(--b));border:0;color:#08090c;border-radius:11px;padding:11px 18px;font-size:13.5px;font-weight:800;cursor:pointer;transition:transform .12s ease, filter .12s ease}
+button:hover{transform:translateY(-1px);filter:brightness(1.08)}
+button:active{transform:translateY(0)}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+button.ok{background:linear-gradient(135deg, var(--ok), #16a34a);color:#04120a}
+button.small{padding:6px 12px;font-size:12px;border-radius:9px}
+button:disabled{opacity:.4;cursor:not-allowed;transform:none;filter:none}
+.themes{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chip{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);cursor:pointer;padding:0;transition:transform .12s ease,border-color .12s ease}
+.chip:hover{transform:scale(1.12)}
+.chip[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 3px color-mix(in srgb, var(--a) 30%, transparent)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.kpi{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:14px;position:relative;overflow:hidden}
+.kpi::after{content:"";position:absolute;inset:0 auto 0 0;width:3px;background:linear-gradient(180deg,var(--a),var(--b));opacity:.9}
+.kpi b{display:block;font-size:22px;letter-spacing:-.03em}
+.kpi span{font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.07em;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+th,td{text-align:left;padding:9px 7px;border-bottom:1px solid var(--line);vertical-align:middle}
+th{color:var(--dim);font-weight:700;font-size:10.5px;text-transform:uppercase;letter-spacing:.07em}
+tbody tr:hover{background:color-mix(in srgb, var(--a) 6%, transparent)}
+.slider{display:flex;align-items:center;gap:16px}
+input[type=range]{flex:1;accent-color:var(--a);height:28px;background:transparent;border:0;padding:0}
+.big{font-size:27px;font-weight:800;letter-spacing:-.03em;min-width:76px;background:linear-gradient(135deg,var(--a),var(--b));-webkit-background-clip:text;background-clip:text;color:transparent}
+.msg{margin-top:12px;padding:11px 14px;border-radius:11px;font-size:13px;display:none;font-weight:600}
 .msg.show{display:block}
-.msg.err{background:#2a1310;border:1px solid #6b2a1e;color:#ffb4a2}
-.msg.good{background:#0f2a1e;border:1px solid #1c5a3c;color:var(--ok)}
+.msg.err{background:color-mix(in srgb, var(--bad) 14%, transparent);border:1px solid color-mix(in srgb, var(--bad) 40%, transparent);color:#ffc9c0}
+.msg.good{background:color-mix(in srgb, var(--ok) 14%, transparent);border:1px solid color-mix(in srgb, var(--ok) 40%, transparent);color:#c3f7d8}
 .hidden{display:none}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.tag{font-size:11px;padding:2px 7px;border-radius:99px;border:1px solid var(--line);color:var(--dim)}
-.tag.shared{color:var(--accent2);border-color:#6b3a18}
-input.w{width:76px}
+.tag{font-size:11px;padding:3px 9px;border-radius:99px;border:1px solid var(--line);color:var(--dim);font-weight:700;white-space:nowrap}
+.tag.ready{color:#04120a;background:linear-gradient(135deg,var(--ok),#22c55e);border:0}
+.tag.near{color:var(--b);border-color:color-mix(in srgb, var(--b) 45%, transparent)}
+input.w{width:74px}
+input[type=checkbox]{width:16px;height:16px;accent-color:var(--ok)}
+.head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
 </style></head><body><main>
-<h1>Owner console</h1>
-<p class="dim">Everything below is computed in the database from real rows. Nothing here is a mock.</p>
+
+<div class="head">
+  <div>
+    <h1>Owner console</h1>
+    <p class="sub">Two wallets, real numbers, one-click payouts. Nothing here is a mock.</p>
+  </div>
+  <div class="themes" id="themes"></div>
+</div>
 
 <div class="card" style="margin-top:16px">
   <label for="pass">Passphrase</label>
@@ -46,26 +81,45 @@ input.w{width:76px}
   <div class="row" style="margin-top:12px">
     <button id="unlock">Unlock</button>
     <button class="ghost" id="init">Set passphrase (first time)</button>
-    <span class="dim" id="state"></span>
+    <span class="sub" id="state"></span>
   </div>
   <div class="msg" id="msg"></div>
 </div>
 
 <section id="panel" class="hidden">
+
   <h2>Two wallets</h2>
   <div class="kpis">
-    <div class="kpi" style="border-color:#6b3a18"><b id="w-user" style="color:#ff9c42">$0</b><span>user wallet (payouts)</span></div>
-    <div class="kpi" style="border-color:#1c5a3c"><b id="w-mine" style="color:#4ade80">$0</b><span>my wallet (mine)</span></div>
+    <div class="kpi"><b id="w-user" style="color:var(--b)">$0</b><span>user wallet · payouts</span></div>
+    <div class="kpi"><b id="w-mine" style="color:var(--ok)">$0</b><span>my wallet · mine</span></div>
     <div class="kpi"><b id="w-gross">$0</b><span>total earned</span></div>
     <div class="kpi"><b id="w-paid">$0</b><span>paid out</span></div>
   </div>
-  <p class="dim" style="margin:8px 0 0" id="w-line">loading the split…</p>
+  <p class="sub" id="w-line" style="margin:10px 0 0">…</p>
 
-  <h2>Internal transfer</h2>
+  <h2>Auto payouts</h2>
   <div class="card">
-    <p class="dim" style="margin:0 0 10px">Bookkeeping only, no money moves. Moving out of the user wallet lowers what you can still pay, and it stops at zero.</p>
+    <p class="sub" style="margin:0 0 10px">Only installs with a saved UPI, PayPal or USDT address appear here. Tick some, or release everything at once.</p>
+    <table><thead><tr><th style="width:34px"><input type="checkbox" id="all-ready" title="select all"></th><th>Install</th><th>Amount</th><th>Method + address</th><th>Last seen</th></tr></thead><tbody id="ready"></tbody></table>
+    <div class="row" style="margin-top:14px">
+      <button id="release-selected">Release selected</button>
+      <button class="ok" id="release-all">Release all ready</button>
+      <span class="sub" id="ready-sum"></span>
+    </div>
+    <div class="msg" id="msg6"></div>
+  </div>
+
+  <h2>Users — every install</h2>
+  <div class="card">
+    <table><thead><tr><th>Install</th><th>Seen</th><th>Clicks</th><th>Earned</th><th>Balance</th><th>Status</th><th></th></tr></thead><tbody id="users"></tbody></table>
+    <div class="msg" id="msg3"></div>
+  </div>
+
+  <h2>Internal transfer — bookkeeping only</h2>
+  <div class="card">
+    <p class="sub" style="margin:0 0 10px">This moves numbers between two views, never money, and it never touches a user's balance. Each install's balance is worked out from its own impressions, so a transfer cannot reduce what anybody is owed.</p>
     <div class="row">
-      <select id="t-from" style="flex:1;min-width:160px">
+      <select id="t-from" style="flex:1;min-width:180px">
         <option value="user">User wallet to My wallet</option>
         <option value="owner">My wallet to User wallet</option>
       </select>
@@ -77,23 +131,6 @@ input.w{width:76px}
     <table style="margin-top:12px"><thead><tr><th>#</th><th>Direction</th><th>Amount</th><th>Note</th><th>When</th></tr></thead><tbody id="transfers"></tbody></table>
   </div>
 
-  <h2>Users — one row per install</h2>
-  <div class="card">
-    <p class="dim" style="margin:0 0 8px">Seen = cards shown, Earned = their 10%, Balance = unpaid, Held = a request waiting for you.</p>
-    <table><thead><tr><th>Install</th><th>Seen</th><th>Clicks</th><th>Earned</th><th>Balance</th><th>Thr</th><th>Status</th><th></th></tr></thead><tbody id="users"></tbody></table>
-    <div class="msg" id="msg3"></div>
-  </div>
-
-  <h2>Last 30 days</h2>
-  <div class="kpis">
-    <div class="kpi"><b id="k-imp">0</b><span>impressions</span></div>
-    <div class="kpi"><b id="k-clk">0</b><span>clicks</span></div>
-    <div class="kpi"><b id="k-ins">0</b><span>installs</span></div>
-    <div class="kpi"><b id="k-gross">$0</b><span>gross</span></div>
-    <div class="kpi"><b id="k-owed">$0</b><span>owed to users</span></div>
-    <div class="kpi"><b id="k-keep">$0</b><span>yours</span></div>
-  </div>
-
   <h2>The two dials</h2>
   <div class="card">
     <label for="share">User share (hard ceiling 10%)</label>
@@ -101,20 +138,25 @@ input.w{width:76px}
       <input id="share" type="range" min="0" max="10" step="0.5" value="10">
       <span class="big" id="share-v">10%</span>
     </div>
-    <p class="dim" style="margin:6px 0 0">Applies to direct sponsor cards only. Third-party networks are never shared.</p>
+    <p class="sub" style="margin:6px 0 0">Applies to direct sponsor cards only. Third-party networks are never shared.</p>
 
-    <label style="margin-top:16px">Card weights (0 removes a card from rotation)</label>
+    <label style="margin-top:18px">Card weights (0 removes a card)</label>
     <table><thead><tr><th>Card</th><th>Network</th><th>Seen</th><th>Gross</th><th>Weight</th></tr></thead><tbody id="cards"></tbody></table>
 
-    <div class="row" style="margin-top:14px">
+    <div class="row" style="margin-top:16px">
       <button id="save">Save dials</button>
-      <label class="tag" style="margin:0;text-transform:none;letter-spacing:0"><input type="checkbox" id="paused" style="width:auto;margin-right:6px">Pause all cards</label>
+      <label class="tag" style="margin:0;text-transform:none;letter-spacing:0;cursor:pointer"><input type="checkbox" id="paused" style="margin-right:7px">Pause all cards</label>
     </div>
     <div class="msg" id="msg2"></div>
   </div>
 
-  <h2>Payout requests</h2>
-  <div class="card"><table><thead><tr><th>#</th><th>Install</th><th>Amount</th><th>Method</th><th>Address</th><th></th></tr></thead><tbody id="payouts"></tbody></table></div>
+  <h2>Last 30 days</h2>
+  <div class="kpis">
+    <div class="kpi"><b id="k-imp">0</b><span>impressions</span></div>
+    <div class="kpi"><b id="k-clk">0</b><span>clicks</span></div>
+    <div class="kpi"><b id="k-ins">0</b><span>installs</span></div>
+    <div class="kpi"><b id="k-keep">$0</b><span>yours (30d)</span></div>
+  </div>
 
   <h2>Daily</h2>
   <div class="card"><table><thead><tr><th>Day</th><th>Impressions</th><th>Clicks</th><th>Gross</th></tr></thead><tbody id="days"></tbody></table></div>
@@ -137,6 +179,28 @@ const rpc = async (fn, body) => {
 };
 const pass = () => sessionStorage.getItem("aithinking_admin_pass") || "";
 
+const THEMES = [
+  ["sunset", "#ff5630", "#ff9c42"], ["ocean", "#2196f3", "#22d3ee"], ["forest", "#22c55e", "#a3e635"],
+  ["violet", "#a855f7", "#f472b6"], ["rose", "#f43f5e", "#fb923c"], ["amber", "#f59e0b", "#fbbf24"],
+  ["mono", "#e2e8f0", "#94a3b8"],
+];
+
+function paintThemes() {
+  $("themes").innerHTML = THEMES.map(([name, a, b]) =>
+    `<button class="chip" data-theme-pick="${name}" aria-pressed="${document.documentElement.dataset.theme === name}"
+       style="background:linear-gradient(135deg,${a},${b})" title="${name}"></button>`).join("");
+}
+function setTheme(name) {
+  document.documentElement.dataset.theme = name;
+  localStorage.setItem("aithinking_theme", name);
+  paintThemes();
+}
+setTheme(localStorage.getItem("aithinking_theme") || "sunset");
+$("themes").onclick = (e) => { const t = e.target.dataset.themePick; if (t) setTheme(t); };
+
+let weights = {};
+let readyRows = [];
+
 $("init").onclick = async () => {
   const p = $("pass").value;
   if (p.length < 10) return say("msg", "Use at least 10 characters.", "err");
@@ -148,52 +212,13 @@ $("init").onclick = async () => {
     load();
   } catch (e) { say("msg", e.message, "err"); }
 };
-
 $("unlock").onclick = () => {
   const p = $("pass").value;
   if (!p) return say("msg", "Type the passphrase.", "err");
   sessionStorage.setItem("aithinking_admin_pass", p);
   load();
 };
-
-let weights = {};
-
-function render(d) {
-  if (!d.ok) { $("panel").classList.add("hidden"); return say("msg", "Wrong passphrase.", "err"); }
-  $("state").textContent = "unlocked";
-  say("msg", "", "good"); $("msg").className = "msg";
-  $("panel").classList.remove("hidden");
-  $("k-imp").textContent = d.impressions; $("k-clk").textContent = d.clicks;
-  $("k-ins").textContent = d.install_count;
-  $("k-gross").textContent = money(d.gross_usd);
-  $("k-owed").textContent = money(d.owed_usd);
-  $("k-keep").textContent = money(d.keep_usd);
-
-  const s = d.settings || {};
-  $("share").value = s.share_pct ?? 10;
-  $("share-v").textContent = ($("share").value) + "%";
-  $("paused").checked = !!s.paused;
-  weights = Object.assign({}, s.weights || {});
-
-  $("cards").innerHTML = (d.by_card || []).map((c) => {
-    const w = weights[c.ad_id] !== undefined ? weights[c.ad_id] : 1;
-    return `<tr>
-      <td>${c.ad_id} ${c.shared ? '<span class="tag shared">shared</span>' : ""}</td>
-      <td class="dim">${c.provider_id}</td>
-      <td>${c.impressions}</td>
-      <td>${money(c.gross)}</td>
-      <td><input class="w" type="number" min="0" max="20" value="${w}" data-id="${c.ad_id}"></td>
-    </tr>`;
-  }).join("") || `<tr><td colspan="5" class="dim">No impressions yet.</td></tr>`;
-
-  $("payouts").innerHTML = (d.payouts || []).map((p) => `<tr>
-      <td>${p.id}</td><td class="dim">${String(p.install_id).slice(0, 10)}…</td><td>${money(p.amount_usd)}</td>
-      <td>${p.method}</td><td class="dim" style="max-width:190px;overflow:hidden;text-overflow:ellipsis">${p.address}</td>
-      <td class="row"><button class="small" data-paid="${p.id}">Paid</button><button class="small ghost" data-reject="${p.id}">Reject</button></td>
-    </tr>`).join("") || `<tr><td colspan="6" class="dim">No requests waiting.</td></tr>`;
-
-  $("days").innerHTML = (d.by_day || []).map((r) => `<tr><td>${r.day}</td><td>${r.impressions}</td><td>${r.clicks}</td><td>${money(r.gross)}</td></tr>`).join("") || `<tr><td colspan="4" class="dim">Nothing yet.</td></tr>`;
-}
+$("pass").addEventListener("keydown", (e) => { if (e.key === "Enter") $("unlock").click(); });
 
 async function loadWallet() {
   try {
@@ -203,57 +228,128 @@ async function loadWallet() {
     $("w-mine").textContent = money(w.my_wallet_usd);
     $("w-gross").textContent = money(w.gross_usd);
     $("w-paid").textContent = money(w.paid_out_usd);
-    $("w-line").textContent =
-      "sponsor cards " + money(w.sponsor_gross_usd) +
-      " | network cards " + money(w.network_gross_usd) +
-      " | 10% pool " + money(w.user_pool_usd) +
-      " | moved to me " + money(w.moved_to_owner_usd) +
-      " | moved to users " + money(w.moved_to_user_usd);
+    $("w-line").textContent = "sponsor cards " + money(w.sponsor_gross_usd)
+      + " · network cards " + money(w.network_gross_usd)
+      + " · 10% pool " + money(w.user_pool_usd)
+      + " · moved to me " + money(w.moved_to_owner_usd)
+      + " · moved to users " + money(w.moved_to_user_usd);
     $("transfers").innerHTML = (w.transfers || []).map((t) => `<tr>
-        <td>${t.id}</td>
-        <td>${t.from_bucket === "user" ? "user to me" : "me to user"}</td>
-        <td>${money(t.amount_usd)}</td>
-        <td class="dim">${t.note || "-"}</td>
-        <td class="dim">${(t.created_at || "").slice(0, 10)}</td>
-      </tr>`).join("") || `<tr><td colspan="5" class="dim">No transfers yet.</td></tr>`;
+        <td>${t.id}</td><td>${t.from_bucket === "user" ? "user to me" : "me to user"}</td>
+        <td>${money(t.amount_usd)}</td><td class="sub">${t.note || "-"}</td>
+        <td class="sub">${(t.created_at || "").slice(0, 10)}</td></tr>`).join("")
+      || `<tr><td colspan="5" class="sub">No transfers yet.</td></tr>`;
   } catch (e) { say("msg4", e.message, "err"); }
 }
 
+function paintReady(installs) {
+  readyRows = (installs || []).filter((u) => u.request_id);
+  $("ready").innerHTML = readyRows.map((u) => `<tr>
+      <td><input type="checkbox" class="pick" data-id="${u.request_id}"></td>
+      <td><b>${u.short_id}</b></td>
+      <td><b>${money(u.balance_usd)}</b></td>
+      <td class="sub">${u.request_method} · ${u.request_address || "-"}</td>
+      <td class="sub">${(u.last_seen || "").slice(0, 10)}</td>
+    </tr>`).join("") || `<tr><td colspan="5" class="sub">Nothing waiting. A user must request from /claim/ first.</td></tr>`;
+  const total = readyRows.reduce((s, u) => s + Number(u.balance_usd || 0), 0);
+  $("ready-sum").textContent = readyRows.length ? readyRows.length + " ready · " + money(total) : "";
+  $("release-all").disabled = readyRows.length === 0;
+  $("release-selected").disabled = true;
+  $("all-ready").checked = false;
+}
+
+$("ready").onchange = () => {
+  const picks = [...document.querySelectorAll("#ready .pick:checked")];
+  $("release-selected").disabled = picks.length === 0;
+  $("all-ready").checked = picks.length > 0 && picks.length === readyRows.length;
+};
+$("all-ready").onchange = (e) => {
+  document.querySelectorAll("#ready .pick").forEach((c) => { c.checked = e.target.checked; });
+  $("release-selected").disabled = !e.target.checked;
+};
+
+async function doRelease(ids) {
+  const label = ids ? ids.length + " payout(s)" : "every ready payout";
+  if (!confirm("Mark " + label + " as sent? Only press after the money has left your account.")) return;
+  try {
+    const d = await rpc("admin_release", { p_pass: pass(), p_ids: ids });
+    say("msg6", d.ok ? "Released " + d.released + " payout(s), " + money(d.total_usd) + " total." : d.error, d.ok ? "good" : "err");
+    load();
+  } catch (e) { say("msg6", e.message, "err"); }
+}
+$("release-selected").onclick = () => doRelease([...document.querySelectorAll("#ready .pick:checked")].map((c) => Number(c.dataset.id)));
+$("release-all").onclick = () => doRelease(null);
+
 async function loadUsers() {
   try {
-    const d = await rpc("admin_installs", { p_pass: pass(), p_days: 30 });
+    const d = await rpc("admin_installs", { p_pass: pass(), p_days: 3650 });
     if (!d.ok) return;
-
+    paintReady(d.installs);
     $("users").innerHTML = (d.installs || []).map((u) => {
       const status = u.request_id
-        ? `<span class="tag" style="color:#4ade80;border-color:#1c5a3c">waiting for release</span>`
+        ? `<span class="tag ready">ready to release</span>`
         : u.reached
-          ? `<span class="tag" style="color:#ff9c42;border-color:#6b3a18">reached, no address yet</span>`
+          ? `<span class="tag near">reached, no address</span>`
           : `<span class="tag">below threshold</span>`;
       const button = u.request_id
         ? `<button class="small" data-release="${u.request_id}">Release</button>`
         : `<button class="small ghost" disabled>—</button>`;
-      const detail = u.request_address
-        ? `<div class="dim" style="font-size:11.5px">${u.request_method}: ${u.request_address}</div>`
-        : "";
-      return `<tr>
-        <td><b>${u.short_id}</b>${detail}</td>
-        <td>${u.impressions}</td>
-        <td>${u.clicks}</td>
-        <td>${money(u.earned_usd)}</td>
-        <td><b>${money(u.balance_usd)}</b></td>
-        <td class="dim">${money(u.threshold_usd)}</td>
-        <td>${status}</td>
-        <td>${button}</td>
-      </tr>`;
-    }).join("") || `<tr><td colspan="8" class="dim">No installs have reported yet.</td></tr>`;
+      const note = u.request_address ? `<div class="sub" style="font-size:11.5px">${u.request_method}: ${u.request_address}</div>` : "";
+      return `<tr><td><b>${u.short_id}</b>${note}</td><td>${u.impressions}</td><td>${u.clicks}</td>
+        <td>${money(u.earned_usd)}</td><td><b>${money(u.balance_usd)}</b></td><td>${status}</td><td>${button}</td></tr>`;
+    }).join("") || `<tr><td colspan="7" class="sub">No installs have reported yet.</td></tr>`;
   } catch (e) { say("msg3", e.message, "err"); }
+}
+
+$("users").onclick = (ev) => {
+  const id = ev.target.dataset.release;
+  if (id) doRelease([Number(id)]);
+};
+
+$("t-go").onclick = async () => {
+  const from = $("t-from").value;
+  const to = from === "user" ? "owner" : "user";
+  const amount = Number($("t-amount").value);
+  if (!(amount > 0)) return say("msg4", "Enter an amount.", "err");
+  try {
+    const d = await rpc("admin_transfer", { p_pass: pass(), p_from: from, p_to: to, p_amount: amount, p_note: $("t-note").value.trim() || null });
+    if (!d.ok) return say("msg4", d.error + (d.available_usd !== undefined ? " (available " + money(d.available_usd) + ")" : ""), "err");
+    say("msg4", "Moved " + money(amount) + " in the books.", "good");
+    $("t-amount").value = ""; $("t-note").value = "";
+    loadWallet();
+  } catch (e) { say("msg4", e.message, "err"); }
+};
+
+function render(d) {
+  if (!d.ok) { $("panel").classList.add("hidden"); return say("msg", "Wrong passphrase.", "err"); }
+  $("state").textContent = "unlocked";
+  $("msg").className = "msg";
+  $("panel").classList.remove("hidden");
+  $("k-imp").textContent = d.impressions; $("k-clk").textContent = d.clicks;
+  $("k-ins").textContent = d.install_count; $("k-keep").textContent = money(d.keep_usd);
+
+  const s = d.settings || {};
+  $("share").value = s.share_pct ?? 10;
+  $("share-v").textContent = $("share").value + "%";
+  $("paused").checked = !!s.paused;
+  weights = Object.assign({}, s.weights || {});
+
+  $("cards").innerHTML = (d.by_card || []).map((c) => {
+    const w = weights[c.ad_id] !== undefined ? weights[c.ad_id] : 1;
+    return `<tr><td>${c.ad_id} ${c.shared ? '<span class="tag near">shared</span>' : ""}</td>
+      <td class="sub">${c.provider_id}</td><td>${c.impressions}</td><td>${money(c.gross)}</td>
+      <td><input class="w" type="number" min="0" max="20" value="${w}" data-id="${c.ad_id}"></td></tr>`;
+  }).join("") || `<tr><td colspan="5" class="sub">No impressions yet.</td></tr>`;
+
+  $("days").innerHTML = (d.by_day || []).map((r) => `<tr><td>${r.day}</td><td>${r.impressions}</td><td>${r.clicks}</td><td>${money(r.gross)}</td></tr>`).join("")
+    || `<tr><td colspan="4" class="sub">Nothing yet.</td></tr>`;
 }
 
 async function load() {
   if (!pass()) return say("msg", "Type the passphrase first.", "err");
-  try { render(await rpc("admin_stats", { p_pass: pass(), p_days: 30 })); loadWallet(); loadUsers(); }
-  catch (e) { say("msg", e.message, "err"); }
+  try {
+    render(await rpc("admin_stats", { p_pass: pass(), p_days: 30 }));
+    loadWallet(); loadUsers();
+  } catch (e) { say("msg", e.message, "err"); }
 }
 
 $("share").oninput = () => { $("share-v").textContent = $("share").value + "%"; };
@@ -266,47 +362,11 @@ $("save").onclick = async () => {
   try {
     const d = await rpc("admin_set", { p_pass: pass(), p_share_pct: Number($("share").value), p_weights: weights, p_paused: $("paused").checked });
     if (!d.ok) return say("msg2", d.error, "err");
-    say("msg2", "Saved. Live cards pick this up on their next refresh.", "good");
+    say("msg2", "Saved. Live panels pick this up within ten minutes.", "good");
     load();
   } catch (e) { say("msg2", e.message, "err"); }
 };
 
-$("payouts").onclick = async (ev) => {
-  const paid = ev.target.dataset.paid, rej = ev.target.dataset.reject;
-  if (!paid && !rej) return;
-  try {
-    const d = await rpc("admin_mark_paid", { p_pass: pass(), p_id: Number(paid || rej), p_status: paid ? "paid" : "rejected" });
-    say("msg2", d.ok ? "Updated. Send the money, then this stays recorded." : d.error, d.ok ? "good" : "err");
-    load();
-  } catch (e) { say("msg2", e.message, "err"); }
-};
-
-$("t-go").onclick = async () => {
-  const from = $("t-from").value;
-  const to = from === "user" ? "owner" : "user";
-  const amount = Number($("t-amount").value);
-  if (!(amount > 0)) return say("msg4", "Enter an amount.", "err");
-  try {
-    const d = await rpc("admin_transfer", { p_pass: pass(), p_from: from, p_to: to, p_amount: amount, p_note: $("t-note").value.trim() || null });
-    if (!d.ok) return say("msg4", d.error + (d.available_usd !== undefined ? " (available " + money(d.available_usd) + ")" : ""), "err");
-    say("msg4", "Moved " + money(amount) + ".", "good");
-    $("t-amount").value = ""; $("t-note").value = "";
-    loadWallet();
-  } catch (e) { say("msg4", e.message, "err"); }
-};
-
-$("users").onclick = async (ev) => {
-  const id = ev.target.dataset.release;
-  if (!id) return;
-  if (!confirm("Mark this payout as sent? Only press after the money has left your account.")) return;
-  try {
-    const d = await rpc("admin_mark_paid", { p_pass: pass(), p_id: Number(id), p_status: "paid" });
-    say("msg3", d.ok ? "Marked paid. The user's balance dropped by that amount." : d.error, d.ok ? "good" : "err");
-    load();
-  } catch (e) { say("msg3", e.message, "err"); }
-};
-
-$("pass").addEventListener("keydown", (e) => { if (e.key === "Enter") $("unlock").click(); });
 if (pass()) { $("pass").value = pass(); load(); }
 </script>
 </body></html>
