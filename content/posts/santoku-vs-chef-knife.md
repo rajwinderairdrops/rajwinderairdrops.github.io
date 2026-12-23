@@ -1,6 +1,6 @@
 ---
 title: "Santoku vs Chef's Knife: Which One Belongs in Your Kitchen"
-description: "The santoku is not a smaller chef's knife. What the profile does differently, who each one suits, and why most kitchens end up with both."
+description: "Santoku vs chef knife: The santoku is not a smaller chef's knife. What the profile does differently, who each one suits, and why most kitchens end up with both."
 slug: "santoku-vs-chef-knife"
 primary_keyword: "santoku vs chef knife"
 category: "buying-guides"

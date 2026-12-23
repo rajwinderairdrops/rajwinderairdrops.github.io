@@ -1,6 +1,6 @@
 ---
 title: "Why Food Sticks to Stainless Steel Pans: The Test"
-description: "Stainless has no seasoning to blame, so sticking is pure technique. Preheating, the bead test, fat, and the mistakes that cause 90% of it."
+description: "Food sticks to stainless steel pan: Stainless has no seasoning to blame, so sticking is pure technique."
 slug: "why-food-sticks-to-stainless-steel"
 primary_keyword: "food sticks to stainless steel pan"
 category: "stainless-steel"

@@ -1,6 +1,6 @@
 ---
 title: "Strip and Reseason Cast Iron: Lye or Electrolysis?"
-description: "Four ways to take cast iron back to bare metal, honestly compared for effort, safety, and risk — plus how to know if you need to."
+description: "Strip and reseason cast iron: Four ways to take cast iron back to bare metal, honestly compared for effort, safety, and risk — plus how to know if you need to."
 slug: "how-to-strip-and-reseason-cast-iron"
 primary_keyword: "strip and reseason cast iron"
 category: "cast-iron"

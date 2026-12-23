@@ -1,6 +1,6 @@
 ---
 title: "How to Cook Steak in Cast Iron (The Only Method You Need)"
-description: "Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it."
+description: "How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it."
 slug: "how-to-cook-steak-in-cast-iron"
 primary_keyword: "how to cook steak in cast iron"
 category: "cast-iron"

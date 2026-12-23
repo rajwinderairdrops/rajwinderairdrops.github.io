@@ -1,6 +1,6 @@
 ---
 title: "Chef Knife Length Guide: 15cm, 20cm or 25cm?"
-description: "Blade length changes balance, control and how much you can cut at once. How to choose a chef knife size for your hand, board and cooking."
+description: "Chef knife length: Blade length changes balance, control and how much you can cut at once. How to choose a chef knife size for your hand, board and cooking."
 slug: "chef-knife-length-guide"
 primary_keyword: "chef knife length"
 category: "knives"

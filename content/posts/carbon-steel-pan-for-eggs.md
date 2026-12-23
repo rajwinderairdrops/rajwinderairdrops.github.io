@@ -1,6 +1,6 @@
 ---
 title: "Carbon Steel Pan for Eggs: Building a Non-Stick Surface"
-description: "Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong. How to build the layer and cook them cleanly."
+description: "Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong."
 slug: "carbon-steel-pan-for-eggs"
 primary_keyword: "carbon steel pan for eggs"
 category: "carbon-steel"
@@ -183,3 +183,5 @@ A carbon steel pan used daily for eggs becomes genuinely slick in two to four we
 If you cook eggs twice a week, that timeline stretches. If you cook them daily, it compresses. Seasoning is cumulative, and eggs are one of the best things to build it with because they are quick, fatty and frequent.
 
 If eggs still stick after all of this, [how to make a cast iron pan non-stick](/how-to-make-a-cast-iron-pan-non-stick/) covers the temperature test in detail.
+
+*Related reading: [How to Blue a Carbon Steel Pan (and Why It Helps)](/how-to-blue-a-carbon-steel-pan/) - Blueing is controlled oxidation that protects carbon steel before seasoning. How to do it on a hob, what temperatures it needs, and what can go wrong.*

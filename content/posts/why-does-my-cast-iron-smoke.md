@@ -1,6 +1,6 @@
 ---
 title: "Why Does My Cast Iron Smoke? Causes and Fixes"
-description: "Smoke from cast iron usually means heat, oil or residue, not a broken pan. What each kind of smoke tells you and how to stop it without ruining the seasoning."
+description: "Why does my cast iron smoke: Smoke from cast iron usually means heat, oil or residue, not a broken pan."
 slug: "why-does-my-cast-iron-smoke"
 primary_keyword: "why does my cast iron smoke"
 category: "cast-iron"

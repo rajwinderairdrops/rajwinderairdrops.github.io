@@ -1,6 +1,6 @@
 ---
 title: "Kitchen Knife Sets: What a Good One Contains and What It Does Not"
-description: "Most knife sets sell you six blades you will never use. The three that matter, the filler to refuse, and how to build the same set for less."
+description: "Kitchen knife set: Most knife sets sell you six blades you will never use. The three that matter, the filler to refuse, and how to build the same set for less."
 slug: "kitchen-knife-set"
 primary_keyword: "kitchen knife set"
 category: "buying-guides"

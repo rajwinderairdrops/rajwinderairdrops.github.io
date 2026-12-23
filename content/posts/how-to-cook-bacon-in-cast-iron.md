@@ -1,6 +1,6 @@
 ---
 title: "How to Cook Bacon in Cast Iron Without a Mess"
-description: "Bacon is the best first thing to cook in a new skillet: it seasons the pan and it is hard to ruin. Heat, layout, and what to do with the fat."
+description: "How to cook bacon in cast iron: Bacon is the best first thing to cook in a new skillet: it seasons the pan and it is hard to ruin."
 slug: "how-to-cook-bacon-in-cast-iron"
 primary_keyword: "how to cook bacon in cast iron"
 category: "cast-iron"
@@ -158,3 +158,5 @@ Lean back bacon behaves similarly. Add fat rather than relying on the rasher.
 Bacon is a good first cook because the fat helps the seasoning. But a brand-new pan may still stick at the edges, and a very lean batch can stick in the centre.
 
 If that happens, add a teaspoon of oil before the bacon. After a few batches, the pan will not need it.
+
+*Related reading: [How to Cook Pancakes in Cast Iron Without Sticking](/how-to-cook-pancakes-in-cast-iron/) - Cast iron gives pancakes a crisp edge and even colour. How to preheat, how much fat, and why the first pancake always tells you the pan is wrong.*

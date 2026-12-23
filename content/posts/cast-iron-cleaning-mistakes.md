@@ -1,6 +1,6 @@
 ---
 title: "Cast Iron Cleaning Mistakes That Ruin Seasoning"
-description: "Nine things people do to cast iron that damage the seasoning, why each one fails, and what to do instead. Most take seconds to avoid."
+description: "Cast iron cleaning mistakes: Nine things people do to cast iron that damage the seasoning, why each one fails, and what to do instead."
 slug: "cast-iron-cleaning-mistakes"
 primary_keyword: "cast iron cleaning mistakes"
 category: "care-repair"

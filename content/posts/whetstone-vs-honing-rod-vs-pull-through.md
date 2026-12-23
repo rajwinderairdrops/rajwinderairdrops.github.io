@@ -1,6 +1,6 @@
 ---
 title: "Whetstone vs Honing Rod vs Pull-Through: What Each Does"
-description: "Three tools, three different jobs. What a stone, a rod and a pull-through do to the edge — and which one you actually need first."
+description: "Whetstone vs honing rod: Three tools, three different jobs. What a stone, a rod and a pull-through do to the edge — and which one you actually need first."
 slug: "whetstone-vs-honing-rod-vs-pull-through"
 primary_keyword: "whetstone vs honing rod"
 category: "knives"

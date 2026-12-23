@@ -1,6 +1,6 @@
 ---
 title: "Cutting Board Designs: What Each Shape and Detail Is For"
-description: "Juice grooves, handles, feet, reversible faces, end grain. Which design features earn their place and which are decoration."
+description: "Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain. Which design features earn their place and which are decoration."
 slug: "cutting-board-designs"
 primary_keyword: "cutting board designs"
 category: "buying-guides"

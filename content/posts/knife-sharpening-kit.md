@@ -1,6 +1,6 @@
 ---
 title: "Best Knife Sharpening Kit for Beginners: What to Buy First"
-description: "A kit is not a gadget collection. Three pieces sharpen a knife properly; the rest are optional. What each tool does and what to skip."
+description: "Knife sharpening kit: A kit is not a gadget collection. Three pieces sharpen a knife properly; the rest are optional. What each tool does and what to skip."
 slug: "knife-sharpening-kit"
 primary_keyword: "knife sharpening kit"
 category: "buying-guides"

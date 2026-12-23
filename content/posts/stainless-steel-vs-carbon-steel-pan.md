@@ -1,6 +1,6 @@
 ---
 title: "Stainless Steel vs Carbon Steel Pans: Which Should You Buy?"
-description: "Both are bare metal with no coating, but they behave nothing alike. Heat response, non-stick behaviour, acid tolerance and maintenance compared."
+description: "Stainless steel vs carbon steel pan: Both are bare metal with no coating, but they behave nothing alike."
 slug: "stainless-steel-vs-carbon-steel-pan"
 primary_keyword: "stainless steel vs carbon steel pan"
 category: "buying-guides"
@@ -158,3 +158,5 @@ Neither is better. Stainless is the low-maintenance, acid-proof, do-everything p
 The people who are happiest with their cookware are the ones who stopped looking for one pan that does everything and bought each pan for the job it is good at.
 
 For how these compare with cast iron, see [carbon steel vs cast iron](/carbon-steel-vs-cast-iron/).
+
+*Related reading: [Carbon Steel Pans: Pros and Cons After Living With One](/carbon-steel-pans-pros-and-cons/) - The honest list. What carbon steel does better than cast iron, where it fails, and who should not buy one at all.*

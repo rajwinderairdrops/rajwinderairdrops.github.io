@@ -1,6 +1,6 @@
 ---
 title: "Santoku Knife Uses: What It Does Well and What It Cannot Do"
-description: "The santoku is not a smaller chef's knife. What the flat profile and dropped tip are actually for, and the four jobs it handles badly."
+description: "Santoku knife uses: The santoku is not a smaller chef's knife. What the flat profile and dropped tip are actually for, and the four jobs it handles badly."
 slug: "santoku-knife-uses"
 primary_keyword: "santoku knife uses"
 category: "knives"

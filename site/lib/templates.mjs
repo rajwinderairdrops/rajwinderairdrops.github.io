@@ -88,12 +88,18 @@ export function seoHead({
   }
 
   if (recipe) {
+    // Plain text steps, not HowToStep objects. Google's validator demands an image or video on
+    // every HowToStep, which would mean inventing a photo per step. A list of strings is valid
+    // schema.org and asks for nothing that does not exist.
+    const steps = recipe.steps || [];
     ld.push({
       '@context': 'https://schema.org',
       '@type': 'Recipe',
       name: recipe.name || title,
       description,
-      image: [img],
+      url: `${config.url}${path}`.replace(/\/+$/, '') + '/',
+      mainEntityOfPage: `${config.url}${path}`.replace(/\/+$/, '') + '/',
+      image: [img.startsWith('http') ? img : `${config.url}${img}`],
       author: { '@type': 'Organization', name: author || config.name },
       datePublished: published ? new Date(published).toISOString() : undefined,
       recipeCategory: recipe.category || section,
@@ -105,10 +111,7 @@ export function seoHead({
       recipeYield: recipe.yield,
       suitableForDiet: recipe.diet,
       recipeIngredient: recipe.ingredients || [],
-      recipeInstructions: (recipe.steps || []).map((t) => ({
-        '@type': 'HowToStep',
-        text: t,
-      })),
+      recipeInstructions: steps.map((t) => String(t)),
     });
   }
 
@@ -386,7 +389,7 @@ export function breadcrumbs(items) {
 
 export function postCard(post, { featured = false } = {}) {
   const media = post.image
-    ? `<img src="${esc(post.image)}" ${post.imageSmall ? `srcset="${esc(post.imageSmall)} 640w, ${esc(post.image)} 1200w" sizes="(max-width: 720px) 100vw, 400px"` : ''} width="1200" height="630" alt="" loading="lazy" decoding="async">`
+    ? `<img src="${esc(post.image)}" ${post.imageSmall ? `srcset="${esc(post.imageSmall)} 640w, ${esc(post.image)} 1200w" sizes="(max-width: 720px) 100vw, 400px"` : ''} width="1200" height="630" alt="${esc(post.imageAlt || post.title)}" loading="lazy" decoding="async">`
     : '';
   return `<article class="card${featured ? ' card--featured' : ''} card--${esc(post.categorySlug)}">
   <a class="card__media" href="/${esc(post.slug)}/" tabindex="-1" aria-hidden="true">${media}</a>

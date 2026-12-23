@@ -1,6 +1,6 @@
 ---
 title: "Santoku vs Nakiri: The Vegetable Knife Question"
-description: "Both are flat, tall and Japanese. One can cut meat and one cannot. Why the nakiri is the better vegetable tool and the worse only knife."
+description: "Santoku vs nakiri: Both are flat, tall and Japanese. One can cut meat and one cannot. Why the nakiri is the better vegetable tool and the worse only knife."
 slug: "santoku-vs-nakiri"
 primary_keyword: "santoku vs nakiri"
 category: "knives"

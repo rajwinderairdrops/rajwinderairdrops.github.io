@@ -1,6 +1,6 @@
 ---
 title: "How to Choose a Carbon Steel Pan: A Buying Framework"
-description: "Thickness, handle fixing, pre-seasoning and size compared, as a specification framework rather than a list of invented test scores."
+description: "Best carbon steel pan: Thickness, handle fixing, pre-seasoning and size compared, as a specification framework rather than a list of invented test scores."
 slug: "best-carbon-steel-pan"
 primary_keyword: "best carbon steel pan"
 category: "buying-guides"

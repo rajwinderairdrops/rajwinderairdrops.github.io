@@ -1,6 +1,6 @@
 ---
 title: "Knife Care Instructions: The Routine That Keeps an Edge"
-description: "Daily, weekly and monthly. What to do after every use, what never to do, and how to store a knife so it stays sharp for years."
+description: "Knife care instructions: Daily, weekly and monthly. What to do after every use, what never to do, and how to store a knife so it stays sharp for years."
 slug: "knife-care-instructions"
 primary_keyword: "knife care instructions"
 category: "care-repair"

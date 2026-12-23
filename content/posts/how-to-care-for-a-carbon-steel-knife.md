@@ -1,6 +1,6 @@
 ---
 title: "How to Care for a Carbon Steel Knife (Daily Routine)"
-description: "Carbon steel knives rust, stain and cut better than stainless. A two-minute routine that builds a patina and stops the rust before it starts."
+description: "How to care for a carbon steel knife: Carbon steel knives rust, stain and cut better than stainless."
 slug: "how-to-care-for-a-carbon-steel-knife"
 primary_keyword: "how to care for a carbon steel knife"
 category: "knives"
@@ -171,3 +171,5 @@ A well-kept carbon steel knife after a year has an even dark patina, no rust, a 
 A neglected one has rust spots, a shrunken handle, and a blade that needs twenty minutes on a coarse stone to restore. The difference between the two is about two minutes a week.
 
 Sharpening is the other half of care, and the [complete sharpening guide](/knife-sharpening-complete-guide/) covers the full routine.
+
+*Related reading: [How to Remove Rust From a Knife (and Stop It Coming Back)](/how-to-remove-rust-from-a-knife/) - Surface rust lifts in minutes with household items. Pitting does not. How to tell the difference, treat each properly, and stop the rust returning.*

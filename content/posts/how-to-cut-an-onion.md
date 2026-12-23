@@ -1,6 +1,6 @@
 ---
 title: "How to Cut an Onion Without Crying (And Cut It Right)"
-description: "The cut that stops the tears is the same cut that dices faster. Root intact, sharp knife, and the claw that keeps your fingers."
+description: "How to cut an onion: The cut that stops the tears is the same cut that dices faster. Root intact, sharp knife, and the claw that keeps your fingers."
 slug: "how-to-cut-an-onion"
 primary_keyword: "how to cut an onion"
 category: "knives"

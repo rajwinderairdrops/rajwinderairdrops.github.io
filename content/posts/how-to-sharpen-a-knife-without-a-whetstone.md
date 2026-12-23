@@ -1,6 +1,6 @@
 ---
 title: "How to Sharpen a Knife Without a Whetstone (What Actually Works)"
-description: "A mug, sandpaper, a honing rod, a pull-through, or a professional. Which improvised methods restore an edge and which quietly ruin it."
+description: "How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional."
 slug: "how-to-sharpen-a-knife-without-a-whetstone"
 primary_keyword: "how to sharpen a knife without a whetstone"
 category: "knives"

@@ -1,6 +1,6 @@
 ---
 title: "No-Knead Dutch Oven Bread: Four Ingredients, No Skill"
-description: "The pot traps the steam a home oven vents, which is why this loaf has an open crumb and a dark crust with no kneading and no baking stone."
+description: "Dutch oven bread: The pot traps the steam a home oven vents, which is why this loaf has an open crumb and a dark crust with no kneading and no baking stone."
 slug: "dutch-oven-no-knead-bread"
 primary_keyword: "dutch oven bread"
 category: "cast-iron"
@@ -193,3 +193,5 @@ Bread is best the day it is baked. After that, the crust softens and the crumb s
 Freeze it whole or in slices, well wrapped, on the day it is baked. To revive, sprinkle with water and bake at 180°C (356°F) for 8-10 minutes. The crust comes back surprisingly well.
 
 Never store bread in the fridge — it stales faster at fridge temperature than at room temperature.
+
+*Related reading: [Dutch Oven Pot Roast: The Cut, the Liquid, the Time](/dutch-oven-pot-roast/) - Why chuck beats every other cut, how much liquid a braise actually needs, and the temperature that turns collagen into something you can cut with a spoon.*

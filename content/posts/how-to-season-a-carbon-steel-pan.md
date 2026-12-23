@@ -1,6 +1,6 @@
 ---
 title: "How to Season a Carbon Steel Pan (Oven and Stovetop Methods)"
-description: "A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky."
+description: "How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky."
 slug: "how-to-season-a-carbon-steel-pan"
 primary_keyword: "how to season carbon steel pan"
 category: "carbon-steel"

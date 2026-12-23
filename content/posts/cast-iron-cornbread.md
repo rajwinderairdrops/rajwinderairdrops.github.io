@@ -1,6 +1,6 @@
 ---
 title: "Cast Iron Cornbread: The Preheated-Pan Trick"
-description: "Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it."
+description: "Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it."
 slug: "cast-iron-cornbread"
 primary_keyword: "cast iron cornbread"
 category: "cast-iron"

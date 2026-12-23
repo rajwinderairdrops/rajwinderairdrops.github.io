@@ -1,6 +1,6 @@
 ---
 title: "Honing Rod vs Strop: Two Tools, Two Different Jobs"
-description: "Neither sharpens. One realigns an edge, the other polishes it. Which one your knife actually needs, and why using the wrong one wastes time."
+description: "Honing rod vs strop: Neither sharpens. One realigns an edge, the other polishes it."
 slug: "honing-rod-vs-strop"
 primary_keyword: "honing rod vs strop"
 category: "knives"

@@ -1,6 +1,6 @@
 ---
 title: "Best Cutting Board for Knives: Wood, Plastic or Bamboo"
-description: "What a board does to an edge, why end grain costs more, and the sanitation facts that decide between wood and plastic."
+description: "Best cutting board for knives: What a board does to an edge, why end grain costs more, and the sanitation facts that decide between wood and plastic."
 slug: "best-cutting-board-for-knives"
 primary_keyword: "best cutting board for knives"
 category: "buying-guides"

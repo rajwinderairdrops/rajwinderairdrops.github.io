@@ -1,6 +1,6 @@
 ---
 title: "Why Is My Carbon Steel Pan Black? Three Different Things"
-description: "A black carbon steel pan can be bluing, polymerised seasoning, or burnt-on carbon. They look similar and need opposite treatments."
+description: "Why is my carbon steel pan black: A black carbon steel pan can be bluing, polymerised seasoning, or burnt-on carbon."
 slug: "why-is-my-carbon-steel-pan-black"
 primary_keyword: "why is my carbon steel pan black"
 category: "carbon-steel"

@@ -1,6 +1,6 @@
 ---
 title: "Cast Iron Skillet Sizes: What 20 to 35cm Are For"
-description: "Most people buy one skillet and spend years cooking badly in it. The size decides what the pan can do, not the brand or the price."
+description: "Cast iron skillet sizes: Most people buy one skillet and spend years cooking badly in it. The size decides what the pan can do, not the brand or the price."
 slug: "cast-iron-skillet-sizes"
 primary_keyword: "cast iron skillet sizes"
 category: "buying-guides"

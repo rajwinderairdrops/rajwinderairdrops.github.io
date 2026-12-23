@@ -1,6 +1,6 @@
 ---
 title: "Cast Iron Temperature Guide: What Heat for What Food"
-description: "Cast iron holds heat so well that the pan keeps climbing after you set the flame. A practical table of pan temperatures for searing, frying, eggs and baking."
+description: "Cast iron temperature guide: Cast iron holds heat so well that the pan keeps climbing after you set the flame."
 slug: "cast-iron-temperature-guide"
 primary_keyword: "cast iron temperature guide"
 category: "cast-iron"

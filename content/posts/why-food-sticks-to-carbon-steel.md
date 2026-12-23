@@ -1,6 +1,6 @@
 ---
 title: "Why Food Sticks to Carbon Steel (It Is Rarely Seasoning)"
-description: "Sticking is a temperature problem far more often than a seasoning problem. The water-bead test, preheating, and the four real causes."
+description: "Food sticks to carbon steel: Sticking is a temperature problem far more often than a seasoning problem."
 slug: "why-food-sticks-to-carbon-steel"
 primary_keyword: "food sticks to carbon steel"
 category: "carbon-steel"

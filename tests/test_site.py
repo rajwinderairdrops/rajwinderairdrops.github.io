@@ -9,6 +9,7 @@ template placeholders.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -95,7 +96,9 @@ def main() -> int:
         check(len(p.titles) == 1, f"{rel}: expected exactly one <title>")
         check(bool(p.descriptions), f"{rel}: missing meta description")
         check(bool(p.canonicals), f"{rel}: missing canonical link")
-        check("undefined" not in html.lower(), f"{rel}: contains 'undefined'")
+        # only rendered text matters; a script legitimately compares against undefined
+        visible = re.sub(r"<(script|style)\b.*?</\1>", "", html, flags=re.S | re.I)
+        check("undefined" not in visible.lower(), f"{rel}: contains 'undefined'")
         check("{{" not in html, f"{rel}: unrendered template placeholder")
 
         skip_dupe = "404" in rel or "/search/" in rel or "/page/" in rel
@@ -139,6 +142,10 @@ def main() -> int:
         if p.name == "index.html" and p.parent.parent == DIST and p.parent.name not in ("search",)
     ]
     for post_dir in posts:
+        # a noindex page is deliberately absent from the sitemap; asking for both would fail
+        page_html = (post_dir / "index.html").read_text(encoding="utf-8", errors="ignore")
+        if "noindex" in page_html:
+            continue
         check(f"/{post_dir.name}/" in sitemap, f"sitemap missing /{post_dir.name}/")
 
     robots = (DIST / "robots.txt").read_text(encoding="utf-8") if (DIST / "robots.txt").exists() else ""

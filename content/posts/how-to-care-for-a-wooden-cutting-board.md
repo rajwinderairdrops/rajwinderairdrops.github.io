@@ -1,6 +1,6 @@
 ---
 title: "How to Care for a Wooden Cutting Board (Oil, Wash, and Repair)"
-description: "How often to oil, why you never soak it, how to remove smells and stains, and what to do when a board starts to crack."
+description: "How to care for a wooden cutting board: How often to oil, why you never soak it, how to remove smells and stains, and what to do when a board starts to crack."
 slug: "how-to-care-for-a-wooden-cutting-board"
 primary_keyword: "how to care for a wooden cutting board"
 category: "care-repair"

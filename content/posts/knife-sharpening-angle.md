@@ -1,6 +1,6 @@
 ---
 title: "What Angle Should You Sharpen a Kitchen Knife At?"
-description: "The angle numbers by knife type, why 15° and 20° get confused, and why consistency beats the exact number every time."
+description: "Knife sharpening angle: The angle numbers by knife type, why 15° and 20° get confused, and why consistency beats the exact number every time."
 slug: "knife-sharpening-angle"
 primary_keyword: "knife sharpening angle"
 category: "knives"

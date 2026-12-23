@@ -1,6 +1,6 @@
 ---
 title: "Chef Knife Bag: What to Look For and When You Need One"
-description: "A knife bag is protection, not a status symbol. What the materials cost you, which inserts actually hold a blade, and when a roll beats a case."
+description: "Chef knife bag: A knife bag is protection, not a status symbol. What the materials cost you, which inserts actually hold a blade, and when a roll beats a case."
 slug: "chef-knife-bag"
 primary_keyword: "chef knife bag"
 category: "buying-guides"

@@ -1,6 +1,6 @@
 ---
 title: "How to Remove Stains from a Cutting Board"
-description: "Turmeric, beetroot and old oil leave marks that soap will not shift. Which stains lift with salt, lemon or sanding, and when a board is finished."
+description: "How to remove stains from a cutting board: Turmeric, beetroot and old oil leave marks that soap will not shift."
 slug: "how-to-remove-stains-from-a-cutting-board"
 primary_keyword: "how to remove stains from a cutting board"
 category: "care-repair"

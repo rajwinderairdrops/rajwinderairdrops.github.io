@@ -1,6 +1,6 @@
 ---
 title: "Carbon Steel vs Cast Iron: Which Pan Fits Your Cooking?"
-description: "Weight, heat response, surface, and durability compared with real numbers — and a clear answer for eggs, searing, and stir-frying."
+description: "Carbon steel vs cast iron: Weight, heat response, surface, and durability compared with real numbers — and a clear answer for eggs, searing, and stir-frying."
 slug: "carbon-steel-vs-cast-iron"
 primary_keyword: "carbon steel vs cast iron"
 category: "carbon-steel"

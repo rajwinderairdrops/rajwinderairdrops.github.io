@@ -1,6 +1,6 @@
 ---
 title: "Carbon Steel vs Non-Stick: Which Pan Earns the Space"
-description: "Non-stick is easy for a year and then it is landfill. Carbon steel is awkward for a month and then it is better than anything. An honest comparison."
+description: "Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill. Carbon steel is awkward for a month and then it is better than anything."
 slug: "carbon-steel-vs-nonstick-pan"
 primary_keyword: "carbon steel vs non stick"
 category: "carbon-steel"

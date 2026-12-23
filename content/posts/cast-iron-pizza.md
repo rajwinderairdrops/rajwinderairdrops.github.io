@@ -1,6 +1,6 @@
 ---
 title: "Cast Iron Pizza: A Better Crust Than Most Delivery"
-description: "Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base."
+description: "Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base."
 slug: "cast-iron-pizza"
 primary_keyword: "cast iron pizza"
 category: "cast-iron"
@@ -208,3 +208,5 @@ The rule: if it releases water in a pan, dry it before it goes on the pizza.
 ## Cheese that browns
 
 Low-moisture mozzarella browns and stretches. Fresh mozzarella is wetter and will pool. A little hard cheese — parmesan or pecorino — over the top browns faster and adds salt.
+
+*Related reading: [Cast Iron Cornbread: The Preheated-Pan Trick](/cast-iron-cornbread/) - Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.*

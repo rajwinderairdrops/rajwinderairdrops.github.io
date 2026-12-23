@@ -1,6 +1,6 @@
 ---
 title: "Cutting Board Oil: What to Use, What Ruins Wood"
-description: "Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks."
+description: "Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks."
 slug: "cutting-board-oil"
 primary_keyword: "cutting board oil"
 category: "buying-guides"

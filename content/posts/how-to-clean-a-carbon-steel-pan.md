@@ -1,6 +1,6 @@
 ---
 title: "How to Clean a Carbon Steel Pan Without Stripping the Seasoning"
-description: "Hot water, a brush, and two minutes on the stove. What to do about stuck food, rust spots, and the soap question."
+description: "How to clean carbon steel pan: Hot water, a brush, and two minutes on the stove. What to do about stuck food, rust spots, and the soap question."
 slug: "how-to-clean-a-carbon-steel-pan"
 primary_keyword: "how to clean carbon steel pan"
 category: "carbon-steel"

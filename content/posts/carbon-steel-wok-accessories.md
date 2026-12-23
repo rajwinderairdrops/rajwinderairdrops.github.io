@@ -1,6 +1,6 @@
 ---
 title: "Carbon Steel Wok Accessories: Lid, Brush, Spatula"
-description: "A wok needs a lid that fits, a brush that reaches the curve and a spatula thin enough to slide under. Which accessories earn space and which do not."
+description: "Carbon steel wok accessories: A wok needs a lid that fits, a brush that reaches the curve and a spatula thin enough to slide under."
 slug: "carbon-steel-wok-accessories"
 primary_keyword: "carbon steel wok accessories"
 category: "buying-guides"
@@ -146,3 +146,5 @@ After that, the routine is short: rinse with hot water and the bamboo brush, scr
 The three essential accessories cost less than a takeaway for two. Buy them with the wok rather than after the first difficult dinner, and the pan will feel right from the first stir-fry.
 
 A wok with the wrong tools is a pan you stop using. That is the whole argument for spending a little on the things that touch it.
+
+*Related reading: [How to Choose a Carbon Steel Pan: A Buying Framework](/best-carbon-steel-pan/) - Thickness, handle fixing, pre-seasoning and size compared, as a specification framework rather than a list of invented test scores.*

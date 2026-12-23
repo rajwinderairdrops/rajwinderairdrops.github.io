@@ -1,6 +1,6 @@
 ---
 title: "How to Clean Stainless Steel Pans (Without Scratching Them)"
-description: "Burnt-on food, rainbow heat tint and hard-water spots all have different fixes. What works, what scratches, and why steel wool is the wrong tool."
+description: "How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes."
 slug: "how-to-clean-stainless-steel-pans"
 primary_keyword: "how to clean stainless steel pans"
 category: "care-repair"

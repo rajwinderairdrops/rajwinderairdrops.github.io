@@ -1,6 +1,6 @@
 ---
 title: "Knife Skills for Beginners: The Five Cuts That Matter"
-description: "Grip, guide hand and five cuts cover almost every recipe. The claw, the rock chop, and why a sharp knife is safer than a dull one."
+description: "Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe. The claw, the rock chop, and why a sharp knife is safer than a dull one."
 slug: "knife-skills-for-beginners"
 primary_keyword: "knife skills for beginners"
 category: "knives"

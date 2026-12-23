@@ -1,6 +1,6 @@
 ---
 title: "Carbon Steel Pans: Pros and Cons After Living With One"
-description: "The honest list. What carbon steel does better than cast iron, where it fails, and who should not buy one at all."
+description: "Carbon steel pans pros and cons: The honest list. What carbon steel does better than cast iron, where it fails, and who should not buy one at all."
 slug: "carbon-steel-pans-pros-and-cons"
 primary_keyword: "carbon steel pans pros and cons"
 category: "carbon-steel"

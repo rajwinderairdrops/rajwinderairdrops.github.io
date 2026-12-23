@@ -1,6 +1,6 @@
 ---
 title: "Cast Iron Skillet Recipes: Ten That Work and Why"
-description: "The dishes cast iron does better than any other pan, the heat setting each one needs, and the one recipe it consistently ruins."
+description: "Cast iron skillet recipes: The dishes cast iron does better than any other pan, the heat setting each one needs, and the one recipe it consistently ruins."
 slug: "cast-iron-skillet-recipes"
 primary_keyword: "cast iron skillet recipes"
 category: "cast-iron"

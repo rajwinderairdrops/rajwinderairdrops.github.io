@@ -1,6 +1,6 @@
 ---
 title: "How to Make a Cast Iron Pan Non-Stick (For Real, Not by Magic)"
-description: "Why a seasoned pan still sticks, the temperature test that fixes most of it, and the seasoning repairs that fix the rest."
+description: "How to make cast iron non-stick: Why a seasoned pan still sticks, the temperature test that fixes most of it, and the seasoning repairs that fix the rest."
 slug: "how-to-make-a-cast-iron-pan-non-stick"
 primary_keyword: "how to make cast iron non-stick"
 category: "cast-iron"

@@ -1,6 +1,6 @@
 ---
 title: "How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce)"
-description: "The fond on the bottom of the pan is the best sauce you are not making. How to deglaze with wine, stock or water, and how to avoid ruining it."
+description: "How to deglaze a pan: The fond on the bottom of the pan is the best sauce you are not making."
 slug: "how-to-deglaze-a-pan"
 primary_keyword: "how to deglaze a pan"
 category: "carbon-steel"

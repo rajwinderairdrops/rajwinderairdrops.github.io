@@ -1,6 +1,6 @@
 ---
 title: "How to Blue a Carbon Steel Pan (and Why It Helps)"
-description: "Blueing is controlled oxidation that protects carbon steel before seasoning. How to do it on a hob, what temperatures it needs, and what can go wrong."
+description: "How to blue a carbon steel pan: Blueing is controlled oxidation that protects carbon steel before seasoning."
 slug: "how-to-blue-a-carbon-steel-pan"
 primary_keyword: "how to blue a carbon steel pan"
 category: "carbon-steel"

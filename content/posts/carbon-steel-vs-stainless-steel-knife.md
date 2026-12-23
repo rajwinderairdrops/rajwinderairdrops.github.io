@@ -1,6 +1,6 @@
 ---
 title: "Carbon Steel vs Stainless Knives: Which Holds an Edge?"
-description: "Carbon steel takes a keener edge and stains; stainless resists rust and holds it longer. What each means in a real kitchen."
+description: "Carbon steel vs stainless steel knife: Carbon steel takes a keener edge and stains; stainless resists rust and holds it longer."
 slug: "carbon-steel-vs-stainless-steel-knife"
 primary_keyword: "carbon steel vs stainless steel knife"
 category: "knives"

@@ -1,6 +1,6 @@
 ---
 title: "Why Does Stainless Steel Warp, and Can It Be Fixed?"
-description: "A warped pan rocks, heats unevenly and burns food in one spot. What causes stainless steel to warp, how to avoid it, and when a pan is beyond repair."
+description: "Why does stainless steel warp: A warped pan rocks, heats unevenly and burns food in one spot."
 slug: "why-does-stainless-steel-warp"
 primary_keyword: "why does stainless steel warp"
 category: "stainless-steel"
@@ -162,3 +162,5 @@ Do not grind the base flat. You will remove the clad layer and expose the core.
 Induction is the most demanding: it delivers energy into a ring and can overheat a small area fast. Gas is gentler because the flame wraps the base.
 
 If your hob is induction and your pans keep warping, buy thicker pans before blaming the hob. The hob is doing what it was designed to do.
+
+*Related reading: [Cast Iron Seasoning Flaking Off: Why It Happens and How to Fix It](/cast-iron-seasoning-flaking/) - Black flakes in your food are not normal wear. Four causes, how to tell which one you have, and the reseason that actually holds.*

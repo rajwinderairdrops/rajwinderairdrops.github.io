@@ -1,6 +1,6 @@
 ---
 title: "How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)"
-description: "The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore."
+description: "How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore."
 slug: "how-to-clean-a-cast-iron-skillet"
 primary_keyword: "how to clean a cast iron skillet"
 category: "cast-iron"

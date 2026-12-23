@@ -499,6 +499,16 @@ const urls = [
     priority: '0.6',
     changefreq: 'weekly',
   })),
+  // Tag pages under three articles are noindex, so listing them here would only
+  // hand Google a contradiction: submitted, then told to stay out of the index.
+  ...tags
+    .filter((tag) => tag.posts.length >= 3)
+    .map((tag) => ({
+      loc: `/tag/${tag.slug}/`,
+      lastmod: isoDate(tag.posts[0]?.updated || NOW),
+      priority: '0.4',
+      changefreq: 'weekly',
+    })),
   ...pages.map((p) => ({ loc: `/${p.slug}/`, lastmod: isoDate(NOW), priority: '0.3', changefreq: 'yearly' })),
 ];
 

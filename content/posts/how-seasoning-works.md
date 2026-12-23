@@ -1,6 +1,6 @@
 ---
 title: "How Seasoning Works: The Chemistry of a Non-Stick Pan"
-description: "Seasoning is polymerised oil bonded to iron. What happens at the molecular level, why it fails, and what that means for how you cook."
+description: "How seasoning works: Seasoning is polymerised oil bonded to iron. What happens at the molecular level, why it fails, and what that means for how you cook."
 slug: "how-seasoning-works"
 primary_keyword: "how seasoning works"
 category: "cast-iron"
@@ -173,3 +173,5 @@ A sound seasoning layer is inert. It's polymerised oil, chemically similar to a 
 The safety questions that do arise are about the iron underneath, not the seasoning — covered in [is cast iron safe](/is-cast-iron-safe/).
 
 One practical point: a pan with flaking seasoning can shed flakes into food. Those flakes are not toxic, but they are unpleasant. Flaking means the layer has failed and needs repair, not that the pan is dangerous.
+
+*Related reading: [How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)](/how-to-clean-a-cast-iron-skillet/) - The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.*

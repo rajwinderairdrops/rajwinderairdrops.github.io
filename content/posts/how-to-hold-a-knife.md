@@ -1,6 +1,6 @@
 ---
 title: "How to Hold a Knife Properly (The Pinch Grip, Explained)"
-description: "The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be."
+description: "How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be."
 slug: "how-to-hold-a-knife"
 primary_keyword: "how to hold a knife"
 category: "knives"

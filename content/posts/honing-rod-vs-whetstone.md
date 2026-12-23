@@ -1,6 +1,6 @@
 ---
 title: "Honing vs Sharpening: Which One Does Your Knife Need?"
-description: "A rod realigns a rolled edge in ten seconds. A stone removes metal and creates a new edge. Using one when you need the other is why knives stay dull."
+description: "Honing vs sharpening: A rod realigns a rolled edge in ten seconds. A stone removes metal and creates a new edge."
 slug: "honing-rod-vs-whetstone"
 primary_keyword: "honing vs sharpening"
 category: "knives"

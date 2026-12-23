@@ -1,6 +1,6 @@
 ---
 title: "Knife Sharpening: The Complete Guide"
-description: "Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp."
+description: "Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp."
 slug: "knife-sharpening-complete-guide"
 primary_keyword: "knife sharpening"
 category: "knives"

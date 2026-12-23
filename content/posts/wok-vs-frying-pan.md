@@ -1,6 +1,6 @@
 ---
 title: "Wok vs Frying Pan: What Each One Actually Cooks Better"
-description: "A wok is not a big frying pan and a frying pan is not a wok. How shape changes heat, why tossing matters, and which one a small kitchen should own."
+description: "Wok vs frying pan: A wok is not a big frying pan and a frying pan is not a wok."
 slug: "wok-vs-frying-pan"
 primary_keyword: "wok vs frying pan"
 category: "carbon-steel"
@@ -160,3 +160,5 @@ Neither should be soaked. A wok left full of water rusts at the waterline in a r
 A wok is a specialist tool that does four jobs extremely well. A frying pan is a generalist that does almost everything adequately.
 
 Most kitchens need the generalist first and the specialist second. Buying the wok because it looks professional, then cooking eggs in it, is how a good pan ends up in a cupboard.
+
+*Related reading: [Cast Iron Wok vs Carbon Steel Wok: Which to Buy](/cast-iron-wok-vs-carbon-steel-wok/) - One holds heat, the other responds to it. How cast iron and carbon steel woks differ in weight, heat, seasoning and the dishes each does best.*
