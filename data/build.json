@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-23T19:12:11.936Z",
+  "builtAt": "2026-12-24T07:39:47.981Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 111,
+  "publishedPosts": 113,
   "pages": 7,
   "categories": [
     {
@@ -17,7 +17,7 @@
     {
       "slug": "cast-iron",
       "name": "Cast Iron",
-      "count": 23
+      "count": 24
     },
     {
       "slug": "stainless-steel",
@@ -32,7 +32,7 @@
     {
       "slug": "care-repair",
       "name": "Care & Repair",
-      "count": 12
+      "count": 13
     },
     {
       "slug": "techniques",
@@ -40,9 +40,29 @@
       "count": 0
     }
   ],
-  "tags": 137,
+  "tags": 140,
   "warnings": [],
   "posts": [
+    {
+      "slug": "enameled-vs-bare-cast-iron",
+      "title": "Enameled vs Bare Cast Iron: Which Pan Should You Buy?",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "words": 1681,
+      "category": "cast-iron",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "restoring-a-vintage-cast-iron-skillet",
+      "title": "How to Restore Vintage Cast Iron: Check the Pan First",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "words": 1618,
+      "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "are-damascus-knives-worth-it",
       "title": "Are Damascus Knives Worth It? What the Pattern Means",

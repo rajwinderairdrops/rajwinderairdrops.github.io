@@ -357,7 +357,7 @@
       "primary_keyword": "enameled vs cast iron",
       "intent": "commercial-investigation",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 32,
@@ -368,7 +368,7 @@
       "primary_keyword": "restore vintage cast iron",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published"
     },
     {
       "id": 33,
@@ -379,7 +379,8 @@
       "primary_keyword": "clean stainless steel pan",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published",
+      "note": "Already live as of 2026-12-21; calendar entry was stale and produced a duplicate brief. Marked published to prevent cannibalisation."
     },
     {
       "id": 34,
