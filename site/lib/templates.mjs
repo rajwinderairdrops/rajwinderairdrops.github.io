@@ -534,7 +534,7 @@ export function toolkitBlock() {
   sponsor pays for that card, 10% of the money goes to you: ad-free days, Pro licences, or cash at
   10 USD. No sign-up, no email, nothing to install twice.</p>
   <p class="toolkit__cta"><a class="toolkit__btn" href="/aithinking/">See how the 10% works</a>
-  <a class="toolkit__btn toolkit__btn--ghost" href="/aithinking/install/">Install it</a></p>
+  <a class="toolkit__btn toolkit__btn--ghost" href="https://microsoftedge.microsoft.com/addons/detail/pdbcmnpnbiapgeilhafbpcahgnfcdmeg" target="_blank" rel="noopener">Add to Edge</a></p>
   <p class="toolkit__fine">Adsterra and Monetag revenue is never shared &mdash; their contracts forbid
   paying viewers. The 10% comes from sponsor cards only, and the maths is public.</p>
 </aside>`;
