@@ -519,6 +519,20 @@ export function gearBlock(post, gear) {
 </section>`;
 }
 
+/**
+ * Every article carries one small pointer to the tools this project ships, so a reader who
+ * arrived for a pan guide can find the rest of the work. Kept out of the prose on purpose:
+ * a link that pretends to be editorial is the kind of thing that destroys trust.
+ */
+export function toolkitBlock() {
+  return `<aside class="toolkit" aria-labelledby="toolkit-title">
+  <h2 id="toolkit-title">Built by the same person</h2>
+  <p>Eleven free browser extensions for people who work on a screen, and a plain-language guide to
+  what actually pays when you code.</p>
+  <p><a href="/extensions/">See the extensions</a> &middot; <a href="/extensions/earn-while-coding/">How developers earn while they code</a></p>
+</aside>`;
+}
+
 export function articleTemplate({ config, post, html, toc, related, prev, next, crumbs, author, gear, ads = {} }) {
   // The disclosure has to follow the links, not a frontmatter flag. A gear block
   // renders on every article regardless of that flag, so deriving it from the
@@ -599,6 +613,7 @@ ${html}
     </div>
   </footer>
   ${commentsBlock(config, post)}
+  ${toolkitBlock()}
   ${gearHtml}
   <nav class="post__pager" aria-label="More articles">
     ${prev ? `<a class="pager__item" href="/${esc(prev.slug)}/"><span>Previous</span>${esc(prev.title)}</a>` : '<span></span>'}

@@ -695,3 +695,23 @@ body {
   color: var(--ink-soft, #5a5a52);
   font-variant-numeric: tabular-nums;
 }
+
+/* One discreet pointer to the project's own tools, after the article ends. */
+.toolkit {
+  margin: 2.5rem 0 0;
+  padding: 1.15rem 1.3rem;
+  border: 1px solid var(--line, #e3dbd1);
+  border-left: 3px solid var(--accent, #b4431f);
+  border-radius: 10px;
+  background: var(--card, transparent);
+}
+.toolkit h2 {
+  margin: 0 0 0.4rem;
+  font-size: 1rem;
+  letter-spacing: 0.01em;
+}
+.toolkit p {
+  margin: 0.35rem 0;
+  font-size: 0.95rem;
+  color: var(--muted, #6b6259);
+}
