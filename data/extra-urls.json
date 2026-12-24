@@ -118,5 +118,11 @@
     "lastmod": "2026-12-24",
     "priority": "0.4",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/aithinking/privacy/",
+    "lastmod": "2026-12-24",
+    "priority": "0.3",
+    "changefreq": "yearly"
   }
 ]
