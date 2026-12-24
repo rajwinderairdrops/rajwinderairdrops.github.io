@@ -82,5 +82,11 @@
     "lastmod": "2026-12-24",
     "priority": "0.5",
     "changefreq": "monthly"
+  },
+  {
+    "loc": "/aithinking/rewards/",
+    "lastmod": "2026-12-24",
+    "priority": "0.4",
+    "changefreq": "yearly"
   }
 ]
