@@ -525,11 +525,18 @@ export function gearBlock(post, gear) {
  * a link that pretends to be editorial is the kind of thing that destroys trust.
  */
 export function toolkitBlock() {
+  // One product only: the free extension that shares 10% of sponsor revenue. The paid pack is a
+  // different business and is never mixed into an article, where a reader would feel sold to.
   return `<aside class="toolkit" aria-labelledby="toolkit-title">
-  <h2 id="toolkit-title">Built by the same person</h2>
-  <p>Eleven free browser extensions for people who work on a screen, and a plain-language guide to
-  what actually pays when you code.</p>
-  <p><a href="/extensions/">See the extensions</a> &middot; <a href="/extensions/earn-while-coding/">How developers earn while they code</a></p>
+  <p class="toolkit__eyebrow">Free browser extension</p>
+  <h2 id="toolkit-title">Get 10% of what the sponsor pays, just for browsing</h2>
+  <p class="toolkit__body">One small card sits in your browser side panel while you work. When a
+  sponsor pays for that card, 10% of the money goes to you: ad-free days, Pro licences, or cash at
+  10 USD. No sign-up, no email, nothing to install twice.</p>
+  <p class="toolkit__cta"><a class="toolkit__btn" href="/aithinking/">See how the 10% works</a>
+  <a class="toolkit__btn toolkit__btn--ghost" href="/aithinking/install/">Install it</a></p>
+  <p class="toolkit__fine">Adsterra and Monetag revenue is never shared &mdash; their contracts forbid
+  paying viewers. The 10% comes from sponsor cards only, and the maths is public.</p>
 </aside>`;
 }
 

@@ -696,22 +696,38 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
-/* One discreet pointer to the project's own tools, after the article ends. */
+/* The one product pointer at the end of an article: visible, honest, and about a single thing. */
 .toolkit {
-  margin: 2.5rem 0 0;
-  padding: 1.15rem 1.3rem;
-  border: 1px solid var(--line, #e3dbd1);
-  border-left: 3px solid var(--accent, #b4431f);
-  border-radius: 10px;
-  background: var(--card, transparent);
+  margin: 2.75rem 0 0;
+  padding: 1.5rem 1.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  background: var(--paper-2);
 }
-.toolkit h2 {
-  margin: 0 0 0.4rem;
-  font-size: 1rem;
-  letter-spacing: 0.01em;
+.toolkit__eyebrow {
+  margin: 0 0 .45rem;
+  font-family: var(--sans, ui-sans-serif, system-ui, sans-serif);
+  font-size: .72rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 700;
 }
-.toolkit p {
-  margin: 0.35rem 0;
-  font-size: 0.95rem;
-  color: var(--muted, #6b6259);
+.toolkit h2 { margin: 0 0 .55rem; font-size: 1.32rem; line-height: 1.25; }
+.toolkit__body { margin: 0 0 1rem; font-size: .97rem; color: var(--ink-2); }
+.toolkit__cta { margin: 0 0 .85rem; display: flex; flex-wrap: wrap; gap: .6rem; }
+.toolkit__btn {
+  display: inline-block;
+  background: var(--accent);
+  color: #fff;
+  padding: .62rem 1.05rem;
+  border-radius: 8px;
+  font-family: var(--sans, ui-sans-serif, system-ui, sans-serif);
+  font-size: .92rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid var(--accent);
 }
+.toolkit__btn--ghost { background: transparent; color: var(--accent); }
+.toolkit__btn:hover { opacity: .88; }
+.toolkit__fine { margin: 0; font-size: .8rem; color: var(--muted); line-height: 1.5; }
