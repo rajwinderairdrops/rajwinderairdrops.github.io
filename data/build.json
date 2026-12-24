@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-24T08:43:35.203Z",
+  "builtAt": "2026-12-24T09:07:26.008Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 113,
+  "publishedPosts": 114,
   "pages": 7,
   "categories": [
     {
@@ -22,7 +22,7 @@
     {
       "slug": "stainless-steel",
       "name": "Stainless & Clad",
-      "count": 3
+      "count": 4
     },
     {
       "slug": "buying-guides",
@@ -40,9 +40,19 @@
       "count": 0
     }
   ],
-  "tags": 140,
+  "tags": 141,
   "warnings": [],
   "posts": [
+    {
+      "slug": "three-ply-vs-five-ply",
+      "title": "3-Ply vs 5-Ply Stainless: Does More Ply Actually Cook Better?",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "words": 1186,
+      "category": "stainless-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "enameled-vs-bare-cast-iron",
       "title": "Enameled vs Bare Cast Iron: Which Pan Should You Buy?",

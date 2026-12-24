@@ -168,6 +168,9 @@ def main() -> int:
             path = BRIEFS / f"{article['slug']}.md"
             if path.exists():
                 continue
+            if (POSTS / f"{article['slug']}.md").exists():
+                print(f"  skip {article['slug']}: post already exists in content/posts/")
+                continue
             path.write_text(brief(article, calendar, sorted(p.stem for p in POSTS.glob("*.md"))), encoding="utf-8")
             made.append(article["slug"])
             print(f"  brief -> content/briefs/{article['slug']}.md")

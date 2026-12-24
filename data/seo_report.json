@@ -1,288 +1,6 @@
 {
-  "average_score": 90.4,
+  "average_score": 92.0,
   "posts": [
-    {
-      "file": "cast-iron-vs-non-stick-pan.md",
-      "slug": "cast-iron-vs-non-stick-pan",
-      "status": "published",
-      "title": "Cast Iron vs Non-Stick Pan: Honest Comparison",
-      "words": 1099,
-      "h2": 12,
-      "h3": 0,
-      "internal_links": 5,
-      "sources": 5,
-      "faq": 3,
-      "score": 82.0,
-      "grade": "B",
-      "issues": [
-        "description length 87 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-deglaze-a-pan.md",
-      "slug": "how-to-deglaze-a-pan",
-      "status": "published",
-      "title": "How to Deglaze a Pan: Wine, Stock, or Water",
-      "words": 1016,
-      "h2": 11,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 5,
-      "faq": 3,
-      "score": 82.0,
-      "grade": "B",
-      "issues": [
-        "description length 93 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-remove-rust-from-a-knife.md",
-      "slug": "how-to-remove-rust-from-a-knife",
-      "status": "published",
-      "title": "How to Remove Rust From a Knife and Prevent It",
-      "words": 1035,
-      "h2": 9,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 5,
-      "faq": 3,
-      "score": 82.0,
-      "grade": "B",
-      "issues": [
-        "description length 102 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-tell-if-cast-iron-is-ruined.md",
-      "slug": "how-to-tell-if-cast-iron-is-ruined",
-      "status": "published",
-      "title": "Is My Cast Iron Ruined? Rust, Cracks, and What to Fix",
-      "words": 1081,
-      "h2": 14,
-      "h3": 0,
-      "internal_links": 4,
-      "sources": 4,
-      "faq": 3,
-      "score": 82.0,
-      "grade": "B",
-      "issues": [
-        "description length 95 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "honing-rod-vs-strop.md",
-      "slug": "honing-rod-vs-strop",
-      "status": "published",
-      "title": "Honing Rod vs Strop: Which You Need",
-      "words": 1189,
-      "h2": 13,
-      "h3": 0,
-      "internal_links": 4,
-      "sources": 5,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 83 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-care-for-a-carbon-steel-knife.md",
-      "slug": "how-to-care-for-a-carbon-steel-knife",
-      "status": "published",
-      "title": "How to Care for a Carbon Steel Knife (Daily Routine)",
-      "words": 1340,
-      "h2": 11,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 5,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 100 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-store-kitchen-knives.md",
-      "slug": "how-to-store-kitchen-knives",
-      "status": "published",
-      "title": "How to Store Kitchen Knives: 5 Methods Compared",
-      "words": 1191,
-      "h2": 10,
-      "h3": 0,
-      "internal_links": 6,
-      "sources": 4,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 95 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "santoku-vs-gyuto.md",
-      "slug": "santoku-vs-gyuto",
-      "status": "published",
-      "title": "Santoku vs Gyuto: Which to Buy",
-      "words": 1333,
-      "h2": 13,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 5,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 81 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "stainless-steel-vs-carbon-steel-pan.md",
-      "slug": "stainless-steel-vs-carbon-steel-pan",
-      "status": "published",
-      "title": "Stainless Steel vs Carbon Steel Pans: Full Comparison",
-      "words": 1191,
-      "h2": 10,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 5,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 104 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "sticky-cast-iron-residue.md",
-      "slug": "sticky-cast-iron-residue",
-      "status": "published",
-      "title": "Sticky Cast Iron Residue: Why and How to Fix It",
-      "words": 1204,
-      "h2": 11,
-      "h3": 4,
-      "internal_links": 3,
-      "sources": 4,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 87 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "why-food-sticks-to-carbon-steel.md",
-      "slug": "why-food-sticks-to-carbon-steel",
-      "status": "published",
-      "title": "Why Food Sticks to Carbon Steel: Heat, Not Seasoning",
-      "words": 1145,
-      "h2": 9,
-      "h3": 0,
-      "internal_links": 4,
-      "sources": 5,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 103 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "why-food-sticks-to-stainless-steel.md",
-      "slug": "why-food-sticks-to-stainless-steel",
-      "status": "published",
-      "title": "Why Food Sticks to Stainless Steel Pans and How to Stop It",
-      "words": 1102,
-      "h2": 10,
-      "h3": 0,
-      "internal_links": 5,
-      "sources": 5,
-      "faq": 3,
-      "score": 84.0,
-      "grade": "B",
-      "issues": [
-        "description length 103 (target 110-165)",
-        "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-often-to-sharpen-a-knife.md",
-      "slug": "how-often-to-sharpen-a-knife",
-      "status": "published",
-      "title": "How Often Should You Sharpen a Knife? Signs It Is Due",
-      "words": 1043,
-      "h2": 13,
-      "h3": 0,
-      "internal_links": 5,
-      "sources": 3,
-      "faq": 4,
-      "score": 84.2,
-      "grade": "B",
-      "issues": [
-        "description length 99 (target 110-165)",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-sharpen-a-serrated-knife.md",
-      "slug": "how-to-sharpen-a-serrated-knife",
-      "status": "published",
-      "title": "How to Sharpen a Serrated Knife: Rod and Stone Methods",
-      "words": 1063,
-      "h2": 12,
-      "h3": 0,
-      "internal_links": 5,
-      "sources": 5,
-      "faq": 3,
-      "score": 84.8,
-      "grade": "B",
-      "issues": [
-        "description length 94 (target 110-165)",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "knife-safety-in-the-kitchen.md",
-      "slug": "knife-safety-in-the-kitchen",
-      "status": "published",
-      "title": "Knife Safety in the Kitchen: Rules That Actually Help",
-      "words": 1024,
-      "h2": 15,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 3,
-      "faq": 4,
-      "score": 84.8,
-      "grade": "B",
-      "issues": [
-        "description length 95 (target 110-165)",
-        "primary keyword not used in any H2"
-      ]
-    },
     {
       "file": "cast-iron-seasoning-flaking.md",
       "slug": "cast-iron-seasoning-flaking",
@@ -360,60 +78,6 @@
       ]
     },
     {
-      "file": "why-does-my-cast-iron-smoke.md",
-      "slug": "why-does-my-cast-iron-smoke",
-      "status": "published",
-      "title": "Why Does My Cast Iron Smoke? Causes and Fixes",
-      "words": 1094,
-      "h2": 9,
-      "h3": 0,
-      "internal_links": 4,
-      "sources": 3,
-      "faq": 4,
-      "score": 86.0,
-      "grade": "B",
-      "issues": [
-        "description length 103 (target 110-165)",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-sharpen-scissors.md",
-      "slug": "how-to-sharpen-scissors",
-      "status": "published",
-      "title": "How to Sharpen Scissors at Home: Step by Step",
-      "words": 1142,
-      "h2": 13,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 5,
-      "faq": 3,
-      "score": 86.8,
-      "grade": "B",
-      "issues": [
-        "description length 91 (target 110-165)",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "why-does-stainless-steel-warp.md",
-      "slug": "why-does-stainless-steel-warp",
-      "status": "published",
-      "title": "Why Does Stainless Steel Warp, and Can It Be Fixed?",
-      "words": 1101,
-      "h2": 11,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 3,
-      "faq": 4,
-      "score": 86.8,
-      "grade": "B",
-      "issues": [
-        "description length 93 (target 110-165)",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
       "file": "best-carbon-steel-wok.md",
       "slug": "best-carbon-steel-wok",
       "status": "published",
@@ -467,24 +131,6 @@
       "issues": [
         "primary keyword not in description",
         "primary keyword missing from the opening 150 words",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
-      "file": "how-to-blue-a-carbon-steel-pan.md",
-      "slug": "how-to-blue-a-carbon-steel-pan",
-      "status": "published",
-      "title": "How to Blue a Carbon Steel Pan (and Why It Helps)",
-      "words": 1197,
-      "h2": 12,
-      "h3": 0,
-      "internal_links": 4,
-      "sources": 3,
-      "faq": 4,
-      "score": 88.0,
-      "grade": "A",
-      "issues": [
-        "description length 108 (target 110-165)",
         "primary keyword not used in any H2"
       ]
     },
@@ -679,24 +325,6 @@
       ]
     },
     {
-      "file": "wok-vs-frying-pan.md",
-      "slug": "wok-vs-frying-pan",
-      "status": "published",
-      "title": "Wok vs Frying Pan: What Each One Actually Cooks Better",
-      "words": 1166,
-      "h2": 12,
-      "h3": 0,
-      "internal_links": 3,
-      "sources": 3,
-      "faq": 4,
-      "score": 88.0,
-      "grade": "A",
-      "issues": [
-        "description length 79 (target 110-165)",
-        "primary keyword not used in any H2"
-      ]
-    },
-    {
       "file": "carbon-steel-pans-pros-and-cons.md",
       "slug": "carbon-steel-pans-pros-and-cons",
       "status": "published",
@@ -860,6 +488,24 @@
       ]
     },
     {
+      "file": "cast-iron-vs-non-stick-pan.md",
+      "slug": "cast-iron-vs-non-stick-pan",
+      "status": "published",
+      "title": "Cast Iron vs Non-Stick Pan: Honest Comparison",
+      "words": 1099,
+      "h2": 12,
+      "h3": 0,
+      "internal_links": 5,
+      "sources": 5,
+      "faq": 3,
+      "score": 90.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
       "file": "cutting-board-designs.md",
       "slug": "cutting-board-designs",
       "status": "published",
@@ -950,6 +596,24 @@
       ]
     },
     {
+      "file": "how-to-deglaze-a-pan.md",
+      "slug": "how-to-deglaze-a-pan",
+      "status": "published",
+      "title": "How to Deglaze a Pan: Wine, Stock, or Water",
+      "words": 1016,
+      "h2": 11,
+      "h3": 0,
+      "internal_links": 3,
+      "sources": 5,
+      "faq": 3,
+      "score": 90.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
       "file": "how-to-make-a-cast-iron-pan-non-stick.md",
       "slug": "how-to-make-a-cast-iron-pan-non-stick",
       "status": "published",
@@ -987,6 +651,25 @@
       ]
     },
     {
+      "file": "how-to-remove-rust-from-a-knife.md",
+      "slug": "how-to-remove-rust-from-a-knife",
+      "status": "published",
+      "title": "How to Remove Rust From a Knife and Prevent It",
+      "words": 996,
+      "h2": 9,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 5,
+      "faq": 3,
+      "score": 90.0,
+      "grade": "A",
+      "issues": [
+        "short: 996 words (fine for a focused answer, thin for a cornerstone)",
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
       "file": "how-to-sharpen-a-knife-without-a-whetstone.md",
       "slug": "how-to-sharpen-a-knife-without-a-whetstone",
       "status": "published",
@@ -996,6 +679,24 @@
       "h3": 0,
       "internal_links": 6,
       "sources": 5,
+      "faq": 3,
+      "score": 90.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "how-to-tell-if-cast-iron-is-ruined.md",
+      "slug": "how-to-tell-if-cast-iron-is-ruined",
+      "status": "published",
+      "title": "Is My Cast Iron Ruined? Rust, Cracks, and What to Fix",
+      "words": 1081,
+      "h2": 14,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 4,
       "faq": 3,
       "score": 90.0,
       "grade": "A",
@@ -1314,10 +1015,28 @@
       "slug": "dutch-oven-no-knead-bread",
       "status": "published",
       "title": "No-Knead Dutch Oven Bread: Recipe and Method",
-      "words": 1148,
+      "words": 1107,
       "h2": 12,
       "h3": 0,
-      "internal_links": 3,
+      "internal_links": 2,
+      "sources": 5,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "honing-rod-vs-strop.md",
+      "slug": "honing-rod-vs-strop",
+      "status": "published",
+      "title": "Honing Rod vs Strop: Which You Need",
+      "words": 1189,
+      "h2": 13,
+      "h3": 0,
+      "internal_links": 4,
       "sources": 5,
       "faq": 3,
       "score": 92.0,
@@ -1350,11 +1069,29 @@
       "slug": "how-seasoning-works",
       "status": "published",
       "title": "How Seasoning Works: The Chemistry of a Non-Stick Pan",
-      "words": 1250,
+      "words": 1215,
       "h2": 12,
       "h3": 0,
-      "internal_links": 3,
+      "internal_links": 2,
       "sources": 6,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "how-to-care-for-a-carbon-steel-knife.md",
+      "slug": "how-to-care-for-a-carbon-steel-knife",
+      "status": "published",
+      "title": "How to Care for a Carbon Steel Knife (Daily Routine)",
+      "words": 1300,
+      "h2": 11,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 5,
       "faq": 3,
       "score": 92.0,
       "grade": "A",
@@ -1391,6 +1128,24 @@
       "h3": 0,
       "internal_links": 6,
       "sources": 5,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "how-to-store-kitchen-knives.md",
+      "slug": "how-to-store-kitchen-knives",
+      "status": "published",
+      "title": "How to Store Kitchen Knives: 5 Methods Compared",
+      "words": 1191,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 6,
+      "sources": 4,
       "faq": 3,
       "score": 92.0,
       "grade": "A",
@@ -1490,6 +1245,24 @@
       ]
     },
     {
+      "file": "santoku-vs-gyuto.md",
+      "slug": "santoku-vs-gyuto",
+      "status": "published",
+      "title": "Santoku vs Gyuto: Which to Buy",
+      "words": 1333,
+      "h2": 13,
+      "h3": 0,
+      "internal_links": 3,
+      "sources": 5,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
       "file": "santoku-vs-nakiri.md",
       "slug": "santoku-vs-nakiri",
       "status": "published",
@@ -1499,6 +1272,42 @@
       "h3": 0,
       "internal_links": 3,
       "sources": 5,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "stainless-steel-vs-carbon-steel-pan.md",
+      "slug": "stainless-steel-vs-carbon-steel-pan",
+      "status": "published",
+      "title": "Stainless Steel vs Carbon Steel Pans: Full Comparison",
+      "words": 1155,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 5,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "sticky-cast-iron-residue.md",
+      "slug": "sticky-cast-iron-residue",
+      "status": "published",
+      "title": "Sticky Cast Iron Residue: Why and How to Fix It",
+      "words": 1204,
+      "h2": 11,
+      "h3": 4,
+      "internal_links": 3,
+      "sources": 4,
       "faq": 3,
       "score": 92.0,
       "grade": "A",
@@ -1526,6 +1335,59 @@
       ]
     },
     {
+      "file": "why-food-sticks-to-carbon-steel.md",
+      "slug": "why-food-sticks-to-carbon-steel",
+      "status": "published",
+      "title": "Why Food Sticks to Carbon Steel: Heat, Not Seasoning",
+      "words": 1145,
+      "h2": 9,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 5,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "why-food-sticks-to-stainless-steel.md",
+      "slug": "why-food-sticks-to-stainless-steel",
+      "status": "published",
+      "title": "Why Food Sticks to Stainless Steel Pans and How to Stop It",
+      "words": 1102,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 5,
+      "sources": 5,
+      "faq": 3,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword missing from the opening 150 words",
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "how-often-to-sharpen-a-knife.md",
+      "slug": "how-often-to-sharpen-a-knife",
+      "status": "published",
+      "title": "How Often Should You Sharpen a Knife? Signs It Is Due",
+      "words": 1043,
+      "h2": 13,
+      "h3": 0,
+      "internal_links": 5,
+      "sources": 3,
+      "faq": 4,
+      "score": 92.2,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
       "file": "cast-iron-cornbread.md",
       "slug": "cast-iron-cornbread",
       "status": "published",
@@ -1547,10 +1409,10 @@
       "slug": "cast-iron-pizza",
       "status": "published",
       "title": "Cast Iron Pizza: Crisp Crust in a Home Oven",
-      "words": 1098,
+      "words": 1063,
       "h2": 13,
       "h3": 0,
-      "internal_links": 3,
+      "internal_links": 2,
       "sources": 5,
       "faq": 3,
       "score": 92.8,
@@ -1577,6 +1439,23 @@
       ]
     },
     {
+      "file": "how-to-cook-bacon-in-cast-iron.md",
+      "slug": "how-to-cook-bacon-in-cast-iron",
+      "status": "published",
+      "title": "How to Cook Bacon in Cast Iron Without a Mess",
+      "words": 1099,
+      "h2": 12,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 3,
+      "faq": 4,
+      "score": 92.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
       "file": "how-to-hold-a-knife.md",
       "slug": "how-to-hold-a-knife",
       "status": "published",
@@ -1586,6 +1465,23 @@
       "h3": 0,
       "internal_links": 7,
       "sources": 4,
+      "faq": 3,
+      "score": 92.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "how-to-sharpen-a-serrated-knife.md",
+      "slug": "how-to-sharpen-a-serrated-knife",
+      "status": "published",
+      "title": "How to Sharpen a Serrated Knife: Rod and Stone Methods",
+      "words": 1063,
+      "h2": 12,
+      "h3": 0,
+      "internal_links": 5,
+      "sources": 5,
       "faq": 3,
       "score": 92.8,
       "grade": "A",
@@ -1604,6 +1500,40 @@
       "internal_links": 4,
       "sources": 5,
       "faq": 3,
+      "score": 92.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "knife-safety-in-the-kitchen.md",
+      "slug": "knife-safety-in-the-kitchen",
+      "status": "published",
+      "title": "Knife Safety in the Kitchen: Rules That Actually Help",
+      "words": 1024,
+      "h2": 15,
+      "h3": 0,
+      "internal_links": 3,
+      "sources": 3,
+      "faq": 4,
+      "score": 92.8,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "why-does-stainless-steel-warp.md",
+      "slug": "why-does-stainless-steel-warp",
+      "status": "published",
+      "title": "Why Does Stainless Steel Warp, and Can It Be Fixed?",
+      "words": 1060,
+      "h2": 11,
+      "h3": 0,
+      "internal_links": 2,
+      "sources": 3,
+      "faq": 4,
       "score": 92.8,
       "grade": "A",
       "issues": [
@@ -1636,6 +1566,23 @@
       "h2": 13,
       "h3": 0,
       "internal_links": 5,
+      "sources": 3,
+      "faq": 4,
+      "score": 94.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "why-does-my-cast-iron-smoke.md",
+      "slug": "why-does-my-cast-iron-smoke",
+      "status": "published",
+      "title": "Why Does My Cast Iron Smoke? Causes and Fixes",
+      "words": 1094,
+      "h2": 9,
+      "h3": 0,
+      "internal_links": 4,
       "sources": 3,
       "faq": 4,
       "score": 94.0,
@@ -1683,10 +1630,10 @@
       "slug": "carbon-steel-pan-for-eggs",
       "status": "published",
       "title": "Carbon Steel Pan for Eggs: Building a Non-Stick Surface",
-      "words": 1375,
+      "words": 1334,
       "h2": 12,
       "h3": 0,
-      "internal_links": 3,
+      "internal_links": 2,
       "sources": 5,
       "faq": 3,
       "score": 94.8,
@@ -1696,16 +1643,16 @@
       ]
     },
     {
-      "file": "how-to-cook-bacon-in-cast-iron.md",
-      "slug": "how-to-cook-bacon-in-cast-iron",
+      "file": "how-to-sharpen-scissors.md",
+      "slug": "how-to-sharpen-scissors",
       "status": "published",
-      "title": "How to Cook Bacon in Cast Iron Without a Mess",
-      "words": 1140,
-      "h2": 12,
+      "title": "How to Sharpen Scissors at Home: Step by Step",
+      "words": 1100,
+      "h2": 13,
       "h3": 0,
-      "internal_links": 3,
-      "sources": 3,
-      "faq": 4,
+      "internal_links": 2,
+      "sources": 5,
+      "faq": 3,
       "score": 94.8,
       "grade": "A",
       "issues": [
@@ -1802,10 +1749,10 @@
       "slug": "carbon-steel-wok-accessories",
       "status": "published",
       "title": "Carbon Steel Wok Accessories: Lid, Brush, Spatula",
-      "words": 1172,
+      "words": 1139,
       "h2": 11,
       "h3": 0,
-      "internal_links": 3,
+      "internal_links": 2,
       "sources": 3,
       "faq": 4,
       "score": 96.0,
@@ -1849,6 +1796,23 @@
       ]
     },
     {
+      "file": "how-to-blue-a-carbon-steel-pan.md",
+      "slug": "how-to-blue-a-carbon-steel-pan",
+      "status": "published",
+      "title": "How to Blue a Carbon Steel Pan (and Why It Helps)",
+      "words": 1197,
+      "h2": 12,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 3,
+      "faq": 4,
+      "score": 96.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
       "file": "how-to-remove-stains-from-a-cutting-board.md",
       "slug": "how-to-remove-stains-from-a-cutting-board",
       "status": "published",
@@ -1874,6 +1838,23 @@
       "h2": 11,
       "h3": 0,
       "internal_links": 3,
+      "sources": 3,
+      "faq": 4,
+      "score": 96.0,
+      "grade": "A",
+      "issues": [
+        "primary keyword not used in any H2"
+      ]
+    },
+    {
+      "file": "wok-vs-frying-pan.md",
+      "slug": "wok-vs-frying-pan",
+      "status": "published",
+      "title": "Wok vs Frying Pan: What Each One Actually Cooks Better",
+      "words": 1126,
+      "h2": 12,
+      "h3": 0,
+      "internal_links": 2,
       "sources": 3,
       "faq": 4,
       "score": 96.0,
@@ -1924,6 +1905,36 @@
       "sources": 5,
       "faq": 3,
       "score": 97.6,
+      "grade": "A",
+      "issues": []
+    },
+    {
+      "file": "enameled-vs-bare-cast-iron.md",
+      "slug": "enameled-vs-bare-cast-iron",
+      "status": "published",
+      "title": "Enameled vs Bare Cast Iron: Which Pan to Buy?",
+      "words": 1665,
+      "h2": 12,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 5,
+      "faq": 5,
+      "score": 98.2,
+      "grade": "A",
+      "issues": []
+    },
+    {
+      "file": "three-ply-vs-five-ply.md",
+      "slug": "three-ply-vs-five-ply",
+      "status": "published",
+      "title": "3-Ply vs 5-Ply Stainless Steel: Does Ply Count Matter?",
+      "words": 1224,
+      "h2": 9,
+      "h3": 0,
+      "internal_links": 5,
+      "sources": 7,
+      "faq": 5,
+      "score": 98.2,
       "grade": "A",
       "issues": []
     },
@@ -1986,9 +1997,24 @@
       "score": 100.0,
       "grade": "A",
       "issues": []
+    },
+    {
+      "file": "restoring-a-vintage-cast-iron-skillet.md",
+      "slug": "restoring-a-vintage-cast-iron-skillet",
+      "status": "published",
+      "title": "How to Restore Vintage Cast Iron: Check the Pan First",
+      "words": 1614,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 5,
+      "faq": 5,
+      "score": 100.0,
+      "grade": "A",
+      "issues": []
     }
   ],
-  "published": 111,
+  "published": 114,
   "threshold": 75,
   "failing": []
 }

@@ -402,7 +402,8 @@
       "primary_keyword": "3 ply vs 5 ply stainless steel",
       "intent": "commercial-investigation",
       "priority": 3,
-      "status": "queued"
+      "status": "published",
+      "published": "2026-12-24"
     },
     {
       "id": 36,
@@ -413,7 +414,8 @@
       "primary_keyword": "how to deglaze a pan",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "published",
+      "note": "Already live since 2026-12-21 (content/posts/how-to-deglaze-a-pan.md). The queued flag was stale and produced a duplicate brief on 2026-12-24; the brief was deleted."
     },
     {
       "id": 37,
