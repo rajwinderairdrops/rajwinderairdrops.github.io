@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the AIThinking 10% share is calculated</title>
+<meta name="description" content="The exact arithmetic behind the 10%: which money is shared, which is not, how the balance grows and what happens on a day with no sponsor.">
+<link rel="canonical" href="https://rajwinderairdrops.github.io/aithinking/how-it-works/">
+<meta property="og:title" content="How the AIThinking 10% share is calculated"><meta property="og:description" content="The exact arithmetic behind the 10%: which money is shared, which is not, how the balance grows and what happens on a day with no sponsor.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rajwinderairdrops.github.io/aithinking/how-it-works/">
+<style>
+:root{--bg:#fbf8f3;--ink:#1d1a16;--muted:#6b6259;--line:#e3dbd1;--accent:#b4431f;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#14120f;--ink:#f0ece6;--muted:#a79d92;--line:#2c2723;--card:#1c1916}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 ui-serif,Georgia,serif}
+header.site{max-width:820px;margin:0 auto;padding:22px 22px 0;font-family:ui-sans-serif,system-ui,sans-serif;font-size:14px}
+header.site a{color:var(--muted);text-decoration:none;margin-right:14px}
+header.site a:hover{color:var(--accent)}
+main{max-width:820px;margin:0 auto;padding:18px 22px 70px}
+h1{font-size:clamp(28px,4.2vw,40px);line-height:1.14;letter-spacing:-.02em;margin:.3em 0 .35em}
+h2{font-size:22px;margin:2em 0 .45em}
+h3{font-size:18px;margin:1.5em 0 .3em}
+.lede{color:var(--muted);font-size:18.5px}
+a{color:var(--accent)}
+table{border-collapse:collapse;width:100%;font-size:15.5px;font-family:ui-sans-serif,system-ui,sans-serif;margin:14px 0}
+td,th{border-bottom:1px solid var(--line);padding:9px 6px;text-align:left;vertical-align:top}
+.box{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:16px 20px;margin:22px 0;font-size:16px}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:11px 18px;border-radius:8px;text-decoration:none;font-family:ui-sans-serif,system-ui,sans-serif;font-size:15.5px;margin:6px 8px 6px 0}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:46px;padding-top:16px;color:var(--muted);font-size:14px;font-family:ui-sans-serif,system-ui,sans-serif}
+small.muted{color:var(--muted)}
+</style></head><body>
+<header class="site"><a href="/aithinking/">Home</a><a href="/aithinking/how-it-works/">How it works</a><a href="/aithinking/install/">Install</a><a href="/aithinking/faq/">FAQ</a><a href="/aithinking/for-sponsors/">For sponsors</a><a href="/aithinking/rewards/">Rewards terms</a></header>
+<main>
+<h1>How the 10% is calculated</h1>
+<p class="lede">Every number in the side panel comes from one formula. Here is the formula, with the
+inputs named.</p>
+<h2>Step 1: a card is chosen</h2>
+<p>The extension picks a card from a list. Each card has a price per thousand views, called CPM. A
+house card (our own products) and a sponsor card both carry a CPM. An ad-network slot does not,
+because the network decides the price after the impression happens.</p>
+<h2>Step 2: the impression is priced</h2>
+<p><code>revenue = CPM / 1000</code>. At 12 USD CPM, one view is worth 0.012 USD.</p>
+<h2>Step 3: the share is split</h2>
+<p><code>yours = sponsor revenue × 0.10</code>. Network revenue is excluded at this step, not later.
+That exclusion is what keeps the extension inside the ad networks' terms.</p>
+<h2>Step 4: the balance accumulates</h2>
+<p>Your balance is the sum of every share since you installed it. It is stored in the browser, not on
+a server.</p>
+<h2>What a quiet day looks like</h2>
+<p>No sponsor running means no sponsor revenue, which means the balance does not move. The card still
+appears, because house cards keep the slot filled. It just earns nothing for you.</p>
+<div class="box"><b>Why the design is this way.</b> A flat "you will earn X per hour" promise needs
+money from somewhere. Either it comes from a sponsor, or it comes out of the developer's pocket until
+the money runs out. This design only promises what has already been earned.</div>
+<h2>Checking the math yourself</h2>
+<p>Open the side panel, note the balance, count the cards you saw, and compare. If the two numbers do
+not agree, email raju369.support@gmail.com with the date and it will be corrected in your favour.</p>
+<p><a href="/aithinking/rewards/">Full terms</a> &middot; <a href="/aithinking/faq/">FAQ</a></p>
+
+<footer>
+<p>AIThinking is built by RAJU369. The 10% share is funded by sponsor cards only; Adsterra and Monetag
+revenue is never shared. Full terms: <a href="/aithinking/rewards/">rewards</a>. Support:
+raju369.support@gmail.com.</p>
+</footer>
+</main></body></html>

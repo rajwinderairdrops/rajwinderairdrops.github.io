@@ -88,5 +88,35 @@
     "lastmod": "2026-12-24",
     "priority": "0.4",
     "changefreq": "yearly"
+  },
+  {
+    "loc": "/aithinking/",
+    "lastmod": "2026-12-24",
+    "priority": "0.6",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/aithinking/how-it-works/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/aithinking/install/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/aithinking/faq/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/aithinking/for-sponsors/",
+    "lastmod": "2026-12-24",
+    "priority": "0.4",
+    "changefreq": "monthly"
   }
 ]
