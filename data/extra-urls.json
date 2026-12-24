@@ -1,0 +1,86 @@
+[
+  {
+    "loc": "/extensions/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/install/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/earn-while-coding/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/ai-chat-export/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/auto-refresh/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/form-autofill/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/full-screenshot/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/read-aloud/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/shorts-blocker/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/shorts-blocker-pro/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/site-blocker/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/tech-stack/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/video-speed/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  },
+  {
+    "loc": "/extensions/e/word-count/",
+    "lastmod": "2026-12-24",
+    "priority": "0.5",
+    "changefreq": "monthly"
+  }
+]

@@ -486,6 +486,11 @@ write(
 
 /* ------------------------------------------------- sitemap / rss / etc */
 
+const extraUrlsPath = path.join(ROOT, 'data', 'extra-urls.json');
+const extraUrls = fs.existsSync(extraUrlsPath)
+  ? JSON.parse(fs.readFileSync(extraUrlsPath, 'utf8'))
+  : [];
+
 const urls = [
   { loc: '/', lastmod: isoDate(posts[0]?.updated || NOW), priority: '1.0', changefreq: 'daily' },
   { loc: '/articles/', lastmod: isoDate(posts[0]?.updated || NOW), priority: '0.9', changefreq: 'daily' },
@@ -512,6 +517,8 @@ const urls = [
       changefreq: 'weekly',
     })),
   ...pages.map((p) => ({ loc: `/${p.slug}/`, lastmod: isoDate(NOW), priority: '0.3', changefreq: 'yearly' })),
+  // Static sections shipped in public/ (the extensions hub) keep their own sitemap.
+  ...extraUrls,
 ];
 
 write(
