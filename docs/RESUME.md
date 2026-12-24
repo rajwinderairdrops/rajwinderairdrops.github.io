@@ -75,25 +75,6 @@ the session or set it as `GITHUB_PUSH_TOKEN` and run `./deploy.sh`.
 5. Build backlinks by answering real questions on Quora and Reddit, linking
    only where the article actually answers the question.
 
-## Extra income layers, considered
-
-Amazon Associates is the active program. EarnKaro supplies the Flipkart
-"also sold at" link. Cuelinks has a CID but its links redirect to
-cuelinks.com/broken-links, so it must stay inactive until a real Link Kit
-URL is confirmed in the dashboard.
-
-Worth adding, in order of effort to payoff:
-
-1. AdSense, once Search Console shows impressions. Needs `ads.txt` with the
-   publisher ID and ad slots in the article template.
-2. Flipkart Affiliate direct, if approved. Covers readers who will not use
-   Amazon.
-3. INRDeals or vCommission as a second Indian network for the same products.
-
-Browser cashback extensions (Kickbacks and similar) do nothing for a
-publisher: they attach an affiliate code in the shopper's own browser, so
-the commission goes to whoever installed the extension, not to this site.
-
 ## Known traps
 
 - `pipeline/expand_products.py` writes frontmatter with `"---\n"`; the
@@ -103,3 +84,11 @@ the commission goes to whoever installed the extension, not to this site.
   blocked run leaves `status != picked` entries that the expander skips.
 - `promotion/pins` is generated. Regenerate with
   `python3 pipeline/promo_kit.py` after adding posts; it needs Pillow.
+
+## 2026-12-24 checkpoint
+
+- Published 2: `enameled-vs-bare-cast-iron` (98.2) and `restoring-a-vintage-cast-iron-skillet` (100.0). Site now 113 posts.
+- Gates: quality gate PASS (min 86.0), SEO average 91.9, internal links 0 broken, build 113 posts, 15865 site checks 0 failures.
+- Deployed both URLs (200 + correct H1), IndexNow 200 for 171 URLs, Pages repo pushed as `81687dd`.
+- Removed the stale `how-to-clean-stainless-steel-pans` brief: the article was already live and the calendar still said queued. Calendar now marks it published.
+- Next: `three-ply-vs-five-ply`, `how-to-deglaze-a-pan`; add a slug-exists guard to `pipeline/daily.py`; three orphan briefs for published slugs can be deleted.
