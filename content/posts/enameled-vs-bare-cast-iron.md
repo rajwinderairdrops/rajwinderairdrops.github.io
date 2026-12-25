@@ -49,7 +49,9 @@ faq:
     a: "For a hard sear, yes. Cast-iron cookware is valued for holding high temperatures, and an enamel coating loses some of that ability to withstand searing heat. Enamel also cannot be heated empty on a hob, so the pan never gets that dry, screaming-hot start."
   - q: "Can I cook tomato sauce in bare cast iron?"
     a: "You can, but long simmers of acidic food are the reason enamel exists. Vitreous enamel resists acidic and alkaline ingredients, so a tomato sauce or a wine braise belongs in the enameled pot, not the seasoned skillet."
----Enameled cast iron is bare cast iron with a fired glass coating bonded to it. The coating stops rust, ends the seasoning routine and tolerates acid. Bare iron takes higher searing heat and costs a third as much. That's the whole enameled vs cast iron trade, and everything below is the detail behind it.
+---
+
+Enameled cast iron is bare cast iron with a fired glass coating bonded to it. The coating stops rust, ends the seasoning routine and tolerates acid. Bare iron takes higher searing heat and costs a third as much. That's the whole enameled vs cast iron trade, and everything below is the detail behind it.
 
 ## Short answer
 
@@ -173,3 +175,4 @@ You can, but not for long. Acidic simmers attack seasoning and can leave a metal
 - [Cast Iron Skillet Recipes: Ten That Work and Why](/cast-iron-skillet-recipes/)
 - [Cast Iron Temperature Guide: What Heat for What Food](/cast-iron-temperature-guide/)
 <!-- interlink:end -->
+

@@ -54,7 +54,9 @@ faq:
     a: "Yes, on the flat of the blade and the spine. Keep it away from the edge itself, because the abrasive block can blunt a fine apex. Work along the blade, not across it."
   - q: "Do I need edge guards if I have a knife block?"
     a: "Not for the knives in the block. Guards matter for the knife that lives in a drawer, travels in a bag, or waits in a sink-side rack. Any blade touching anything harder than wood needs a cover."
----Knives rarely die from use. They die from water, storage and neglect, and the fix for all three costs less than one replacement blade.
+---
+
+Knives rarely die from use. They die from water, storage and neglect, and the fix for all three costs less than one replacement blade.
 
 A knife care kit is a small set of items that prevent the common failures: rust on carbon steel, chips from a drawer, rounded edges from a sliding stone. Here is what belongs in it.
 
@@ -158,3 +160,4 @@ A knife is a tool with a thin edge of hard steel. Everything in this kit exists 
 - [Best Knife Strop: Leather, Balsa or a Diamond File](/best-knife-strop/)
 - [Cast Iron Cleaning Kit: The Six Things Worth Buying](/cast-iron-cleaning-kit/)
 <!-- interlink:end -->
+

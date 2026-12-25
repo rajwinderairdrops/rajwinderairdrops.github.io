@@ -47,7 +47,9 @@ faq:
     a: "No. It works, but a wet hand and a wet knife on a wet board is a slip hazard. Use a sharp knife and a cold onion instead."
   - q: "Should I cut off the root?"
     a: "Not until the end. The root holds the layers together while you dice. Cut it off last."
----Crying over an onion is not a personality trait. It's chemistry, and most of it comes from how you cut.
+---
+
+Crying over an onion is not a personality trait. It's chemistry, and most of it comes from how you cut.
 
 A dull knife crushes cells. Crushed cells release an enzyme that produces a sulphur compound, and that compound reaches your eyes and turns into mild sulphuric acid. Your eyes water to dilute it.
 
@@ -192,3 +194,4 @@ The technique is identical. Only the size of the dice changes.
 - [Knife Skills for Beginners: The Five Cuts That Matter](/knife-skills-for-beginners/)
 - [How to Tell If a Knife Is Sharp: Five Safe Tests](/how-to-tell-if-a-knife-is-sharp/)
 <!-- interlink:end -->
+

@@ -50,7 +50,9 @@ faq:
     a: "A 1000 grit water stone with a holder. It is slower to learn and better than anything else for the rest of your life."
   - q: "Do electric sharpeners ruin knives?"
     a: "Cheap ones do. They take off a lot of metal at a fixed angle. Better machines are expensive and still no better than a stone."
----Search "kitchen knife sharpener" and you get four completely different products competing for one word: pull-through gadgets, electric machines, manual V-sharpeners, and stones.
+---
+
+Search "kitchen knife sharpener" and you get four completely different products competing for one word: pull-through gadgets, electric machines, manual V-sharpeners, and stones.
 
 They are not variations of the same thing. They do different jobs to the blade, and only one of them is something you should still be using in five years.
 
@@ -211,3 +213,4 @@ If it takes 30 seconds, you are honing, not sharpening.
 - [Best Honing Rod: Ceramic, Diamond or Steel?](/best-honing-rod/)
 - [Best Knife Strop: Leather, Balsa or a Diamond File](/best-knife-strop/)
 <!-- interlink:end -->
+

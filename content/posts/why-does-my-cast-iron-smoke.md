@@ -48,7 +48,9 @@ faq:
     a: "No. Smoke is the oil breaking down. What damages seasoning is water, harsh scrubbing while cold, and long soaking. A smoking pan that is wiped and cooled is fine."
   - q: "Why does my pan smoke in the oven?"
     a: "Usually because oil on the outside of the pan is burning, or because something spilled on the oven floor. Wipe the exterior before oven use, and put a sheet of foil under the pan."
----A cast iron pan that smokes is not necessarily a damaged pan. Smoke is oil breaking down, and oil breaks down at a temperature you can predict. Reading which kind of smoke you have tells you what to change.
+---
+
+A cast iron pan that smokes is not necessarily a damaged pan. Smoke is oil breaking down, and oil breaks down at a temperature you can predict. Reading which kind of smoke you have tells you what to change.
 
 The question behind "why does my cast iron smoke" is usually one of three: the pan is too hot, the oil is wrong, or something on the surface is burning that should not be there.
 
@@ -150,3 +152,4 @@ Run the extractor before the pan gets hot, not after. Open a window on the same 
 - [How to Use a Cast Iron Grill Pan Without Burning Food](/how-to-use-a-cast-iron-grill-pan/)
 - [Cast Iron Cornbread: The Preheated-Pan Trick](/cast-iron-cornbread/)
 <!-- interlink:end -->
+

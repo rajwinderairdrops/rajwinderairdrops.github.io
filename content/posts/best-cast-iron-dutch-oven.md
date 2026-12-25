@@ -54,7 +54,9 @@ faq:
     a: "Yes. Cast iron is ferrous, so it works on induction rings. The pot is heavy, so lift rather than slide it to avoid scratching a glass surface."
   - q: "Do I need to season a new Dutch oven?"
     a: "Most new bare cast iron arrives pre-seasoned and is usable immediately. Wash it, dry it fully, and cook. Re-seasoning only becomes necessary if the surface turns patchy or starts to rust."
----A cast iron Dutch oven is the one piece of cookware that replaces three: a pot for braising, a baker for bread, and a deep pan for frying. The best cast iron dutch oven for most kitchens is a bare-iron pot of four to five litres with a tight lid, thick walls, and handles you can grip with a cloth.
+---
+
+A cast iron Dutch oven is the one piece of cookware that replaces three: a pot for braising, a baker for bread, and a deep pan for frying. The best cast iron dutch oven for most kitchens is a bare-iron pot of four to five litres with a tight lid, thick walls, and handles you can grip with a cloth.
 
 What follows is how to choose one, and which specifications change what you can cook.
 
@@ -152,3 +154,4 @@ Buy the pot that fits your hob and your cupboard, in the size that matches how m
 - [Cast Iron Dutch Oven: What It Does That a Skillet Cannot](/cast-iron-dutch-oven/)
 - [Best Cast Iron Skillet: How to Choose One That Lasts](/best-cast-iron-skillet/)
 <!-- interlink:end -->
+

@@ -48,7 +48,9 @@ faq:
     a: "Surface stains, yes. Stains that have soaked deep into end grain may remain as a faint shadow after light sanding. Removing those means taking off more material than is worth it."
   - q: "How do I stop stains happening again?"
     a: "Keep the board oiled and waxed. A sealed surface absorbs far less pigment. Use a separate plastic board for turmeric, beetroot and anything strongly coloured."
----A wooden board that has been used for a year will have marks. Most of them are not dirt; they are pigment that has soaked into the fibres, and soap does not reach it.
+---
+
+A wooden board that has been used for a year will have marks. Most of them are not dirt; they are pigment that has soaked into the fibres, and soap does not reach it.
 
 Knowing how to remove stains from a cutting board means knowing which stains respond to which treatment, and which ones are permanent.
 
@@ -188,3 +190,4 @@ A board that is oiled monthly stains far less, dries more slowly, and lasts year
 - [Cutting Board Holder: Four Ways to Store a Board Flat](/cutting-board-holder/)
 - [How to Get Smells Out of a Cutting Board (Garlic, Fish, Onion)](/how-to-remove-smell-from-a-cutting-board/)
 <!-- interlink:end -->
+

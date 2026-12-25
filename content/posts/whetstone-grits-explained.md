@@ -50,7 +50,9 @@ faq:
     a: "Yes. A 1000-grit stone will produce a working kitchen edge on its own. Everything above that is refinement, not sharpening."
   - q: "Do Japanese and American grit ratings match?"
     a: "No. A Japanese JIS 1000 is finer than a US ANSI 1000. The numbers are not directly comparable across standards, which is why a stone's feel matters more than its label."
----Grit is the size of the abrasive particles in the stone. A low number means big particles that cut fast and leave a scratchy edge. A high number means small particles that cut slowly and polish.
+---
+
+Grit is the size of the abrasive particles in the stone. A low number means big particles that cut fast and leave a scratchy edge. A high number means small particles that cut slowly and polish.
 
 That is the entire concept. What follows is which numbers matter, and which are marketing.
 
@@ -181,3 +183,4 @@ If you are choosing a first stone, [best whetstone for beginners](/best-whetston
 - [Honing vs Sharpening: Which One Does Your Knife Need?](/honing-rod-vs-whetstone/)
 - [Kitchen Knife Sharpener: Which Type Actually Works](/kitchen-knife-sharpener/)
 <!-- interlink:end -->
+

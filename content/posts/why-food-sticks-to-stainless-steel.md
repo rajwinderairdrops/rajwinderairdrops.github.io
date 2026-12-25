@@ -47,7 +47,9 @@ faq:
     a: "Usually because the food is wet or cold, the pan is crowded, or the food was moved before a crust formed."
   - q: "Does a stainless pan need seasoning?"
     a: "No. Stainless steel has a chromium oxide passive layer that resists rust. Seasoning does not bond to it the way it bonds to iron."
----Stainless steel has no seasoning, no polymer layer, and no pores. There is nothing to blame but technique, which is actually good news: technique is fixable in an afternoon.
+---
+
+Stainless steel has no seasoning, no polymer layer, and no pores. There is nothing to blame but technique, which is actually good news: technique is fixable in an afternoon.
 
 The fix is a sequence — dry pan, preheat, water test, fat, dry food, patience — and once you have done it a few times it becomes automatic.
 
@@ -155,3 +157,4 @@ The full method is in [how to use a stainless steel pan](/how-to-use-a-stainless
 - [How to Use a Stainless Steel Pan So Food Stops Sticking](/how-to-use-a-stainless-steel-pan/)
 - [How to Clean a Burnt Stainless Steel Pan Without Scratching It](/how-to-clean-a-burnt-stainless-steel-pan/)
 <!-- interlink:end -->
+

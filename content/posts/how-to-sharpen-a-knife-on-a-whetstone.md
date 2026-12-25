@@ -47,7 +47,9 @@ faq:
     a: "Water stones, which are the common type, need five to fifteen minutes in water until bubbles stop rising. Diamond plates and oil stones do not. Soaking a stone that is not designed for it can soften the binder."
   - q: "Can I sharpen a serrated knife on a whetstone?"
     a: "Only with a rod-shaped or triangular stone that fits the scallops, and only on the flat back side of most serrated knives. A flat bench stone will flatten the teeth instead of sharpening them."
----A whetstone removes metal. That's the whole idea, and it is why the technique matters more than the stone: hold a consistent angle, work both sides evenly, and stop when the edge is uniform.
+---
+
+A whetstone removes metal. That's the whole idea, and it is why the technique matters more than the stone: hold a consistent angle, work both sides evenly, and stop when the edge is uniform.
 
 Everything else — soaking, slurry, stroke direction — is secondary. If you get the angle and the burr right, a cheap stone will sharpen a knife. When you get them wrong, an expensive one will not.
 
@@ -188,3 +190,4 @@ For the wider context — angles, grits and how often to do this — the [comple
 - [Honing vs Sharpening: Which One Does Your Knife Need?](/honing-rod-vs-whetstone/)
 - [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
 <!-- interlink:end -->
+

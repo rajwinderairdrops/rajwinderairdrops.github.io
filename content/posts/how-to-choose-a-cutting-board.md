@@ -50,7 +50,9 @@ faq:
     a: "Yes, quickly. Glass is harder than knife steel, so the edge is abraded on every stroke. Glass boards are for serving, not cutting."
   - q: "How thick should a cutting board be?"
     a: "At least 2 cm for home use, 4 cm or more for end grain, which needs the thickness for stability and to resist warping."
----A cutting board is the surface your knife meets thousands of times a year. It has more influence on how long an edge lasts than most people realise, and the wrong choice quietly destroys knives.
+---
+
+A cutting board is the surface your knife meets thousands of times a year. It has more influence on how long an edge lasts than most people realise, and the wrong choice quietly destroys knives.
 
 It also has a hygiene dimension that is argued about more than it is understood.
 
@@ -177,3 +179,4 @@ The design features themselves — grain, groove, handles, feet — are ranked i
 - [Cutting Board Designs: What Each Shape and Detail Is For](/cutting-board-designs/)
 - [Cutting Board Care Kit: Sand, Oil and Wax](/cutting-board-care-kit/)
 <!-- interlink:end -->
+

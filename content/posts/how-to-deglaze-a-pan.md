@@ -47,7 +47,9 @@ faq:
     a: "Whatever suits the dish: wine for richness, stock for body, water for a neutral base. The liquid should be something you would be happy to taste on its own."
   - q: "Why did my deglaze turn bitter?"
     a: "Usually the pan was too hot and the fond burned before the liquid went in. Black fond is burnt and bitter; brown fond is flavour."
----The browned crust stuck to the bottom of a pan after searing is called fond, and it is the most concentrated flavour in the whole meal. Deglazing is how you get it into the sauce instead of into the sink.
+---
+
+The browned crust stuck to the bottom of a pan after searing is called fond, and it is the most concentrated flavour in the whole meal. Deglazing is how you get it into the sauce instead of into the sink.
 
 It takes about thirty seconds and changes what a home kitchen can produce.
 
@@ -160,3 +162,4 @@ Fish leaves less fond than red meat, and what it leaves is delicate. Deglaze gen
 - [Why Food Sticks to Carbon Steel (It Is Rarely Seasoning)](/why-food-sticks-to-carbon-steel/)
 - [Carbon Steel Pan for Eggs: Building a Non-Stick Surface](/carbon-steel-pan-for-eggs/)
 <!-- interlink:end -->
+

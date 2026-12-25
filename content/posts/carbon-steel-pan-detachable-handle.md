@@ -38,7 +38,9 @@ faq:
     a: "A screw clamp can loosen with heat cycles and needs occasional tightening. A bayonet fitting usually stays tight until the spring wears. Both should be checked before each use."
   - q: "Can I use a detachable-handle pan on induction?"
     a: "Yes. The handle is irrelevant to induction; what matters is a flat, ferromagnetic base. Carbon steel satisfies that."
----A detachable handle looks like a gimmick until you try to fit a pan into a small oven or a rucksack. Then it becomes the reason you bought the pan.
+---
+
+A detachable handle looks like a gimmick until you try to fit a pan into a small oven or a rucksack. Then it becomes the reason you bought the pan.
 
 The catch is that the handle is now a mechanical joint, and mechanical joints fail in ways a rivet does not. What separates a good pan from a bad one is almost entirely in that joint.
 
@@ -108,3 +110,4 @@ For the alternative that solves packing without a joint, see [chef knife bag](/c
 - [How to Choose a Carbon Steel Pan: A Buying Framework](/best-carbon-steel-pan/)
 - [Best Carbon Steel Wok: Shape, Gauge and the Handle That Matters](/best-carbon-steel-wok/)
 <!-- interlink:end -->
+

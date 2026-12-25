@@ -45,7 +45,9 @@ faq:
     a: "Curling the fingertips of the guiding hand under so the knuckles guide the blade. The blade rests against the knuckles, and the fingertips stay out of the path."
   - q: "Should beginners use a smaller knife?"
     a: "A 20cm chef's knife is easier to learn on than a small paring knife, because the blade is long enough to rock and the guide hand has room to work."
----Most people hold a knife the way they were shown once, as a child, and never revisit it. That grip is usually the handle, gripped like a hammer, and it makes every cut slower and less accurate than it needs to be.
+---
+
+Most people hold a knife the way they were shown once, as a child, and never revisit it. That grip is usually the handle, gripped like a hammer, and it makes every cut slower and less accurate than it needs to be.
 
 Two changes fix almost everything: the pinch grip, and the claw.
 
@@ -150,3 +152,4 @@ A steady grip matters most when carving: [how to carve a chicken](/how-to-carve-
 - [How to Cut an Onion Without Crying (And Cut It Right)](/how-to-cut-an-onion/)
 - [Knife Safety in the Kitchen: Rules That Actually Help](/knife-safety-in-the-kitchen/)
 <!-- interlink:end -->
+

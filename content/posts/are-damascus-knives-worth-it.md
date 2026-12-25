@@ -48,7 +48,9 @@ faq:
     a: "A well-made layered blade is not weaker. Forge-welded layers can delaminate if the welding is poor, which is why cheap layered knives sometimes show a line of rust along a layer boundary."
   - q: "What should I look for instead of the pattern?"
     a: "Core steel and hardness, blade geometry, the grind, the handle fit, and the maker's heat treatment. A plain monosteel blade with good geometry beats a patterned blade with a thick grind."
----Damascus knives sell on appearance, and there is nothing wrong with that. A patterned blade is beautiful, and cooking with a tool you like is a real pleasure.
+---
+
+Damascus knives sell on appearance, and there is nothing wrong with that. A patterned blade is beautiful, and cooking with a tool you like is a real pleasure.
 
 But "are Damascus knives worth it" is a question about value, and value depends on what you are paying for: the pattern, the steel, or the geometry.
 
@@ -166,3 +168,4 @@ Read the core steel, the hardness and the grind. Then decide whether the pattern
 - [Chef Knife Length Guide: 15cm, 20cm or 25cm?](/chef-knife-length-guide/)
 - [Japanese vs Western Knives: Which Suits Your Cooking?](/japanese-vs-western-knives/)
 <!-- interlink:end -->
+

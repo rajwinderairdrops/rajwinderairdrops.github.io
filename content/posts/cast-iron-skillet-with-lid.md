@@ -47,7 +47,9 @@ faq:
     a: "Yes, if it fits. Glass lids are oven-safe to about 200C, so they suit hob cooking but not high-heat baking."
   - q: "Is a lidded skillet as good as a Dutch oven?"
     a: "For shallow braises and pan pizza, yes. For deep braises and bread, no: a Dutch oven has the depth and the sealed lid."
----A skillet with a lid is not a Dutch oven, but it covers more ground than most people expect. Whether the lid is worth paying for depends entirely on what you cook.
+---
+
+A skillet with a lid is not a Dutch oven, but it covers more ground than most people expect. Whether the lid is worth paying for depends entirely on what you cook.
 
 ## What a lid actually does
 
@@ -175,3 +177,4 @@ The rest of the kit — handle cover, spatula, scrubber — is in the [skillet a
 - [Cast Iron Skillet Accessories: What Earns Counter Space](/cast-iron-skillet-accessories/)
 - [Cast Iron Skillet Sizes: What 20 to 35cm Are For](/cast-iron-skillet-sizes/)
 <!-- interlink:end -->
+

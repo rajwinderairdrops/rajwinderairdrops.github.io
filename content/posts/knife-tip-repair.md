@@ -43,7 +43,9 @@ faq:
     a: "It shortens the blade, and every repair removes metal. One small tip repair is rarely a problem. Repeated repairs thicken the bevel, and the knife may eventually need thinning to cut well again."
   - q: "Should I repair a serrated or single-bevel tip myself?"
     a: "No. Serrations are ground as scallops, and single-bevel knives have a hollow back called the urasuki. Running either across a flat stone destroys the feature that makes the knife work. Send those to someone who sharpens them regularly."
----## Start with the damage, not the stone
+---
+
+## Start with the damage, not the stone
 
 A knife tip repair begins with a decision, not a sharpening stroke: how much steel are you willing to lose? The tip is the thinnest section of the blade. It concentrates force into the smallest area, which is why it dents, folds and snaps while the rest of the edge is untouched.
 
@@ -127,3 +129,4 @@ A tip is cheap to lose once. Fix the cause and the next chip is a much smaller d
 - [How to Remove Rust From a Knife (and Stop It Coming Back)](/how-to-remove-rust-from-a-knife/)
 - [How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop)](/how-to-fix-a-loose-knife-handle/)
 <!-- interlink:end -->
+

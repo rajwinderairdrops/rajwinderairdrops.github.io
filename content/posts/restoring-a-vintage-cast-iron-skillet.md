@@ -49,7 +49,9 @@ faq:
     a: "No. Lodge states that flakes are carbonised oil, not iron, and are not harmful. Cooking in the pan rebuilds the layer; a scrub, thin oil and an hour at 450–500 °F fixes it faster."
   - q: "Can you restore a cracked cast iron skillet?"
     a: "Treat a crack in the cooking surface as the end of the pan's working life. Cast iron is brittle, and a crack propagates under heat. No seasoning routine closes it."
----To restore vintage cast iron, you mostly need to remove rust and rebuild the seasoning; most old pans are healthier than they look. A skillet that has spent twenty years in a damp garage is normally a rusty pan with good iron underneath. The work is small and repeatable; the only real trap is spending an afternoon restoring something that was cracked, warped or better left alone.
+---
+
+To restore vintage cast iron, you mostly need to remove rust and rebuild the seasoning; most old pans are healthier than they look. A skillet that has spent twenty years in a damp garage is normally a rusty pan with good iron underneath. The work is small and repeatable; the only real trap is spending an afternoon restoring something that was cracked, warped or better left alone.
 
 ## Short answer
 
@@ -165,3 +167,4 @@ No. A crack in the cooking surface propagates under heat and no seasoning routin
 - [Cast Iron Seasoning Flaking Off: Why It Happens and How to Fix It](/cast-iron-seasoning-flaking/)
 - [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
 <!-- interlink:end -->
+

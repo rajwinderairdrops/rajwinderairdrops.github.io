@@ -31,7 +31,9 @@ faq:
     a: "Buy AIThinking Pro for $3 once, open the card and press I already bought. The banner stops and stays off. The free version keeps every feature; Pro only removes the ad."
   - q: "Does it work on the free ChatGPT plan?"
     a: "Yes. The extension does not know or care which plan you are on, because it never talks to an account system."
----Most people using ChatGPT keep a second window open for everything the chat box does not do: a scratch pad for long error messages, a list of prompts they retype every week, a timer so they remember to stop. A good ChatGPT helper extension puts those in one place instead of in five browser tabs.
+---
+
+Most people using ChatGPT keep a second window open for everything the chat box does not do: a scratch pad for long error messages, a list of prompts they retype every week, a timer so they remember to stop. A good ChatGPT helper extension puts those in one place instead of in five browser tabs.
 
 AIThinking is one of those. It sits as a small card beside the conversation, opens when you click the handle, and takes a few seconds to install.
 
@@ -129,3 +131,4 @@ For the rest of the toolkit on this site, the [start here page](/start-here/) li
 - [Best Cutting Board for Knives: Wood, Plastic or Bamboo](/best-cutting-board-for-knives/)
 - [Kitchen Knife Sets: What a Good One Contains and What It Does Not](/kitchen-knife-set/)
 <!-- interlink:end -->
+

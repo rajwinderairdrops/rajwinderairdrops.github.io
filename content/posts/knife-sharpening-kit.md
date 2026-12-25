@@ -50,7 +50,9 @@ faq:
     a: "They remove more metal than necessary and cannot follow a bevel precisely. They work, but they shorten a knife's life."
   - q: "Do I need a 6000 grit stone?"
     a: "No. A 1000 grit edge cuts food perfectly. Higher grits feel smoother and last slightly longer."
----Searching for a sharpening kit returns electric machines, angle-locked jigs, diamond plates, and sets of three stones in a wooden box. Most of it is unnecessary, and some of it makes a knife worse.
+---
+
+Searching for a sharpening kit returns electric machines, angle-locked jigs, diamond plates, and sets of three stones in a wooden box. Most of it is unnecessary, and some of it makes a knife worse.
 
 A kit that actually works has three parts. Everything beyond that is a preference.
 
@@ -182,3 +184,4 @@ Store the rod upright so it does not bow, and keep the guide in the box so it do
 - [Kitchen Knife Sharpener: Which Type Actually Works](/kitchen-knife-sharpener/)
 - [Knife Sharpening Stone: How to Choose Grit, Size and Type](/knife-sharpening-stone/)
 <!-- interlink:end -->
+

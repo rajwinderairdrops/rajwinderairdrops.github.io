@@ -54,7 +54,9 @@ faq:
     a: "Ceramic. Japanese blades are hard and thin, and a diamond rod removes metal fast enough to shorten their life. A fine ceramic rod realigns the edge with minimal removal. Diamond suits softer Western steel that needs more correction."
   - q: "Can a honing rod fix a chipped edge?"
     a: "No. A chip has to be ground out, which means a coarse stone or a professional sharpener. Running a chipped edge on a rod rounds the chip instead of removing it."
----A honing rod is the most misunderstood tool in the knife block. It does not sharpen, it does not repair damage, and used wrongly it can dull an edge faster than leaving the knife alone.
+---
+
+A honing rod is the most misunderstood tool in the knife block. It does not sharpen, it does not repair damage, and used wrongly it can dull an edge faster than leaving the knife alone.
 
 The best honing rod is the one matched to your knife's steel and your patience. Here is how the three types differ, and which one earns a place on the counter.
 
@@ -152,3 +154,4 @@ Buy the rod that matches your steel, use light pressure, and keep it clean. That
 - [Kitchen Knife Sharpener: Which Type Actually Works](/kitchen-knife-sharpener/)
 - [Knife Sharpening Stone: How to Choose Grit, Size and Type](/knife-sharpening-stone/)
 <!-- interlink:end -->
+

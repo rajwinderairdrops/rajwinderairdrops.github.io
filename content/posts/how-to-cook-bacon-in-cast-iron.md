@@ -48,7 +48,9 @@ faq:
     a: "Strain it into a jar while warm and keep it in the fridge. It keeps for weeks and is excellent for roast potatoes, eggs and greens. Do not pour it down the sink."
   - q: "Does bacon damage cast iron seasoning?"
     a: "No, it improves it. Fat polymerises on the surface with every batch. The only risk is salt-heavy bacon left sitting in the pan, which can pit the seasoning if you leave it for hours."
----Bacon is the traditional first cook in a cast iron pan for a good reason: it renders a lot of fat, and fat is what builds seasoning. It's also forgiving, which makes it a good place to learn heat control.
+---
+
+Bacon is the traditional first cook in a cast iron pan for a good reason: it renders a lot of fat, and fat is what builds seasoning. It's also forgiving, which makes it a good place to learn heat control.
 
 Cooking bacon in cast iron is simple once you know whether to start cold or hot, how to lay the strips, and what to do with the fat afterwards.
 
@@ -165,3 +167,4 @@ If that happens, add a teaspoon of oil before the bacon. After a few batches, th
 - [How to Cook Fish in Cast Iron Without It Falling Apart](/how-to-cook-fish-in-cast-iron/)
 - [Cast Iron Skillet Recipes: Ten That Work and Why](/cast-iron-skillet-recipes/)
 <!-- interlink:end -->
+

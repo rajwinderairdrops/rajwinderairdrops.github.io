@@ -47,7 +47,9 @@ faq:
     a: "No. Honing realigns an edge that has folded over. It restores a sharp knife that feels dull; it cannot restore a genuinely worn edge, and using it hard on a dull knife makes things worse."
   - q: "Do glass cutting boards really ruin knives?"
     a: "Yes. Glass is harder than knife steel, so the edge either rolls or chips on contact. It is the single most common cause of an edge that dulls within days of sharpening."
----A knife edge is a wedge of steel a few micrometres wide at the apex. It dulls in two different ways, and knowing which one you are experiencing tells you what to fix.
+---
+
+A knife edge is a wedge of steel a few micrometres wide at the apex. It dulls in two different ways, and knowing which one you are experiencing tells you what to fix.
 
 **Rolling** is plastic deformation: the fine edge bends to one side. It happens constantly during normal cutting, and it is reversible in seconds with a honing rod.
 
@@ -190,3 +192,4 @@ If the cause is ordinary edge wear rather than abuse, the [complete sharpening g
 - [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
 - [Whetstone vs Honing Rod vs Pull-Through: What Each Does](/whetstone-vs-honing-rod-vs-pull-through/)
 <!-- interlink:end -->
+

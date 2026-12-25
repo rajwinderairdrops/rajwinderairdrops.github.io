@@ -41,7 +41,9 @@ faq:
     a: "Monthly for a board in daily use, and immediately whenever water stops beading on the surface. A dry board absorbs liquid, smells included."
   - q: "Is a smelly board unsafe?"
     a: "Smell itself is not proof of danger, but it usually means residue is sitting in grooves where bacteria can also sit. Clean it properly, and replace the board if grooves are deep enough to catch a fingernail."
----A cutting board that smells of fish after a wash is not dirty in the way a plate is dirty. The smell is inside the wood or inside the scratches, and surface washing does not reach it.
+---
+
+A cutting board that smells of fish after a wash is not dirty in the way a plate is dirty. The smell is inside the wood or inside the scratches, and surface washing does not reach it.
 
 The fixes below are ordered by effort. Start with the least invasive, because aggressive treatment on wood raises the grain and makes the next problem worse.
 
@@ -124,3 +126,4 @@ For a full cleaning routine, see [how to sanitize a cutting board](/how-to-sanit
 - [How to Remove Stains from a Cutting Board](/how-to-remove-stains-from-a-cutting-board/)
 - [How to Care for a Wooden Cutting Board (Oil, Wash, and Repair)](/how-to-care-for-a-wooden-cutting-board/)
 <!-- interlink:end -->
+

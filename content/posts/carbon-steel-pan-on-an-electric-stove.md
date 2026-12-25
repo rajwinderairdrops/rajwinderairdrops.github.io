@@ -38,7 +38,9 @@ faq:
     a: "Three to five minutes on medium for a 2.5 mm pan. Coils transfer heat slowly into the base, so a short preheat gives you a hot ring and a cold edge."
   - q: "Is induction better than a coil for carbon steel?"
     a: "Induction is more controllable and more efficient, and carbon steel is ferromagnetic so it works well. Coil hobs are cheaper and still fine; they just need a longer, gentler preheat."
----Carbon steel is the most forgiving pan material for an electric hob, and also the one that reveals a bad preheat fastest. A thin pan over a coil will show you a hot ring and a cold rim within a minute, and food will tell you about it.
+---
+
+Carbon steel is the most forgiving pan material for an electric hob, and also the one that reveals a bad preheat fastest. A thin pan over a coil will show you a hot ring and a cold rim within a minute, and food will tell you about it.
 
 The fix is not a new pan. It's a different warm-up, and knowing where the heat actually lands.
 
@@ -117,3 +119,4 @@ Related reading: [carbon steel on induction](/carbon-steel-on-induction/) covers
 - [How to Fix a Warped Carbon Steel Pan (And When You Cannot)](/how-to-fix-a-warped-carbon-steel-pan/)
 - [Why Food Sticks to Carbon Steel (It Is Rarely Seasoning)](/why-food-sticks-to-carbon-steel/)
 <!-- interlink:end -->
+

@@ -38,7 +38,9 @@ faq:
     a: "Bare stainless steel has no coating. The tint is on the metal itself. On a coated non-stick pan, discolouration is a different issue and usually means the coating is degrading."
   - q: "Can heat tint appear on the outside base too?"
     a: "Yes, especially on gas. The flame and hot gases oxidise the base and the sides, and the tint is often stronger outside than inside."
----A new stainless steel pan looks like a mirror. Two weeks later it has a blue ring in the middle and a rainbow band around it. Nothing is wrong with the pan, and nothing was done incorrectly.
+---
+
+A new stainless steel pan looks like a mirror. Two weeks later it has a blue ring in the middle and a rainbow band around it. Nothing is wrong with the pan, and nothing was done incorrectly.
 
 That colour is heat tint: a thin oxide film that forms on the surface when the metal gets hot in the presence of air.
 
@@ -116,3 +118,4 @@ For everyday cleaning that keeps the surface in shape, see [how to clean stainle
 - [How to Clean Stainless Steel Pans (Without Scratching Them)](/how-to-clean-stainless-steel-pans/)
 - [Why Does Stainless Steel Warp, and Can It Be Fixed?](/why-does-stainless-steel-warp/)
 <!-- interlink:end -->
+

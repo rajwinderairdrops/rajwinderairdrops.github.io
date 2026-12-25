@@ -47,7 +47,9 @@ faq:
     a: "Only if the surface is sticky, uneven, or flaking. Smooth, hard black is the goal and should be left alone."
   - q: "Why did my pan turn blue?"
     a: "Bluing happens when new steel is heated dry above roughly 290C. It is a thin oxide layer, harmless, and seasoning builds over it."
----A carbon steel pan turning black is normal. A carbon steel pan turning black in the wrong way is a problem, and the two look similar in a photo.
+---
+
+A carbon steel pan turning black is normal. A carbon steel pan turning black in the wrong way is a problem, and the two look similar in a photo.
 
 There are three distinct things that make these pans dark, and they need opposite responses.
 
@@ -171,3 +173,4 @@ If you want to deglaze with wine or vinegar, do it at the end of cooking, quickl
 - [How to Season a Carbon Steel Pan (Oven and Stovetop Methods)](/how-to-season-a-carbon-steel-pan/)
 - [How to Strip a Carbon Steel Pan (And Start Over)](/how-to-strip-a-carbon-steel-pan/)
 <!-- interlink:end -->
+

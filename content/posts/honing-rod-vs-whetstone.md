@@ -47,7 +47,9 @@ faq:
     a: "Hone every few uses. Sharpen when honing no longer brings the edge back, typically every 2-6 months for home cooks."
   - q: "Do Japanese knives need a honing rod?"
     a: "Usually not. Their harder, thinner edges chip rather than roll, and a steel rod can make it worse. Use a stone."
----Honing and sharpening get used as if they mean the same thing. They do not. Honing realigns an edge that has rolled. Sharpening grinds away metal to make a new one. Which you need depends on what actually happened to the blade.
+---
+
+Honing and sharpening get used as if they mean the same thing. They do not. Honing realigns an edge that has rolled. Sharpening grinds away metal to make a new one. Which you need depends on what actually happened to the blade.
 
 Using a rod when you need a stone is why people say "I sharpen my knife every week and it is still dull". Using a stone every week is why people wear out knives years early.
 
@@ -190,3 +192,4 @@ That is the honest dividing line between the two tools, and it is why most kitch
 - [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
 - [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
 <!-- interlink:end -->
+

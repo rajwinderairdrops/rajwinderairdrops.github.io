@@ -45,7 +45,9 @@ faq:
     a: "Carbon steel. The thinner metal heats and cools quickly, so the oil polymerises in a few sessions. Cast iron takes longer and holds seasoning more stubbornly once built."
   - q: "Can I use either on induction?"
     a: "Both are ferrous, so both work on induction if the base is flat. Round-bottomed versions need a ring and heat poorly on glass."
----A wok is a shape, not a material, and the material decides how the shape behaves. Cast iron and carbon steel woks look similar in a shop and cook very differently on a hob.
+---
+
+A wok is a shape, not a material, and the material decides how the shape behaves. Cast iron and carbon steel woks look similar in a shop and cook very differently on a hob.
 
 Choosing between a cast iron wok vs carbon steel wok comes down to one question: do you want the pan to hold heat, or to respond to it?
 
@@ -162,3 +164,4 @@ A wok is a high-heat, fast-response tool, and carbon steel is the material that 
 - [Carbon Steel Pans: Pros and Cons After Living With One](/carbon-steel-pans-pros-and-cons/)
 - [Carbon Steel vs Non-Stick: Which Pan Earns the Space](/carbon-steel-vs-nonstick-pan/)
 <!-- interlink:end -->
+

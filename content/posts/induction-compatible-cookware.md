@@ -47,7 +47,9 @@ faq:
     a: "No. Only magnetic stainless grades, or pans with a magnetic layer in the base, work on induction. Many cheaper stainless pans are non-magnetic."
   - q: "Does an induction base make a pan worse on gas?"
     a: "Slightly. A thick magnetic disc adds mass and slows response, but it does not prevent the pan working on gas."
----Induction compatibility is a magnetic property, not a marketing category. Any pan with a ferromagnetic base will work; any pan without one will not, whatever the packaging says.
+---
+
+Induction compatibility is a magnetic property, not a marketing category. Any pan with a ferromagnetic base will work; any pan without one will not, whatever the packaging says.
 
 There is one test that settles it in two seconds, and a few details worth knowing after that.
 
@@ -209,3 +211,4 @@ For how induction treats cast iron specifically, see [cast iron on induction and
 - [Best Carbon Steel Wok: Shape, Gauge and the Handle That Matters](/best-carbon-steel-wok/)
 - [Cast Iron vs Non-Stick: Which Pan Should You Actually Own?](/cast-iron-vs-non-stick-pan/)
 <!-- interlink:end -->
+

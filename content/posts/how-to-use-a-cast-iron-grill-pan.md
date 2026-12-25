@@ -48,7 +48,9 @@ faq:
     a: "They give grill marks and some char, but not the smoke of a real grill. What they do well is cook a steak indoors with dry heat and no flare-ups."
   - q: "How do I clean the grooves?"
     a: "While the pan is still warm, add hot water and scrape each groove with a stiff brush or a nylon scraper. A chainmail scrubber works on the ridges. Never soak it."
----A cast iron grill pan is a skillet with ridges, and the ridges change how the pan behaves. They concentrate heat, hold moisture, and make cleaning harder than a flat pan.
+---
+
+A cast iron grill pan is a skillet with ridges, and the ridges change how the pan behaves. They concentrate heat, hold moisture, and make cleaning harder than a flat pan.
 
 Learning how to use a cast iron grill pan is mostly about heat and patience. The pan is not difficult; it is just slower than people expect.
 
@@ -162,3 +164,4 @@ That is a modest ambition, and the pan meets it well once the preheat is right.
 - [Cast Iron Temperature Guide: What Heat for What Food](/cast-iron-temperature-guide/)
 - [Cast Iron Pizza: A Better Crust Than Most Delivery](/cast-iron-pizza/)
 <!-- interlink:end -->
+

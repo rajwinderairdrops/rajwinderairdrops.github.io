@@ -50,7 +50,9 @@ faq:
     a: "Not at first. Technique matters far more than the stone. A mid-priced stone used correctly will outperform an expensive one used badly, and you will not know what you prefer until you have sharpened a few knives."
   - q: "Water stone or diamond plate?"
     a: "Water stone for learning. Diamond plates cut fast and stay flat, which makes them good for repair, but they are aggressive and less forgiving of a beginner's inconsistent angle."
----There is no single best whetstone, because the right stone depends on what you are sharpening and how often. What follows is a framework for choosing, with the criteria that actually change how a stone performs.
+---
+
+There is no single best whetstone, because the right stone depends on what you are sharpening and how often. What follows is a framework for choosing, with the criteria that actually change how a stone performs.
 
 I have not tested these stones hands-on, and this page does not pretend otherwise. It's a specification guide: here is what to look for, and why.
 
@@ -181,3 +183,4 @@ If you are still deciding whether a stone is the right first purchase, the [comp
 - [Kitchen Knife Sharpener: Which Type Actually Works](/kitchen-knife-sharpener/)
 - [Best Honing Rod: Ceramic, Diamond or Steel?](/best-honing-rod/)
 <!-- interlink:end -->
+

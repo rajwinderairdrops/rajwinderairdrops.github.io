@@ -48,7 +48,9 @@ faq:
     a: "One with a moderate smoke point and a high proportion of unsaturated fat: flaxseed, grapeseed, rapeseed or groundnut. Avoid olive oil for the base layer; it is expensive and its low smoke point makes it fussy."
   - q: "How many coats does a cast iron pan need?"
     a: "Three to five thin coats for a new or stripped pan, then one coat after each wash if you want to maintain it. More than five in one session rarely helps; cooking adds more than another coat would."
----Oven seasoning is the reliable method because it heats the whole pan evenly. Stovetop seasoning only treats the base and the lower sides, which is why pans seasoned on the hob often look and behave unevenly.
+---
+
+Oven seasoning is the reliable method because it heats the whole pan evenly. Stovetop seasoning only treats the base and the lower sides, which is why pans seasoned on the hob often look and behave unevenly.
 
 The method is simple. The failures come from three things: too much oil, too little heat, or an unclean pan.
 
@@ -191,3 +193,4 @@ Once the pan is seasoned, [cast iron skillet recipes](/cast-iron-skillet-recipes
 - [Cast Iron Temperature Guide: What Heat for What Food](/cast-iron-temperature-guide/)
 - [Sticky Cast Iron: Why It Happens and How to Fix It](/sticky-cast-iron-residue/)
 <!-- interlink:end -->
+

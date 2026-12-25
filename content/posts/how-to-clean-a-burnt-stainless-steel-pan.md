@@ -41,7 +41,9 @@ faq:
     a: "No. Chlorine bleach attacks the protective oxide layer on stainless steel and can leave pits that rust later. Keep bleach away from pans entirely."
   - q: "How do I know the pan is ruined?"
     a: "Look for a base that no longer sits flat, a crack at a rivet, or deep pitting that catches a fingernail. A dark stain or a rainbow tint is cosmetic and comes off."
----Burnt food on stainless steel is a film of carbonised protein, sugar and fat bonded to the surface. It looks permanent because soap and a sponge do nothing to it. Most of the time it comes off in fifteen minutes once you stop scrubbing and start softening.
+---
+
+Burnt food on stainless steel is a film of carbonised protein, sugar and fat bonded to the surface. It looks permanent because soap and a sponge do nothing to it. Most of the time it comes off in fifteen minutes once you stop scrubbing and start softening.
 
 The order below goes from gentlest to most aggressive. Stop as soon as the pan is clean, because every step after that removes a little metal.
 
@@ -130,3 +132,4 @@ For the everyday care routine that prevents this, see [how to clean stainless st
 - [How to Clean Stainless Steel Pans (Without Scratching Them)](/how-to-clean-stainless-steel-pans/)
 - [Why Does Stainless Steel Warp, and Can It Be Fixed?](/why-does-stainless-steel-warp/)
 <!-- interlink:end -->
+

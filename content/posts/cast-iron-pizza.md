@@ -71,7 +71,9 @@ faq:
     a: "Yes for a crisp base. Preheat the empty pan in the oven, then oil it and add the dough carefully. A cold pan gives a softer, breadier crust."
   - q: "Why is my pizza base soggy?"
     a: "Usually wet sauce, too much cheese, or dough that has not rested. Drain the sauce and use less than you think."
----A home oven tops out around 250-275°C (482-527°F). A pizza oven runs at 450°C (842°F). That gap is why home pizza usually disappoints.
+---
+
+A home oven tops out around 250-275°C (482-527°F). A pizza oven runs at 450°C (842°F). That gap is why home pizza usually disappoints.
 
 Cast iron closes some of it. A heavy pan stores heat and keeps delivering it to the base after the dough goes in, which is the job a pizza stone does — except the pan also holds oil, which fries the bottom edge crisp.
 
@@ -216,3 +218,4 @@ Low-moisture mozzarella browns and stretches. Fresh mozzarella is wetter and wil
 - [Cast Iron Cornbread: The Preheated-Pan Trick](/cast-iron-cornbread/)
 - [How to Cook Steak in Cast Iron (The Only Method You Need)](/how-to-cook-steak-in-cast-iron/)
 <!-- interlink:end -->
+

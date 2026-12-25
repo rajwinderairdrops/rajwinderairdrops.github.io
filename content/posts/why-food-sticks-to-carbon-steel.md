@@ -50,7 +50,9 @@ faq:
     a: "Chicken is wetter, colder, and has a different protein profile. Both need a properly preheated pan and a dry surface, but chicken releases later and more gradually."
   - q: "Is the water-bead test reliable?"
     a: "It is a good indicator that the pan is hot enough for a stainless or carbon steel sear. It is not a guarantee against sticking, because wet or cold food will still bond."
----If your carbon steel pan is sticking, the seasoning is the first suspect and usually the wrong one. In most cases the pan was not hot enough, the food was wet, or the food went in before the surface had time to release.
+---
+
+If your carbon steel pan is sticking, the seasoning is the first suspect and usually the wrong one. In most cases the pan was not hot enough, the food was wet, or the food went in before the surface had time to release.
 
 Here is how to tell which of those you are dealing with, and how to fix it without stripping the pan.
 
@@ -162,3 +164,4 @@ If the food releases cleanly, your seasoning was never the problem. If it still 
 - [Carbon Steel Pan for Eggs: Building a Non-Stick Surface](/carbon-steel-pan-for-eggs/)
 - [How to Blue a Carbon Steel Pan (and Why It Helps)](/how-to-blue-a-carbon-steel-pan/)
 <!-- interlink:end -->
+

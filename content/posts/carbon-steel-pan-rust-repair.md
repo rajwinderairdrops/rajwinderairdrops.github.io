@@ -50,7 +50,9 @@ faq:
     a: "Bare carbon steel can flash-rust within minutes in humid conditions. A seasoned pan resists for hours, but should still be dried on heat after washing."
   - q: "Does vinegar remove rust from carbon steel?"
     a: "Yes, but it also attacks the steel. Use a 1:1 dilution for no more than 30 minutes, and rinse thoroughly afterwards."
----Carbon steel is a thin sheet of iron alloy, usually 1.5–3 mm. Cast iron has bulk to spare; carbon steel does not. That's why rust on carbon steel deserves more urgency — a pitted cast iron pan is still a pan, while a pitted carbon steel pan can develop thin spots that warp or burn through.
+---
+
+Carbon steel is a thin sheet of iron alloy, usually 1.5–3 mm. Cast iron has bulk to spare; carbon steel does not. That's why rust on carbon steel deserves more urgency — a pitted cast iron pan is still a pan, while a pitted carbon steel pan can develop thin spots that warp or burn through.
 
 The good news: surface rust is a fifteen-minute fix.
 
@@ -163,3 +165,4 @@ Scrub the rust off with steel wool, dry the handle over the hob for a minute, an
 - [How to Season a Carbon Steel Pan (Oven and Stovetop Methods)](/how-to-season-a-carbon-steel-pan/)
 - [Why Is My Carbon Steel Pan Black? Three Different Things](/why-is-my-carbon-steel-pan-black/)
 <!-- interlink:end -->
+

@@ -73,7 +73,9 @@ faq:
     a: "Yes. A preheated, well-oiled pan sizzles when the batter hits it, which sets the crust immediately and gives the crisp edge."
   - q: "Can I make cornbread without buttermilk?"
     a: "Yes. Milk with a tablespoon of lemon juice or vinegar, rested for ten minutes, works as a substitute."
----Cornbread baked in a cold pan is cake. Cornbread baked in a preheated cast iron pan is cornbread — crisp at the edge, tender in the middle, and it smells like the pan is doing half the work.
+---
+
+Cornbread baked in a cold pan is cake. Cornbread baked in a preheated cast iron pan is cornbread — crisp at the edge, tender in the middle, and it smells like the pan is doing half the work.
 
 The pan is the technique. Everything else is a ratio.
 
@@ -196,3 +198,4 @@ For the same pan at breakfast, [pancakes in cast iron](/how-to-cook-pancakes-in-
 - [How to Store Cast Iron So It Does Not Rust Between Uses](/how-to-store-cast-iron-cookware/)
 - [Why Does My Cast Iron Smoke? Causes and Fixes](/why-does-my-cast-iron-smoke/)
 <!-- interlink:end -->
+

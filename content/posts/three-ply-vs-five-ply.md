@@ -49,7 +49,9 @@ faq:
     a: "Because it contains more steel. Steel is roughly three times denser than aluminium, so adding stainless layers adds weight without adding heat spreading. A 5-ply frying pan from Made In is specified at 2.7 mm total thickness."
   - q: "Will 3-ply stainless work on an induction hob?"
     a: "Yes, if the outer layer is magnetic. All-Clad rates both its 3-ply and 5-ply lines induction compatible, and Made In specifies a ferritic stainless exterior layer on its clad pans for induction performance. Test any pan with a magnet before buying."
----Ply count is the most quoted number in cookware marketing and the least useful one. Three-ply and five-ply describe how many metal sheets are bonded into the pan, not how well it cooks.
+---
+
+Ply count is the most quoted number in cookware marketing and the least useful one. Three-ply and five-ply describe how many metal sheets are bonded into the pan, not how well it cooks.
 
 The short answer for 3 ply vs 5 ply stainless steel: **the metal in the middle spreads the heat, and its total thickness matters more than how many layers the factory stacked around it.** Five-ply buys stiffness, weight and a sturdier rim. It does not automatically buy evenness.
 
@@ -138,3 +140,4 @@ Once you own it, the cleaning routine is short: hot water, a nylon pad, and no d
 - [How to Clean a Burnt Stainless Steel Pan Without Scratching It](/how-to-clean-a-burnt-stainless-steel-pan/)
 - [How to Use a Stainless Steel Pan So Food Stops Sticking](/how-to-use-a-stainless-steel-pan/)
 <!-- interlink:end -->
+
