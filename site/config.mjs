@@ -49,6 +49,14 @@ export const config = {
   },
   authors: [
     {
+      slug: 'yojana-desk',
+      name: 'सरकारी योजना डेस्क',
+      role: 'Editorial desk',
+      bio: 'यह डेस्क सरकारी योजनाओं की जानकारी सिर्फ आधिकारिक पोर्टल और विभागीय सूचनाओं से लेकर लिखती है। हर लेख में आधिकारिक स्रोत का लिंक दिया जाता है, और तारीख या राशि का दावा तब तक नहीं किया जाता जब तक सरकारी अधिसूचना में न हो।',
+      expertise: ['सरकारी योजनाएं', 'दस्तावेज और आवेदन प्रक्रिया', 'किसान और स्वास्थ्य योजनाएं'],
+      sameAs: [],
+    },
+    {
       slug: 'editorial-team',
       name: 'The Hone & Season Test Kitchen',
       role: 'Editorial team',
@@ -63,6 +71,7 @@ export const config = {
     { label: 'Cast Iron', href: '/category/cast-iron/' },
     { label: 'Buying Guides', href: '/category/buying-guides/' },
     { label: 'Care & Repair', href: '/category/care-repair/' },
+    { label: 'सरकारी योजना', href: '/category/yojana/' },
   ],
   categories: [
     { slug: 'knives', name: 'Knives & Sharpening', description: 'Edge geometry, stones, rods, and keeping a knife that actually cuts.' },
@@ -72,6 +81,7 @@ export const config = {
     { slug: 'buying-guides', name: 'Buying Guides', description: 'Spec-based comparisons. No invented testing, no paid rankings.' },
     { slug: 'care-repair', name: 'Care & Repair', description: 'Rust, warping, loose handles, and bringing tools back to life.' },
     { slug: 'techniques', name: 'Techniques', description: 'Heat control, deglazing, and the moves that make a tool work.' },
+    { slug: 'yojana', name: 'सरकारी योजना', description: 'सरकारी योजनाओं और स्कॉलरशिप की जानकारी, आधिकारिक पोर्टल के साथ।' },
   ],
   social: {
     // Leave empty to hide the link.

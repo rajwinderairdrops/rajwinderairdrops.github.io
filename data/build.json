@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-25T16:11:22.295Z",
+  "builtAt": "2026-12-25T18:08:46.855Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 127,
+  "publishedPosts": 130,
   "pages": 7,
   "categories": [
     {
@@ -38,9 +38,14 @@
       "slug": "techniques",
       "name": "Techniques",
       "count": 1
+    },
+    {
+      "slug": "yojana",
+      "name": "सरकारी योजना",
+      "count": 3
     }
   ],
-  "tags": 155,
+  "tags": 160,
   "warnings": [],
   "posts": [
     {
@@ -70,6 +75,36 @@
       "updated": "2026-12-25",
       "words": 1557,
       "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "pm-kisan-status-check",
+      "title": "PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1218,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "ayushman-card-kaise-banaye",
+      "title": "आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 987,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "ration-card-me-naam-kaise-jode",
+      "title": "राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 937,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },

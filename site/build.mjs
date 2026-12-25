@@ -81,9 +81,9 @@ function write(relPath, contents) {
   fs.writeFileSync(full, contents);
 }
 
-function page({ title, description, path: p, content, bodyClass = '', image, type, noindex, extraLd, showNewsletter = true }) {
+function page({ title, description, path: p, content, bodyClass = '', image, type, noindex, extraLd, showNewsletter = true, lang = '' }) {
   const head = seoHead({ config, title, description, path: p, image, type, noindex, extraLd });
-  return layout({ config, head, content, bodyClass, currentPath: p, showNewsletter, affiliates: AFFILIATES });
+  return layout({ config, head, content, bodyClass, currentPath: p, showNewsletter, affiliates: AFFILIATES, lang });
 }
 
 /* ----------------------------------------------------------------- ads.txt */
@@ -311,7 +311,7 @@ posts.forEach((post, idx) => {
       { label: post.title, href: `/${post.slug}/` },
     ],
   });
-  write(`/${post.slug}/index.html`, layout({ config, head, content, bodyClass: 'article', currentPath: `/${post.slug}/`, affiliates: AFFILIATES }));
+  write(`/${post.slug}/index.html`, layout({ config, head, content, bodyClass: 'article', currentPath: `/${post.slug}/`, affiliates: AFFILIATES, lang: post.lang || '' }));
 });
 
 /* ---------------------------------------------------------- categories */

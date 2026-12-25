@@ -21,6 +21,7 @@
 
   --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
   --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-hi: "Noto Sans Devanagari", "Nirmala UI", "Mangal", "Kohinoor Devanagari", system-ui, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
 
   --measure: 68ch;
@@ -731,3 +732,9 @@ body {
 .toolkit__btn--ghost { background: transparent; color: var(--accent); }
 .toolkit__btn:hover { opacity: .88; }
 .toolkit__fine { margin: 0; font-size: .8rem; color: var(--muted); line-height: 1.5; }
+
+/* Hindi pages: Devanagari first, a hair more line height for the matras. */
+html[lang="hi"] body { font-family: var(--font-hi); }
+html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3, html[lang="hi"] h4,
+html[lang="hi"] .article__title, html[lang="hi"] .card__title { font-family: var(--font-hi); line-height: 1.45; }
+html[lang="hi"] p, html[lang="hi"] li { line-height: 1.85; }

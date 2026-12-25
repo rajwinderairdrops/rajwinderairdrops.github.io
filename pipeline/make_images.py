@@ -24,6 +24,8 @@ SERIF_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"
 SERIF = "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
 SANS_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+# Devanagari needs its own face: DejaVu has no glyphs for it.
+HI_BOLD = str(Path(__file__).resolve().parent / "fonts/NotoSansDevanagari.ttf")
 
 PAPER = (251, 248, 243)
 INK = (23, 19, 15)
@@ -46,6 +48,7 @@ CATEGORY_LABEL = {
     "buying-guides": "BUYING GUIDE",
     "care-repair": "CARE & REPAIR",
     "techniques": "TECHNIQUES",
+    "yojana": "SARKARI YOJANA",
 }
 
 
@@ -111,6 +114,7 @@ GRADIENT = {
     "care-repair": ((20, 83, 45), (22, 163, 74)),
     "stainless-steel": ((30, 41, 59), (100, 116, 139)),
     "techniques": ((131, 24, 67), (225, 29, 72)),
+    "yojana": ((13, 40, 70), (28, 96, 134)),
 }
 
 
@@ -175,6 +179,17 @@ def motif(d: ImageDraw.ImageDraw, kind: str, cx: int, cy: int, s: float, col, wi
             d.arc([pt(-70 + i * 8, y), pt(70 - i * 8, y + 90)], 200, 340, fill=col, width=max(3, width // 2))
 
 
+def has_devanagari(text: str) -> bool:
+    return any("\u0900" <= ch <= "\u097F" for ch in text)
+
+
+def title_font(text: str, size: int) -> ImageFont.FreeTypeFont:
+    """Devanagari titles get the Noto face; case sizing stays the same."""
+    if has_devanagari(text):
+        return font(HI_BOLD, size)
+    return font(SERIF_BOLD, size)
+
+
 def make_featured(title: str, category: str, seed: int, w: int = 1200, h: int = 630,
                   add_grain: bool = False, with_title: bool = True) -> Image.Image:
     c1, c2 = GRADIENT.get(category, ((124, 45, 18), (234, 88, 12)))
@@ -234,12 +249,14 @@ def make_featured(title: str, category: str, seed: int, w: int = 1200, h: int = 
     d.text((pad + 34, pad + 13), label, font=fl, fill=c1)
 
     if with_title:
-        ft = font(SERIF_BOLD, 66 if len(title) < 46 else 56 if len(title) < 68 else 48)
-        lines = wrap(d, title, ft, int(w * 0.60))[:4]
+        hi = has_devanagari(title)
+        base = 62 if hi else 66
+        ft = title_font(title, base if len(title) < 46 else base - 10 if len(title) < 68 else base - 18)
+        lines = wrap(d, title, ft, int(w * 0.62 if hi else w * 0.60))[:4]
         y = int(h * 0.34)
         for line in lines:
             d.text((pad, y), line, font=ft, fill=ink)
-            y += int(ft.size * 1.14)
+            y += int(ft.size * (1.34 if hi else 1.14))
 
     if with_title:
         d.line([(pad, h - pad - 30), (pad + 54, h - pad - 30)], fill=ink, width=3)
