@@ -27,6 +27,8 @@ faq:
     a: "This one adds a small script that runs after the page has loaded, and a card that stays closed until you open it. That adds no measurable delay to the page."
   - q: "How do I remove the extension?"
     a: "Right-click the extension icon and choose Remove, or open the browser's extensions page and remove it there. Your scratch pad notes are deleted with it because they are stored in browser storage, not on a server."
+  - q: "How do I remove the sponsored banner?"
+    a: "Buy AIThinking Pro for $3 once, open the card and press I already bought. The banner stops and stays off. The free version keeps every feature; Pro only removes the ad."
   - q: "Does it work on the free ChatGPT plan?"
     a: "Yes. The extension does not know or care which plan you are on, because it never talks to an account system."
 ---
@@ -67,6 +69,8 @@ Browser extensions have earned a bad reputation, and the ones that deserve it sh
 | Runs in the background when closed | No. The card is the only surface |
 
 One sponsored banner sits inside the card. That is how the extension stays free. It is a plain banner in an isolated frame, the same kind you see on a website, and it never covers the conversation.
+
+If you would rather not see it, there is a paid switch: [AIThinking Pro costs $3, once, and removes the banner for good](https://tlatest.gumroad.com/l/raju). The free version keeps every feature; Pro only removes the ad.
 
 ## How to check the permissions yourself
 
