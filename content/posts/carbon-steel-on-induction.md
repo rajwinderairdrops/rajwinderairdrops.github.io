@@ -45,9 +45,7 @@ faq:
     a: "2.5mm or more. Thin 1.5mm pans heat quickly and warp just as quickly. A 3mm pan is slower to respond but stays flat and holds heat."
   - q: "Can I use a wok on induction?"
     a: "A flat-bottomed wok, yes. A round-bottomed wok touches the glass at one point and transfers almost no heat, so it needs a ring or a different hob."
----
-
-Induction hobs and carbon steel are a good match on paper: the pan is magnetic, the hob heats metal directly, and the response is fast. In practice, induction also concentrates heat in a way that punishes thin pans.
+---Induction hobs and carbon steel are a good match on paper: the pan is magnetic, the hob heats metal directly, and the response is fast. In practice, induction also concentrates heat in a way that punishes thin pans.
 
 Understanding carbon steel on induction means understanding two things: how the coil transfers energy, and why flatness matters more than on any other hob.
 
@@ -147,3 +145,11 @@ A pan that has just come off an induction ring is hot at the base and cooler at 
 Induction with carbon steel is the most controllable combination in a home kitchen: precise, fast, and hot enough to sear at {{gear:infrared thermometer cooking|250°C (482°F)}}.
 
 It's also the least forgiving of a cheap pan. Buy thickness, keep the base flat, and the hob will do everything the marketing promised.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Using a Carbon Steel Pan on an Electric Stove (Coil, Ceramic and Induction)](/carbon-steel-pan-on-an-electric-stove/)
+- [Carbon Steel Pans: Pros and Cons After Living With One](/carbon-steel-pans-pros-and-cons/)
+- [Induction Compatible Cookware: How to Check Any Pan](/induction-compatible-cookware/)
+<!-- interlink:end -->

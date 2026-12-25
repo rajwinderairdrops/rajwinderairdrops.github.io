@@ -48,9 +48,7 @@ faq:
     a: "Slotted wooden blocks trap crumbs and moisture in the slots and are hard to clean. Universal blocks with bristles or rods can be washed and dried. Neither should take a wet knife."
   - q: "How many knives does a home cook actually need?"
     a: "Three: a chef's knife or santoku, a paring knife, and a serrated knife for bread. Everything else is a preference. That is why a block with fourteen slots is mostly empty space."
----
-
-A knife block is storage, not a set. The mistake most buyers make is treating the two as the same purchase, then ending up with fourteen knives they never use and no place for the two they do.
+---A knife block is storage, not a set. The mistake most buyers make is treating the two as the same purchase, then ending up with fourteen knives they never use and no place for the two they do.
 
 The best knife block is the one that holds your knives without touching their edges. Here is how the options compare, and what to look for in each.
 
@@ -159,3 +157,11 @@ Edge guards and rolls should be emptied and aired after a trip. A roll left clos
 A magnetic strip and a universal block both cost less than a single decent knife. A roll costs about the same as a mid-range paring knife.
 
 Buy storage once, sized to the knives you actually use, and spend the difference on the blade. A good knife kept badly is worse than a modest knife kept well.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Chef Knife Bag: What to Look For and When You Need One](/chef-knife-bag/)
+- [Best Knife Strop: Leather, Balsa or a Diamond File](/best-knife-strop/)
+- [Knife Care Kit: What Keeps a Blade Working](/knife-care-kit/)
+<!-- interlink:end -->

@@ -45,9 +45,7 @@ faq:
     a: "A thicker base has more metal to spread heat through and more stiffness to resist bending, so it resists warping better than a thin one. Thickness is not a guarantee: an empty 3 mm pan on a high flame will still distort."
   - q: "Should I hammer a warped pan back into shape?"
     a: "Tapping a warm, dished base with a hardwood mallet on a flat surface is a reasonable first attempt. Cold hammering with a steel hammer work-hardens the metal and can leave the base worse than it started."
----
-
-A warped carbon steel pan is not automatically a dead pan. Most bows are shallow, and a shallow bow can be pushed back. The ones that cannot be saved are the ones where the base has taken a permanent set or the handle has pulled the rim out of plane.
+---A warped carbon steel pan is not automatically a dead pan. Most bows are shallow, and a shallow bow can be pushed back. The ones that cannot be saved are the ones where the base has taken a permanent set or the handle has pulled the rim out of plane.
 
 **Short answer:** measure the bow first with a steel rule across the base. If the gap is a millimetre or two and the pan still sits flat on the hob, re-flatten it warm and change how you heat it. If the pan rocks on a flat surface or spins on an induction hob, the base has taken a set and no amount of tapping will bring it back.
 
@@ -129,3 +127,11 @@ Not by itself. An oven heats the whole pan evenly, which is the opposite of what
 ### Does seasoning hide a warp?
 
 No. Seasoning is a film measured in microns on the surface. It will not fill a millimetre gap, and a warped pan seasons unevenly because the oil pools where the base is low.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Using a Carbon Steel Pan on an Electric Stove (Coil, Ceramic and Induction)](/carbon-steel-pan-on-an-electric-stove/)
+- [Carbon Steel on Induction: What Works and What Warps](/carbon-steel-on-induction/)
+- [Acidic Food in a Carbon Steel Pan: What It Really Does to the Seasoning](/carbon-steel-pan-and-acidic-food/)
+<!-- interlink:end -->

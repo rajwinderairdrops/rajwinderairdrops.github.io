@@ -69,9 +69,7 @@ faq:
     a: "Twelve to eighteen hours at room temperature. Longer develops more flavour; past 24 hours it starts to collapse."
   - q: "Can I use instant yeast instead of active dry?"
     a: "Yes, and you can use slightly less. About 3g instant replaces 4g active dry."
----
-
-Four ingredients, one bowl, no kneading. The pot does the work that a baker's hands and a steam-injected oven normally do.
+---Four ingredients, one bowl, no kneading. The pot does the work that a baker's hands and a steam-injected oven normally do.
 
 This is the loaf that made no-knead bread famous, and it is genuinely hard to ruin.
 
@@ -195,3 +193,11 @@ Freeze it whole or in slices, well wrapped, on the day it is baked. To revive, s
 Never store bread in the fridge — it stales faster at fridge temperature than at room temperature.
 
 *Related reading: [Dutch Oven Pot Roast: The Cut, the Liquid, the Time](/dutch-oven-pot-roast/) - Why chuck beats every other cut, how much liquid a braise actually needs, and the temperature that turns collagen into something you can cut with a spoon.*
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Dutch Oven: What It Does That a Skillet Cannot](/cast-iron-dutch-oven/)
+- [Dutch Oven Pot Roast: The Cut, the Liquid, the Time](/dutch-oven-pot-roast/)
+- [Cast Iron Pizza: A Better Crust Than Most Delivery](/cast-iron-pizza/)
+<!-- interlink:end -->

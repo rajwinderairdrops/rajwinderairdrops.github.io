@@ -45,9 +45,7 @@ faq:
     a: "Only for spatchcocked or halved birds. For a whole roast chicken, cut through the joints, not the bones: it is easier, cleaner and looks better on the plate."
   - q: "What do I do with the carcass?"
     a: "Simmer it with water, an onion and a carrot for an hour for stock. A roast chicken carcass gives about a litre, and it freezes well."
----
-
-Carving a roast chicken is a short sequence of cuts through joints, and the order matters. Get it right and the bird comes apart into neat pieces with the skin intact and the juices staying in the meat.
+---Carving a roast chicken is a short sequence of cuts through joints, and the order matters. Get it right and the bird comes apart into neat pieces with the skin intact and the juices staying in the meat.
 
 Learning how to carve a chicken takes one bird and five minutes of attention. After that it is automatic.
 
@@ -151,3 +149,11 @@ Carve on a board, never in the roasting tin. The tin's walls stop the knife and 
 Move the bird with two spoons or a pair of tongs, not a fork stabbed into the breast, which loses juice.
 
 Pour the resting juices from the tin into a jug, skim the fat, and spoon the juices over the carved meat.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How Often Should You Sharpen a Knife? Signs It Is Due](/how-often-to-sharpen-a-knife/)
+- [Knife Safety in the Kitchen: Rules That Actually Help](/knife-safety-in-the-kitchen/)
+- [Santoku Knife Uses: What It Does Well and What It Cannot Do](/santoku-knife-uses/)
+<!-- interlink:end -->

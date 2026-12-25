@@ -45,9 +45,7 @@ faq:
     a: "The points of the teeth take the contact, and the recessed edges between them do the cutting without touching the board. The geometry protects the edge, at the cost of a ragged cut."
   - q: "How do I sharpen a serrated knife?"
     a: "With a tapered rod or a round file, one tooth at a time, at the existing angle. Many owners never sharpen one, because a bread knife is used lightly and lasts years."
----
-
-A bread knife and a chef knife are built on opposite principles. One saws with teeth and protects its edge; the other slices with a straight edge and depends on geometry.
+---A bread knife and a chef knife are built on opposite principles. One saws with teeth and protects its edge; the other slices with a straight edge and depends on geometry.
 
 Comparing a bread knife vs chef knife is really a question about crust: what happens when a hard surface meets a blade.
 
@@ -154,3 +152,11 @@ A chef knife cuts a dense cake cleanly but squashes a light one. If you bake, th
 ## Sharpening the scallops
 
 If your bread knife starts to tear rather than cut, a tapered rod run through each scallop at the existing angle restores it in a few minutes. Don't use a flat stone; it will only touch the tooth tips.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen](/santoku-vs-gyuto/)
+- [Chef Knife Length Guide: 15cm, 20cm or 25cm?](/chef-knife-length-guide/)
+- [Are Damascus Knives Worth It? What the Pattern Means](/are-damascus-knives-worth-it/)
+<!-- interlink:end -->

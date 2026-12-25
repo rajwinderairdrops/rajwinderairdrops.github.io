@@ -45,9 +45,7 @@ faq:
     a: "A 28cm frying pan covers more everyday cooking. A wok earns its space only if you stir-fry at least weekly, because it does that job far better than any pan."
   - q: "Does a wok need a special hob?"
     a: "A flat-bottomed wok works on any hob. A round-bottomed wok needs a gas burner or a ring, and heats poorly on induction and ceramic glass."
----
-
-A wok and a frying pan both hold food and heat, and that is where the similarity ends. Shape decides how heat reaches the food, how moisture escapes, and whether you can toss.
+---A wok and a frying pan both hold food and heat, and that is where the similarity ends. Shape decides how heat reaches the food, how moisture escapes, and whether you can toss.
 
 Comparing a wok vs frying pan is really a question about which cooking motion you do most often.
 
@@ -159,3 +157,11 @@ Neither should be soaked. A wok left full of water rusts at the waterline in a r
 A wok is a specialist tool that does four jobs extremely well. A frying pan is a generalist that does almost everything adequately.
 
 Most kitchens need the generalist first and the specialist second. Buying the wok because it looks professional, then cooking eggs in it, is how a good pan ends up in a cupboard.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Wok vs Carbon Steel Wok: Which to Buy](/cast-iron-wok-vs-carbon-steel-wok/)
+- [Carbon Steel vs Non-Stick: Which Pan Earns the Space](/carbon-steel-vs-nonstick-pan/)
+- [Carbon Steel Pans: Pros and Cons After Living With One](/carbon-steel-pans-pros-and-cons/)
+<!-- interlink:end -->

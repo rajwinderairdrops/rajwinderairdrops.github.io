@@ -50,9 +50,7 @@ faq:
     a: "Yes. Heat drives off moisture from the pores, which air drying cannot do."
   - q: "Why does my seasoning keep flaking?"
     a: "Usually too much oil per coat, or a temperature too low to polymerise it fully."
----
-
-Cast iron is famously hard to destroy and famously easy to mistreat. The pan survives almost anything, but the seasoning — the black layer that makes it non-stick — is thinner and more fragile than people assume.
+---Cast iron is famously hard to destroy and famously easy to mistreat. The pan survives almost anything, but the seasoning — the black layer that makes it non-stick — is thinner and more fragile than people assume.
 
 Most seasoning failures are not bad luck. They are one of nine specific habits, and every one of them takes seconds to avoid once you know what it is doing.
 
@@ -195,3 +193,11 @@ If you left the pan soaking overnight, the damage is usually superficial.
 Scrub off any loose black, dry on the hob until fully dry, then apply two thin oil coats and bake at 230°C (446°F) for an hour. The rust that formed overnight is surface rust and comes off with a rust eraser.
 
 The pan is fine. Cast iron is far more forgiving of a bad night than people fear; it is the repeated habits that cause real damage.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Seasoning Flaking Off: Why It Happens and How to Fix It](/cast-iron-seasoning-flaking/)
+- [Does Soap Ruin Cast Iron? What Actually Changed](/does-soap-ruin-cast-iron/)
+- [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
+<!-- interlink:end -->

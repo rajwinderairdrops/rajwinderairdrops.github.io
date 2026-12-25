@@ -50,9 +50,7 @@ faq:
     a: "Not safely. Thin, hard Japanese blades chip on bones, frozen food and squash. Most people who own one keep a heavier Western knife for those jobs."
   - q: "Which should a beginner buy first?"
     a: "A Western-style chef's knife in a mid-range stainless steel. It tolerates mistakes, responds well to honing, and covers every common task before you know what you actually want."
----
-
-The two traditions solved the same problem differently, and the differences show up in the hand, on the board, and in how you maintain the knife.
+---The two traditions solved the same problem differently, and the differences show up in the hand, on the board, and in how you maintain the knife.
 
 Neither is superior. The question is which set of compromises fits how you cook.
 
@@ -177,3 +175,11 @@ A cheap knife maintained this way will outperform an expensive knife maintained 
 The geometry decides the angle you sharpen at, and the [complete sharpening guide](/knife-sharpening-complete-guide/) gives the numbers by knife type.
 
 The angle that follows from each geometry is covered in [knife sharpening angle](/knife-sharpening-angle/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen](/santoku-vs-gyuto/)
+- [Santoku vs Chef's Knife: Which One Belongs in Your Kitchen](/santoku-vs-chef-knife/)
+- [Whetstone Grits Explained: Which Grit Do You Actually Need?](/whetstone-grits-explained/)
+<!-- interlink:end -->

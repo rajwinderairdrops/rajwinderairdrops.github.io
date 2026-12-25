@@ -47,9 +47,7 @@ faq:
     a: "No. Non-stick woks have a coating that cannot be seasoned and should not be heated empty. Seasoning applies only to bare carbon steel or cast iron."
   - q: "Why does my wok look patchy after seasoning?"
     a: "Uneven heat and uneven oil application produce patchy polymerisation. It is cosmetic. Cooking on it evens the layer out faster than any deliberate fix."
----
-
-A carbon steel wok is the most useful pan in a kitchen and the least forgiving of a bad start. Season it properly once and it becomes effectively non-stick for decades. Skip the preparation and it will strip, rust and stick.
+---A carbon steel wok is the most useful pan in a kitchen and the least forgiving of a bad start. Season it properly once and it becomes effectively non-stick for decades. Skip the preparation and it will strip, rust and stick.
 
 The method below is three stages: remove the factory coating, blue the steel, then build the polymer layer.
 
@@ -185,3 +183,11 @@ The honest test is cooking. Heat the wok, add oil, crack an egg into it. If the 
 For the same principles applied to a skillet, see [how seasoning works](/how-seasoning-works/).
 
 For the tools that protect the surface once it is built, see the [wok accessories guide](/carbon-steel-wok-accessories/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Carbon Steel Pan for Eggs: Building a Non-Stick Surface](/carbon-steel-pan-for-eggs/)
+- [How to Blue a Carbon Steel Pan (and Why It Helps)](/how-to-blue-a-carbon-steel-pan/)
+- [How to Season a Carbon Steel Pan (Oven and Stovetop Methods)](/how-to-season-a-carbon-steel-pan/)
+<!-- interlink:end -->

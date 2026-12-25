@@ -54,9 +54,7 @@ faq:
     a: "Yes, after oiling. Wax sits on the surface and slows water absorption, which is what causes cracks and warping. Oil feeds the wood; wax protects it."
   - q: "How do I remove knife marks from a board?"
     a: "Sand with 220 grit along the grain, then 320 to smooth. Wipe the dust off, oil, and leave it overnight. Deep gouges can be sanded out, but a board that has been sanded many times becomes thin and should be replaced."
----
-
-A wooden cutting board is the one piece of kitchen equipment that improves with age, provided someone feeds it. Left dry, it splits along the grain within a year. Oiled and waxed, it outlives the kitchen.
+---A wooden cutting board is the one piece of kitchen equipment that improves with age, provided someone feeds it. Left dry, it splits along the grain within a year. Oiled and waxed, it outlives the kitchen.
 
 The cutting board care kit is small: oil, wax, sandpaper and a cloth. Here is what each item does and how often to use it.
 
@@ -164,3 +162,11 @@ If a board has already cupped slightly, oil both faces and leave it on edge in a
 The kit costs less than a replacement board and lasts years. A litre of mineral oil will treat a board twenty times; a block of wax lasts longer than that.
 
 Buy the oil first, add wax when the board looks dull between coats, and keep a sheet of 220 grit in the drawer for the day the surface goes furry. That's the entire maintenance budget.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Best Cutting Board for Knives: Wood, Plastic or Bamboo](/best-cutting-board-for-knives/)
+- [Cutting Board Designs: What Each Shape and Detail Is For](/cutting-board-designs/)
+- [How to Choose a Cutting Board (That Won't Ruin Your Knife)](/how-to-choose-a-cutting-board/)
+<!-- interlink:end -->

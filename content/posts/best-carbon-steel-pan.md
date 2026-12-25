@@ -50,9 +50,7 @@ faq:
     a: "It saves an hour, not more. Factory seasoning is usually thin and will need building up anyway. Do not pay a large premium for it."
   - q: "Are riveted or welded handles better?"
     a: "Welded handles have no rivets to trap food and are easier to clean. Riveted handles are stronger in principle but rarely fail in practice. Both are fine if the handle stays cool enough to grip."
----
-
-Carbon steel pans look similar and behave very differently. The differences that matter are measurable, and none of them appear in marketing copy.
+---Carbon steel pans look similar and behave very differently. The differences that matter are measurable, and none of them appear in marketing copy.
 
 I have not tested these pans hands-on, and this page does not pretend to rank them. It's a framework: the specifications that determine how a pan performs, and what to look for.
 
@@ -194,3 +192,11 @@ When the pan arrives, before you season it:
 Then wash off the factory coating and season it. A pan that arrives flat, with a solid handle, is a good pan regardless of brand.
 
 If you are choosing a shape rather than a metal, [wok versus frying pan](/wok-vs-frying-pan/) explains the difference.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Best Carbon Steel Wok: Shape, Gauge and the Handle That Matters](/best-carbon-steel-wok/)
+- [Stainless Steel vs Carbon Steel Pans: Which Should You Buy?](/stainless-steel-vs-carbon-steel-pan/)
+- [Best Cast Iron Skillet: How to Choose One That Lasts](/best-cast-iron-skillet/)
+<!-- interlink:end -->

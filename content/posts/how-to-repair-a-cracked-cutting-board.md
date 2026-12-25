@@ -41,9 +41,7 @@ faq:
     a: "No. Wax and oil hide a crack without closing it, and food collects underneath. Either close the crack with glue or stop using the board."
   - q: "How long should a glued board cure before use?"
     a: "24 hours in clamps, then sand and oil. Let the oil soak and dry overnight before the first wash. That is two days from glue to cutting."
----
-
-A wooden cutting board splits for one reason: one part of it took on or lost water faster than another. The crack that follows is either cosmetic or fatal, and the difference is easy to test.
+---A wooden cutting board splits for one reason: one part of it took on or lost water faster than another. The crack that follows is either cosmetic or fatal, and the difference is easy to test.
 
 Before gluing anything, find out which kind you have.
 
@@ -110,3 +108,11 @@ Do not leave a board flat on a wet counter. The bottom face stays wet while the 
 Retire it if the crack stays open after clamping, if it has gone black inside, or if the board has split twice in the same area. A board that cannot be cleaned properly is a food safety problem, not a sentimental object.
 
 For the care routine that prevents splitting, see [how to care for a wooden cutting board](/how-to-care-for-a-wooden-cutting-board/) and [cutting board oil](/cutting-board-oil/). If you are replacing it, [how to choose a cutting board](/how-to-choose-a-cutting-board/) covers end-grain, edge-grain and plastic.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
+- [Cutting Board Holder: Four Ways to Store a Board Flat](/cutting-board-holder/)
+- [How to Get Smells Out of a Cutting Board (Garlic, Fish, Onion)](/how-to-remove-smell-from-a-cutting-board/)
+<!-- interlink:end -->

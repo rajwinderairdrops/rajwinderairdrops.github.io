@@ -41,9 +41,7 @@ faq:
     a: "Yes, but keep it out of direct flame contact for long periods. Coals are uneven and can warp a thin base or burn off seasoning in one spot."
   - q: "Do I need to season a new camping pan before the first trip?"
     a: "Yes. Two or three thin coats at home, then cook something fatty on the first night. A pan that arrives unseasoned will rust the first time it meets rain."
----
-
-Camping is where carbon steel makes the most sense and where it fails most often. The pan itself is nearly ideal: light, tough, indifferent to a fire, and easy to repair. The failure is almost always storage, not cooking.
+---Camping is where carbon steel makes the most sense and where it fails most often. The pan itself is nearly ideal: light, tough, indifferent to a fire, and easy to repair. The failure is almost always storage, not cooking.
 
 Here is what actually matters when the pan leaves the kitchen.
 
@@ -118,3 +116,11 @@ Skip the heavy lid unless you plan to braise. A sheet of foil does most of the w
 When you cook over coals for a group, cast iron holds heat through a pile of food and will not warp. For one or two people on a stove, carbon steel wins on weight and speed.
 
 If you want a pan that does both, a 10 inch carbon steel skillet with a removable handle is the most versatile single piece. For the home version of this routine, see [how to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/) and [how to clean a carbon steel pan](/how-to-clean-a-carbon-steel-pan/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Carbon Steel Pans With Detachable Handles: What to Check Before Buying](/carbon-steel-pan-detachable-handle/)
+- [Best Carbon Steel Wok: Shape, Gauge and the Handle That Matters](/best-carbon-steel-wok/)
+- [How to Choose a Carbon Steel Pan: A Buying Framework](/best-carbon-steel-pan/)
+<!-- interlink:end -->

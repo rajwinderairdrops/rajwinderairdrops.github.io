@@ -50,9 +50,7 @@ faq:
     a: "A 10 to 12 inch (25 to 30cm) skillet covers most home cooking. Smaller pans are for eggs and sides; larger ones are heavy and need a big hob."
   - q: "Do I need a machined cooking surface?"
     a: "No. A machined surface is smoother from new and becomes non-stick faster, but a sand-cast surface develops the same quality with seasoning and use."
----
-
-Cast iron skillets are close to interchangeable in performance. The differences that matter are physical and measurable: how flat the base is, how heavy the pan is, how long the handle is, and how smooth the cooking surface is.
+---Cast iron skillets are close to interchangeable in performance. The differences that matter are physical and measurable: how flat the base is, how heavy the pan is, how long the handle is, and how smooth the cooking surface is.
 
 I have not tested these skillets hands-on, and this page does not pretend to rank them. It's a framework for choosing, with the trade-offs stated.
 
@@ -185,3 +183,11 @@ Buy for the specifications, season it properly, and the pan will outlive the dec
 Once you own one, [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/) covers the daily routine.
 
 Once the pan is chosen, the [skillet accessories guide](/cast-iron-skillet-accessories/) covers what makes it usable daily.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Skillet Accessories: What Earns Counter Space](/cast-iron-skillet-accessories/)
+- [Cast Iron Skillet Sizes: What 20 to 35cm Are For](/cast-iron-skillet-sizes/)
+- [How to Choose a Carbon Steel Pan: A Buying Framework](/best-carbon-steel-pan/)
+<!-- interlink:end -->

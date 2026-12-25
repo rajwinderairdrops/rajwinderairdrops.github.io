@@ -41,9 +41,7 @@ faq:
     a: "Usually not. Moulded handles are bonded to a partial tang at the factory, and once that bond fails the handle is a replacement part. Some makers will re-handle the knife; most will not."
   - q: "How long should epoxy cure before washing the knife?"
     a: "Follow the label, and add time. A 30 minute epoxy reaches handling strength in about half an hour but full strength overnight. Keep the knife out of water for 24 hours."
----
-
-A knife handle that moves a millimetre today will move a centimetre under a hard chop. The blade does not care where your fingers are. Fix it before you cook again.
+---A knife handle that moves a millimetre today will move a centimetre under a hard chop. The blade does not care where your fingers are. Fix it before you cook again.
 
 What the repair looks like depends entirely on how the handle is built. Three constructions cover almost every kitchen knife.
 
@@ -113,3 +111,11 @@ Oil wooden handles once or twice a year with a food-safe oil. Mineral oil or a c
 Replace the knife if the tang is cracked, if the blade flexes inside the handle, or if the handle has failed twice in the same spot. A knife that has cut you once because it moved is not worth a third chance.
 
 For general upkeep that prevents this, see [knife care instructions](/knife-care-instructions/) and the [knife care kit](/knife-care-kit/) list. If rust has already started under a lifted scale, [how to remove rust from a knife](/how-to-remove-rust-from-a-knife/) covers the cleaning step before you glue.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Store Kitchen Knives So the Edges Stay Sharp](/how-to-store-kitchen-knives/)
+- [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
+- [Broken Knife Tip Repair: Fix a Chipped or Snapped Tip](/knife-tip-repair/)
+<!-- interlink:end -->

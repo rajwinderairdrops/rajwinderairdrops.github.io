@@ -48,9 +48,7 @@ faq:
     a: "It is a good check for a consistent edge and a bad check for a useful kitchen edge. Use it alongside the tomato test, which measures bite."
   - q: "Why should I not test sharpness with my thumb?"
     a: "Because it is the fastest way to cut yourself, and because a sharp knife will part skin with almost no pressure. The sensation is not a reliable measure and the risk is real."
----
-
-Most sharpness tests measure something slightly different. Knowing which one you are doing turns "it feels sharp" into a decision.
+---Most sharpness tests measure something slightly different. Knowing which one you are doing turns "it feels sharp" into a decision.
 
 These five are safe, quick, and between them they cover uniformity, bite, and apex condition.
 
@@ -169,3 +167,11 @@ Offer to hone it instead. It's reversible, it takes thirty seconds, and it usual
 If the tests show the knife is dull, the [complete sharpening guide](/knife-sharpening-complete-guide/) walks through the fix, from angles to burr removal.
 
 If the edge has rolled rather than worn, [how to use a honing rod](/how-to-use-a-honing-rod/) explains how to bring it back without sharpening.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
+- [Knife Sharpening: The Complete Guide](/knife-sharpening-complete-guide/)
+- [How to Sharpen a Knife Without a Whetstone (What Actually Works)](/how-to-sharpen-a-knife-without-a-whetstone/)
+<!-- interlink:end -->

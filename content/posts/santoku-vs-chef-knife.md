@@ -47,9 +47,7 @@ faq:
     a: "For most vegetable prep, yes. It struggles with rocking herbs and with long slicing strokes on large cuts."
   - q: "Why does a santoku have a dimpled edge?"
     a: "Granton hollows reduce surface contact so food sticks less. They are not serrations and do not affect sharpening."
----
-
-People describe the santoku as a short chef's knife. That's wrong, and it leads to buying the wrong one.
+---People describe the santoku as a short chef's knife. That's wrong, and it leads to buying the wrong one.
 
 The santoku has a different profile, a different balance and a different cutting motion. Understanding the difference tells you which to buy — and why many cooks keep both.
 
@@ -172,3 +170,11 @@ When you have room for two, buy the chef's knife first and the santoku second. T
 If you are buying a set rather than one knife, [kitchen knife set](/kitchen-knife-set/) explains which pieces are worth paying for.
 
 When you are buying rather than comparing, the [first Japanese knife guide](/best-japanese-knife/) covers steel, grind and handle.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen](/santoku-vs-gyuto/)
+- [Stainless Steel vs Carbon Steel Pans: Which Should You Buy?](/stainless-steel-vs-carbon-steel-pan/)
+- [Best Honing Rod: Ceramic, Diamond or Steel?](/best-honing-rod/)
+<!-- interlink:end -->

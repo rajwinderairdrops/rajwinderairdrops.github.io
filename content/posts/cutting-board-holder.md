@@ -47,9 +47,7 @@ faq:
     a: "Sometimes. Dampen the concave face, lay it flat with weight on top, and leave it a few days. Deep warps usually stay."
   - q: "Can I store a cutting board leaning against a wall?"
     a: "Only if both faces get air. Leaning flat against a wall traps moisture on the back face."
----
-
-A cutting board does not warp because it is cheap. It warps because of how it is stored.
+---A cutting board does not warp because it is cheap. It warps because of how it is stored.
 
 Wood absorbs and releases moisture unevenly. If one face dries faster than the other, that face shrinks first and the board cups toward it. Storage is the whole cause, and storage is free to fix.
 
@@ -183,3 +181,11 @@ Stacking two boards flat on top of each other is worse than storing either one b
 If space forces you to stack, put a cloth between them and rotate which is on top each week. It's a compromise, not a solution.
 
 The better answer for two boards in a small kitchen is a wall mount, because it uses the surface that is not already full.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Remove Stains from a Cutting Board](/how-to-remove-stains-from-a-cutting-board/)
+- [A Cracked Wooden Cutting Board: When Glue Works and When It Does Not](/how-to-repair-a-cracked-cutting-board/)
+- [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
+<!-- interlink:end -->

@@ -54,9 +54,7 @@ faq:
     a: "No. The detergent strips seasoning and the drying cycle flash-rusts bare iron. Hand washing takes under two minutes, which is less time than reseasoning."
   - q: "What is the difference between rust and missing seasoning?"
     a: "Rust is orange-brown and comes off on a cloth. Missing seasoning looks grey or patchy and does not transfer. Both are fixable, but they need different tools: rust comes off with steel wool, seasoning goes back on with oil and heat."
----
-
-Most cast iron cleaning kits sold as bundles contain three useful items and four you will never touch. A pan that is used daily needs less than most guides suggest, and the tools that matter are cheap.
+---Most cast iron cleaning kits sold as bundles contain three useful items and four you will never touch. A pan that is used daily needs less than most guides suggest, and the tools that matter are cheap.
 
 What follows is the short list, the routine it supports, and how to deal with rust when it appears.
 
@@ -153,3 +151,11 @@ Stack pans with a cloth or a paper towel between them, or hang them. A pan store
 The useful half of a cleaning kit costs less than a single takeaway meal. Buy the chainmail, the steel wool and a mat; add a rust eraser when you first need one.
 
 The rest of the money is better spent on a [skillet you will actually cook in](/best-cast-iron-skillet/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Skillet Accessories: What Earns Counter Space](/cast-iron-skillet-accessories/)
+- [Cast Iron Skillet with a Lid: When It Changes the Cooking](/cast-iron-skillet-with-lid/)
+- [Best Cast Iron Dutch Oven: Size, Lid and What to Skip](/best-cast-iron-dutch-oven/)
+<!-- interlink:end -->

@@ -47,9 +47,7 @@ faq:
     a: "Yes, on a flat surface with the paper clamped down. It works, but the paper tears and the angle is hard to hold. It is a repair method, not a routine."
   - q: "Do pull-through sharpeners ruin knives?"
     a: "Cheap ones with carbide blades remove a lot of metal and leave a rough edge. They shorten a knife's life. A pull-through with ceramic rods is gentler but still not a substitute for a stone."
----
-
-You can get a usable edge without a whetstone. You cannot get a great one, and some of the popular methods do real damage.
+---You can get a usable edge without a whetstone. You cannot get a great one, and some of the popular methods do real damage.
 
 This is a ranked guide to what works, in order of how much sense each option makes.
 
@@ -150,3 +148,11 @@ Then there is the honing question. A rod every week or two keeps a rolled edge s
 Store knives so the edge touches nothing. A guard, a strip, or a block all work — see [how to store kitchen knives](/how-to-store-kitchen-knives/) for which suits a given kitchen.
 
 To compare these stopgaps against a real stone, the [complete sharpening guide](/knife-sharpening-complete-guide/) sets out all four methods side by side.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Knife Sharpening: The Complete Guide](/knife-sharpening-complete-guide/)
+- [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
+- [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
+<!-- interlink:end -->

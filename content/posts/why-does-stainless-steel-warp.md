@@ -45,9 +45,7 @@ faq:
     a: "Yes. Thermal shock makes the base contract faster than the walls, and clad pans can delaminate or dish. Let the pan cool for a few minutes before washing."
   - q: "Are thicker pans less likely to warp?"
     a: "Much less. A thick aluminium core spreads heat and a thick base resists movement. Thin single-layer pans warp in weeks on a high-output hob."
----
-
-A pan that rocks on the hob is a pan that has warped, and stainless steel warps for reasons you can predict. The metal expands when heated and contracts when cooled; if one part does it faster than another, the base moves.
+---A pan that rocks on the hob is a pan that has warped, and stainless steel warps for reasons you can predict. The metal expands when heated and contracts when cooled; if one part does it faster than another, the base moves.
 
 Understanding why stainless steel warps is the difference between a pan that lasts a decade and one that is scrap in a year.
 
@@ -161,3 +159,11 @@ Do not grind the base flat. You will remove the clad layer and expose the core.
 Induction is the most demanding: it delivers energy into a ring and can overheat a small area fast. Gas is gentler because the flame wraps the base.
 
 If your hob is induction and your pans keep warping, buy thicker pans before blaming the hob. The hob is doing what it was designed to do.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Clean a Burnt Stainless Steel Pan Without Scratching It](/how-to-clean-a-burnt-stainless-steel-pan/)
+- [3-Ply vs 5-Ply Stainless: Does More Ply Actually Cook Better?](/three-ply-vs-five-ply/)
+- [Why Stainless Steel Pans Turn Rainbow Coloured (and How to Remove It)](/why-stainless-steel-pans-turn-rainbow/)
+<!-- interlink:end -->

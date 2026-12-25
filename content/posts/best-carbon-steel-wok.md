@@ -47,9 +47,7 @@ faq:
     a: "Round for gas, flat for electric, ceramic and induction. A round wok on a flat hob only contacts a small ring and heats badly."
   - q: "What size wok should I buy?"
     a: "30-32cm for two to three people. Bigger than 36cm needs a powerful burner or the food steams."
----
-
-A wok is the cheapest high-performance pan you can buy, and the most commonly bought wrong.
+---A wok is the cheapest high-performance pan you can buy, and the most commonly bought wrong.
 
 People buy a non-stick wok because it looks easier. They buy a 40cm wok because bigger seems better. They buy a flat-bottom wok and cook on gas, or a round-bottom wok and cook on induction. Then they conclude that wok cooking does not work at home.
 
@@ -192,3 +190,11 @@ If the wok never changes colour, the heat is too low. A domestic hob can do this
 The tools that go with it — lid, brush and spatula — are covered in the [wok accessories guide](/carbon-steel-wok-accessories/).
 
 Wondering about the heavier option? [Cast iron wok versus carbon steel wok](/cast-iron-wok-vs-carbon-steel-wok/) settles it.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Choose a Carbon Steel Pan: A Buying Framework](/best-carbon-steel-pan/)
+- [Carbon Steel Wok Accessories: Lid, Brush, Spatula](/carbon-steel-wok-accessories/)
+- [Stainless Steel vs Carbon Steel Pans: Which Should You Buy?](/stainless-steel-vs-carbon-steel-pan/)
+<!-- interlink:end -->

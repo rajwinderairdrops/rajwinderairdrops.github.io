@@ -50,9 +50,7 @@ faq:
     a: "Every 2-6 months for home use, plus honing before cooking. Sharpening too often removes metal."
   - q: "Is it bad to leave a knife in the sink?"
     a: "Yes. Water plus contact with other items causes rust and chips, and it is a cut risk."
----
-
-Most knives do not wear out. They get ruined, usually in ways that take seconds and are entirely avoidable.
+---Most knives do not wear out. They get ruined, usually in ways that take seconds and are entirely avoidable.
 
 These are the instructions, split by how often you need to do them. Nothing here takes more than a couple of minutes.
 
@@ -203,3 +201,11 @@ That layer recovers from damage, but it cannot survive prolonged contact with wa
 So the routine is identical for both steel types. The difference is only in how fast the damage appears.
 
 Rust is the failure to prevent; [how to prevent rust on kitchen tools](/how-to-prevent-rust-on-kitchen-tools/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Store Kitchen Knives So the Edges Stay Sharp](/how-to-store-kitchen-knives/)
+- [How Often Should You Sharpen a Knife? Signs It Is Due](/how-often-to-sharpen-a-knife/)
+- [How to Remove Rust From a Knife (and Stop It Coming Back)](/how-to-remove-rust-from-a-knife/)
+<!-- interlink:end -->

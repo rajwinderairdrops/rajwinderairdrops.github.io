@@ -54,9 +54,7 @@ faq:
     a: "Metal. Cast iron is harder than steel, so a thin metal spatula slides under food and scrapes the surface clean without damaging it. Wood is too thick to get under a crust and absorbs grease."
   - q: "What is the one accessory worth buying first?"
     a: "A handle cover. A skillet handle gets hot enough to burn within minutes on the hob, and a cover costs less than a pack of plasters. Everything else can wait."
----
-
-A cast iron skillet arrives as a single piece of metal with one handle. The accessories that matter are the ones that solve the problems that piece of metal creates: a handle that burns, splatter that covers the hob, and food that sticks to a surface you cannot scrub with soap and water.
+---A cast iron skillet arrives as a single piece of metal with one handle. The accessories that matter are the ones that solve the problems that piece of metal creates: a handle that burns, splatter that covers the hob, and food that sticks to a surface you cannot scrub with soap and water.
 
 The cast iron skillet accessories worth buying are cheap, few, and used every time you cook. Here is the list.
 
@@ -160,3 +158,11 @@ The accessories themselves need little care. Silicone covers rinse and dry. Chai
 The five useful accessories cost less than a mid-range pan and will outlast several of them. Buy them with the skillet rather than after the first burnt hand, and the pan earns its place on the hob.
 
 The [guide to choosing a skillet](/best-cast-iron-skillet/) covers the pan itself. The accessories are the difference between a pan you use weekly and one that lives in a cupboard.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Skillet with a Lid: When It Changes the Cooking](/cast-iron-skillet-with-lid/)
+- [Best Cast Iron Skillet: How to Choose One That Lasts](/best-cast-iron-skillet/)
+- [Cast Iron Skillet Sizes: What 20 to 35cm Are For](/cast-iron-skillet-sizes/)
+<!-- interlink:end -->

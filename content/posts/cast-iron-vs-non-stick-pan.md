@@ -47,9 +47,7 @@ faq:
     a: "Yes, once it is well seasoned. A new pan will stick. Seasoning improves with use, and after a few months of cooking with fat, eggs release cleanly."
   - q: "Why is my non-stick pan losing its coating?"
     a: "Usually overheating, metal utensils, or stacking pans without protection. Non-stick coatings degrade above roughly 260°C and scratch easily."
----
-
-This comparison gets argued about emotionally. It should not. The two pans are good at different things, and most kitchens benefit from having both.
+---This comparison gets argued about emotionally. It should not. The two pans are good at different things, and most kitchens benefit from having both.
 
 What follows is the comparison that actually affects daily use, not the marketing version.
 
@@ -156,3 +154,11 @@ The practical kitchen has one of each. The non-stick pan gets replaced every two
 That is the argument for cast iron, and it is a good one — as long as you accept that it needs ten minutes of care a month.
 
 The [carbon steel versus non-stick comparison](/carbon-steel-vs-nonstick-pan/) covers the same trade for a lighter pan.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Best Cast Iron Skillet: How to Choose One That Lasts](/best-cast-iron-skillet/)
+- [Stainless Steel vs Carbon Steel Pans: Which Should You Buy?](/stainless-steel-vs-carbon-steel-pan/)
+- [Best Cast Iron Dutch Oven: Size, Lid and What to Skip](/best-cast-iron-dutch-oven/)
+<!-- interlink:end -->

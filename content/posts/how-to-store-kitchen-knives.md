@@ -48,9 +48,7 @@ faq:
     a: "No. A magnetic strip holds the blade flat, and the edge never touches anything. The risk is chipping the edge when placing or removing the knife carelessly."
   - q: "Should knives be stored edge up or edge down?"
     a: "In a drawer, edge up or in a guard. Edge down means the edge rests on the drawer or on other utensils, which rolls it over."
----
-
-A knife dulls faster from storage than from cutting. The edge is a wedge of steel a few microns wide at the apex, and anything that presses on it — another knife, a drawer floor, a ceramic mug — rolls it over.
+---A knife dulls faster from storage than from cutting. The edge is a wedge of steel a few microns wide at the apex, and anything that presses on it — another knife, a drawer floor, a ceramic mug — rolls it over.
 
 Storage is the cheapest sharpening decision you will make. Here is what actually protects an edge.
 
@@ -162,3 +160,11 @@ The full routine, daily to monthly, is in [knife care instructions](/knife-care-
 If the knives need to travel rather than store, [chef knife bag](/chef-knife-bag/) covers what actually protects an edge in transit.
 
 Storage is half of safety; [knife safety in the kitchen](/knife-safety-in-the-kitchen/) covers the rest.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Knife Care Instructions: The Routine That Keeps an Edge](/knife-care-instructions/)
+- [Cutting Board Holder: Four Ways to Store a Board Flat](/cutting-board-holder/)
+- [How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop)](/how-to-fix-a-loose-knife-handle/)
+<!-- interlink:end -->
