@@ -37,7 +37,8 @@ AI_FILLER = [
 STOPWORDS = set(
     "a an the and or but if then than that this these those of in on at to for with from by as is are was were be been "
     "being it its it's you your we our they their he she his her not no do does did can could should would may might "
-    "will just so about into over under more most much very also there here what which who whom when where why how".split()
+    "will just so about into over under more most much very also there here what which who whom when where why how "
+    "का की के है हैं में से को पर और या कि यह वह ये वो कैसे क्या क्यों कौन एक भी तो नहीं करने करें लिए जो हम आप हुआ हुई होता होती".split()
 )
 
 
@@ -55,13 +56,14 @@ def load(path: Path) -> dict:
 
 
 def words(text: str) -> list[str]:
-    return re.findall(r"[A-Za-z0-9'’-]+", text)
+    # Devanagari is included so Hindi posts are measured, not counted as empty.
+    return re.findall(r"[A-Za-z0-9\u0900-\u097F'’-]+", text)
 
 
 def sentences(text: str) -> list[str]:
     cleaned = re.sub(r"^#{1,6} .*$", "", text, flags=re.M)
     cleaned = re.sub(r"[|>`*_]", " ", cleaned)
-    parts = re.split(r"(?<=[.!?])\s+", cleaned)
+    parts = re.split(r"(?<=[.!?।])\s+", cleaned)
     return [p.strip() for p in parts if len(p.strip()) > 25]
 
 
@@ -71,10 +73,10 @@ def keyword_presence(keyword: str, text: str) -> float:
     low = text.lower()
     if keyword in low:
         return 1.0
-    parts = [w for w in re.findall(r"[a-z0-9]+", keyword) if w not in STOPWORDS]
+    parts = [w for w in re.findall(r"[a-z0-9\u0900-\u097F]+", keyword) if w not in STOPWORDS]
     if not parts:
         return 0.0
-    words = set(re.findall(r"[a-z0-9]+", low))
+    words = set(re.findall(r"[a-z0-9\u0900-\u097F]+", low))
     return 0.7 if all(p in words for p in parts) else 0.0
 
 

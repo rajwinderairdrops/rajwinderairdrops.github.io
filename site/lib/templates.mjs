@@ -268,6 +268,7 @@ export function layout({
   currentPath = '',
   showNewsletter = true,
   affiliates = null,
+  lang = '',
 }) {
   const year = new Date().getFullYear();
   const siteLd = jsonLd({
@@ -318,7 +319,7 @@ export function layout({
       : '';
 
   return `<!doctype html>
-<html lang="${config.lang}">
+<html lang="${lang || config.lang}">
 <head>
 <meta name="build-id" content="${config.buildId || ''}">
 ${head}\n${siteLd}
@@ -430,10 +431,16 @@ export function postCard(post, { featured = false } = {}) {
 </article>`;
 }
 
-export function tocBlock(toc) {
+const UI = {
+  en: { toc: 'In this article', faq: 'Frequently asked' },
+  hi: { toc: 'इस लेख में', faq: 'अक्सर पूछे जाने वाले सवाल' },
+};
+
+export function tocBlock(toc, lang = 'en') {
   if (toc.length < 3) return '';
+  const t = UI[lang] || UI.en;
   return `<nav class="toc" aria-labelledby="toc-title">
-  <h2 id="toc-title" class="toc__title">In this article</h2>
+  <h2 id="toc-title" class="toc__title">${t.toc}</h2>
   <ol>${toc
     .filter((t) => t.level === 2)
     .map((t) => `<li><a href="#${esc(t.id)}">${esc(t.text)}</a></li>`)
@@ -460,7 +467,7 @@ export function gearLink(query, label, gear, subtag = '') {
 }
 
 export function gearBlock(post, gear) {
-  if (!gear || !gear.enabled) return '';
+  if (!gear || !gear.enabled || post.gear === false) return '';
   const items = post.products?.length
     ? post.products
     : gear.categories?.[post.category] || gear.categories?.['buying-guides'] || [];
@@ -555,7 +562,7 @@ export function articleTemplate({ config, post, html, toc, related, prev, next, 
   const shareTitle = encodeURIComponent(post.title);
   const faqHtml = post.faq?.length
     ? `<section class="faq" aria-labelledby="faq-title">
-  <h2 id="faq-title">Frequently asked</h2>
+  <h2 id="faq-title">${(UI[post.lang] || UI.en).faq}</h2>
   ${post.faq
     .map(
       (f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`,
@@ -593,7 +600,7 @@ ${crumbs}
   </header>
   ${post.image ? `<figure class="post__figure"><img src="${esc(post.image)}" alt="${esc(post.imageAlt || post.title)}" width="1200" height="630" fetchpriority="high" decoding="async"></figure>` : ''}
   ${hasAffiliate ? `<p class="disclosure">${esc(config.affiliate.disclosure)}</p>` : ''}
-  ${tocBlock(toc)}
+  ${tocBlock(toc, post.lang)}
   ${ads.top || ''}
   <div class="prose">
 ${html}

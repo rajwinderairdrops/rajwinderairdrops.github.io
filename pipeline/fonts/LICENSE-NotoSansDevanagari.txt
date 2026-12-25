@@ -1,0 +1,3 @@
+Noto Sans Devanagari (variable), SIL Open Font License 1.1.
+Source: https://github.com/google/fonts/tree/main/ofl/notosansdevanagari
+Used only to render headings on cover images for Hindi posts.
