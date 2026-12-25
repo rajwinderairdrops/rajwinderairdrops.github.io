@@ -172,13 +172,13 @@ The only things that reset that progression are stripping, rust, and cracking. A
 | Overheating empty | Burned-off seasoning, warped base | Preheat with oil, not dry on maximum |
 | Dropping | Cracked or chipped | Handle with both hands when heavy |
 
-Everything except a crack is repairable. That is why cast iron is worth buying once rather than repeatedly.
+Everything except a crack is repairable. That's why cast iron is worth buying once rather than repeatedly.
 
 ## A note on price and longevity
 
 A mid-priced skillet that is flat and well cared for will outlast several cheap ones and perform identically to an expensive one after a year of use.
 
-The premium you pay for a machined surface buys convenience in the first months, not durability. If you cook eggs daily and want a smooth surface from day one, it is worth it. If you are willing to let seasoning do the work, it is not.
+The premium you pay for a machined surface buys convenience in the first months, not durability. If you cook eggs daily and want a smooth surface from day one, it is worth it. When you are willing to let seasoning do the work, it is not.
 
 Buy for the specifications, season it properly, and the pan will outlive the decision.
 

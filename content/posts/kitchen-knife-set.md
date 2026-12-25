@@ -90,7 +90,7 @@ A 20cm blade fits most boards and most hands. Longer is better only if your boar
 
 For work done in the hand: peeling, hulling, trimming, coring. A {{gear:3 piece kitchen knife set|10cm paring knife}} with the same handle as the chef's knife is the practical pairing.
 
-People underestimate this knife. It is used constantly and it costs almost nothing.
+People underestimate this knife. It's used constantly and it costs almost nothing.
 
 ### 3. Serrated bread knife, 21cm
 
@@ -104,7 +104,7 @@ That is the complete set. Three knives, roughly the price of one mid-range chef'
 
 A knife block looks tidy and is worse than almost any alternative.
 
-**The slots trap moisture.** A knife put away slightly damp sits in a closed wooden slot for hours. That is how handles crack and blades spot.
+**The slots trap moisture.** A knife put away slightly damp sits in a closed wooden slot for hours. That's how handles crack and blades spot.
 
 **The slots are fitted.** Buy a set and the block only takes those knives. Replace one and it does not fit.
 
@@ -118,7 +118,7 @@ If you want a block, buy an {{gear:universal knife block empty slots|empty unive
 
 A three-piece set is the honest version of the idea. A {{gear:3 piece kitchen knife set|chef, paring and bread knife}} covers everything and costs a fraction of a big set.
 
-If you want a set with a block, buy a small one. Six pieces is the practical maximum before the filler starts.
+When you want a set with a block, buy a small one. Six pieces is the practical maximum before the filler starts.
 
 ## Steel quality: what the labels mean
 
@@ -131,7 +131,7 @@ If you want a set with a block, buy a small one. Six pieces is the practical max
 | "Damascus" | A pattern. Sometimes a real layered steel, often cosmetic |
 | "Never needs sharpening" | Not true of any knife |
 
-The honest test is not the label. It is whether the blade is thin behind the edge and whether the handle is comfortable when wet.
+The honest test is not the label. It's whether the blade is thin behind the edge and whether the handle is comfortable when wet.
 
 ## Sharpness beats everything
 
@@ -170,8 +170,7 @@ Total: less than a 14-piece set, and every knife is one you will actually use.
 
 See [how to store kitchen knives](/how-to-store-kitchen-knives/) and [knife skills for beginners](/knife-skills-for-beginners/) for the handling side.
 
-## The short answer
-
+## Short answer
 Three knives: chef's, paring, bread. Buy them individually. Add a stone.
 
 A set is only worth it if it is small and honest about what it contains. Anything with fourteen pieces is selling you a block and eleven reasons to feel equipped.

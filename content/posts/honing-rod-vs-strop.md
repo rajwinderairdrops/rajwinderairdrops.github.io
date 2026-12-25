@@ -51,7 +51,7 @@ faq:
 
 These two tools get grouped together because both are fabric-and-abrasive things you run a knife along. They do opposite jobs, and using the wrong one at the wrong time is why people conclude that neither works.
 
-Neither of them sharpens. That is the first thing to understand.
+Neither of them sharpens. That's the first thing to understand.
 
 ## What each one actually does
 
@@ -86,7 +86,7 @@ Light pressure matters. Pressing hard on a grooved steel removes metal and creat
 
 ## Rod types
 
-**Grooved steel.** The traditional rod. It is a file, not a realigner — it removes metal and leaves a slightly serrated edge. Fine for cheap knives, poor for good ones.
+**Grooved steel.** The traditional rod. It's a file, not a realigner — it removes metal and leaves a slightly serrated edge. Fine for cheap knives, poor for good ones.
 
 **Smooth steel.** Realigns with almost no metal removal. Better than grooved.
 
@@ -154,8 +154,7 @@ That cycle is what professional kitchens do, and it keeps a knife sharp for year
 
 For the sharpening step itself, see [how to sharpen a knife on a whetstone](/how-to-sharpen-a-knife-on-a-whetstone/) and [whetstone vs honing rod vs pull-through](/whetstone-vs-honing-rod-vs-pull-through/). For rod technique, see [how to use a honing rod](/how-to-use-a-honing-rod/).
 
-## The short answer
-
+## Short answer
 A rod realigns. A strop polishes.
 
 The rod is what you use daily; the strop is what you use after sharpening. Neither replaces a stone, and neither is worth buying before one.
@@ -164,9 +163,9 @@ The rod is what you use daily; the strop is what you use after sharpening. Neith
 
 Both tools only work if the angle matches the bevel. Too steep and you round the edge; too shallow and you polish the shoulder of the bevel without touching the apex.
 
-For most kitchen knives that means 15-20 degrees. The easy way to find it: lay the blade flat on the rod or strop and lift the spine by roughly the thickness of two stacked coins. That is close enough to start.
+For most kitchen knives that means 15-20 degrees. The easy way to find it: lay the blade flat on the rod or strop and lift the spine by roughly the thickness of two stacked coins. That's close enough to start.
 
-**A test that tells you if you are right:** after ten strokes, look at the edge under a bright light. If you see a thin bright line reflecting back, you have created a micro-bevel — either the angle was too steep or the pressure too high.
+**A test that tells you if you are right:** after ten strokes, look at the edge under a bright light. When you see a thin bright line reflecting back, you have created a micro-bevel — either the angle was too steep or the pressure too high.
 
 ## How often is too often
 
@@ -188,4 +187,4 @@ A rod is long and awkward to store. A strop is flat and packs easily.
 
 If you have one drawer and limited space, a small strop plus a stone covers more than a rod plus nothing. The rod is the convenience tool, not the essential one.
 
-If you are buying rather than comparing, the [strop buying guide](/best-knife-strop/) covers leather, balsa and diamond.
+When you are buying rather than comparing, the [strop buying guide](/best-knife-strop/) covers leather, balsa and diamond.

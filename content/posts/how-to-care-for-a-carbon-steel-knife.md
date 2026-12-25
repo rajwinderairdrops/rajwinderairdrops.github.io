@@ -60,7 +60,7 @@ That trade is worth it to most cooks who try it, because the maintenance is genu
 
 After every use:
 
-1. **Rinse under warm water** while the knife is still in your hand. Do not leave it in the sink.
+1. **Rinse under warm water** while the knife is still in your hand. Don't leave it in the sink.
 2. **Wipe with a sponge**, no abrasive pad needed for normal use.
 3. **Dry immediately and completely** with a cloth, then leave it somewhere dry for a few minutes to finish. Water trapped at the handle is what causes rust at the bolster.
 4. **Wipe a thin film of oil** over the blade if you will not use it for a day or more. Any food-safe oil works; a few drops on a cloth is enough.
@@ -102,7 +102,7 @@ Carbon steel reacts with acid. Cut tomatoes, citrus, onions and pineapple freely
 - Do not leave acidic food on the blade while you eat.
 - Do not store the knife with food residue on it.
 
-A long acid soak strips patina and can leave a grey, dull surface. That is cosmetic and re-patina-able, but it is avoidable.
+A long acid soak strips patina and can leave a grey, dull surface. That's cosmetic and re-patina-able, but it is avoidable.
 
 ## Storage
 
@@ -144,7 +144,7 @@ A carbon steel blade gets all the attention; the handle is what fails first.
 
 **Wooden handles** need occasional oiling with a food-safe oil — mineral oil or a dedicated handle wax. A dry handle shrinks, the tang loosens, and water gets into the gap. Once that happens, the handle will eventually rot from the inside.
 
-**Wa-style handles** (the oval Japanese type) are friction-fitted and not sealed. Do not soak them, and dry the knife handle-down for a few minutes after washing so water does not run into the joint.
+**Wa-style handles** (the oval Japanese type) are friction-fitted and not sealed. Don't soak them, and dry the knife handle-down for a few minutes after washing so water does not run into the joint.
 
 **Western riveted handles** are more forgiving but still suffer if left wet. Check the rivets occasionally; a loose rivet means the scales are moving and water is getting underneath.
 
@@ -160,7 +160,7 @@ If the knife will not be used for weeks:
 4. Store it somewhere dry, away from a hob or a sink.
 5. Check it after a month; re-oil if the surface looks dry.
 
-For travel, use a blade guard or a knife roll. Do not wrap a carbon steel knife in a damp cloth or a leather sheath for any length of time — leather holds moisture against steel and will produce rust and staining.
+For travel, use a blade guard or a knife roll. Don't wrap a carbon steel knife in a damp cloth or a leather sheath for any length of time — leather holds moisture against steel and will produce rust and staining.
 
 Before using it again, wash off the storage oil and dry it. The patina underneath will be intact.
 

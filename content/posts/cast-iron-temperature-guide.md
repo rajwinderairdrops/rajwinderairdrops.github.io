@@ -49,7 +49,7 @@ faq:
     a: "Yes, the whole pan is oven-safe including the handle. Silicone covers and wooden handles are not."
 ---
 
-Cast iron does not behave like aluminium or non-stick. It absorbs heat slowly, holds a lot of it, and releases it slowly. That is why a steak sears beautifully in it and why scrambled eggs turn grey in the same pan five minutes later.
+Cast iron does not behave like aluminium or non-stick. It absorbs heat slowly, holds a lot of it, and releases it slowly. That's why a steak sears beautifully in it and why scrambled eggs turn grey in the same pan five minutes later.
 
 The fix is knowing what temperature you actually want, and understanding that the dial on your hob is not the same thing as the temperature of the pan.
 
@@ -86,7 +86,7 @@ The water test is the fastest method and it is accurate enough.
 | Beads and skitters, then evaporates | 200°C (392°F)+ |
 | Beads and skitters for several seconds | 230°C (446°F)+ |
 
-The skittering is the Leidenfrost effect: the droplet sits on a layer of its own steam instead of touching the metal. That is the searing zone.
+The skittering is the Leidenfrost effect: the droplet sits on a layer of its own steam instead of touching the metal. That's the searing zone.
 
 ## Why the pan keeps heating
 
@@ -130,7 +130,7 @@ Signs:
 - Bitter taste from burnt fat
 - Seasoning flaking off in the middle of the pan
 
-Fix: lift the pan off the heat, wait a minute, and put it back on a lower flame. Do not add cold water to a hot pan.
+Fix: lift the pan off the heat, wait a minute, and put it back on a lower flame. Don't add cold water to a hot pan.
 
 ## When the pan is too cool
 

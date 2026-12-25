@@ -66,7 +66,7 @@ That is the whole routine. A pan treated this way for years builds a layer that 
 
 ## When food is stuck
 
-Do not attack it with a metal spatula and force. That is how seasoning gets gouged off in strips.
+Do not attack it with a metal spatula and force. That's how seasoning gets gouged off in strips.
 
 Put the pan back on the heat with a cup of water and simmer for two or three minutes. The water lifts the stuck layer, and a wooden spatula will then move it without effort. Pour it out, wash as normal.
 
@@ -83,7 +83,7 @@ Sometimes a pan needs more than a wash: years of built-up carbon on the outside,
 | Rough, bumpy texture | Carbon build-up | Simmer with baking soda, scrub, re-oil |
 | Grey, dull surface | Thin or worn seasoning | Re-season normally |
 
-For a full reset, see [how to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/). That is a project, not a wash, and most pans never need it.
+For a full reset, see [how to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/). That's a project, not a wash, and most pans never need it.
 
 ## What actually damages seasoning
 
@@ -117,7 +117,7 @@ Then oil. A thin film, wiped around with a paper towel and then wiped again as i
 
 The exterior accumulates carbon in a way the interior does not, because it never gets scrubbed. A black, crusty bottom is cosmetic but it does smoke and smell.
 
-Scrub it with steel wool and hot water when the pan is cool. Do not worry about the finish; the outside of a cast iron pan is not meant to be pretty.
+Scrub it with steel wool and hot water when the pan is cool. Don't worry about the finish; the outside of a cast iron pan is not meant to be pretty.
 
 If the pan has an enamel exterior, treat that differently — no abrasives, no thermal shock, and never heat an empty enamelled pan hard.
 
@@ -129,7 +129,7 @@ Wash a new pan before first use to remove factory residue, dry it on the hob, an
 
 ## The one-minute summary
 
-Wash with hot water and a brush. Dry on the hob. Oil thinly. Do not soak. Do not put it in the dishwasher.
+Wash with hot water and a brush. Dry on the hob. Oil thinly. Don't soak. Don't put it in the dishwasher.
 
 That routine, done consistently, is the entire secret. Everything else is either repair work or folklore.
 

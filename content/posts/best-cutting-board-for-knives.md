@@ -95,7 +95,7 @@ Bamboo boards are cheap, light and look good. They are also denser and more sili
 
 Bamboo is also glued from strips, and cheap boards use adhesives that fail in a dishwasher.
 
-Use bamboo as a serving board or for bread. Do not make it your daily chopping surface if you care about sharpness.
+Use bamboo as a serving board or for bread. Don't make it your daily chopping surface if you care about sharpness.
 
 ## Size and thickness
 
@@ -137,11 +137,11 @@ The trade-off is a smaller usable surface. On a small board, skip it.
 
 ## What to buy
 
-If you are buying one board: **edge-grain maple, 40×30cm, with rubber feet**.
+When you are buying one board: **edge-grain maple, 40×30cm, with rubber feet**.
 
 If you are buying two: that, plus a **large plastic board for raw meat**.
 
-If you cook daily and want the best surface: **end-grain maple**.
+When you cook daily and want the best surface: **end-grain maple**.
 
 Skip glass and ceramic entirely. They are decoration, not cutting surfaces.
 
@@ -167,7 +167,7 @@ It moves. A 1.5cm board has little mass, so the friction between board and count
 
 It cups. Thin wood absorbs water unevenly and warps into a shallow dish, so the board rocks while you cut. A 4cm board resists this for years.
 
-If space is tight and you must have a thin board, put a damp towel underneath every time. It is not a compromise you can skip.
+If space is tight and you must have a thin board, put a damp towel underneath every time. It's not a compromise you can skip.
 
 ## How to tell a good board in the shop
 

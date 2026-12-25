@@ -90,7 +90,7 @@ Wood holds odours from garlic, onion and fish, and stains from turmeric and beet
 
 **For stains:** a paste of baking soda and water, left for fifteen minutes, then scrubbed and rinsed. For stubborn stains, leave the board in indirect sunlight for a few hours — UV light bleaches many food dyes out of wood.
 
-**For deep cleaning:** a diluted white vinegar wipe, then rinse and dry. Do not use bleach solutions on wood; they dry and degrade it.
+**For deep cleaning:** a diluted white vinegar wipe, then rinse and dry. Don't use bleach solutions on wood; they dry and degrade it.
 
 ## Sanitising, honestly
 
@@ -106,7 +106,7 @@ What this means in practice: wash with hot soapy water after raw meat, dry prope
 
 **Small cracks** can be filled with beeswax or a food-safe wood filler, then oiled. Cracks that go right through are a hygiene problem and usually mean replacement.
 
-**Warping** from uneven moisture can sometimes be corrected by damping the concave side and leaving the board flat with weight on it for a few days. It is not always successful.
+**Warping** from uneven moisture can sometimes be corrected by damping the concave side and leaving the board flat with weight on it for a few days. It's not always successful.
 
 **Splitting along a glue line** means the board was poorly made or has been soaked. Replace it.
 
@@ -153,7 +153,7 @@ The reward for the extra care is a surface that closes up behind the knife, whic
 
 ## Rotating and drying
 
-If you have two boards, alternate them. A board that is used every day never fully dries between uses, and constant moisture is what splits wood.
+When you have two boards, alternate them. A board that is used every day never fully dries between uses, and constant moisture is what splits wood.
 
 Dry on edge, never flat. Water pools on the down face, that face swells, and the board cups within a month.
 

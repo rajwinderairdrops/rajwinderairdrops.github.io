@@ -151,11 +151,10 @@ An oiled board absorbs less water, so it dries faster and more evenly. Use a {{g
 
 Full routine in [how to care for a wooden cutting board](/how-to-care-for-a-wooden-cutting-board/) and [cutting board oil](/cutting-board-oil/).
 
-## The short answer
-
+## What you need to know
 **Stand boards on edge, with air on both faces.** That single habit prevents almost all warping.
 
-If you want a holder, a wall mount uses no counter and an adjustable rack handles mixed thicknesses. Skip flat storage entirely — it is the one thing guaranteed to warp a good board.
+When you want a holder, a wall mount uses no counter and an adjustable rack handles mixed thicknesses. Skip flat storage entirely — it is the one thing guaranteed to warp a good board.
 
 For choosing the board itself, see [cutting board designs](/cutting-board-designs/) and [how to disinfect a cutting board](/how-to-sanitize-a-cutting-board/).
 
@@ -175,12 +174,12 @@ An end grain board is a block of short fibres glued together. It absorbs water f
 
 That makes it more reactive than edge grain: a wet end grain board can cup within a day, and dry flat again just as quickly.
 
-The practical consequence: dry an end grain board on edge immediately, and oil it more often. It is kinder to your knives and fussier about storage.
+The practical consequence: dry an end grain board on edge immediately, and oil it more often. It's kinder to your knives and fussier about storage.
 
 ## Stacking boards, and the compromise
 
 Stacking two boards flat on top of each other is worse than storing either one badly, because the faces in contact never dry.
 
-If space forces you to stack, put a cloth between them and rotate which is on top each week. It is a compromise, not a solution.
+If space forces you to stack, put a cloth between them and rotate which is on top each week. It's a compromise, not a solution.
 
 The better answer for two boards in a small kitchen is a wall mount, because it uses the surface that is not already full.

@@ -62,8 +62,7 @@ A knife care kit is a small set of items that prevent the common failures: rust 
 
 I have not tested these products. This is a specification guide: what each item prevents, and how to use it without doing harm.
 
-## The short answer
-
+## In one line
 Buy **oil, a rust eraser, a lint-free cloth and a pair of edge guards**. Add a non-slip stone holder if you sharpen on a whetstone.
 
 Five items, all cheap, and together they cover almost every way a knife degrades in a home kitchen.
@@ -100,7 +99,7 @@ For long-term storage, oil the blade, then guard it. For a knife that lives on a
 
 A whetstone that slides across the counter is how a good edge gets rounded. A {{gear:whetstone holder non slip base|non-slip holder}} keeps the stone still, which keeps the angle steady.
 
-It is the least exciting item in the kit and the one that most improves results. If you sharpen on a bare stone on a towel, this is the upgrade to buy before a finer stone.
+It's the least exciting item in the kit and the one that most improves results. If you sharpen on a bare stone on a towel, this is the upgrade to buy before a finer stone.
 
 ## What to leave out
 
@@ -122,11 +121,11 @@ That routine is the entire difference between a knife that lasts five years and 
 
 ## Patina is not rust
 
-A carbon steel blade that has been used turns grey, blue or brown in patches. That is patina, an oxide layer that forms slowly and protects the steel underneath.
+A carbon steel blade that has been used turns grey, blue or brown in patches. That's patina, an oxide layer that forms slowly and protects the steel underneath.
 
-Rust is different. It is orange, powdery, and comes off on a cloth. Patina is part of the blade and does not transfer.
+Rust is different. It's orange, powdery, and comes off on a cloth. Patina is part of the blade and does not transfer.
 
-Do not scrub patina off. It is the reason a carbon knife becomes less reactive with age. Remove rust, keep patina, and oil the blade either way.
+Do not scrub patina off. It's the reason a carbon knife becomes less reactive with age. Remove rust, keep patina, and oil the blade either way.
 
 If a patina bothers you, a metal polish will take it back to bare steel in a minute — and then the blade will start again from the beginning.
 
@@ -138,7 +137,7 @@ Handles fail slowly and then all at once.
 
 **Riveted Western handles** loosen at the rivets. Check them monthly by twisting the handle gently; a wobble means the scales need tightening or the knife needs a professional.
 
-**Wa-handles** are held by a burn fit and a small amount of glue. They tolerate humidity poorly and heat badly. Do not put one in a dishwasher, and do not leave it standing in a sink.
+**Wa-handles** are held by a burn fit and a small amount of glue. They tolerate humidity poorly and heat badly. Don't put one in a dishwasher, and do not leave it standing in a sink.
 
 **Resin and plastic handles** are the most durable and the least repairable. If one cracks, the knife is a write-off, so keep it out of hot water.
 

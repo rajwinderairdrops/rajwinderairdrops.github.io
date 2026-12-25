@@ -53,9 +53,8 @@ Choosing between a cast iron wok vs carbon steel wok comes down to one question:
 
 I have not tested these woks side by side. This is a comparison of how the two metals behave in a wok's particular shape.
 
-## The short answer
-
-Buy **carbon steel** for stir-frying, which is what a wok is for. It is lighter, faster to respond and easier to toss.
+## Answer first
+Buy **carbon steel** for stir-frying, which is what a wok is for. It's lighter, faster to respond and easier to toss.
 
 Buy **cast iron** if you deep-fry often, want a wok that doubles as a braiser, or cook on a low-output hob that struggles to keep a thin pan hot.
 
@@ -86,7 +85,7 @@ The opposite logic applies to a pot of oil. Once oil is at temperature, you want
 
 Cast iron does that better than any other wok material. The temperature drops less, the crust forms faster, and the oil recovers between batches.
 
-If you fry a lot — samosas, chicken, poori — a cast iron wok is a genuinely good tool. It is also excellent for a long braise, where heat retention matters more than response.
+If you fry a lot — samosas, chicken, poori — a cast iron wok is a genuinely good tool. It's also excellent for a long braise, where heat retention matters more than response.
 
 ## Weight, and the honest problem
 
@@ -94,7 +93,7 @@ A 36cm cast iron wok with a kilo of food in it is not something you toss one-han
 
 That matters because tossing is not decoration. It spreads the food across the hot surface and keeps it moving, which is how a stir-fry cooks evenly without steaming.
 
-Carbon steel makes the motion possible. That is the strongest practical argument in its favour.
+Carbon steel makes the motion possible. That's the strongest practical argument in its favour.
 
 ## Seasoning differences
 
@@ -132,7 +131,7 @@ A wok is lifted constantly, so the handle matters more than on any other pan.
 
 **Wooden or silicone grips** stay cool but cannot go in the oven. Bare steel handles get hot enough to burn within a minute on a high flame.
 
-For cast iron, expect to need a cloth or a mitt every time. That is the practical cost of the weight.
+For cast iron, expect to need a cloth or a mitt every time. That's the practical cost of the weight.
 
 ## Which wok for which hob
 

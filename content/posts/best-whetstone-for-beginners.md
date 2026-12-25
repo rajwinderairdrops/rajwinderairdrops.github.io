@@ -56,8 +56,7 @@ There is no single best whetstone, because the right stone depends on what you a
 
 I have not tested these stones hands-on, and this page does not pretend otherwise. It's a specification guide: here is what to look for, and why.
 
-## The short answer
-
+## In one line
 For most beginners, the right purchase is **one combination water stone, 1000 grit on one side and 3000 or 400 grit on the other, around 180mm × 60mm × 25mm, aluminium oxide, with a base.**
 
 That is one object, one purchase, and it covers sharpening, refinement, and minor repair. A set of three or five stones costs more and teaches you nothing extra, because the limiting factor at the start is your angle control, not your grit range.
@@ -103,7 +102,7 @@ Clear grit labelling matters more than it should. Some stones print a number tha
 
 ## How to tell a stone is working
 
-After a few minutes of sharpening, a water stone develops a grey slurry on the surface. That is abrasive and steel, and it is normal.
+After a few minutes of sharpening, a water stone develops a grey slurry on the surface. That's abrasive and steel, and it is normal.
 
 If the stone stays clean and the knife does not get sharper, the surface has glazed — clogged with steel particles. Roughen it lightly with a flattening plate or wet sandpaper and continue.
 

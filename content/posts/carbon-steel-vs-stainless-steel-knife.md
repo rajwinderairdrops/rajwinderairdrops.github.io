@@ -79,7 +79,7 @@ Knife steel balances three things: hardness, toughness and corrosion resistance.
 
 ## What "takes a keener edge" actually means
 
-Carbon steel is softer and more ductile. On a stone, it abrades quickly, which lets you refine the apex to a very thin, polished edge with modest effort. That is why traditional Japanese single-bevel knives and many Western butchers' knives are carbon steel.
+Carbon steel is softer and more ductile. On a stone, it abrades quickly, which lets you refine the apex to a very thin, polished edge with modest effort. That's why traditional Japanese single-bevel knives and many Western butchers' knives are carbon steel.
 
 The catch is that a thin, soft edge rolls and dulls faster under board contact. So you get a sharper knife that needs attention more often.
 
@@ -94,7 +94,7 @@ In practice, this means:
 - Wash by hand, immediately after use.
 - Dry with a towel, then leave it out for a few minutes to air.
 - Wipe a thin film of oil on the blade if it is going into a drawer for a while.
-- Accept a patina. It is not damage; it is a stable oxide layer that offers some protection.
+- Accept a patina. It's not damage; it is a stable oxide layer that offers some protection.
 
 If that sounds like too much, buy stainless. There is no shame in it, and a stainless knife that gets used beats a carbon knife that stays in the drawer.
 
@@ -118,7 +118,7 @@ The real question is not "carbon or stainless" but "will I maintain this". A kni
 
 ## Buying advice
 
-If you are buying your first serious knife, stainless or a high-carbon stainless is the safer choice. If you are adding a second knife and enjoy the ritual, carbon steel is a pleasure.
+When you are buying your first serious knife, stainless or a high-carbon stainless is the safer choice. If you are adding a second knife and enjoy the ritual, carbon steel is a pleasure.
 
 For the geometry that matters more than the steel, see [japanese vs western knives](/japanese-vs-western-knives/) and [knife sharpening angle](/knife-sharpening-angle/).
 
@@ -130,7 +130,7 @@ Damascus patterns are usually cosmetic. A Damascus blade is typically a core of 
 
 The core does the cutting. The outer layers provide toughness and the visual pattern. A well-made Damascus knife performs like its core steel; a cheap one performs like a decorative jacket around mediocre steel.
 
-Layered construction is not a gimmick, though. Cladding a hard, brittle core in softer steel is a genuine engineering solution: the core holds an edge, the jacket prevents the blade snapping. That is why many high-end Japanese knives are san-mai — three layers — rather than solid.
+Layered construction is not a gimmick, though. Cladding a hard, brittle core in softer steel is a genuine engineering solution: the core holds an edge, the jacket prevents the blade snapping. That's why many high-end Japanese knives are san-mai — three layers — rather than solid.
 
 What to ignore: pattern density, layer count, and claims about "folded 67 times". What matters is the core steel, its hardness, and the grind.
 

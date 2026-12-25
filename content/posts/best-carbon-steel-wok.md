@@ -70,7 +70,7 @@ It does work. It just needs the right three decisions: shape, gauge, and handle.
 
 A round wok on a flat hob touches only a small ring, heats unevenly, and slides. A {{gear:wok lid 32cm|wok ring}} helps on gas with a small burner, but it cannot fix a round wok on induction.
 
-If you have gas and want the real thing, buy round. If you have anything else, buy flat and stop worrying about authenticity.
+When you have gas and want the real thing, buy round. If you have anything else, buy flat and stop worrying about authenticity.
 
 ## Decision two: gauge (thickness)
 
@@ -143,7 +143,7 @@ The reason restaurant stir-fry tastes different is heat, not ingredients. A dome
 
 ## Cleaning without wrecking it
 
-Hot water, a brush, and a wipe. That is all.
+Hot water, a brush, and a wipe. That's all.
 
 - No dishwasher.
 - No soaking.
@@ -162,8 +162,7 @@ A wok left wet rusts overnight. See [how to clean a carbon steel pan](/how-to-cl
 
 **Oversized woks.** Above 36cm, a domestic hob cannot heat the base evenly, and the food steams.
 
-## The short answer
-
+## What you need to know
 For gas: {{gear:hand hammered carbon steel wok 32cm|32cm round-bottom hammered carbon steel, 1.5-1.8mm}}.
 
 For everything else: {{gear:flat bottom carbon steel wok 30cm|30cm flat-bottom carbon steel, same gauge}}.

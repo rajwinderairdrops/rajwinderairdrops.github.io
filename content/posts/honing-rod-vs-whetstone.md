@@ -111,7 +111,7 @@ For Japanese knives, use a fine ceramic rod, or skip honing and go straight to a
 3. **Every 2-6 months:** sharpen on a {{gear:king 1000 6000 combination whetstone|1000/6000 stone}}.
 4. **After the finishing stone:** a few passes on a {{gear:leather knife strop|strop}} to remove the burr.
 
-That sequence is what professional kitchens do. It is not complicated, and it costs one rod and one stone for a decade.
+That sequence is what professional kitchens do. It's not complicated, and it costs one rod and one stone for a decade.
 
 ## Common mistakes
 
@@ -131,7 +131,7 @@ Buy the **stone** first. A dull knife cannot be honed back to life, and a stone 
 
 Buy the rod second, once the knife is sharp, to keep it that way between sharpenings.
 
-If you are starting from nothing: a 1000/6000 combination stone, a {{gear:whetstone holder|holder}}, and an {{gear:knife sharpening angle guide|angle guide}} will get you further than any gadget.
+When you are starting from nothing: a 1000/6000 combination stone, a {{gear:whetstone holder|holder}}, and an {{gear:knife sharpening angle guide|angle guide}} will get you further than any gadget.
 
 The full method is in the [complete knife sharpening guide](/knife-sharpening-complete-guide/) and [how to sharpen a knife on a whetstone](/how-to-sharpen-a-knife-on-a-whetstone/).
 
@@ -175,7 +175,7 @@ A knife that is sharpened regularly takes minutes. A knife that is sharpened onc
 
 Run the rod down the edge five or six times per side, at the angle the knife already has, before you cook.
 
-That is not sharpening. It is realigning the edge after the last session, and it keeps a knife working for weeks between stones.
+That is not sharpening. It's realigning the edge after the last session, and it keeps a knife working for weeks between stones.
 
 Do it on the rod, not the stone. A stone every week removes metal a knife cannot spare.
 

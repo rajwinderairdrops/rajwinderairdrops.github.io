@@ -57,13 +57,13 @@ There are three distinct things that make these pans dark, and they need opposit
 
 Heat a new carbon steel pan dry and the surface turns straw yellow, then bronze, then blue, then grey-blue. This is a thin oxide layer forming on bare steel, roughly between 290°C (554°F) and 320°C (608°F).
 
-**Is it a problem?** No. Bluing is a protective oxide and it is the first step many manufacturers recommend before seasoning. It is even and thin.
+**Is it a problem?** No. Bluing is a protective oxide and it is the first step many manufacturers recommend before seasoning. It's even and thin.
 
 **What it looks like:** a uniform blue-grey or bronze tint, no thickness, no stickiness.
 
 **What to do:** nothing. Season over it.
 
-If you want to blue a new pan deliberately, heat it dry on a hob or in a hot oven until the colour changes evenly, then cool and start seasoning. Do not breathe the fumes in a closed kitchen.
+When you want to blue a new pan deliberately, heat it dry on a hob or in a hot oven until the colour changes evenly, then cool and start seasoning. Don't breathe the fumes in a closed kitchen.
 
 ## 2. Seasoning — the black you want
 

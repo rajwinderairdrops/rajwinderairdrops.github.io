@@ -53,8 +53,7 @@ Comparing a bread knife vs chef knife is really a question about crust: what hap
 
 I have not tested these knives. This is a comparison of how the two blade types cut.
 
-## The short answer
-
+## The quick version
 Own **both** if you bake or buy whole loaves. Own a **chef knife** first if you are buying one knife, and add a bread knife when the first crusty loaf defeats it.
 
 A chef knife does 90 per cent of kitchen work. A bread knife does one job perfectly.
@@ -126,13 +125,13 @@ The [chef knife length guide](/chef-knife-length-guide/) covers size, and the [k
 
 Most bread knives are symmetric, so they work in either hand. Offset handles, where the handle sits above the blade line, keep knuckles clear of the board and suit both hands.
 
-If you are left-handed, check the serration: some blades are ground asymmetrically, and those cut better in the hand they were ground for.
+When you are left-handed, check the serration: some blades are ground asymmetrically, and those cut better in the hand they were ground for.
 
 ## Scalloped utility knives
 
 A serrated utility knife of 12 to 15cm is the tomato knife of professional kitchens. It handles soft fruit, crusty rolls and cling film, and it fits in a small hand.
 
-It is not a substitute for a bread knife on a large loaf, and not a substitute for a chef knife on anything that needs a clean cut.
+It's not a substitute for a bread knife on a large loaf, and not a substitute for a chef knife on anything that needs a clean cut.
 
 ## A note on storage
 
@@ -154,4 +153,4 @@ A chef knife cuts a dense cake cleanly but squashes a light one. If you bake, th
 
 ## Sharpening the scallops
 
-If your bread knife starts to tear rather than cut, a tapered rod run through each scallop at the existing angle restores it in a few minutes. Do not use a flat stone; it will only touch the tooth tips.
+If your bread knife starts to tear rather than cut, a tapered rod run through each scallop at the existing angle restores it in a few minutes. Don't use a flat stone; it will only touch the tooth tips.

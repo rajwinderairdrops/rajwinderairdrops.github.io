@@ -105,7 +105,7 @@ For everyday sanitising of a {{gear:large wooden cutting board 45cm|wooden board
 4. Leave two minutes.
 5. Rinse, then dry on edge.
 
-The salt is abrasive and draws moisture out; the acid lowers surface pH. It is not a laboratory-grade sanitiser, but it is effective, cheap, and does not damage the wood.
+The salt is abrasive and draws moisture out; the acid lowers surface pH. It's not a laboratory-grade sanitiser, but it is effective, cheap, and does not damage the wood.
 
 ### What not to do to wood
 
@@ -126,7 +126,7 @@ Full routine in [how to care for a wooden cutting board](/how-to-care-for-a-wood
 
 ## Plastic: easy to clean, easy to ruin
 
-Plastic is dishwasher-safe, cheap, and colour-codable. It is also the material that fails worst when it gets old.
+Plastic is dishwasher-safe, cheap, and colour-codable. It's also the material that fails worst when it gets old.
 
 ### The dishwasher rule
 
@@ -159,7 +159,7 @@ Treat bamboo like wood, but oil it less often and replace it sooner. A bamboo bo
 
 Glass and marble boards are trivially easy to sanitise — they are non-porous. They also destroy knife edges, because there is no give in the surface.
 
-Use them for serving, not cutting. If you cut on glass, your knife dulls in a session; see [why does my knife go dull so fast](/why-does-my-knife-go-dull-so-fast/).
+Use them for serving, not cutting. When you cut on glass, your knife dulls in a session; see [why does my knife go dull so fast](/why-does-my-knife-go-dull-so-fast/).
 
 ## Raw meat: the rule that matters
 
@@ -209,7 +209,7 @@ Plastic: dishwasher weekly, bleach monthly, replace when scored.
 
 Bamboo: like wood, but no dishwasher and less oil.
 
-Separate boards for raw meat. Dry everything properly. That is all of it — and it matters more than any gadget in the kitchen.
+Separate boards for raw meat. Dry everything properly. That's all of it — and it matters more than any gadget in the kitchen.
 
 For board selection, see [how to choose a cutting board](/how-to-choose-a-cutting-board/) and [best cutting board for knives](/best-cutting-board-for-knives/). For keeping it in condition, see [cutting board oil](/cutting-board-oil/).
 
@@ -219,7 +219,7 @@ Before you trust a board, do this once: cut an onion on it, rinse the way you no
 
 If it smells of onion, the board is holding liquid and needs oiling or replacing. If it smells neutral, the surface is sealed properly.
 
-It is a rough test, but it tells you more than a visual inspection ever will.
+It's a rough test, but it tells you more than a visual inspection ever will.
 
 ## Boards versus other surfaces
 
@@ -238,6 +238,6 @@ A towel used to dry a board after raw chicken should go straight into a hot wash
 
 The stakes change. Use separate boards, wash at the highest safe temperature, and prefer plastic for raw meat because it tolerates bleach.
 
-Wood is still fine for vegetables and bread. It is raw meat where the extra caution is worth it.
+Wood is still fine for vegetables and bread. It's raw meat where the extra caution is worth it.
 
 For the marks that are cosmetic rather than dirty, [how to remove stains from a cutting board](/how-to-remove-stains-from-a-cutting-board/).

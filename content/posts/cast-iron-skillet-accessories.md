@@ -62,8 +62,7 @@ The cast iron skillet accessories worth buying are cheap, few, and used every ti
 
 I have not tested these items. This is a specification guide: what each one has to do, and what to check before paying.
 
-## The short answer
-
+## In one line
 Buy **a silicone handle cover, a lid, and a flat metal spatula**. Add a chainmail scrubber and a stiff brush for cleaning.
 
 That is five items, most of them under the price of a pizza, and together they turn a bare pan into a complete cooking tool.
@@ -136,7 +135,7 @@ Three situations justify a lid. Braising a tough cut needs trapped steam and a l
 
 Two situations do not. Searing needs dry heat and an open pan; a lid traps steam and softens the crust. Reducing a sauce needs evaporation, which a lid prevents.
 
-If you buy one lid, buy the size that fits your most-used skillet and accept that it will not fit the others. Universal lids solve the multi-pan problem, at the cost of a less precise seal.
+When you buy one lid, buy the size that fits your most-used skillet and accept that it will not fit the others. Universal lids solve the multi-pan problem, at the cost of a less precise seal.
 
 ## Spatula technique that saves the seasoning
 
@@ -144,7 +143,7 @@ The spatula is also the tool that decides whether the seasoning survives a meal.
 
 Push, do not stab. A flat edge slid under food lifts it; a corner dug in scrapes the polymerised layer. Keep the blade flat against the pan and let the thin edge do the work.
 
-Deglaze with liquid rather than force. A splash of water or stock on a hot pan releases the fond in seconds, and the spatula then moves it without pressure. That is the difference between a clean pan and a scratched one.
+Deglaze with liquid rather than force. A splash of water or stock on a hot pan releases the fond in seconds, and the spatula then moves it without pressure. That's the difference between a clean pan and a scratched one.
 
 Never use the spatula to scrape a cold pan with burnt sugar on it. Warm it first, add water, and let the steam lift the crust.
 

@@ -55,7 +55,7 @@ Here they are, both sides, without the enthusiast gloss.
 
 ## The pros
 
-### 1. It is much lighter
+### 1. It's much lighter
 
 A 28cm carbon steel pan weighs around 1.6kg. A 30cm cast iron skillet weighs around 3.5kg.
 
@@ -75,13 +75,13 @@ Carbon steel takes a season in weeks rather than months, because the surface is 
 
 A well-seasoned pan is genuinely non-stick — as good as cast iron and often better for eggs.
 
-### 4. It is oven-safe and cheap
+### 4. It's oven-safe and cheap
 
 No plastic handle on the good ones. It goes from hob to oven at any domestic temperature, and it costs less than a comparable cast iron pan.
 
 A {{gear:infrared thermometer cooking|De Buyer 28cm}} is the benchmark, and it costs a fraction of a good stainless pan.
 
-### 5. It is honest about its imperfections
+### 5. It's honest about its imperfections
 
 A carbon steel pan looks used. Scratches, uneven colour, and a patchy season are all normal. That removes the anxious maintenance that non-stick owners develop.
 
@@ -101,7 +101,7 @@ Tomato sauce, wine, vinegar, lemon — all of it attacks the season. A young pan
 
 Short contact is fine. Long simmers are not.
 
-### 3. It is bad at searing large amounts
+### 3. It's bad at searing large amounts
 
 A thin pan loses heat when cold food lands in it. Two thick steaks in a 26cm carbon steel pan will drop the surface temperature sharply, and the sear suffers.
 
@@ -119,7 +119,7 @@ A new pan is not non-stick. Everything sticks. Eggs are a disaster.
 
 This phase lasts two to six weeks of regular use, and most people give up in it. The pan is fine; it needs cooking.
 
-### 6. It is not good for acidic one-pan meals
+### 6. It's not good for acidic one-pan meals
 
 Shakshuka, tomato-based curries, wine braises — all of these are better in stainless or enamel.
 
@@ -147,7 +147,7 @@ Shakshuka, tomato-based curries, wine braises — all of these are better in sta
 
 **If you want a pan that behaves the same every time with no learning curve**, buy stainless.
 
-Carbon steel rewards attention and punishes neglect. That is the whole deal.
+Carbon steel rewards attention and punishes neglect. That's the whole deal.
 
 ## Who should buy one
 
@@ -177,9 +177,9 @@ Use {{gear:flaxseed oil food grade|grapeseed oil}} for both cooking and seasonin
 
 Carbon steel is the best all-round frying pan for a home kitchen that is willing to look after it, and a frustrating purchase for one that is not.
 
-It is not better than cast iron. It is different: lighter, faster, and less forgiving about moisture.
+It's not better than cast iron. It's different: lighter, faster, and less forgiving about moisture.
 
-If you already own cast iron and want a second pan for eggs and vegetables, carbon steel is the right addition. If you want one heavy pan for searing and baking, stay with what you have.
+When you already own cast iron and want a second pan for eggs and vegetables, carbon steel is the right addition. If you want one heavy pan for searing and baking, stay with what you have.
 
 ## What size to buy
 

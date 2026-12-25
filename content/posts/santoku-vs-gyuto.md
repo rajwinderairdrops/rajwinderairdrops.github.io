@@ -55,9 +55,9 @@ The difference is in the blade profile, and it decides how you cut rather than w
 
 ## The shapes, plainly
 
-**Gyuto** means "beef knife". It is the Japanese answer to a Western chef's knife: a long blade, a curved belly for rocking, and a pointed tip for detail work. Typically 21-24cm.
+**Gyuto** means "beef knife". It's the Japanese answer to a Western chef's knife: a long blade, a curved belly for rocking, and a pointed tip for detail work. Typically 21-24cm.
 
-**Santoku** means "three virtues" — usually explained as meat, fish and vegetables. It is shorter, 16-18cm, with a flatter edge and a sheep's-foot tip that drops down instead of pointing. The blade often has a granton edge (those oval hollows) to reduce sticking.
+**Santoku** means "three virtues" — usually explained as meat, fish and vegetables. It's shorter, 16-18cm, with a flatter edge and a sheep's-foot tip that drops down instead of pointing. The blade often has a granton edge (those oval hollows) to reduce sticking.
 
 | | Gyuto | Santoku |
 |---|---|---|
@@ -70,7 +70,7 @@ The difference is in the blade profile, and it decides how you cut rather than w
 
 ## The rock chop question
 
-This is the decision point, and it is worth understanding why.
+
 
 A gyuto's curved belly lets you keep the tip on the board and rock the heel up and down. That motion is fast for herbs, garlic, and anything you want to reduce quickly.
 
@@ -87,17 +87,17 @@ Watch yourself cook for a week before choosing. Most people have a habit they di
 
 A gyuto's pointed tip does three jobs a santoku struggles with: scoring, delicate work around bones, and piercing.
 
-A santoku's dropped tip is actually an advantage for one thing: it is far less likely to catch and stab when you are working fast. It is also safer to leave on a magnetic strip where a point can be knocked.
+A santoku's dropped tip is actually an advantage for one thing: it is far less likely to catch and stab when you are working fast. It's also safer to leave on a magnetic strip where a point can be knocked.
 
 If you break down whole fish or trim silverskin, the gyuto tip matters. If you mostly cut vegetables on a board, it does not.
 
 ## Which suits a small kitchen
 
-The santoku wins on space. It is shorter, lighter, and it fits a small board without the tip hanging over the edge.
+The santoku wins on space. It's shorter, lighter, and it fits a small board without the tip hanging over the edge.
 
 A 21cm gyuto on a 30cm board is awkward: the tip leaves the board and the cut becomes unstable. On a small board, a santoku is the more controlled tool.
 
-If you have a large board and a large kitchen, the gyuto's extra length is a real advantage — more blade means fewer strokes.
+When you have a large board and a large kitchen, the gyuto's extra length is a real advantage — more blade means fewer strokes.
 
 ## Steel and edge geometry
 
@@ -149,15 +149,14 @@ If you already own a Western chef's knife and want a second, the {{gear:santoku 
 
 ## Where the nakiri fits
 
-If you cut almost only vegetables, a nakiri — a tall, rectangular blade — is better than either. It is not in this comparison because it cannot do protein at all, but it is worth knowing the option exists.
+When you cut almost only vegetables, a nakiri — a tall, rectangular blade — is better than either. It's not in this comparison because it cannot do protein at all, but it is worth knowing the option exists.
 
 Comparison of santoku and chef's knife is in [santoku vs chef knife](/santoku-vs-chef-knife/); Japanese versus European steel is in [japanese vs western knives](/japanese-vs-western-knives/).
 
-## The short answer
-
+## What you need to know
 The gyuto rocks and points. The santoku chops and drops.
 
-Buy the one whose motion matches your hands. If you are unsure, buy the gyuto, because it is the more flexible of the two and it will not leave you stuck on the day you need to trim a piece of meat.
+Buy the one whose motion matches your hands. When you are unsure, buy the gyuto, because it is the more flexible of the two and it will not leave you stuck on the day you need to trim a piece of meat.
 
 ## Length, reach and the cutting stroke
 
@@ -165,7 +164,7 @@ Blade length changes the mechanics more than people expect.
 
 A 21cm gyuto covers about 18cm of cutting edge per stroke. An 18cm santoku covers about 14cm. Over a bag of onions, that difference is roughly a fifth more strokes with the santoku.
 
-That sounds trivial. It is not, in two ways.
+That sounds trivial. It's not, in two ways.
 
 First, more strokes means more chances to misalign. Second, a longer blade lets you cut with the whole edge rather than repeatedly using the middle, which spreads wear and keeps the profile even.
 

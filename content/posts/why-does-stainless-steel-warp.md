@@ -53,8 +53,7 @@ Understanding why stainless steel warps is the difference between a pan that las
 
 I have not tested pans in a metallurgy lab. This is an explanation of the mechanics, and what to do about it.
 
-## The short answer
-
+## What you need to know
 Stainless warps when **one part of the pan heats or cools much faster than another**. The usual causes are heating an empty pan on high, plunging a hot pan into cold water, and using a pan much wider than the burner.
 
 A slight warp can sometimes be walked back with gentle heating and cooling. A pronounced one cannot.
@@ -67,7 +66,7 @@ Three things make that more likely:
 
 **A big temperature difference across the base.** A 21cm ring under a 30cm pan heats a circle and leaves a cold rim.
 
-**Different materials bonded together.** A clad pan has layers of stainless and aluminium with different expansion rates. That is why cladding can delaminate as well as warp.
+**Different materials bonded together.** A clad pan has layers of stainless and aluminium with different expansion rates. That's why cladding can delaminate as well as warp.
 
 **Fast temperature change.** Cold water on a hot pan shrinks the surface layer while the core is still expanded.
 
@@ -115,7 +114,7 @@ Heat the pan gently on medium for two minutes, then turn the heat off and let it
 
 Do not hammer a pan. You will make it worse, and a dented base is harder to live with than a dished one.
 
-Do not press a hot pan flat on a cold surface. That is how a small warp becomes a large one.
+Do not press a hot pan flat on a cold surface. That's how a small warp becomes a large one.
 
 For a pronounced warp, the honest answer is replacement. A pan that rocks will burn food in one spot forever, and no amount of technique fixes contact.
 

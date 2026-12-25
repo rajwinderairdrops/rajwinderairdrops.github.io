@@ -82,7 +82,7 @@ Then there is speed. A thin carbon steel pan responds to heat almost instantly, 
 
 Weight matters more than buyers expect. A 26 cm carbon steel frying pan weighs roughly half what a comparable clad stainless pan does, and for anyone with wrist or shoulder trouble that difference is felt every single day, not once at purchase.
 
-It is also cheaper, and there is nothing to delaminate. A carbon steel pan that has been abused, rusted or stripped can be cleaned and re-seasoned, and it comes back.
+It's also cheaper, and there is nothing to delaminate. A carbon steel pan that has been abused, rusted or stripped can be cleaned and re-seasoned, and it comes back.
 
 ## Where stainless wins
 
@@ -100,7 +100,7 @@ It is also cheaper, and there is nothing to delaminate. A carbon steel pan that 
 
 This is where buyers get misled.
 
-Stainless steel is not non-stick, and no amount of technique changes that. You can reduce sticking with proper preheating and enough fat, but a stainless pan will always grab protein until it releases naturally. That is useful for fond, and frustrating for eggs.
+Stainless steel is not non-stick, and no amount of technique changes that. You can reduce sticking with proper preheating and enough fat, but a stainless pan will always grab protein until it releases naturally. That's useful for fond, and frustrating for eggs.
 
 Carbon steel becomes non-stick through seasoning. The catch is that the seasoning is a maintenance commitment: it strips with acid, with harsh detergent, with dishwashers, and with long soaking.
 

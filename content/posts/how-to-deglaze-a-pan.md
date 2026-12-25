@@ -57,7 +57,7 @@ It takes about thirty seconds and changes what a home kitchen can produce.
 
 When protein hits a hot pan, the surface browns through the Maillard reaction. Some of that browned material stays bonded to the metal.
 
-That material is not burnt food and it is not a mistake. It is concentrated browned protein and fat, and dissolved into liquid it becomes the backbone of a pan sauce.
+That material is not burnt food and it is not a mistake. It's concentrated browned protein and fat, and dissolved into liquid it becomes the backbone of a pan sauce.
 
 The distinction that matters: **brown fond is flavour, black fond is burnt.** If the bits are dark brown and smell savoury, proceed. If they are black and acrid, wipe them out and start again.
 
@@ -94,7 +94,7 @@ The right moment sounds like a sharp hiss that settles into a steady bubble. If 
 
 ## Pan by pan
 
-**Stainless steel** is the ideal deglazing pan. It is non-reactive, tolerates acid, and produces fond readily.
+**Stainless steel** is the ideal deglazing pan. It's non-reactive, tolerates acid, and produces fond readily.
 
 **Carbon steel** works well with water or stock. Wine and vinegar will strip a young seasoning, so either avoid them or re-oil the pan afterwards. See [how to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/).
 
@@ -131,11 +131,11 @@ A deglazed pan is a nearly clean pan, which is one of the underrated benefits. M
 
 What remains washes easily. For stainless, hot soapy water and a sponge. For carbon steel, hot water and a brush, then dry on the hob and oil — see [how to clean a carbon steel pan](/how-to-clean-a-carbon-steel-pan/).
 
-If you skipped the deglaze and the pan is crusted, [how to clean stainless steel pans](/how-to-clean-stainless-steel-pans/) covers the rescue.
+When you skipped the deglaze and the pan is crusted, [how to clean stainless steel pans](/how-to-clean-stainless-steel-pans/) covers the rescue.
 
 ## Why this matters
 
-Deglazing is the difference between cooking meat and making a dish. It costs thirty seconds and uses liquid you already have. It is also the clearest example of a technique where understanding *why* it works — fond is flavour, acid dissolves it — makes it easy to do without a recipe.
+Deglazing is the difference between cooking meat and making a dish. It costs thirty seconds and uses liquid you already have. It's also the clearest example of a technique where understanding *why* it works — fond is flavour, acid dissolves it — makes it easy to do without a recipe.
 
 ## Deglazing without alcohol
 

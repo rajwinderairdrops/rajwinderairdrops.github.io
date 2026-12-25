@@ -49,7 +49,7 @@ faq:
     a: "Almost always the top diameter across the rim. The flat cooking surface is 3-5cm smaller, so a 30cm pan has a 25-26cm base."
 ---
 
-Here is a thing almost nobody says out loud: the reason your cast iron cooking disappoints you is probably not the pan. It is the size.
+Here is a thing almost nobody says out loud: the reason your cast iron cooking disappoints you is probably not the pan. It's the size.
 
 A 20cm skillet and a 35cm skillet are different tools, the way a scalpel and a cleaver are different tools. Buying the wrong one and then blaming the material is the most common mistake in cast iron cooking — and it is invisible, because the pan looks fine.
 
@@ -78,11 +78,11 @@ Notice the gap between the stated size and the actual cooking surface. That 3-5c
 
 ## The 26cm: the pan most recipes assume
 
-If a recipe says "a skillet" without a size, it usually means 25-26cm. That is the default because it fits on a normal hob burner, it is light enough to lift one-handed, and it holds two portions without crowding.
+If a recipe says "a skillet" without a size, it usually means 25-26cm. That's the default because it fits on a normal hob burner, it is light enough to lift one-handed, and it holds two portions without crowding.
 
 A {{gear:lodge 30cm cast iron skillet|26cm skillet}} is also the sweet spot for oven use: it fits in almost every domestic oven, and it holds enough heat to sear properly.
 
-The limitation: it is too small for a family batch. Four chicken thighs in a 26cm pan overlap, the pan drops temperature, and the skin steams instead of crisping. That is not a seasoning problem or a technique problem. It is arithmetic.
+The limitation: it is too small for a family batch. Four chicken thighs in a 26cm pan overlap, the pan drops temperature, and the skin steams instead of crisping. That's not a seasoning problem or a technique problem. It's arithmetic.
 
 ## The 30cm: the size to buy if you only buy one
 
@@ -98,7 +98,7 @@ The trade-offs: it is heavy (around 3.5kg), it takes 8-10 minutes to preheat pro
 
 ## The 20cm: the one people skip and then miss
 
-A small skillet is not a starter pan. It is a specialist, and it earns its place.
+A small skillet is not a starter pan. It's a specialist, and it earns its place.
 
 Eggs in a 30cm pan spread into a thin sheet and overcook at the edges while the middle is still wet. In a 20cm pan, two eggs sit close together, cook evenly, and slide out in one piece.
 
@@ -108,19 +108,19 @@ Same for a single cornbread, a small tarte tatin, a batch of two pancakes, or a 
 
 A 35cm skillet is a family pan, a whole-chicken pan, a four-chop pan. It also weighs around 5kg and needs a wide burner or an oven rack.
 
-It is worth owning only if you regularly cook four or more portions at once. Otherwise it is a heavy object that lives in a cupboard.
+It's worth owning only if you regularly cook four or more portions at once. Otherwise it is a heavy object that lives in a cupboard.
 
-If you do buy one, a {{gear:cut resistant glove kitchen|handle cover}} stops the burn that comes from grabbing a pan that has just left the oven. The handle gives no warning at all.
+When you do buy one, a {{gear:cut resistant glove kitchen|handle cover}} stops the burn that comes from grabbing a pan that has just left the oven. The handle gives no warning at all.
 
 ## The mistake nobody talks about: crowding
 
-Put four chicken thighs in a 26cm pan and what happens is not "slower cooking". It is a different process.
+Put four chicken thighs in a 26cm pan and what happens is not "slower cooking". It's a different process.
 
 The moisture from the chicken cannot escape. The pan's surface temperature drops below 100°C (212°F) in the crowded areas. Below 100°C (212°F), water does not evaporate — so the skin boils rather than fries. It comes out pale, rubbery, and stuck to the pan.
 
-None of that is a seasoning failure. It is the pan being asked to do something it cannot do.
+None of that is a seasoning failure. It's the pan being asked to do something it cannot do.
 
-The fix is not a better pan. It is fewer pieces, or a bigger pan, or cooking in two batches. Two batches in a hot pan always beats one crowded batch.
+The fix is not a better pan. It's fewer pieces, or a bigger pan, or cooking in two batches. Two batches in a hot pan always beats one crowded batch.
 
 ## Does a bigger pan need more heat?
 
@@ -149,7 +149,7 @@ A warped base on a glass or induction hob is worse than a small pan. Check flatn
 
 ## Two pans beat one perfect pan
 
-The most useful combination is not one big pan. It is a 26cm and a 30cm — everyday and batch.
+The most useful combination is not one big pan. It's a 26cm and a 30cm — everyday and batch.
 
 If you cook mostly for one or two people, 20cm plus 26cm covers nearly everything and both are light enough to use daily.
 
@@ -166,7 +166,7 @@ That matters more than people expect:
 - **Storage** needs a shelf that can take the weight, and stacking scratches seasoning.
 - **Oven racks** flex under a 5kg pan with a roast in it.
 
-If you have wrist or grip problems, the 26cm is the practical maximum for daily use, and a {{gear:instant read meat thermometer|thermometer}} removes the need to lift and check.
+When you have wrist or grip problems, the 26cm is the practical maximum for daily use, and a {{gear:instant read meat thermometer|thermometer}} removes the need to lift and check.
 
 ## Buying used
 
@@ -174,8 +174,7 @@ Old cast iron is often better than new: smoother casting, lighter walls. Check t
 
 A base that rocks on a flat surface will not work on a glass hob. A crack near the handle is a failure waiting to happen. Surface rust is cosmetic and treatable; see [how to fix a rusty cast iron pan](/how-to-fix-a-rusty-cast-iron-pan/).
 
-## The short answer
-
+## In one line
 - **One pan, family cooking:** 30cm
 - **One pan, one or two people:** 26cm
 - **Eggs and small bakes:** 20cm

@@ -62,8 +62,7 @@ What follows is the short list, the routine it supports, and how to deal with ru
 
 I have not tested these specific products. This is a buying framework based on what the tools are made to do, not a review of samples sent to me.
 
-## The short answer
-
+## Answer first
 A **chainmail scrubber, a stiff brush, and a drying mat** cover everyday cleaning. Add **fine steel wool and a rust eraser** for maintenance, and a small bottle of oil for the surface.
 
 That is the whole kit. Everything else — scrapers, scrubbers, cleaners, brushes in three sizes — is either a duplicate or a solution to a problem you do not have.
@@ -107,7 +106,7 @@ The [common cleaning mistakes](/cast-iron-cleaning-mistakes/) that ruin seasonin
 
 ## Lifting rust without stripping the pan
 
-Rust appears when water sits, usually after a soak or a humid week. It is not a sign that the pan is finished.
+Rust appears when water sits, usually after a soak or a humid week. It's not a sign that the pan is finished.
 
 Start with the {{gear:rust eraser for cast iron|rust eraser}} on a dry surface. If the spot comes off and the iron underneath looks black, oil it and carry on. If the area looks grey and bare, you have removed seasoning, not just rust, and the pan needs a coat of oil and twenty minutes at 200°C (392°F).
 
@@ -141,7 +140,7 @@ The pans that last decades are the ones that get washed quickly, dried properly,
 
 ## When reseasoning is actually needed
 
-Reseason when the surface is patchy grey, when food sticks in the same spot every time, or when the pan has been stripped to bare metal. It is not needed because the pan looks uneven, and it is not needed after every wash.
+Reseason when the surface is patchy grey, when food sticks in the same spot every time, or when the pan has been stripped to bare metal. It's not needed because the pan looks uneven, and it is not needed after every wash.
 
 A pan that is used often rarely needs a full reseason. Cooking fat does the same job as the oven step, slowly and better.
 

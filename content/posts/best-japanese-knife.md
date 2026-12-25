@@ -64,8 +64,7 @@ What follows is how the three common shapes differ in use, and which specificati
 
 I have not tested these knives. This is a buying framework: what the shapes and steels are for, not a review of samples.
 
-## The short answer
-
+## Answer first
 Buy **one gyuto, 20 to 21cm, stainless-clad with a core around 58 to 60 HRC**, and keep your existing paring knife.
 
 That covers slicing, dicing, rocking and chopping. A second Japanese knife is a preference, not a requirement, and buying three at once usually means three knives you do not yet know how to use well.
@@ -92,7 +91,7 @@ Hardness is measured on the Rockwell C scale. Most Western kitchen knives sit ar
 
 Harder steel holds a finer edge for longer. It also chips instead of rolling, which means a hard knife dropped in a sink or used on a bone arrives at the sharpener with a nick.
 
-For a first Japanese knife, look for **58 to 60 HRC with a stainless cladding**. That is hard enough to feel different from a supermarket knife, tough enough to survive a home kitchen, and stainless on the outside so you are not drying it every thirty seconds.
+For a first Japanese knife, look for **58 to 60 HRC with a stainless cladding**. That's hard enough to feel different from a supermarket knife, tough enough to survive a home kitchen, and stainless on the outside so you are not drying it every thirty seconds.
 
 A {{gear:gyuto 21cm japanese knife|gyuto at this specification}} is the safest first buy. Bare carbon steel cores — White or Blue paper steel — take a sharper edge and demand more care: dry immediately, oil the blade, accept a patina. A drop of {{gear:camellia oil knife|camellia oil}} after washing is the whole maintenance routine for those blades.
 
@@ -120,7 +119,7 @@ A {{gear:gyuto 21cm japanese knife|gyuto at this specification}} is the safest f
 
 Japanese knives reward a light touch and punish shortcuts.
 
-Cut on wood or soft plastic. Do not chop through frozen food or bones. Do not scrape the board with the edge. Wash by hand and dry at once.
+Cut on wood or soft plastic. Don't chop through frozen food or bones. Don't scrape the board with the edge. Wash by hand and dry at once.
 
 Sharpen at a shallower angle than a Western knife — around 15 degrees per side rather than 20 — and use a stone rather than a pull-through. A {{gear:knife sharpening angle guide|sharpening angle guide}} helps hold that angle while you learn, because a thin edge shows every degree of error.
 
@@ -130,7 +129,7 @@ The [knife set guide](/kitchen-knife-set/) covers what a set should contain if y
 
 ## Buying in India, and what the price includes
 
-Most Japanese knives sold in India arrive through import, so the price carries duty and shipping that a buyer in Tokyo does not pay. That is not a reason to avoid them, but it explains why the same blade costs noticeably more here.
+Most Japanese knives sold in India arrive through import, so the price carries duty and shipping that a buyer in Tokyo does not pay. That's not a reason to avoid them, but it explains why the same blade costs noticeably more here.
 
 Buy from a seller that lists the steel, the hardness and the cladding. A listing that says only "Japanese steel" is marketing, not specification. Check that the seller accepts returns, because a knife with a bent tip or a loose handle is difficult to fix.
 
@@ -152,4 +151,4 @@ None of these need a new knife. Chips come out on a coarse stone, a rolled edge 
 
 A single good gyuto costs less than a fourteen-piece block and outperforms every knife in it. Spend on the blade, keep your old paring knife, and add shapes only when a job keeps asking for one.
 
-The knife you learn to sharpen is the knife that stays sharp. That is the whole argument for buying one good blade instead of five ordinary ones.
+The knife you learn to sharpen is the knife that stays sharp. That's the whole argument for buying one good blade instead of five ordinary ones.

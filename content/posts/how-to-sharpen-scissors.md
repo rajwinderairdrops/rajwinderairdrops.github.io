@@ -81,7 +81,7 @@ If they cut at the pivot and not at the tip, the blades are not meeting along th
 
 Run a fingernail along the flat inner face, from spine to edge. If it catches on something, there is a burr folded over the edge.
 
-**Fix:** lay the flat face on a stone and make a few light passes to remove the burr. Do not sand the flat face generally — just remove the burr.
+**Fix:** lay the flat face on a stone and make a few light passes to remove the burr. Don't sand the flat face generally — just remove the burr.
 
 ## Sharpening the bevel
 
@@ -95,7 +95,7 @@ You need a flat abrasive: a {{gear:king 1000 6000 combination whetstone|whetston
 
 **4. Push, do not drag.** Move the blade along the stone from pivot toward tip, maintaining contact. Ten to fifteen strokes.
 
-**5. Do not sharpen the flat face.** This is the rule that matters. The flat face is what makes the blades meet.
+**5. Don't sharpen the flat face.** This is the rule that matters. The flat face is what makes the blades meet.
 
 **6. Repeat on the other blade.** Same number of strokes, same angle.
 
@@ -105,7 +105,7 @@ You need a flat abrasive: a {{gear:king 1000 6000 combination whetstone|whetston
 
 Poultry shears often have one serrated blade. A flat stone cannot reach into the notches.
 
-Use a {{gear:diamond sharpening file fine|fine diamond file}} and work each notch individually, following the existing bevel. It is slow, and it is the only method that works.
+Use a {{gear:diamond sharpening file fine|fine diamond file}} and work each notch individually, following the existing bevel. It's slow, and it is the only method that works.
 
 ## What not to do
 

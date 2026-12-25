@@ -58,7 +58,7 @@ faq:
 
 This guide covers the whole subject in one place: what a sharp edge actually is, which tools do what, the angles, the technique, the maintenance between sharpenings, and how to diagnose a knife that refuses to cut.
 
-It is long because the subject is, not because length is a virtue. Sections are self-contained — read the part you need.
+It's long because the subject is, not because length is a virtue. Sections are self-contained — read the part you need.
 
 ## What a sharp edge actually is
 
@@ -99,7 +99,7 @@ Most "my knife is sharp but won't cut" problems are an unremoved burr.
 
 **Powered sharpeners** — belt or disc machines. A good one with the right technique produces a usable edge quickly. A cheap one overheats the edge and destroys the temper, which cannot be reversed.
 
-If you want one tool and you care about the result, a whetstone. If you want a stopgap, a diamond plate.
+When you want one tool and you care about the result, a whetstone. If you want a stopgap, a diamond plate.
 
 ## Angles
 
@@ -164,7 +164,7 @@ Grit numbers describe abrasive particle size. Lower number, coarser stone, faste
 | 2000-3000 | Refining, deburring |
 | 4000-8000 | Polishing, specialist use |
 
-A home cook needs one stone in the 800-1200 range. That is not a compromise — it is the grit that does the actual sharpening work.
+A home cook needs one stone in the 800-1200 range. That's not a compromise — it is the grit that does the actual sharpening work.
 
 A two-stone setup of 1000 and 3000 covers everything a kitchen needs. Anything beyond that is refinement for its own sake unless you have a specific reason.
 

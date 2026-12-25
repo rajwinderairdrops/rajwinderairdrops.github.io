@@ -47,14 +47,13 @@ faq:
     a: "Carbon steel, without question. Coated pans are usually rated to about 260°C (500°F) and release fumes above that. Carbon steel takes searing heat and can go under a grill."
 ---
 
-The choice between carbon steel and non-stick is not really about cooking. It is about what you are willing to trade: convenience now, or a pan that gets better with use.
+The choice between carbon steel and non-stick is not really about cooking. It's about what you are willing to trade: convenience now, or a pan that gets better with use.
 
 Comparing carbon steel vs non stick honestly means accepting that each wins on different days.
 
 I have not tested specific pans. This is a comparison of how the two surfaces behave, and what that means over years.
 
-## The short answer
-
+## What you need to know
 Buy **non-stick if you cook eggs and fish a few times a week and want zero thought**. Buy **carbon steel if you want one pan that sears, fries and lasts**.
 
 Most kitchens end up with one of each, and that is a reasonable answer too.
@@ -77,7 +76,7 @@ The pattern is clear: non-stick wins the first month, carbon steel wins every mo
 
 A coated pan is non-stick because the surface has low surface energy: food does not bond to it. That property is built in, and it degrades with heat, scratching and washing.
 
-Carbon steel is non-stick because of seasoning: a layer of polymerised oil that fills the microscopic pores of the metal. It is not built in; it is built up.
+Carbon steel is non-stick because of seasoning: a layer of polymerised oil that fills the microscopic pores of the metal. It's not built in; it is built up.
 
 That difference explains everything else. A coated pan cannot be repaired. A carbon steel pan can be reseasoned in an hour.
 
@@ -87,11 +86,11 @@ Coated pans have a ceiling. Above roughly {{gear:infrared thermometer cooking|in
 
 Carbon steel has no such ceiling. It can sear at {{gear:infrared thermometer cooking|250°C (482°F)}}, go under a grill, and take a blowtorch finish.
 
-If you cook steak, chops or anything that needs a hard sear, non-stick is the wrong tool. If you cook eggs on medium heat, it is the right one.
+When you cook steak, chops or anything that needs a hard sear, non-stick is the wrong tool. If you cook eggs on medium heat, it is the right one.
 
 ## The first month problem
 
-A new carbon steel pan is not non-stick. It is a grey disc that grabs eggs and looks worse every day for a fortnight.
+A new carbon steel pan is not non-stick. It's a grey disc that grabs eggs and looks worse every day for a fortnight.
 
 That period is the cost of entry. Seasoning builds through use: fry, wash, dry, oil, repeat. After three or four weeks of regular cooking, eggs slide.
 
@@ -132,7 +131,7 @@ In a seasoned carbon steel pan, a fried egg releases when the pan is hot enough 
 
 In a coated pan, the same egg releases at a lower temperature, with less fat, and without any attention.
 
-That is the trade in one example: attention versus convenience. If you cook eggs before coffee, non-stick is kinder. If you cook eggs after the pan is hot for something else, carbon steel is faster.
+That is the trade in one example: attention versus convenience. When you cook eggs before coffee, non-stick is kinder. If you cook eggs after the pan is hot for something else, carbon steel is faster.
 
 ## Cleaning, and what each surface tolerates
 

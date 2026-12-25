@@ -53,11 +53,10 @@ Comparing a wok vs frying pan is really a question about which cooking motion yo
 
 I have not tested specific pans. This is a comparison of geometry and heat, which is what separates the two.
 
-## The short answer
-
+## The short version
 Own a **frying pan** if you cook eggs, steak, pancakes and pan sauces. Own a **wok** if you stir-fry, deep-fry or steam regularly.
 
-If you can only have one, a 28cm frying pan covers more meals. If you cook Asian food three times a week, the wok earns its space.
+When you can only have one, a 28cm frying pan covers more meals. If you cook Asian food three times a week, the wok earns its space.
 
 ## The geometry, which is the whole argument
 
@@ -95,7 +94,7 @@ That single difference produces everything else:
 
 A wok is designed for a burner that produces enormous heat in a small area. Domestic hobs do not.
 
-On a home ring, a wok's base is small relative to the food, so a big batch crowds and steams. That is why restaurant stir-fry and home stir-fry are different dishes even with the same recipe.
+On a home ring, a wok's base is small relative to the food, so a big batch crowds and steams. That's why restaurant stir-fry and home stir-fry are different dishes even with the same recipe.
 
 The practical fix is to cook in smaller batches and preheat longer. A {{gear:infrared thermometer cooking|pan surface around 200°C (392°F)}} is the target before food goes in; an infrared thermometer confirms it in a second.
 

@@ -56,8 +56,7 @@ Knowing how to prevent rust on kitchen tools is mostly about three habits: dry t
 
 I have not tested products for this guide. This is a practical explanation of where rust comes from and how to stop it.
 
-## The short answer
-
+## The short version
 **Dry every tool before it goes away**, oil the ones with bare steel, and never store anything wet in a closed space. That covers 90 per cent of cases.
 
 For a pan or a knife that is already rusting, remove the rust, dry thoroughly, and restore the protective layer.
@@ -170,4 +169,4 @@ For long storage, oil the blade, wrap it in paper, and keep it out of a humid cu
 
 If rust is a constant problem, buy tools that tolerate your climate: stainless-clad knives, enamelled cast iron, and pans with a factory-seasoned surface.
 
-Bare carbon steel is the best cooking surface and the least forgiving of a wet kitchen. That is a fair trade if you dry it; a bad one if you do not.
+Bare carbon steel is the best cooking surface and the least forgiving of a wet kitchen. That's a fair trade if you dry it; a bad one if you do not.

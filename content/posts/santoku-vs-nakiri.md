@@ -95,15 +95,15 @@ The nakiri cannot do three things that matter:
 
 **It cannot pierce.** No point at all.
 
-So in a kitchen where one knife must cover everything, the santoku wins by being adequate at more things. It is not the best vegetable knife and not a good boning knife, but it is usable for both.
+So in a kitchen where one knife must cover everything, the santoku wins by being adequate at more things. It's not the best vegetable knife and not a good boning knife, but it is usable for both.
 
 ## The Chinese cleaver comparison
 
-A nakiri is sometimes described as a small cleaver. That is misleading.
+A nakiri is sometimes described as a small cleaver. That's misleading.
 
 A Chinese cleaver (cai dao) is longer and heavier, with a taller blade, and it is genuinely used for everything including light bone work. A nakiri is lighter, shorter, and purely a vegetable knife.
 
-If you want one flat tall blade that does more, a cleaver is the more flexible choice — at the cost of weight and a learning curve.
+When you want one flat tall blade that does more, a cleaver is the more flexible choice — at the cost of weight and a learning curve.
 
 ## Which to buy
 
@@ -144,8 +144,7 @@ Both are thin and hard. Glass and stone boards will chip them within a session.
 
 Use wood or soft plastic. An {{gear:end grain wooden cutting board|end-grain board}} is the kindest surface, and it is the difference between an edge that lasts months and one that lasts weeks.
 
-## The short answer
-
+## In one line
 The nakiri is the better vegetable knife. The santoku is the better only knife.
 
 If vegetables dominate your cooking and you already have a knife for meat, buy the {{gear:nakiri 16.5cm japanese knife|nakiri}}. If you want one knife that does everything boneless, buy the {{gear:santoku 18cm japanese knife|santoku}}.
@@ -156,7 +155,7 @@ For the other comparison in this family, see [santoku vs gyuto](/santoku-vs-gyut
 
 Both knives are tall, but the nakiri is usually taller, and that changes how you cut.
 
-A taller blade means your guide hand has more clearance. When you are chopping a tall vegetable like cabbage or aubergine, the spine sits well above your knuckles instead of grazing them. That is a small safety improvement that you notice immediately.
+A taller blade means your guide hand has more clearance. When you are chopping a tall vegetable like cabbage or aubergine, the spine sits well above your knuckles instead of grazing them. That's a small safety improvement that you notice immediately.
 
 It also means more surface to guide against. Your knuckles ride the flat of the blade, and a taller flat is easier to keep contact with.
 

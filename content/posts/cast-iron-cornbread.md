@@ -179,13 +179,13 @@ What does not work: plain milk on its own. The soda will not fully activate, and
 
 This is a genuine regional argument, not a preference to be polite about. Southern cornbread is savoury and often made with no sugar at all. Northern cornbread is sweeter, sometimes cake-sweet.
 
-Two tablespoons is a middle ground that works with chilli and also on its own with butter. If you are serving it with something sweet, leave the sugar out.
+Two tablespoons is a middle ground that works with chilli and also on its own with butter. When you are serving it with something sweet, leave the sugar out.
 
 ## Why a cast iron pan and not a tin
 
 A cake tin works, but it has two problems: it does not hold heat, and it has no weight to press the batter against a hot surface.
 
-The cast iron pan is preheated with fat until it smokes. The batter hits it and sets instantly at the edges. That is the crust.
+The cast iron pan is preheated with fat until it smokes. The batter hits it and sets instantly at the edges. That's the crust.
 
 A tin cannot do this because it loses its heat the moment cold batter touches it.
 

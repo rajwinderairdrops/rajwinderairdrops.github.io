@@ -76,7 +76,7 @@ For a first pan, 2.5–3mm is the sweet spot. Below 2mm, thin pans develop hot s
 
 **5. Base flatness.** A pan that is not flat will wobble and heat unevenly. Some manufacturers machine the base flat; others do not. This is where cheap pans fail first.
 
-**6. Pre-seasoning.** A factory-applied seasoning saves an hour of work. It's usually thin and will need building up. Do not pay a large premium for it.
+**6. Pre-seasoning.** A factory-applied seasoning saves an hour of work. It's usually thin and will need building up. Don't pay a large premium for it.
 
 ## What the pan is made of
 
@@ -95,7 +95,7 @@ That responsiveness is the reason to choose carbon steel over cast iron: it heat
 | Stainless clad | Medium | Medium | No | Pan sauces, deglazing, acidic food |
 | Non-stick coated | Fast | Light | Yes, until it wears | Delicate low-heat cooking |
 
-If you own one pan and want it to do the most, carbon steel is a strong choice. If you own two, carbon steel plus a stainless clad pan covers nearly everything, because stainless handles acid and deglazing without damage.
+When you own one pan and want it to do the most, carbon steel is a strong choice. If you own two, carbon steel plus a stainless clad pan covers nearly everything, because stainless handles acid and deglazing without damage.
 
 ## Size and shape choices
 
@@ -164,7 +164,7 @@ Practical points:
 - **Riveted handles** stay cooler at the far end but the rivets get hot.
 - **A removable silicone sleeve** is the cheapest safety upgrade you can buy.
 
-If you plan to use the pan under a grill or in a very hot oven, choose a bare steel handle and accept the cloth.
+When you plan to use the pan under a grill or in a very hot oven, choose a bare steel handle and accept the cloth.
 
 ## Building a two-pan kitchen
 

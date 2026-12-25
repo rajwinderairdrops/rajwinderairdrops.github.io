@@ -152,7 +152,7 @@ A {{gear:ceramic honing rod fine|fine ceramic rod}} is the maintenance tool, and
 
 ## If you want a shortcut
 
-Buy a {{gear:manual knife sharpener ceramic carbide|manual V-sharpener}} if you genuinely will not learn a stone. It is better than a pull-through and much better than a dull knife.
+Buy a {{gear:manual knife sharpener ceramic carbide|manual V-sharpener}} if you genuinely will not learn a stone. It's better than a pull-through and much better than a dull knife.
 
 But understand what you are choosing: convenience now, knife life later.
 
@@ -166,9 +166,8 @@ If you cannot be bothered, most serrated knives can go years without sharpening 
 
 Not a knife, but the same logic: a stone or a dedicated sharpener, at the existing bevel angle, working only the inside face of each blade.
 
-## The short answer
-
-**Buy a 1000/6000 water stone, a holder, and a flattening stone.** Learn the burr. That is the whole purchase.
+## What you need to know
+**Buy a 1000/6000 water stone, a holder, and a flattening stone.** Learn the burr. That's the whole purchase.
 
 Use a rod weekly for maintenance. Ignore pull-through sharpeners unless the knife is cheap enough that you do not care.
 
@@ -176,7 +175,7 @@ Full method in [knife sharpening complete guide](/knife-sharpening-complete-guid
 
 ## What a knife edge actually is
 
-Under a microscope an edge is not a line. It is the meeting point of two bevels, and the thinner that meeting point, the sharper it cuts.
+Under a microscope an edge is not a line. It's the meeting point of two bevels, and the thinner that meeting point, the sharper it cuts.
 
 Sharpening maintains that geometry. Every tool does it differently, and the differences matter:
 
@@ -188,13 +187,13 @@ That is why cheap sharpeners shorten a knife's life: they replace a geometry bui
 
 ## The burr, and why it is the whole skill
 
-When you sharpen one side, the abrasive pushes steel toward the other side. Eventually a thin ridge of steel forms along the far edge. That is the burr.
+When you sharpen one side, the abrasive pushes steel toward the other side. Eventually a thin ridge of steel forms along the far edge. That's the burr.
 
 Feeling the burr is how you know the bevel has been worked all the way to the apex. Without it, you have polished the bevel without reaching the edge.
 
 Test it by sliding a fingertip across the edge at a right angle, never along it. One side feels smooth, the other catches. Then swap sides and repeat.
 
-Once both sides have raised a burr, alternate light strokes to remove it. That is sharpening.
+Once both sides have raised a burr, alternate light strokes to remove it. That's sharpening.
 
 ## How long should it take
 

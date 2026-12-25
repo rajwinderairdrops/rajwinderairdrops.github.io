@@ -53,8 +53,7 @@ Learning how to carve a chicken takes one bird and five minutes of attention. Af
 
 I have not tested knives for this guide. This is a technique guide, based on poultry anatomy and how a blade follows a joint.
 
-## The short answer
-
+## In one line
 Rest the bird **15 to 20 minutes**, then remove the legs, then the wings, then slice the breast. Cut through the joints, not the bones.
 
 Work on a board with a channel for juice, and keep the carved pieces covered so they stay warm.
@@ -113,7 +112,7 @@ If you are carving ahead, leave the breasts whole and slice at the table.
 
 Pull the remaining meat off the carcass for sandwiches or a pie, then simmer the bones.
 
-Cover the carcass with water, add an onion, a carrot, a bay leaf and a few peppercorns. Simmer for an hour, strain, and reduce slightly. That is stock, and it is better than anything from a cube.
+Cover the carcass with water, add an onion, a carrot, a bay leaf and a few peppercorns. Simmer for an hour, strain, and reduce slightly. That's stock, and it is better than anything from a cube.
 
 Cool it quickly and refrigerate; the fat sets on top and lifts off.
 

@@ -56,11 +56,10 @@ Choosing a chef knife length comes down to four things: your board, your hand, y
 
 I have not tested these knives. This is a sizing guide, based on how blade length changes control and cutting motion.
 
-## The short answer
-
+## The quick version
 **20cm (8 inch)** suits most home cooks. **15 to 18cm** suits small hands or small kitchens. **24 to 25cm** suits large boards, big batches and cooks who slice rather than chop.
 
-If you own one chef knife, make it 20cm.
+When you own one chef knife, make it 20cm.
 
 ## What length changes
 
@@ -116,7 +115,7 @@ Both are legitimate. If you want to learn to slice, buy the longer blade.
 
 ## Weight, and the fatigue question
 
-A 25cm chef knife weighs 200 to 300g. That is not heavy in the hand, but an hour of prep makes it feel heavier.
+A 25cm chef knife weighs 200 to 300g. That's not heavy in the hand, but an hour of prep makes it feel heavier.
 
 A 20cm knife of the same construction weighs 150 to 220g. For most home cooks, that difference is the difference between comfortable and tiring.
 
@@ -162,13 +161,13 @@ If the handle is too short, the knife will feel smaller than it is and you will 
 
 ## A note on the myth
 
-There is a persistent idea that a bigger knife is more professional. It is not. A cook who is comfortable with a 20cm blade will out-cut a cook fighting a 27cm one.
+There is a persistent idea that a bigger knife is more professional. It's not. A cook who is comfortable with a 20cm blade will out-cut a cook fighting a 27cm one.
 
 Buy the length you can control on the board you own. Upgrade when the board does.
 
 ## A note on growing into a knife
 
-If you are choosing between two lengths, take the shorter one. A knife you control teaches technique; a knife you fight teaches caution.
+When you are choosing between two lengths, take the shorter one. A knife you control teaches technique; a knife you fight teaches caution.
 
 Most cooks who start with a 20cm blade eventually try a 24cm one and decide the extra reach is worth the extra weight. Very few go back to a 15cm blade as their main knife.
 

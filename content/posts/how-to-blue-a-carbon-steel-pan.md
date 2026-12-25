@@ -50,14 +50,13 @@ faq:
     a: "No. Blueing is corrosion protection, not a cooking surface. The non-stick layer comes from seasoning oil on top of it."
 ---
 
-Blueing is the step between a new carbon steel pan and a seasoned one. It is controlled oxidation: the surface turns blue-grey because a thin oxide layer forms, and that layer resists rust far better than bare steel.
+Blueing is the step between a new carbon steel pan and a seasoned one. It's controlled oxidation: the surface turns blue-grey because a thin oxide layer forms, and that layer resists rust far better than bare steel.
 
 Learning how to blue a carbon steel pan takes twenty minutes and no special tools beyond a hob and a cloth.
 
 I have not tested these pans. This is a process guide: what the colour means, and how to reach it without warping the pan.
 
-## The short answer
-
+## Short answer
 Wash off the factory coating, dry the pan, then heat it **dry** on medium-high until the base turns blue-grey, moving it constantly. Then cool slightly, apply a thin coat of oil, and season as normal.
 
 The whole process is heat plus patience. No chemicals, no oven required.
@@ -68,7 +67,7 @@ Steel reacts with oxygen at temperature. At around 230°C (446°F) a very thin o
 
 That oxide layer is dense and stable. It slows the rust that plain carbon steel picks up within hours of contact with water.
 
-Blueing is not a coating. Nothing is applied to the pan; the metal itself changes at the surface. That is why it cannot flake off, and why it survives scrubbing.
+Blueing is not a coating. Nothing is applied to the pan; the metal itself changes at the surface. That's why it cannot flake off, and why it survives scrubbing.
 
 ## Preparing the pan
 
@@ -132,7 +131,7 @@ A wok blues the same way, with one complication: the shape.
 
 Heat the wok dry over a high flame and rotate it so the flame travels up the walls. The base blues first, then the curve. Keep the wok moving for five to ten minutes.
 
-A flat-bottomed wok blues evenly on induction. A round-bottomed one needs a ring and constant rotation, and the walls will colour unevenly. That is normal and does not affect cooking.
+A flat-bottomed wok blues evenly on induction. A round-bottomed one needs a ring and constant rotation, and the walls will colour unevenly. That's normal and does not affect cooking.
 
 Woks are thin, so they warp if the heat is concentrated. Use the largest burner you have, keep the pan moving, and stop when the metal is blue-grey rather than grey.
 
@@ -146,9 +145,9 @@ The [stainless versus carbon steel comparison](/stainless-steel-vs-carbon-steel-
 
 ## When blueing goes wrong
 
-The most common failure is a pan that comes out grey and dull, with a rough surface. That is oxide that grew too thick because the pan stayed on the heat too long.
+The most common failure is a pan that comes out grey and dull, with a rough surface. That's oxide that grew too thick because the pan stayed on the heat too long.
 
-It is not ruined. Scrub it back with fine steel wool, wipe clean, and season over it. The pan will cook normally and darken with use.
+It's not ruined. Scrub it back with fine steel wool, wipe clean, and season over it. The pan will cook normally and darken with use.
 
 The second failure is a warp, usually on a thin pan or an induction ring that is too small. A warped pan rocks and heats unevenly; a bad warp cannot be fixed at home.
 
@@ -158,6 +157,6 @@ The third is a patchy finish from water left on the surface. Cosmetic, harmless,
 
 If you own one carbon steel pan and use it daily, blueing gives a surface that resists rust better and looks better. It costs twenty minutes.
 
-If you own a pan you cook with twice a month, seasoning alone is enough. Blueing is a head start, not a requirement.
+When you own a pan you cook with twice a month, seasoning alone is enough. Blueing is a head start, not a requirement.
 
 What matters more is the habit afterwards: dry the pan every time, oil it lightly, and never leave it in a sink. A blued pan left wet will still rust, just more slowly.

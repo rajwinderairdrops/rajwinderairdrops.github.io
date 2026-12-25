@@ -72,7 +72,7 @@ Using a diamond rod daily is the equivalent of sharpening daily. It will wear a 
 ## The technique
 
 1. **Stand the rod vertically**, tip resting on a folded towel on the counter. Never hold it in the air with the point toward your hand.
-2. **Hold the knife at the angle you sharpen at** — usually about 20° per side for Western knives. That is roughly two stacked coins between the spine and the rod.
+2. **Hold the knife at the angle you sharpen at** — usually about 20° per side for Western knives. That's roughly two stacked coins between the spine and the rod.
 3. **Place the heel of the blade against the rod** near the top, with the edge angled slightly down.
 4. **Draw the knife down and across** in one smooth motion, so the edge travels from heel to tip along the rod.
 5. **Use almost no pressure.** The weight of the knife is enough.
@@ -114,7 +114,7 @@ Done that way, a Western knife needs a full sharpening two to four times a year 
 
 ## Choosing a rod
 
-Most people inherit whatever rod came with a knife block. If you are buying one, three specifications matter.
+Most people inherit whatever rod came with a knife block. When you are buying one, three specifications matter.
 
 **Length.** The rod should be longer than your longest blade, so the whole edge can travel along it in one stroke. 25–30cm covers most kitchen knives.
 
@@ -166,4 +166,4 @@ Wipe it with an oiled cloth occasionally. It will outlast several knives.
 
 A rod maintains an edge that is already there. When it stops working, the [complete sharpening guide](/knife-sharpening-complete-guide/) explains what comes next.
 
-If you do not own a rod yet, the [honing rod buying guide](/best-honing-rod/) explains ceramic, diamond and steel.
+When you do not own a rod yet, the [honing rod buying guide](/best-honing-rod/) explains ceramic, diamond and steel.

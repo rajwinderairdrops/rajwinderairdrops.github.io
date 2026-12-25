@@ -56,8 +56,7 @@ Learning how to use a cast iron grill pan is mostly about heat and patience. The
 
 I have not tested these pans. This is a technique guide based on how cast iron transfers heat.
 
-## The short answer
-
+## In one line
 Preheat the empty pan on **medium for five to eight minutes**, until a drop of water sizzles and skates. Oil the food, lay it on the ridges, and then **do not move it** for two to three minutes.
 
 That sequence produces grill marks and prevents the sticking that makes people give up on ridged pans.
@@ -104,9 +103,9 @@ Cook in batches. Two steaks in a 26cm pan drop the surface temperature by 40°C 
 
 ## What a grill pan does well, and what it does not
 
-It is good at: steaks, chops, halloumi, vegetable planks, sandwiches, and anything you want marked and slightly charred.
+It's good at: steaks, chops, halloumi, vegetable planks, sandwiches, and anything you want marked and slightly charred.
 
-It is poor at: bacon (fat floods the grooves), eggs (they run into the valleys), sauces, and anything that needs a flat surface to brown evenly.
+It's poor at: bacon (fat floods the grooves), eggs (they run into the valleys), sauces, and anything that needs a flat surface to brown evenly.
 
 If you cook more eggs than steak, a flat [cast iron skillet](/best-cast-iron-skillet/) is the better pan, and the [grill pan vs skillet question](/cast-iron-vs-non-stick-pan/) is worth settling before buying another pan.
 
@@ -148,9 +147,9 @@ For vegetables, brush with oil and give them longer than you think: aubergine an
 
 A grill pan with a press is a different tool: the press forces contact and speeds cooking, which is good for panini and bad for steak, where it squeezes juice out.
 
-A double-burner griddle plate gives a flat surface with a few ridges at one end. It is more versatile than a pure grill pan and heavier to store.
+A double-burner griddle plate gives a flat surface with a few ridges at one end. It's more versatile than a pure grill pan and heavier to store.
 
-If you cook for one or two people, a 26cm round grill pan is enough. For a family, a square 28cm pan fits four pieces without crowding, which matters more than the shape.
+When you cook for one or two people, a 26cm round grill pan is enough. For a family, a square 28cm pan fits four pieces without crowding, which matters more than the shape.
 
 ## A note on expectations
 

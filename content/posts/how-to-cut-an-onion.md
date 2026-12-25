@@ -49,11 +49,11 @@ faq:
     a: "Not until the end. The root holds the layers together while you dice. Cut it off last."
 ---
 
-Crying over an onion is not a personality trait. It is chemistry, and most of it comes from how you cut.
+Crying over an onion is not a personality trait. It's chemistry, and most of it comes from how you cut.
 
 A dull knife crushes cells. Crushed cells release an enzyme that produces a sulphur compound, and that compound reaches your eyes and turns into mild sulphuric acid. Your eyes water to dilute it.
 
-A sharp knife slices cleanly, damages fewer cells, and releases less. That is the first fix, and it is most of the answer.
+A sharp knife slices cleanly, damages fewer cells, and releases less. That's the first fix, and it is most of the answer.
 
 ## The method
 

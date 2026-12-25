@@ -66,7 +66,7 @@ That is the entire concept. What follows is which numbers matter, and which are 
 | 5000–8000 | Polishes to a near-mirror finish | Slicing, sushi, woodworking tools |
 | 10000+ | Honing-level refinement | Rarely useful in a kitchen |
 
-Note the word "optionally" in the 2000–3000 row. That is deliberate. A 1000-grit edge cuts food perfectly well. The finer stone makes the cut feel cleaner and reduces the burr, but it does not make the knife sharp — the medium stone already did that.
+Note the word "optionally" in the 2000–3000 row. That's deliberate. A 1000-grit edge cuts food perfectly well. The finer stone makes the cut feel cleaner and reduces the burr, but it does not make the knife sharp — the medium stone already did that.
 
 ## Why grit numbers lie
 
@@ -98,7 +98,7 @@ That is it. A 400-grit stone is useful for repairing chips, which is rare. A 600
 | You want a polished slicing edge | 1000 | 5000–8000 |
 | You sharpen once a year and want it done | 1000 | 1000 |
 
-That last row is not a joke. If you sharpen rarely, a clean 1000-grit edge beats a rushed three-stone progression every time.
+That last row is not a joke. When you sharpen rarely, a clean 1000-grit edge beats a rushed three-stone progression every time.
 
 ## Reading a stone's spec sheet
 
@@ -152,7 +152,7 @@ A flattening plate costs less than a new stone and extends the life of every sto
 
 ## A practical two-stone setup
 
-If you want a setup that covers everything without waste:
+When you want a setup that covers everything without waste:
 
 **Stone 1: 1000 grit, 200mm × 70mm × 25mm, aluminium oxide, with a base.** This does all your sharpening. It's the stone you will use 90% of the time.
 
@@ -170,7 +170,7 @@ A hard Japanese blade at 60+ HRC takes a finer edge and holds it, so a 3000–50
 
 The mistake is buying a very fine stone for a soft knife. The edge looks impressive and disappears in a week.
 
-Match the finish to the steel, and the steel to the job. That is the whole discipline.
+Match the finish to the steel, and the steel to the job. That's the whole discipline.
 
 Grit is one part of the picture, and the [complete sharpening guide](/knife-sharpening-complete-guide/) covers the progression and when to stop.
 

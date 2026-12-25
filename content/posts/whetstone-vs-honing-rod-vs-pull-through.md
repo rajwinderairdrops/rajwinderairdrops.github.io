@@ -78,7 +78,7 @@ Two practical notes that save beginners a lot of frustration:
 
 **Water stones need soaking, oil stones do not.** Soaking a water stone until the bubbles stop is the usual routine. Oil stones use oil as the lubricant and carrier for swarf. Mixing the two is a mess.
 
-The real cost of a whetstone is attention. It takes a few sessions before your hands hold an angle reliably. That is the whole skill.
+The real cost of a whetstone is attention. It takes a few sessions before your hands hold an angle reliably. That's the whole skill.
 
 ## Honing rod: maintenance, not sharpening
 
@@ -104,7 +104,7 @@ One warning: a grooved steel used with heavy pressure on a hard Japanese knife c
 
 A pull-through sharpener has two or three slots. The carbide slot has two hardened blades set in a V. Dragging the knife through scrapes metal off both sides at a fixed angle. The ceramic slot refines the result.
 
-It works. That is the honest summary. You will get a usable edge in five seconds, which is why they sell.
+It works. That's the honest summary. You will get a usable edge in five seconds, which is why they sell.
 
 The costs are real, though:
 
@@ -127,7 +127,7 @@ If you go electric, look for adjustable angle settings, replaceable abrasives, a
 
 A leather strop charged with compound removes the burr — the thin flap of steel left along the apex after sharpening — and polishes the edge. It does not replace a stone; it finishes what the stone started.
 
-If you sharpen on a 1000-grit stone and still feel the knife snag on tomato skin, a few light strop strokes often fix it. Ten strokes per side, edge trailing, light pressure.
+When you sharpen on a 1000-grit stone and still feel the knife snag on tomato skin, a few light strop strokes often fix it. Ten strokes per side, edge trailing, light pressure.
 
 ## What to buy, in order
 
@@ -157,7 +157,7 @@ If you already own a pull-through and are happy with it, keep using it on the kn
 
 That routine costs one stone and a little practice, and it will keep a knife working for decades.
 
-If you are still deciding what angle to sharpen at, start with [the angle guide](/knife-sharpening-angle/). The number matters less than holding it consistently, but you still need a number.
+When you are still deciding what angle to sharpen at, start with [the angle guide](/knife-sharpening-angle/). The number matters less than holding it consistently, but you still need a number.
 
 If you are new to all of this, [start here](/start-here/) for the six guides that cover the basics in order.
 
