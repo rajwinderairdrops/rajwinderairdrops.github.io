@@ -12,6 +12,7 @@ Exit code 0 = pass, 1 = blocked. Used by publish.py and CI.
 from __future__ import annotations
 
 import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -47,6 +48,11 @@ def main() -> int:
                 problems.append(f"{slug}: featured image missing (run make_images.py)")
             if not (IMAGES / f"{slug}-640.png").exists():
                 problems.append(f"{slug}: 640px image missing (run make_images.py)")
+            body_links = re.findall(r"\]\(/[^)\s]*\)", post.get("_body") or "")
+            if len(body_links) < 2:
+                problems.append(
+                    f"{slug}: only {len(body_links)} internal link(s) in the body (run interlink.py)"
+                )
 
     slugs = Counter(p.get("slug") or p["_file"].replace(".md", "") for p in posts)
     for slug, n in slugs.items():

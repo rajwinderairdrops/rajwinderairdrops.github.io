@@ -47,9 +47,7 @@ faq:
     a: "Curl the fingertips under so the knuckles face the blade. The knife rides against the knuckles, and the fingertips are never in the path."
   - q: "How long does it take to learn knife skills?"
     a: "The grip and the claw take a week of cooking. Speed comes over months and should not be chased."
----
-
-Most cooking advice about knife skills is about speed. That's the wrong thing to learn first.
+---Most cooking advice about knife skills is about speed. That's the wrong thing to learn first.
 
 Speed is a by-product of three things done correctly: a grip that controls the knife, a guide hand that is never in danger, and a small number of cuts practised until they are automatic.
 
@@ -164,3 +162,11 @@ If cutting feels like effort, the knife is dull or the board is wrong. It's almo
 Ten strokes on a rod and a board that grips will make more difference to your speed than any technique video.
 
 The onion is the best practice vegetable, and [how to cut an onion](/how-to-cut-an-onion/) breaks the technique down step by step.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Hold a Knife Properly (The Pinch Grip, Explained)](/how-to-hold-a-knife/)
+- [Knife Safety in the Kitchen: Rules That Actually Help](/knife-safety-in-the-kitchen/)
+- [How to Cut an Onion Without Crying (And Cut It Right)](/how-to-cut-an-onion/)
+<!-- interlink:end -->

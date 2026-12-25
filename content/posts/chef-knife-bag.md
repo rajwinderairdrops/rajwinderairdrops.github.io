@@ -47,9 +47,7 @@ faq:
     a: "Canvas is lighter and dries faster. Leather looks better and holds moisture longer, which is a rust risk."
   - q: "How many slots do I need?"
     a: "Count the knives you actually carry, then add two. Empty slots roll up tighter than full ones."
----
-
-A knife bag solves one problem: moving knives safely from one place to another. If the knives never leave the kitchen, a bag is a worse solution than a strip or a drawer insert.
+---A knife bag solves one problem: moving knives safely from one place to another. If the knives never leave the kitchen, a bag is a worse solution than a strip or a drawer insert.
 
 So the first question is not which bag. It's whether you need one at all.
 
@@ -194,3 +192,11 @@ A closed roll is a humid pocket. If it is genuinely your only option, leave the 
 The better answer is a wall strip if there is any wall at all. See how to store kitchen knives.
 
 For storage at home rather than on the move, the [knife block guide](/best-knife-block/) compares blocks, strips and drawer guards.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Best Knife Block: Storage That Fits the Knives You Own](/best-knife-block/)
+- [Best Honing Rod: Ceramic, Diamond or Steel?](/best-honing-rod/)
+- [Best Japanese Knife to Buy First: Gyuto, Santoku or Nakiri](/best-japanese-knife/)
+<!-- interlink:end -->

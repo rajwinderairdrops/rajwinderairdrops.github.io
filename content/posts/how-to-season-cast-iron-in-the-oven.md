@@ -48,9 +48,7 @@ faq:
     a: "One with a moderate smoke point and a high proportion of unsaturated fat: flaxseed, grapeseed, rapeseed or groundnut. Avoid olive oil for the base layer; it is expensive and its low smoke point makes it fussy."
   - q: "How many coats does a cast iron pan need?"
     a: "Three to five thin coats for a new or stripped pan, then one coat after each wash if you want to maintain it. More than five in one session rarely helps; cooking adds more than another coat would."
----
-
-Oven seasoning is the reliable method because it heats the whole pan evenly. Stovetop seasoning only treats the base and the lower sides, which is why pans seasoned on the hob often look and behave unevenly.
+---Oven seasoning is the reliable method because it heats the whole pan evenly. Stovetop seasoning only treats the base and the lower sides, which is why pans seasoned on the hob often look and behave unevenly.
 
 The method is simple. The failures come from three things: too much oil, too little heat, or an unclean pan.
 
@@ -185,3 +183,11 @@ The limitation is coverage. On an electric or induction hob, only the contact ar
 If your seasoning is already lifting rather than missing, [cast iron seasoning flaking](/cast-iron-seasoning-flaking/) explains which of the four causes applies.
 
 Once the pan is seasoned, [cast iron skillet recipes](/cast-iron-skillet-recipes/) has ten dishes that work because of the pan rather than despite it.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Make a Cast Iron Pan Non-Stick (For Real, Not by Magic)](/how-to-make-a-cast-iron-pan-non-stick/)
+- [Cast Iron Temperature Guide: What Heat for What Food](/cast-iron-temperature-guide/)
+- [Sticky Cast Iron: Why It Happens and How to Fix It](/sticky-cast-iron-residue/)
+<!-- interlink:end -->

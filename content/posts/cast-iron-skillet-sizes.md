@@ -47,9 +47,7 @@ faq:
     a: "It works, but the pan takes longer to heat and the eggs spread thin. A 20cm pan is better for two eggs."
   - q: "Do skillet sizes mean the top or the cooking surface?"
     a: "Almost always the top diameter across the rim. The flat cooking surface is 3-5cm smaller, so a 30cm pan has a 25-26cm base."
----
-
-Here is a thing almost nobody says out loud: the reason your cast iron cooking disappoints you is probably not the pan. It's the size.
+---Here is a thing almost nobody says out loud: the reason your cast iron cooking disappoints you is probably not the pan. It's the size.
 
 A 20cm skillet and a 35cm skillet are different tools, the way a scalpel and a cleaver are different tools. Buying the wrong one and then blaming the material is the most common mistake in cast iron cooking — and it is invisible, because the pan looks fine.
 
@@ -182,3 +180,11 @@ A base that rocks on a flat surface will not work on a glass hob. A crack near t
 - **Best pair:** 26cm + 30cm
 
 Buy the size that matches how many portions you actually cook, not the size that looks impressive in a photograph. The pan that fits your food will out-cook a more expensive pan that does not.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Skillet with a Lid: When It Changes the Cooking](/cast-iron-skillet-with-lid/)
+- [Best Cast Iron Skillet: How to Choose One That Lasts](/best-cast-iron-skillet/)
+- [Cast Iron Skillet Accessories: What Earns Counter Space](/cast-iron-skillet-accessories/)
+<!-- interlink:end -->

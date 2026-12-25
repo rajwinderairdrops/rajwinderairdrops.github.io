@@ -50,9 +50,7 @@ faq:
     a: "No. Heat and prolonged soaking swell the wood, break glue lines and cause warping and cracking. Wooden boards are hand wash only."
   - q: "What oil should I use?"
     a: "Food-safe mineral oil, or a mineral oil and beeswax mix. Avoid olive, vegetable and nut oils, which turn rancid inside the wood."
----
-
-A wooden board is the one piece of kitchen equipment that improves with age — but only if it is maintained. Neglected, it warps, splits, and grows things you do not want near food.
+---A wooden board is the one piece of kitchen equipment that improves with age — but only if it is maintained. Neglected, it warps, splits, and grows things you do not want near food.
 
 The routine is short. The mistakes are specific and avoidable.
 
@@ -168,3 +166,11 @@ If the surface feels fuzzy or water stops beading even after oiling, a light san
 A board can be resurfaced several times before it becomes too thin to be stable.
 
 How you store a board turns out to matter as much as how you wash it — [cutting board holder](/cutting-board-holder/) explains why flat storage warps it.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Get Smells Out of a Cutting Board (Garlic, Fish, Onion)](/how-to-remove-smell-from-a-cutting-board/)
+- [How to Remove Stains from a Cutting Board](/how-to-remove-stains-from-a-cutting-board/)
+- [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
+<!-- interlink:end -->

@@ -50,9 +50,7 @@ faq:
     a: "Yes, if it contains sodium hydroxide. That removes polymerised oil effectively. It does not remove rust, which needs an acid or abrasive."
   - q: "Will stripping damage the pan?"
     a: "Not the steel itself, unless you use aggressive mechanical grinding. You are removing a surface layer of polymerised oil, not metal."
----
-
-Most problems people want to fix by stripping can be fixed in place. A patchy pan, a slightly sticky spot, a dull area — all of those respond to a scrub and a re-oil.
+---Most problems people want to fix by stripping can be fixed in place. A patchy pan, a slightly sticky spot, a dull area — all of those respond to a scrub and a re-oil.
 
 Stripping is for the cases where the layer itself is the problem: flaking seasoning, a surface that has gone tacky across the whole pan, or a second-hand pan of unknown history.
 
@@ -177,3 +175,11 @@ The advantage of a full strip is that you control every layer. Three habits make
 3. **Cook fatty, non-acidic food for the first week.** Eggs, pancakes, fried rice, seared meat. No tomatoes, no vinegar, no simmering.
 
 A pan rebuilt this way typically outperforms one that was seasoned hastily when new, because the layers are uniform and fully polymerised rather than thick and partly set.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Blue a Carbon Steel Pan (and Why It Helps)](/how-to-blue-a-carbon-steel-pan/)
+- [Acidic Food in a Carbon Steel Pan: What It Really Does to the Seasoning](/carbon-steel-pan-and-acidic-food/)
+- [Carbon Steel Pan for Eggs: Building a Non-Stick Surface](/carbon-steel-pan-for-eggs/)
+<!-- interlink:end -->

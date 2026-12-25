@@ -47,9 +47,7 @@ faq:
     a: "Three: a chef's knife, a paring knife and a serrated bread knife. Everything else is optional."
   - q: "Are knife blocks hygienic?"
     a: "They can trap moisture and food in the slots. A magnetic strip or a drawer insert dries better."
----
-
-A fourteen-piece knife set costs less than three good knives bought separately, which is the first clue that something is off.
+---A fourteen-piece knife set costs less than three good knives bought separately, which is the first clue that something is off.
 
 The arithmetic is simple: sets are sold by piece count, so the price is spread across fourteen items. To hit that price, most of the fourteen have to be cheap. And the ones that are cheap are the ones nobody uses.
 
@@ -190,3 +188,11 @@ Anything beyond that is a preference, not a requirement. A set of fourteen knive
 A set is cheaper per knife and matches on the block. Buying separately costs more but gets you exactly the blades you want.
 
 For a first kitchen, a small set of three is the better buy. For a second kitchen or a gift, buy the chef knife separately and add what is missing.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Kitchen Knife Sharpener: Which Type Actually Works](/kitchen-knife-sharpener/)
+- [Best Japanese Knife to Buy First: Gyuto, Santoku or Nakiri](/best-japanese-knife/)
+- [Best Honing Rod: Ceramic, Diamond or Steel?](/best-honing-rod/)
+<!-- interlink:end -->

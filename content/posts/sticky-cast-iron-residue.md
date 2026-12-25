@@ -48,9 +48,7 @@ faq:
     a: "No. A tacky layer is partially polymerised oil sitting on top of a sound base. Removing the tacky part and re-seasoning the area usually restores the pan completely."
   - q: "Why is only part of my pan sticky?"
     a: "Uneven oil application or uneven heat. The sticky patch is where oil pooled or where the pan was cooler during seasoning."
----
-
-Sticky cast iron is not a ruined pan. It's a pan with a layer of oil that polymerised on the surface but stayed liquid underneath.
+---Sticky cast iron is not a ruined pan. It's a pan with a layer of oil that polymerised on the surface but stayed liquid underneath.
 
 The fix is straightforward: remove the tacky layer, then re-season thinly at a higher temperature.
 
@@ -198,3 +196,11 @@ Sometimes the sticky residue is not seasoning at all.
 - **A newly applied layer that has not cooled fully** feels tacky while warm and sets when cold. Wait before judging.
 
 Check with hot water first. If it lifts, it was food. If it does not, it is seasoning.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Fix a Rusty Cast Iron Pan Without Ruining It](/how-to-fix-a-rusty-cast-iron-pan/)
+- [Strip and Reseason Cast Iron: Lye or Electrolysis?](/how-to-strip-and-reseason-cast-iron/)
+- [How to Season Cast Iron in the Oven (Correct Method)](/how-to-season-cast-iron-in-the-oven/)
+<!-- interlink:end -->

@@ -50,9 +50,7 @@ faq:
     a: "Yes, marginally. Taller blade, flatter edge, thinner grind. But it is a dedicated tool rather than an only knife."
   - q: "Do I need both?"
     a: "No. If you cook mostly vegetables, the nakiri is the better single purchase. If you cook everything, the santoku covers more."
----
-
-Put a santoku and a nakiri side by side and they look like the same idea. Flat edge, tall blade, Japanese handle, no point.
+---Put a santoku and a nakiri side by side and they look like the same idea. Flat edge, tall blade, Japanese handle, no point.
 
 The difference is one thing: the santoku has a tip and a slight belly, and the nakiri has neither. That single difference decides which one can cut meat.
 
@@ -184,3 +182,11 @@ Fix it by stopping the stroke before the corner, then doing the last centimetre 
 A nakiri does not fit most knife blocks, because the blade is tall and the tip is square. It does not sit well in a drawer insert either.
 
 A magnetic strip or a blade guard is the practical answer. A guard also protects the thin edge from the other knives in a drawer.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen](/santoku-vs-gyuto/)
+- [Santoku Knife Uses: What It Does Well and What It Cannot Do](/santoku-knife-uses/)
+- [Bread Knife vs Chef Knife: When Each One Wins](/bread-knife-vs-chef-knife/)
+<!-- interlink:end -->

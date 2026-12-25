@@ -47,9 +47,7 @@ faq:
     a: "That is heat tint, a thin oxide film formed at high temperature. It is harmless and cosmetic. A mildly acidic or oxalic-acid cleanser removes it."
   - q: "Is stainless steel cookware dishwasher safe?"
     a: "Usually yes, but dishwasher detergents are alkaline and can dull the finish and leave water spots. Hand washing keeps the surface brighter."
----
-
-Stainless steel is the most forgiving pan material to own and the least forgiving to look at. It does not rust, chip or need seasoning, but it shows every mark: white calcium rings, blue-brown heat tint, and burnt-on protein that seems welded to the surface.
+---Stainless steel is the most forgiving pan material to own and the least forgiving to look at. It does not rust, chip or need seasoning, but it shows every mark: white calcium rings, blue-brown heat tint, and burnt-on protein that seems welded to the surface.
 
 The good news is that almost every mark has a specific cause and a specific fix. The bad news is that the most common cleaning instinct — scrubbing hard with an abrasive — is the one that causes permanent damage.
 
@@ -153,3 +151,11 @@ Do not scrape at it cold. Add water to cover the base, bring it to a simmer, and
 For stubborn marks, a paste of bicarbonate of soda and water left for ten minutes works without scratching. Bar Keepers Friend does the same job faster on heat tint.
 
 A pan that rocks needs more than cleaning: [why stainless steel warps](/why-does-stainless-steel-warp/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Clean a Burnt Stainless Steel Pan Without Scratching It](/how-to-clean-a-burnt-stainless-steel-pan/)
+- [Why Stainless Steel Pans Turn Rainbow Coloured (and How to Remove It)](/why-stainless-steel-pans-turn-rainbow/)
+- [How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)](/how-to-clean-a-cast-iron-skillet/)
+<!-- interlink:end -->

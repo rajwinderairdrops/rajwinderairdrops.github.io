@@ -41,9 +41,7 @@ faq:
     a: "A very thin film, yes. Wipe it on, then wipe it off as if you made a mistake. Thick oil turns sticky, collects dust and goes rancid."
   - q: "Is it OK to hang cast iron on a wall?"
     a: "Yes, and it is one of the best options. Air reaches all sides, nothing rubs, and the pan is visible so it gets used. Use a hook rated for the weight."
----
-
-Cast iron almost never rusts while you are cooking with it. It rusts in the cupboard, in the three weeks between uses, because it went away with a trace of water on it or because the air around it stayed damp.
+---Cast iron almost never rusts while you are cooking with it. It rusts in the cupboard, in the three weeks between uses, because it went away with a trace of water on it or because the air around it stayed damp.
 
 Storage is not really a storage problem. It's a drying problem that shows up later.
 
@@ -108,3 +106,11 @@ Griddles and grill pans are awkward shapes. Store them on edge in a rack so air 
 If you have wall space, a rail with four hooks holds four pans, costs little, and solves the problem. If you do not, use one shelf, protectors between pans, and a desiccant pack.
 
 For ongoing care, see [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/) and the [cast iron skillet accessories](/cast-iron-skillet-accessories/) list for protectors, scrapers and lid lifters. If a pan has already gone sticky from too much stored oil, [sticky cast iron residue](/sticky-cast-iron-residue/) explains how to strip it back.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Cornbread: The Preheated-Pan Trick](/cast-iron-cornbread/)
+- [Cast Iron Dutch Oven: What It Does That a Skillet Cannot](/cast-iron-dutch-oven/)
+- [Cast Iron Skillet Recipes: Ten That Work and Why](/cast-iron-skillet-recipes/)
+<!-- interlink:end -->

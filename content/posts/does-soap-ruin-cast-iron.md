@@ -64,9 +64,7 @@ editorial:
     status: completed_local
     detail: no safe rewrites; text already clean
     at: '2026-12-21T10:12:31+00:00'
----
-
-You can wash cast iron with dish soap. The rule against it is a genuine piece of inherited wisdom that stopped being true somewhere around the middle of the twentieth century, and it has been repeated ever since by people who never checked why.
+---You can wash cast iron with dish soap. The rule against it is a genuine piece of inherited wisdom that stopped being true somewhere around the middle of the twentieth century, and it has been repeated ever since by people who never checked why.
 
 Here is what actually happened, what soap does now, and what really damages a pan.
 
@@ -172,3 +170,11 @@ The old advice came from an era of lye-based soap, which did strip seasoning. Th
 A quick wash with a little soap after a greasy meal is fine. What is not fine is soaking, scrubbing with an abrasive pad, or leaving the pan wet.
 
 For the tools that make the routine quick, the [cast iron cleaning kit guide](/cast-iron-cleaning-kit/) lists what is worth buying.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)](/how-to-clean-a-cast-iron-skillet/)
+- [Cast Iron Cleaning Mistakes That Ruin Seasoning](/cast-iron-cleaning-mistakes/)
+- [How to Make a Cast Iron Pan Non-Stick (For Real, Not by Magic)](/how-to-make-a-cast-iron-pan-non-stick/)
+<!-- interlink:end -->

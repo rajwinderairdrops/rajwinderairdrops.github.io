@@ -47,9 +47,7 @@ faq:
     a: "Long-simmered acidic dishes like tomato sauce or wine braises, unless the pan is enamelled."
   - q: "Do I need to season a new cast iron skillet?"
     a: "It comes with a factory seasoning that works. Season it again if food sticks or the surface looks dull."
----
-
-Cast iron is not a universal pan. It's extremely good at a specific set of jobs and mediocre at others, and the recipes that suit it are the ones that need heat held steady and given up slowly.
+---Cast iron is not a universal pan. It's extremely good at a specific set of jobs and mediocre at others, and the recipes that suit it are the ones that need heat held steady and given up slowly.
 
 Here are ten that work, why they work, and the one that reliably fails.
 
@@ -166,3 +164,11 @@ Tip out the food, add a cup of hot water, and put it back on medium heat for a m
 That single trick is what makes cast iron practical for a full meal rather than one dish.
 
 Bacon is the best first cook in a new pan; [how to cook bacon in cast iron](/how-to-cook-bacon-in-cast-iron/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Pizza: A Better Crust Than Most Delivery](/cast-iron-pizza/)
+- [Cast Iron Temperature Guide: What Heat for What Food](/cast-iron-temperature-guide/)
+- [How to Cook Bacon in Cast Iron Without a Mess](/how-to-cook-bacon-in-cast-iron/)
+<!-- interlink:end -->

@@ -45,9 +45,7 @@ faq:
     a: "Usually too much oil per coat. Thick oil does not fully polymerise, so the top layer cures and the bottom stays soft, then the top lifts."
   - q: "Should I strip the pan completely?"
     a: "Only if most of the surface is failing. For small patches, scrub the loose material and reseason over it."
----
-
-Black flecks in your fried eggs are not a sign the pan is dirty. They are seasoning coming off, and once it starts it does not stop on its own.
+---Black flecks in your fried eggs are not a sign the pan is dirty. They are seasoning coming off, and once it starts it does not stop on its own.
 
 The good news is that flaking has four identifiable causes, and three of them are fixable without stripping the pan.
 
@@ -163,3 +161,11 @@ It's not rust, not mould, and not dangerous. Polymerised oil is food-safe; eatin
 It's also not a reason to throw the pan away. Cast iron is recoverable from almost any state short of a crack, and a cracked pan is the only genuinely dead one.
 
 For the maintenance routine that avoids this, see [cast iron cleaning mistakes](/cast-iron-cleaning-mistakes/) and [how to season cast iron in the oven](/how-to-season-cast-iron-in-the-oven/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
+- [Cast Iron Cleaning Mistakes That Ruin Seasoning](/cast-iron-cleaning-mistakes/)
+- [How to Restore Vintage Cast Iron: Check the Pan First](/restoring-a-vintage-cast-iron-skillet/)
+<!-- interlink:end -->

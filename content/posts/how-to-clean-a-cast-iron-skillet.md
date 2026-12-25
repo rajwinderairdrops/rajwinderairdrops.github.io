@@ -47,9 +47,7 @@ faq:
     a: "No. The detergent is aggressive, the heat cycle is hard on the layer, and the pan will sit wet long enough to rust. Hand wash takes under a minute."
   - q: "How often should I oil cast iron?"
     a: "After every wash, a very thin film. Full re-seasoning is only needed when the surface looks dull, patchy or starts sticking."
----
-
-Cleaning cast iron has more folklore attached to it than any other pan. Most of it is wrong, and some of it causes the exact damage it claims to prevent.
+---Cleaning cast iron has more folklore attached to it than any other pan. Most of it is wrong, and some of it causes the exact damage it claims to prevent.
 
 The short version: wash it, dry it properly, oil it thinly. The longer version is below, because "properly" is doing a lot of work in that sentence.
 
@@ -157,3 +155,11 @@ None of these damage seasoning, as long as the pan is dried on the hob and re-oi
 If you are deciding what to buy rather than how to clean it, [cast iron skillet sizes](/cast-iron-skillet-sizes/) explains which size does which job.
 
 If the pan smokes more than it should, the [guide to smoking cast iron](/why-does-my-cast-iron-smoke/) explains which smoke means what.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Does Soap Ruin Cast Iron? What Actually Changed](/does-soap-ruin-cast-iron/)
+- [How to Fix a Rusty Cast Iron Pan Without Ruining It](/how-to-fix-a-rusty-cast-iron-pan/)
+- [How Seasoning Works: The Chemistry of a Non-Stick Pan](/how-seasoning-works/)
+<!-- interlink:end -->

@@ -48,9 +48,7 @@ faq:
     a: "No. Rust is iron oxide; scrubbing it off and reseasoning is enough. It is a sign the pan was stored wet, not that the pan is contaminated."
   - q: "Can I use vinegar to remove rust?"
     a: "Yes, briefly. Vinegar dissolves rust, but it also attacks the metal and the seasoning. Soak small parts for ten minutes, scrub, rinse thoroughly and dry at once."
----
-
-Rust is not a mystery. It needs iron, water and oxygen, and it starts within hours on bare steel left wet. Kitchen tools rust because kitchens are wet places and drying is a chore people skip.
+---Rust is not a mystery. It needs iron, water and oxygen, and it starts within hours on bare steel left wet. Kitchen tools rust because kitchens are wet places and drying is a chore people skip.
 
 Knowing how to prevent rust on kitchen tools is mostly about three habits: dry them, cover them, and keep salt and chlorine away from bare steel.
 
@@ -170,3 +168,11 @@ For long storage, oil the blade, wrap it in paper, and keep it out of a humid cu
 If rust is a constant problem, buy tools that tolerate your climate: stainless-clad knives, enamelled cast iron, and pans with a factory-seasoned surface.
 
 Bare carbon steel is the best cooking surface and the least forgiving of a wet kitchen. That's a fair trade if you dry it; a bad one if you do not.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Cleaning Mistakes That Ruin Seasoning](/cast-iron-cleaning-mistakes/)
+- [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
+- [Cast Iron Seasoning Flaking Off: Why It Happens and How to Fix It](/cast-iron-seasoning-flaking/)
+<!-- interlink:end -->

@@ -47,9 +47,7 @@ faq:
     a: "No. Rust is iron oxide, which is not toxic. It tastes unpleasant and damages the seasoning, so it should be removed, but it is not a health hazard."
   - q: "Is cast iron safe for people with iron overload?"
     a: "People with haemochromatosis or other iron-loading conditions should discuss cast iron use with their doctor, because additional dietary iron is undesirable for them."
----
-
-Cast iron has been used for cooking for centuries and is generally safe. The concerns people raise are real questions with mostly reassuring answers, plus one or two that deserve genuine attention.
+---Cast iron has been used for cooking for centuries and is generally safe. The concerns people raise are real questions with mostly reassuring answers, plus one or two that deserve genuine attention.
 
 Here is each concern, separated into what the evidence supports and what is folklore.
 
@@ -178,3 +176,11 @@ For most households, cast iron is one of the safer cooking surfaces available: i
 The two things genuinely worth doing are drying the pan properly and testing any vintage pan of unknown origin for lead. Everything else is preference.
 
 For what to do when a pan looks damaged, see [how to tell if cast iron is ruined](/how-to-tell-if-cast-iron-is-ruined/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Fix a Rusty Cast Iron Pan Without Ruining It](/how-to-fix-a-rusty-cast-iron-pan/)
+- [Does Soap Ruin Cast Iron? What Actually Changed](/does-soap-ruin-cast-iron/)
+- [Enameled vs Bare Cast Iron: Which Pan Should You Buy?](/enameled-vs-bare-cast-iron/)
+<!-- interlink:end -->

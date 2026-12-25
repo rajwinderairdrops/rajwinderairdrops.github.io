@@ -45,9 +45,7 @@ faq:
     a: "Not in the way you season carbon steel. Stainless can build a light polymer film with repeated oiling and heating, but it is fragile and not the pan's design purpose. Learn heat control instead."
   - q: "Is stainless steel safe with metal utensils?"
     a: "Yes. Stainless is harder than most utensils and has no coating to damage. Scratches are cosmetic and do not affect cooking."
----
-
-Stainless steel has no non-stick coating, no seasoning to build and no forgiveness for a cold pan. That makes it the most honest pan in the kitchen: it does exactly what your technique deserves.
+---Stainless steel has no non-stick coating, no seasoning to build and no forgiveness for a cold pan. That makes it the most honest pan in the kitchen: it does exactly what your technique deserves.
 
 Learning how to use a stainless steel pan is mostly learning two habits: preheat properly, and leave the food alone.
 
@@ -157,3 +155,11 @@ Clad pans with an aluminium core heat more evenly than a single layer of steel. 
 Skip pans sold as "non-stick stainless" without a coating; they rely on a polymer film that wears away and disappoints.
 
 Buy one 28cm skillet, learn the water test, and the pan will outlast three coated ones.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Why Food Sticks to Stainless Steel Pans: The Test](/why-food-sticks-to-stainless-steel/)
+- [How to Clean a Burnt Stainless Steel Pan Without Scratching It](/how-to-clean-a-burnt-stainless-steel-pan/)
+- [3-Ply vs 5-Ply Stainless: Does More Ply Actually Cook Better?](/three-ply-vs-five-ply/)
+<!-- interlink:end -->

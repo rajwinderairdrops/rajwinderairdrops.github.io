@@ -43,9 +43,7 @@ faq:
     a: "It shortens the blade, and every repair removes metal. One small tip repair is rarely a problem. Repeated repairs thicken the bevel, and the knife may eventually need thinning to cut well again."
   - q: "Should I repair a serrated or single-bevel tip myself?"
     a: "No. Serrations are ground as scallops, and single-bevel knives have a hollow back called the urasuki. Running either across a flat stone destroys the feature that makes the knife work. Send those to someone who sharpens them regularly."
----
-
-## Start with the damage, not the stone
+---## Start with the damage, not the stone
 
 A knife tip repair begins with a decision, not a sharpening stroke: how much steel are you willing to lose? The tip is the thinnest section of the blade. It concentrates force into the smallest area, which is why it dents, folds and snaps while the rest of the edge is untouched.
 
@@ -121,3 +119,11 @@ Do not use the tip as a pry bar, a screwdriver or a package opener. Do not scrap
 A magnetic strip, a wall rack or a slotted block removes the drawer problem entirely; the options are compared in [how to store kitchen knives](/how-to-store-kitchen-knives/). If knives chip quickly in normal use, the cause is usually the board rather than the steel, and [why a knife goes dull so fast](/why-does-my-knife-go-dull-so-fast/) covers the usual suspects.
 
 A tip is cheap to lose once. Fix the cause and the next chip is a much smaller decision.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Knife Care Instructions: The Routine That Keeps an Edge](/knife-care-instructions/)
+- [How to Remove Rust From a Knife (and Stop It Coming Back)](/how-to-remove-rust-from-a-knife/)
+- [How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop)](/how-to-fix-a-loose-knife-handle/)
+<!-- interlink:end -->

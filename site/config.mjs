@@ -72,6 +72,7 @@ export const config = {
     { label: 'Buying Guides', href: '/category/buying-guides/' },
     { label: 'Care & Repair', href: '/category/care-repair/' },
     { label: 'सरकारी योजना', href: '/category/yojana/' },
+    { label: 'सोना-चांदी', href: '/sone-chandi/' },
   ],
   categories: [
     { slug: 'knives', name: 'Knives & Sharpening', description: 'Edge geometry, stones, rods, and keeping a knife that actually cuts.' },
@@ -82,6 +83,7 @@ export const config = {
     { slug: 'care-repair', name: 'Care & Repair', description: 'Rust, warping, loose handles, and bringing tools back to life.' },
     { slug: 'techniques', name: 'Techniques', description: 'Heat control, deglazing, and the moves that make a tool work.' },
     { slug: 'yojana', name: 'सरकारी योजना', description: 'सरकारी योजनाओं और स्कॉलरशिप की जानकारी, आधिकारिक पोर्टल के साथ।' },
+    { slug: 'sone-chandi', name: 'सोना-चांदी', description: 'सोने-चांदी के भाव, हॉलमार्किंग, मेकिंग चार्ज और खरीदने से पहले की जाँच।' },
   ],
   social: {
     // Leave empty to hide the link.

@@ -75,9 +75,7 @@ faq:
     a: "Halfway up the meat, not covering it. A full submersion turns braising into boiling."
   - q: "Can I cook pot roast on the hob instead of the oven?"
     a: "Yes, but the heat is uneven. The oven holds a steady temperature, which is why it is the better choice."
----
-
-Pot roast is a braise, and a braise is a temperature problem rather than a recipe problem. Get the cut, the liquid level and the temperature right, and the details hardly matter.
+---Pot roast is a braise, and a braise is a temperature problem rather than a recipe problem. Get the cut, the liquid level and the temperature right, and the details hardly matter.
 
 Get them wrong and no amount of herbs rescues it.
 
@@ -204,3 +202,11 @@ Pull the remaining meat apart with two forks, return it to the sauce, and keep i
 The sauce thickens overnight in the fridge. Skim the fat cap that forms, then reheat gently with a splash of water.
 
 A 1.5kg roast gives a meal for four and two more meals from the leftovers, which is why it is worth the oven time.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Dutch Oven: What It Does That a Skillet Cannot](/cast-iron-dutch-oven/)
+- [No-Knead Dutch Oven Bread: Four Ingredients, No Skill](/dutch-oven-no-knead-bread/)
+- [How to Cook Steak in Cast Iron (The Only Method You Need)](/how-to-cook-steak-in-cast-iron/)
+<!-- interlink:end -->

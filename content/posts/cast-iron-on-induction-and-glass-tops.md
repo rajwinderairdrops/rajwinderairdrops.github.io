@@ -47,9 +47,7 @@ faq:
     a: "Induction heats only the area above the coil. A pan wider than the ring will have a hot centre and cooler edges. This is normal and is why stirring matters more on induction."
   - q: "Can I use an enameled cast iron pan on induction?"
     a: "Yes, if the manufacturer states it is induction compatible. The iron core is magnetic, so the enamel surface does not interfere with heating."
----
-
-Cast iron and induction are a good match on paper: cast iron is ferromagnetic, which is exactly what induction needs, and it holds heat well.
+---Cast iron and induction are a good match on paper: cast iron is ferromagnetic, which is exactly what induction needs, and it holds heat well.
 
 In practice there are two things to manage — the glass surface and the way induction delivers heat — and both are easy once you know them.
 
@@ -177,3 +175,11 @@ If an induction hob does not recognise a cast iron pan, check three things:
 If all three are fine and it still does not heat, the pan may be enameled with a non-magnetic body, or it may be an aluminium pan with a cast iron look. The magnet test settles it.
 
 Carbon steel behaves differently again on induction: [carbon steel on induction](/carbon-steel-on-induction/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Pizza: A Better Crust Than Most Delivery](/cast-iron-pizza/)
+- [How to Cook Fish in Cast Iron Without It Falling Apart](/how-to-cook-fish-in-cast-iron/)
+- [How to Fix a Rusty Cast Iron Pan Without Ruining It](/how-to-fix-a-rusty-cast-iron-pan/)
+<!-- interlink:end -->

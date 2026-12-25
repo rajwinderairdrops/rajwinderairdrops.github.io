@@ -51,9 +51,7 @@ faq:
     a: "Cast iron, if you are searing one or two pieces and want heat that does not drop when cold meat goes in. Carbon steel works too, but a thin pan loses heat faster."
   - q: "Do both need seasoning?"
     a: "Yes. Both are bare iron alloys and both rely on a polymerised oil layer for release and rust protection."
----
-
-Both pans are iron and carbon, both need seasoning, and both will outlive you if you treat them decently. The differences are physical: how much metal there is, how fast it responds, and what that does to your cooking.
+---Both pans are iron and carbon, both need seasoning, and both will outlive you if you treat them decently. The differences are physical: how much metal there is, how fast it responds, and what that does to your cooking.
 
 Here is the comparison with numbers, then a decision guide by task.
 
@@ -178,3 +176,11 @@ We do not claim to have tested these pans. Our comparisons are based on document
 The full trade-off list, both sides, is in [carbon steel pans pros and cons](/carbon-steel-pans-pros-and-cons/).
 
 For the other comparison people ask about, see [cast iron vs non-stick pan](/cast-iron-vs-non-stick-pan/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Wok vs Carbon Steel Wok: Which to Buy](/cast-iron-wok-vs-carbon-steel-wok/)
+- [Carbon Steel Pans: Pros and Cons After Living With One](/carbon-steel-pans-pros-and-cons/)
+- [Carbon Steel on Induction: What Works and What Warps](/carbon-steel-on-induction/)
+<!-- interlink:end -->
