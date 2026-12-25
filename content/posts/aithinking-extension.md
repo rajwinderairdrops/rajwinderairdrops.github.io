@@ -3,7 +3,7 @@ title: "AIThinking: A Free ChatGPT Helper Extension for Chrome and Edge"
 description: "A small extension that adds a helper card to ChatGPT, so you can keep working while the model writes. What it does, what it does not collect, and how to install it."
 slug: "aithinking-extension"
 primary_keyword: "chatgpt helper extension"
-category: "tools"
+category: "techniques"
 tags: ["chatgpt", "browser extension", "productivity", "tools"]
 author: "editorial-team"
 published: 2026-12-25
