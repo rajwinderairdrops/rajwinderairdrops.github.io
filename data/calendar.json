@@ -225,7 +225,8 @@
       "primary_keyword": "knife storage",
       "intent": "informational",
       "priority": 4,
-      "status": "queued"
+      "status": "published",
+      "note": "Duplicate of the live how-to-store-kitchen-knives (storage that protects edges). Marked published on 2026-12-25 to stop a cannibalising brief; brief deleted."
     },
     {
       "id": 20,
@@ -236,7 +237,8 @@
       "primary_keyword": "sharpen serrated knife",
       "intent": "informational",
       "priority": 4,
-      "status": "queued"
+      "status": "published",
+      "note": "Duplicate of the live how-to-sharpen-a-serrated-knife. Marked published on 2026-12-25 to stop a cannibalising brief; brief deleted."
     },
     {
       "id": 21,
@@ -419,14 +421,15 @@
     },
     {
       "id": 37,
-      "slug": "how-to-control-pan-heat",
-      "title": "How to Control Pan Heat: Preheating, Cycling, and the Cost of Max Flame",
-      "category": "techniques",
+      "slug": "how-long-to-preheat-a-stainless-steel-pan",
+      "title": "How Long to Preheat a Stainless Steel Pan (And How Hot It Gets)",
+      "category": "stainless-steel",
       "cluster": "heat-control",
-      "primary_keyword": "how to control pan heat",
+      "primary_keyword": "how long to preheat stainless steel pan",
       "intent": "informational",
       "priority": 3,
-      "status": "queued"
+      "status": "queued",
+      "note": "Re-scoped 2026-12-25. The original keyword 'how to control pan heat' returned industrial 'control panel heater' suggestions, i.e. the wrong intent. Autosuggest for 'how long to preheat stainless steel pan' returns a full question set, so the topic was re-phrased to the wording readers use."
     },
     {
       "id": 38,

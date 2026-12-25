@@ -1,5 +1,5 @@
 {
-  "average_score": 92.0,
+  "average_score": 92.1,
   "posts": [
     {
       "file": "cast-iron-seasoning-flaking.md",
@@ -1984,6 +1984,21 @@
       "issues": []
     },
     {
+      "file": "how-to-fix-a-warped-carbon-steel-pan.md",
+      "slug": "how-to-fix-a-warped-carbon-steel-pan",
+      "status": "published",
+      "title": "Warped Carbon Steel Pan: How to Fix the Bow or Know It Is Done",
+      "words": 1559,
+      "h2": 7,
+      "h3": 5,
+      "internal_links": 3,
+      "sources": 5,
+      "faq": 5,
+      "score": 100.0,
+      "grade": "A",
+      "issues": []
+    },
+    {
       "file": "how-to-sanitize-a-cutting-board.md",
       "slug": "how-to-sanitize-a-cutting-board",
       "status": "published",
@@ -2014,7 +2029,7 @@
       "issues": []
     }
   ],
-  "published": 114,
+  "published": 115,
   "threshold": 75,
   "failing": []
 }

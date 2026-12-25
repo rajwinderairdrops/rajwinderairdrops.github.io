@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-24T13:49:06.458Z",
+  "builtAt": "2026-12-25T09:09:17.576Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 114,
+  "publishedPosts": 115,
   "pages": 7,
   "categories": [
     {
@@ -12,7 +12,7 @@
     {
       "slug": "carbon-steel",
       "name": "Carbon Steel",
-      "count": 16
+      "count": 17
     },
     {
       "slug": "cast-iron",
@@ -40,9 +40,19 @@
       "count": 0
     }
   ],
-  "tags": 141,
+  "tags": 142,
   "warnings": [],
   "posts": [
+    {
+      "slug": "how-to-fix-a-warped-carbon-steel-pan",
+      "title": "How to Fix a Warped Carbon Steel Pan (And When You Cannot)",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1560,
+      "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "three-ply-vs-five-ply",
       "title": "3-Ply vs 5-Ply Stainless: Does More Ply Actually Cook Better?",
