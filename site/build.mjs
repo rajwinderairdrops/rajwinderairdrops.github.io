@@ -314,6 +314,31 @@ posts.forEach((post, idx) => {
   write(`/${post.slug}/index.html`, layout({ config, head, content, bodyClass: 'article', currentPath: `/${post.slug}/`, affiliates: AFFILIATES, lang: post.lang || '' }));
 });
 
+/* ------------------------------------------------------- yojana hub (hi) */
+
+const hiPosts = posts.filter((p) => p.lang === 'hi');
+if (hiPosts.length) {
+  const cards = hiPosts.slice(0, 24).map((p) => postCard(p)).join('');
+  const intro = `<section class="wrap section">
+  <p class="eyebrow">सरकारी योजना डेस्क</p>
+  <h1>सरकारी योजना: किस्त, कार्ड और आवेदन की जानकारी</h1>
+  <p class="lede">योजना का नाम सबको पता होता है, प्रक्रिया किसी को नहीं। यहाँ हर लेख आधिकारिक पोर्टल से बनाया जाता है: कहाँ आवेदन होता है, कौन से कागज लगते हैं, किस स्टेप पर काम अटकता है और गलती कैसे सुधरती है। तारीख या राशि का दावा तभी किया जाता है जब सरकारी सूचना में हो।</p>
+  <p class="lede">सवाल एक जैसे हैं: पैसा कब आएगा, कार्ड कहाँ बनेगा, नाम क्यों कटा। इसलिए लेख भी उसी क्रम में लिखे जाते हैं, पहले जाँच, फिर दस्तावेज, फिर आवेदन।</p>
+</section>`;
+  const dir = `<section class="wrap section"><div class="grid grid--3">${cards}</div></section>`;
+  write(
+    '/yojana/index.html',
+    page({
+      title: `सरकारी योजना: किस्त और आवेदन की जानकारी | ${config.name}`,
+      description: 'सरकारी योजनाओं की पूरी जानकारी हिंदी में: किस्त चेक करना, कार्ड बनवाना, दस्तावेज, आवेदन और गलती सुधारने का तरीका। आधिकारिक पोर्टल के लिंक के साथ।',
+      path: '/yojana/',
+      lang: 'hi',
+      content: intro + dir,
+      showNewsletter: false,
+    }),
+  );
+}
+
 /* ---------------------------------------------------------- categories */
 
 for (const cat of config.categories) {

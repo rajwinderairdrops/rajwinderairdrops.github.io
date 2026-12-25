@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-25T18:08:46.855Z",
+  "builtAt": "2026-12-25T18:10:54.917Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 130,
+  "publishedPosts": 132,
   "pages": 7,
   "categories": [
     {
@@ -42,10 +42,10 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 3
+      "count": 5
     }
   ],
-  "tags": 160,
+  "tags": 162,
   "warnings": [],
   "posts": [
     {
@@ -69,12 +69,32 @@
       "hasSources": true
     },
     {
+      "slug": "eshram-card-kaise-banaye",
+      "title": "e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 775,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "how-to-fix-a-warped-carbon-steel-pan",
       "title": "How to Fix a Warped Carbon Steel Pan (And When You Cannot)",
       "published": "2026-12-25",
       "updated": "2026-12-25",
       "words": 1557,
       "category": "carbon-steel",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "nsp-scholarship-apply-kaise-kare",
+      "title": "NSP स्कॉलरशिप कैसे अप्लाई करें: OTR से स्टेटस तक",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 819,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
