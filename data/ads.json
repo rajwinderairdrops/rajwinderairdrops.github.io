@@ -2,7 +2,7 @@
   "_comment": "Ad unit ids. Public by design: every visitor can read them in the page source. Paste the values from the network panels and rebuild. Empty means that network renders nothing.",
   "preview": false,
   "adsterra": {
-    "bannerKey": "",
+    "bannerKey": "91b576bd577c2b560fdca9af8bec2ab3",
     "width": 300,
     "height": 250,
     "slots": [
@@ -12,12 +12,12 @@
     "publisher": "2626170"
   },
   "monetag": {
-    "zone": "",
+    "zone": "12555905",
     "slots": [
       "articleEnd",
       "listing"
     ],
-    "publisher": ""
+    "publisher": "2626170"
   },
   "adsense": {
     "client": "",
