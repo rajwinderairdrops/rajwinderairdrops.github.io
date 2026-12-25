@@ -105,7 +105,7 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
-- [सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट](/sone-girvi-rakhne-se-pehle-kya-janche/)
-- [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
-- [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
+- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
+- [पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब](/purane-sone-ke-badle-naya-gahna/)
+- [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
 <!-- interlink:end -->

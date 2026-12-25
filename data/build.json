@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-25T18:40:29.152Z",
+  "builtAt": "2026-12-25T18:54:49.605Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 140,
+  "publishedPosts": 145,
   "pages": 7,
   "categories": [
     {
@@ -47,10 +47,10 @@
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 3
+      "count": 8
     }
   ],
-  "tags": 176,
+  "tags": 181,
   "warnings": [],
   "posts": [
     {
@@ -174,12 +174,42 @@
       "hasSources": true
     },
     {
+      "slug": "chandi-ka-bhav-per-kg-kaise-tay-hota-hai",
+      "title": "चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1359,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "jan-dhan-account-kaise-khole",
       "title": "जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ",
       "published": "2026-12-25",
       "updated": "2026-12-25",
       "words": 1192,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "purane-sone-ke-badle-naya-gahna",
+      "title": "पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1339,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "making-charge-kam-kaise-kare",
+      "title": "मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1360,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
@@ -194,11 +224,21 @@
       "hasSources": true
     },
     {
+      "slug": "sovereign-gold-bond-kya-hai",
+      "title": "सॉवरेन गोल्ड बॉन्ड क्या है: खरीदने से पहले की जाँच",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1318,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "sone-ka-bhav-kaise-tay-hota-hai",
       "title": "सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 964,
+      "words": 967,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -208,7 +248,17 @@
       "title": "सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 796,
+      "words": 798,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "hallmark-huid-kaise-janche",
+      "title": "हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1261,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
