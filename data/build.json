@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-25T18:10:54.917Z",
+  "builtAt": "2026-12-25T18:31:43.802Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 132,
+  "publishedPosts": 137,
   "pages": 7,
   "categories": [
     {
@@ -42,10 +42,10 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 5
+      "count": 10
     }
   ],
-  "tags": 162,
+  "tags": 172,
   "warnings": [],
   "posts": [
     {
@@ -74,6 +74,16 @@
       "published": "2026-12-25",
       "updated": "2026-12-25",
       "words": 775,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "epfo-passbook-kaise-dekhe",
+      "title": "EPFO पासबुक कैसे देखें: UAN और बैलेंस की गलती",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1234,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -109,11 +119,51 @@
       "hasSources": true
     },
     {
+      "slug": "pm-awas-yojana-status-kaise-dekhe",
+      "title": "PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1203,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "atal-pension-yojana-kaise-jude",
+      "title": "अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1198,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "ayushman-card-kaise-banaye",
       "title": "आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार",
       "published": "2026-12-25",
       "updated": "2026-12-25",
       "words": 987,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "ujjwala-gas-connection-kaise-le",
+      "title": "उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1301,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "jan-dhan-account-kaise-khole",
+      "title": "जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 1153,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
