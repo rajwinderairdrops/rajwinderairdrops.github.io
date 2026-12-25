@@ -84,7 +84,7 @@ def collect() -> tuple[set[str], dict[str, list[str]]]:
             html = path.read_text(encoding="utf-8", errors="ignore")
             for target in HTML_HREF.findall(html) + HTML_SRC.findall(html):
                 # Any other scheme (tel:, sms:, javascript:) is not a fetchable page.
-                if target.startswith(("http://", "https://", "#", "data:")) or re.match(
+                if target.startswith(("http://", "https://", "//", "#", "data:")) or re.match(
                     r"^[a-z][a-z0-9+.-]*:", target
                 ):
                     continue

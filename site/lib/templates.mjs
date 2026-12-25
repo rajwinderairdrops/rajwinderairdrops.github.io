@@ -224,7 +224,7 @@ export function adUnit(config, slotKey, label, minHeight) {
   if (config?.adsterra?.bannerKey && config.adsterra.slots?.includes(slotKey)) {
     const { bannerKey, width, height } = config.adsterra;
     parts.push(`<script type="text/javascript">atOptions = {'key':'${esc(bannerKey)}','format':'iframe','height':${Number(height)},'width':${Number(width)},'params':{}};</script>
-<script type="text/javascript" src="//www.highperformanceformat.com/${esc(bannerKey)}/invoke.js"></script>`);
+<script type="text/javascript" src="https://www.highperformanceformat.com/${esc(bannerKey)}/invoke.js"></script>`);
   }
 
   if (config?.monetag?.zone && config.monetag.slots?.includes(slotKey)) {
