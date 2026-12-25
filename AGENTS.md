@@ -140,3 +140,19 @@ application, and indexing itself (nothing ranks yet).
 
 Full resume notes live in `docs/RESUME.md`.
 
+
+
+## Checkpoint 2026-12-25 (Hindi desks + template shop, 145 articles)
+
+* Two Hindi desks publish from cron automations: `/yojana/` and `/sone-chandi/`,
+  5 + 5 a day, plus one fresh update per desk only when an official page
+  changed. Job ids and the full pipeline live in `docs/RESUME.md`.
+* `pipeline/interlink.py` must run before the gate; it is the only thing that
+  writes the "और पढ़ें" block. `--check` fails when a published post is an
+  orphan.
+* Covers vary by `PALETTES[index % 12]`. Tall formats need the portrait branch
+  in `make_featured`, otherwise the motif crosses the headline.
+* `/templates/` is a shop front only: `buy_url` empty means "जल्द उपलब्ध".
+  Never render a buy button for a product that does not exist yet.
+* Payment and delivery stay with the marketplace (Payhip/Gumroad). The repo
+  writes copy and pictures; it never handles money.
