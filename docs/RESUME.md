@@ -1,6 +1,6 @@
 # Resume here
 
-Last checkpoint: 2026-12-22.
+Last checkpoint: 2026-12-25.
 
 Read this first. It is the shortest path back to a working session.
 
@@ -11,7 +11,7 @@ Read this first. It is the shortest path back to a working session.
 | Live site | https://rajwinderairdrops.github.io |
 | Source repo | `rajwinderairdrops/hone-and-season` |
 | Pages repo | `rajwinderairdrops.github.io` (Actions builds `dist/`) |
-| Published articles | 111, all live, all 200 OK |
+| Published articles | 145, all live (111 English kitchen, 9 yojana, 8 gold, rest earlier) |
 | Affiliate links | 911 across the site, 5 to 16 per article, median 7 |
 | Words per article | minimum 1,002, median 1,122 |
 | Unique products | 80, each resolved to a real Amazon.in listing |
@@ -92,3 +92,59 @@ the session or set it as `GITHUB_PUSH_TOKEN` and run `./deploy.sh`.
 - Deployed both URLs (200 + correct H1), IndexNow 200 for 171 URLs, Pages repo pushed as `81687dd`.
 - Removed the stale `how-to-clean-stainless-steel-pans` brief: the article was already live and the calendar still said queued. Calendar now marks it published.
 - Next: `three-ply-vs-five-ply`, `how-to-deglaze-a-pan`; add a slug-exists guard to `pipeline/daily.py`; three orphan briefs for published slugs can be deleted.
+
+
+## 2026-12-25 checkpoint (two Hindi desks, template shop)
+
+Hindi desks now publish themselves. Counts at this checkpoint: `/yojana/` 9
+articles (5 written by the daily automation and merged on its own), `/sone-chandi/`
+8, site total 145.
+
+**Automations that do the writing** (all cron, all in the owner's account):
+
+| Job id | What it writes | IST |
+|---|---|---|
+| `c6609a6a-b3d2-414a-9338-2d7997227b6f` | 5 yojana guides | 11:00 |
+| `8d640eb7-4e30-44d3-a018-4bc9b9a297ab` | 5 gold and silver guides | 11:15 |
+| `c2c89520-44f0-4838-b2f2-c2f1eaa04a18` | 1 fresh update per desk, only if an official page changed | 12:45 |
+
+Each prompt carries the same pipeline: write, images, `interlink.py`, gate 85+,
+build, tests, PR, wait for CI, squash merge, confirm the live URL returns 200,
+append to `data/daily-report.md`.
+
+**House rules that the pipeline now enforces, not just asks for:**
+
+* `interlink.py` writes a `<!-- interlink:start -->` block with the three
+  closest posts; Hindi links only to Hindi. It compares the whole file, so a
+  re-run is a no-op.
+* `quality_gate.py` blocks any published post with fewer than two internal
+  links in the body.
+* Covers take `PALETTES[index % 12]`, so neighbours never share a gradient.
+  Portrait pins (`/templates/`) get their own layout: headline low, motif high.
+
+**Template shop.** `/templates/` lists six Canva packs. `data/templates.json`
+holds them; `buy_url` is empty on purpose, so the page shows "जल्द उपलब्ध"
+instead of a buy button that goes nowhere. `pipeline/template_listing.py`
+writes the listing copy into `data/listings/<slug>.md` plus two pins each.
+
+**Open loops, in the owner's words: "kal karoonga".**
+
+1. Gmail App Password (or a Brevo key) so the daily report can arrive by email.
+   Without it the report stays a file in the repo.
+2. Make one Canva pack (resume suggested), list it on Payhip, paste the link
+   into `buy_url` for that pack.
+3. Ad codes for any new network: the owner sends one code at a time.
+4. Scale both desks toward 100 articles each. At 5 + 5 a day that is about
+   three weeks; quality gate stays the brake, not the calendar.
+
+**Resume commands.**
+
+```
+git pull
+python3 pipeline/make_images.py         # 145 covers + brand assets
+python3 pipeline/interlink.py --check   # every published post links onward
+python3 pipeline/template_listing.py    # listings + pins for the shop
+node site/build.mjs                     # 145 posts
+python3 pipeline/quality_gate.py        # RESULT: PASS
+python3 tests/test_site.py              # 0 failures
+```
