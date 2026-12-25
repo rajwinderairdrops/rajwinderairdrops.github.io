@@ -49,6 +49,7 @@ CATEGORY_LABEL = {
     "care-repair": "CARE & REPAIR",
     "techniques": "TECHNIQUES",
     "yojana": "SARKARI YOJANA",
+    "sone-chandi": "SONA CHANDI",
 }
 
 
@@ -115,6 +116,7 @@ GRADIENT = {
     "stainless-steel": ((30, 41, 59), (100, 116, 139)),
     "techniques": ((131, 24, 67), (225, 29, 72)),
     "yojana": ((13, 40, 70), (28, 96, 134)),
+    "sone-chandi": ((74, 45, 6), (196, 138, 26)),
 }
 
 

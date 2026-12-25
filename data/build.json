@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-25T18:10:54.917Z",
+  "builtAt": "2026-12-25T18:27:33.546Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 132,
+  "publishedPosts": 135,
   "pages": 7,
   "categories": [
     {
@@ -43,11 +43,26 @@
       "slug": "yojana",
       "name": "सरकारी योजना",
       "count": 5
+    },
+    {
+      "slug": "sone-chandi",
+      "name": "सोना-चांदी",
+      "count": 3
     }
   ],
-  "tags": 162,
+  "tags": 166,
   "warnings": [],
   "posts": [
+    {
+      "slug": "22-carat-vs-24-carat-sona-antarr",
+      "title": "22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 810,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "aithinking-extension",
       "title": "AIThinking: A Free ChatGPT Helper Extension for Chrome and Edge",
@@ -125,6 +140,26 @@
       "updated": "2026-12-25",
       "words": 937,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sone-ka-bhav-kaise-tay-hota-hai",
+      "title": "सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 921,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sone-girvi-rakhne-se-pehle-kya-janche",
+      "title": "सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "words": 750,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
