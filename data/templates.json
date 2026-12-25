@@ -1,0 +1,71 @@
+{
+  "_comment": "Canva template packs. buy_url stays empty until the product is live on Payhip/Gumroad; the site shows a wait state until then, so nothing claims to be on sale before it is.",
+  "packs": [
+    {
+      "slug": "shaadi-invitation-pack",
+      "name_hi": "शादी का कार्ड पैक",
+      "name_en": "Wedding Invitation Pack",
+      "audience": "Indian families printing their own invites",
+      "includes": ["4 invite layouts", "save-the-date", "RSVP card", "thank-you card"],
+      "keywords": ["shaadi card design", "hindi wedding invitation", "digital invite"],
+      "price_inr": 299,
+      "price_usd": 4,
+      "buy_url": ""
+    },
+    {
+      "slug": "resume-cv-pack",
+      "name_hi": "रिज़्यूमे पैक",
+      "name_en": "Resume and CV Pack",
+      "audience": "students and first-job applicants",
+      "includes": ["3 CV layouts", "cover letter", "reference sheet"],
+      "keywords": ["resume template", "cv format for freshers", "biodata format"],
+      "price_inr": 199,
+      "price_usd": 3,
+      "buy_url": ""
+    },
+    {
+      "slug": "instagram-post-pack",
+      "name_hi": "इंस्टाग्राम पोस्ट पैक",
+      "name_en": "Instagram Post Pack",
+      "audience": "small shops selling on Instagram",
+      "includes": ["30 post templates", "10 story templates", "highlight covers"],
+      "keywords": ["instagram post template", "dukan ke liye post", "sale post design"],
+      "price_inr": 249,
+      "price_usd": 3,
+      "buy_url": ""
+    },
+    {
+      "slug": "birthday-invite-pack",
+      "name_hi": "बर्थडे इनविटेशन पैक",
+      "name_en": "Birthday Invite Pack",
+      "audience": "parents sending invites on WhatsApp",
+      "includes": ["6 invite layouts", "thank-you card", "cake topper sheet"],
+      "keywords": ["birthday invitation", "birthday card design", "whatsapp invite"],
+      "price_inr": 149,
+      "price_usd": 2,
+      "buy_url": ""
+    },
+    {
+      "slug": "shop-price-list-pack",
+      "name_hi": "दुकान रेट लिस्ट पैक",
+      "name_en": "Shop Price List Pack",
+      "audience": "kirana and hardware shops",
+      "includes": ["3 rate list layouts", "offer poster", "festival banner"],
+      "keywords": ["price list design", "dukan rate list", "offer poster"],
+      "price_inr": 199,
+      "price_usd": 3,
+      "buy_url": ""
+    },
+    {
+      "slug": "tuition-class-pack",
+      "name_hi": "ट्यूशन क्लास पैक",
+      "name_en": "Tuition Class Pack",
+      "audience": "home tutors and coaching teachers",
+      "includes": ["admission poster", "fee receipt", "id card", "timetable"],
+      "keywords": ["tuition poster", "coaching admission form", "class timetable design"],
+      "price_inr": 199,
+      "price_usd": 3,
+      "buy_url": ""
+    }
+  ]
+}

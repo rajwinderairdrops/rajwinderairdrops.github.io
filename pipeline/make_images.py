@@ -50,6 +50,7 @@ CATEGORY_LABEL = {
     "techniques": "TECHNIQUES",
     "yojana": "SARKARI YOJANA",
     "sone-chandi": "SONA CHANDI",
+    "templates": "TEMPLATES",
 }
 
 
@@ -170,6 +171,15 @@ def motif(d: ImageDraw.ImageDraw, kind: str, cx: int, cy: int, s: float, col, wi
     def pt(x, y):
         return (cx + x * s, cy + y * s)
 
+    if kind == "templates":
+        # two overlapping cards: the shape a template pack actually is
+        d.rounded_rectangle([*pt(-120, -90), *pt(70, 120)], radius=int(10 * s), outline=col, width=max(2, width - 4))
+        d.rounded_rectangle([*pt(-60, -120), *pt(130, 90)], radius=int(10 * s), outline=col, width=max(2, width - 4))
+        for k in range(3):
+            y = -60 + k * 34
+            d.line([*pt(-30, y), *pt(80, y)], fill=col, width=max(2, width - 6))
+        return
+
     if kind == "knives":
         d.polygon([pt(-150, 120), pt(-110, 146), pt(150, -120), pt(126, -150)], fill=col)
         d.polygon([pt(-150, 120), pt(-110, 146), pt(-96, 128), pt(-134, 104)],
@@ -230,8 +240,14 @@ def make_featured(title: str, category: str, seed: int, w: int = 1200, h: int = 
     ink = (255, 250, 244)
     soft = tuple(int(ink[i] * 0.86 + c2[i] * 0.14) for i in range(3))
 
+    portrait = h > w * 1.1
+
     if with_title:
-        motif(d, category, int(w * 0.72), int(h * 0.56), h / 630 * 0.92, soft, width=9)
+        if portrait:
+            # tall pins need the art out of the way of the headline
+            motif(d, category, int(w * 0.70), int(h * 0.26), h / 630 * 0.52, soft, width=8)
+        else:
+            motif(d, category, int(w * 0.72), int(h * 0.56), h / 630 * 0.92, soft, width=9)
     else:
         # art-only: motif in a ring, with a seed-varied backdrop so two articles
         # in the same category do not produce identical artwork
@@ -277,10 +293,10 @@ def make_featured(title: str, category: str, seed: int, w: int = 1200, h: int = 
 
     if with_title:
         hi = has_devanagari(title)
-        base = 62 if hi else 66
+        base = (84 if hi else 88) if portrait else (62 if hi else 66)
         ft = title_font(title, base if len(title) < 46 else base - 10 if len(title) < 68 else base - 18)
-        lines = wrap(d, title, ft, int(w * 0.62 if hi else w * 0.60))[:4]
-        y = int(h * 0.34)
+        lines = wrap(d, title, ft, int(w * (0.80 if portrait else 0.60)))[:4]
+        y = int(h * 0.60) if portrait else int(h * 0.34)
         for line in lines:
             d.text((pad, y), line, font=ft, fill=ink)
             y += int(ft.size * (1.34 if hi else 1.14))

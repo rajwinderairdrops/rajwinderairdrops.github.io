@@ -73,6 +73,7 @@ export const config = {
     { label: 'Care & Repair', href: '/category/care-repair/' },
     { label: 'सरकारी योजना', href: '/category/yojana/' },
     { label: 'सोना-चांदी', href: '/sone-chandi/' },
+    { label: 'टेम्पलेट', href: '/templates/' },
   ],
   categories: [
     { slug: 'knives', name: 'Knives & Sharpening', description: 'Edge geometry, stones, rods, and keeping a knife that actually cuts.' },
