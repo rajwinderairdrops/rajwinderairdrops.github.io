@@ -366,6 +366,46 @@ for (const desk of DESKS) {
   );
 }
 
+/* ------------------------------------------------------ templates shop */
+
+const catalogue = JSON.parse(fs.readFileSync(new URL('../data/templates.json', import.meta.url), 'utf8'));
+const packCards = catalogue.packs
+  .map((pack) => {
+    const items = pack.includes.map((i) => `<li>${i}</li>`).join('');
+    const cta = pack.buy_url
+      ? `<a class="btn" href="${pack.buy_url}" rel="sponsored nofollow noopener">खरीदें · ₹${pack.price_inr}</a>`
+      : `<span class="chip">जल्द उपलब्ध</span>`;
+    return `<article class="card">
+  <div class="card__body">
+    <p class="eyebrow"><span class="chip">Canva टेम्पलेट</span></p>
+    <h3 class="card__title">${pack.name_hi}</h3>
+    <p class="card__desc">${pack.name_en} — ${pack.audience}.</p>
+    <ul>${items}</ul>
+    ${cta}
+  </div>
+</article>`;
+  })
+  .join('');
+
+write(
+  'templates/index.html',
+  page({
+    title: `कैनवा टेम्पलेट पैक | ${config.name}`,
+    description:
+      'कैनवा में खोलकर बदलने वाले टेम्पलेट पैक: शादी का कार्ड, रिज़्यूमे, दुकान की रेट लिस्ट, ट्यूशन पोस्टर। एक बार खरीदें, जितनी बार चाहें इस्तेमाल करें।',
+    path: '/templates/',
+    lang: 'hi',
+    content: `<section class="wrap section">
+  <p class="eyebrow">टेम्पलेट दुकान</p>
+  <h1>कैनवा टेम्पलेट पैक</h1>
+  <p class="lede">हर पैक में कैनवा का लिंक होता है। खोलिए, अपना नाम और फोटो लगाइए, PDF या PNG डाउनलोड कीजिए। डिज़ाइन सीखने की जरूरत नहीं, सिर्फ मोबाइल चाहिए।</p>
+  <p class="lede">भुगतान और डाउनलोड हमारे साझेदार स्टोर से होता है, इसलिए फाइल खरीदते ही मिल जाती है। जो पैक अभी तैयार नहीं हैं, उन पर "जल्द उपलब्ध" लिखा है — पहले से पैसा नहीं लिया जाता।</p>
+</section>
+<section class="wrap section"><div class="grid grid--3">${packCards}</div></section>`,
+    showNewsletter: false,
+  }),
+);
+
 /* ---------------------------------------------------------- categories */
 
 for (const cat of config.categories) {
@@ -569,6 +609,13 @@ const urls = [
       changefreq: 'weekly',
     })),
   ...pages.map((p) => ({ loc: `/${p.slug}/`, lastmod: isoDate(NOW), priority: '0.3', changefreq: 'yearly' })),
+  ...DESKS.filter((d) => posts.some((p) => p.categorySlug === d.category)).map((d) => ({
+    loc: d.path,
+    lastmod: isoDate(NOW),
+    priority: '0.7',
+    changefreq: 'weekly',
+  })),
+  { loc: '/templates/', lastmod: isoDate(NOW), priority: '0.6', changefreq: 'weekly' },
   // Static sections shipped in public/ (the extensions hub) keep their own sitemap.
   ...extraUrls,
 ];
