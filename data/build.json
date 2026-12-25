@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T15:02:47.027Z",
+  "builtAt": "2026-12-25T15:42:02.826Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
   "publishedPosts": 126,
   "pages": 7,
@@ -47,11 +47,11 @@
       "slug": "aithinking-extension",
       "title": "AIThinking: A Free ChatGPT Helper Extension for Chrome and Edge",
       "published": "2026-12-25",
-      "updated": "2026-12-25",
-      "words": 742,
+      "updated": "2026-12-21",
+      "words": 979,
       "category": "techniques",
       "hasImage": true,
-      "hasSources": false
+      "hasSources": true
     },
     {
       "slug": "how-to-fix-a-warped-carbon-steel-pan",
