@@ -48,7 +48,9 @@ faq:
     a: "No. A crack can propagate under heat and the pan can fail suddenly, spilling hot oil. Cracks mean the pan is finished."
   - q: "Can a warped cast iron pan be fixed?"
     a: "Rarely at home. Straightening requires controlled heat and pressure. A wobbling pan can still be used on a gas hob but is unreliable on flat surfaces."
----Cast iron is remarkably hard to destroy. Pans are recovered from barns, rusted solid, and returned to service after an afternoon of work.
+---
+
+Cast iron is remarkably hard to destroy. Pans are recovered from barns, rusted solid, and returned to service after an afternoon of work.
 
 But "almost always repairable" is not "always". Here is how to tell which situation you are in.
 
@@ -168,3 +170,4 @@ Do not put a cracked or badly warped pan back into service because it "still wor
 - [How to Fix a Rusty Cast Iron Pan Without Ruining It](/how-to-fix-a-rusty-cast-iron-pan/)
 - [Cast Iron Cleaning Mistakes That Ruin Seasoning](/cast-iron-cleaning-mistakes/)
 <!-- interlink:end -->
+

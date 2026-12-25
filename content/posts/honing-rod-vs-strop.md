@@ -47,7 +47,9 @@ faq:
     a: "No, but it removes the burr left by a stone and leaves a cleaner edge. It matters most on straight razors and carving knives."
   - q: "Which should I use daily?"
     a: "A honing rod, lightly, before cooking. A strop is a finishing step after sharpening, not a daily tool."
----These two tools get grouped together because both are fabric-and-abrasive things you run a knife along. They do opposite jobs, and using the wrong one at the wrong time is why people conclude that neither works.
+---
+
+These two tools get grouped together because both are fabric-and-abrasive things you run a knife along. They do opposite jobs, and using the wrong one at the wrong time is why people conclude that neither works.
 
 Neither of them sharpens. That's the first thing to understand.
 
@@ -194,3 +196,4 @@ When you are buying rather than comparing, the [strop buying guide](/best-knife-
 - [Whetstone vs Honing Rod vs Pull-Through: What Each Does](/whetstone-vs-honing-rod-vs-pull-through/)
 - [Carbon Steel vs Stainless Knives: Which Holds an Edge?](/carbon-steel-vs-stainless-steel-knife/)
 <!-- interlink:end -->
+

@@ -47,7 +47,9 @@ faq:
     a: "They are not evil, but they remove a lot of steel at a fixed angle and can leave a rough edge. On a cheap knife they are fine. On an expensive one they shorten its life."
   - q: "Can a honing rod sharpen a dull knife?"
     a: "Only marginally. A steel rod realigns an edge that is still intact. If the apex is worn away, no amount of honing will restore it — you need abrasive sharpening."
----These three tools get sold as if they were interchangeable. They are not. One grinds new steel, one realigns existing steel, and one scrapes steel off at a fixed angle whether your knife likes it or not.
+---
+
+These three tools get sold as if they were interchangeable. They are not. One grinds new steel, one realigns existing steel, and one scrapes steel off at a fixed angle whether your knife likes it or not.
 
 Once you know which job each does, the buying decision stops being confusing.
 
@@ -168,3 +170,4 @@ For the technique behind each of these tools, the [complete sharpening guide](/k
 - [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
 - [What Angle Should You Sharpen a Kitchen Knife At?](/knife-sharpening-angle/)
 <!-- interlink:end -->
+

@@ -47,7 +47,9 @@ faq:
     a: "It can if you press hard, use a steep angle, or hone a Japanese knife with a very hard, thin edge. Light pressure at the correct angle is safe indefinitely."
   - q: "Is a diamond steel better than a smooth steel?"
     a: "They do different jobs. A smooth steel realigns. A diamond or ceramic rod removes metal, so it sharpens slowly and should be used far less often. Most home cooks only need a smooth steel."
----A {{gear:ceramic honing rod fine|honing rod}} does not sharpen. It straightens.
+---
+
+A {{gear:ceramic honing rod fine|honing rod}} does not sharpen. It straightens.
 
 The fine edge of a knife is thin enough to bend. After a few minutes of cutting, the apex curls slightly to one side, and the knife feels dull even though no metal has been lost. A honing rod pushes that curled edge back into line.
 
@@ -173,3 +175,4 @@ When you do not own a rod yet, the [honing rod buying guide](/best-honing-rod/) 
 - [Honing vs Sharpening: Which One Does Your Knife Need?](/honing-rod-vs-whetstone/)
 - [Whetstone vs Honing Rod vs Pull-Through: What Each Does](/whetstone-vs-honing-rod-vs-pull-through/)
 <!-- interlink:end -->
+

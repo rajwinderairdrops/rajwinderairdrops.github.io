@@ -47,7 +47,9 @@ faq:
     a: "No. It goes rancid inside the wood and leaves a smell that transfers to food."
   - q: "How often should I oil a cutting board?"
     a: "Monthly for daily use, or whenever water stops beading on the surface."
----A wooden board is a working surface, not a piece of furniture. It gets wet, cut and washed several times a day, and the oil is what stops it drying out and splitting.
+---
+
+A wooden board is a working surface, not a piece of furniture. It gets wet, cut and washed several times a day, and the oil is what stops it drying out and splitting.
 
 Most board damage is not from knives. It's from wood that dried out.
 
@@ -174,3 +176,4 @@ The full care routine, including sanding and waxing, is in the [cutting board ca
 - [Cutting Board Care Kit: Sand, Oil and Wax](/cutting-board-care-kit/)
 - [Cutting Board Designs: What Each Shape and Detail Is For](/cutting-board-designs/)
 <!-- interlink:end -->
+

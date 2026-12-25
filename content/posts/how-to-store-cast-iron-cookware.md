@@ -41,7 +41,9 @@ faq:
     a: "A very thin film, yes. Wipe it on, then wipe it off as if you made a mistake. Thick oil turns sticky, collects dust and goes rancid."
   - q: "Is it OK to hang cast iron on a wall?"
     a: "Yes, and it is one of the best options. Air reaches all sides, nothing rubs, and the pan is visible so it gets used. Use a hook rated for the weight."
----Cast iron almost never rusts while you are cooking with it. It rusts in the cupboard, in the three weeks between uses, because it went away with a trace of water on it or because the air around it stayed damp.
+---
+
+Cast iron almost never rusts while you are cooking with it. It rusts in the cupboard, in the three weeks between uses, because it went away with a trace of water on it or because the air around it stayed damp.
 
 Storage is not really a storage problem. It's a drying problem that shows up later.
 
@@ -114,3 +116,4 @@ For ongoing care, see [how to clean a cast iron skillet](/how-to-clean-a-cast-ir
 - [Cast Iron Dutch Oven: What It Does That a Skillet Cannot](/cast-iron-dutch-oven/)
 - [Cast Iron Skillet Recipes: Ten That Work and Why](/cast-iron-skillet-recipes/)
 <!-- interlink:end -->
+

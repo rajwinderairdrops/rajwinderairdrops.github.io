@@ -47,7 +47,9 @@ faq:
     a: "Water stones yes, 5-15 minutes. Diamond plates and oil stones no."
   - q: "How long does a sharpening stone last?"
     a: "A hobbyist's water stone lasts years. A professional's might last one or two."
----A sharpening stone is the least glamorous purchase in a kitchen and the one that outlasts everything else. Buy the right one and you will still be using it in twenty years; buy the wrong one and you will conclude that sharpening does not work.
+---
+
+A sharpening stone is the least glamorous purchase in a kitchen and the one that outlasts everything else. Buy the right one and you will still be using it in twenty years; buy the wrong one and you will conclude that sharpening does not work.
 
 Four decisions matter: type, grit, size, and whether you buy the accessory that keeps it flat.
 
@@ -216,3 +218,4 @@ The most common beginner mistake is owning four stones and mastering none.
 - [Best Whetstone for Beginners: What to Buy First](/best-whetstone-for-beginners/)
 - [Best Honing Rod: Ceramic, Diamond or Steel?](/best-honing-rod/)
 <!-- interlink:end -->
+

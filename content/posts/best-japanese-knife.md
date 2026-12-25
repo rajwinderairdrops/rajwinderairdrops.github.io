@@ -54,7 +54,9 @@ faq:
     a: "Only if you are willing to sharpen carefully. Hard steel holds an edge longer and cuts cleaner, but it is brittle and less tolerant of a honing rod. Most home cooks are better served around 58 to 60 HRC with a stainless cladding."
   - q: "Can I use a honing rod on a Japanese knife?"
     a: "Sparingly, and only a fine ceramic rod with light pressure. A diamond or grooved steel removes too much metal from a thin, hard edge. Many Japanese knife makers recommend a stone instead."
----A Japanese knife is not a single object. The word covers a family of shapes, steels and grinds, and the best one for you depends on how you cut rather than how much you spend.
+---
+
+A Japanese knife is not a single object. The word covers a family of shapes, steels and grinds, and the best one for you depends on how you cut rather than how much you spend.
 
 The best Japanese knife for a first purchase is usually a gyuto of about 20 to 21cm in a stainless-clad steel. It handles everything a chef's knife handles, it is forgiving of a home kitchen, and it does not demand the maintenance a bare carbon blade does.
 
@@ -158,3 +160,4 @@ The knife you learn to sharpen is the knife that stays sharp. That's the whole a
 - [Best Whetstone for Beginners: What to Buy First](/best-whetstone-for-beginners/)
 - [Chef Knife Bag: What to Look For and When You Need One](/chef-knife-bag/)
 <!-- interlink:end -->
+

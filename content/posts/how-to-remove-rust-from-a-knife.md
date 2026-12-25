@@ -50,7 +50,9 @@ faq:
     a: "Yes, for light surface rust. Soak briefly, scrub, then wash and oil immediately. Vinegar is acidic and will start attacking the steel if left too long."
   - q: "Is the dark colour on my carbon steel knife rust?"
     a: "Usually not. A dark grey or blue-black layer is patina, an oxide layer that protects the steel. Rust is orange or red-brown, powdery, and sits on top of the surface."
----Rust on a knife looks worse than it usually is. Most of what people find is a thin surface layer that lifts in five minutes with things already in the kitchen. The exception is pitting, which is a different problem with a different answer.
+---
+
+Rust on a knife looks worse than it usually is. Most of what people find is a thin surface layer that lifts in five minutes with things already in the kitchen. The exception is pitting, which is a different problem with a different answer.
 
 The first job is telling them apart.
 
@@ -164,3 +166,4 @@ Once the rust is gone the edge usually needs attention too, which the [complete 
 - [How to Care for a Carbon Steel Knife (Daily Routine)](/how-to-care-for-a-carbon-steel-knife/)
 - [Broken Knife Tip Repair: Fix a Chipped or Snapped Tip](/knife-tip-repair/)
 <!-- interlink:end -->
+

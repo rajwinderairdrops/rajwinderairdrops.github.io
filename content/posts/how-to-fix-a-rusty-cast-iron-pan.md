@@ -50,7 +50,9 @@ faq:
     a: "Yes, briefly. Vinegar dissolves rust, but it also attacks bare iron, so soak for 30 minutes at most and scrub, rather than leaving it overnight."
   - q: "Why does my pan rust immediately after washing?"
     a: "Because the seasoning has worn thin or the pan was stored damp. Cast iron flash-rusts within minutes of contact with water when bare. Dry it on the stove and add a thin oil film."
----Cast iron rust is usually a drama about nothing. The pan is a solid lump of iron; a bloom of orange on the surface does not mean it is ruined. In most cases you can have it cooking again in under half an hour.
+---
+
+Cast iron rust is usually a drama about nothing. The pan is a solid lump of iron; a bloom of orange on the surface does not mean it is ruined. In most cases you can have it cooking again in under half an hour.
 
 The exception is pitting — rust that has eaten into the metal. That's worth assessing before you spend time on it.
 
@@ -147,3 +149,4 @@ Do this once a year whether or not you see rust. It keeps the exterior from corr
 - [Sticky Cast Iron: Why It Happens and How to Fix It](/sticky-cast-iron-residue/)
 - [Strip and Reseason Cast Iron: Lye or Electrolysis?](/how-to-strip-and-reseason-cast-iron/)
 <!-- interlink:end -->
+

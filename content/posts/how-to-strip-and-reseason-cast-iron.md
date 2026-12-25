@@ -50,7 +50,9 @@ faq:
     a: "It can work, but the extreme heat can warp or crack a pan, and it fills the house with smoke. Lye is gentler on the iron and more predictable."
   - q: "Can I use stainless steel as the anode in electrolysis?"
     a: "No. A stainless anode can release chromium compounds into the bath. Use graphite or plain steel."
----Stripping cast iron means removing the old seasoning down to bare metal, then building a new layer from scratch. It's the nuclear option, and it is the right one less often than the internet suggests.
+---
+
+Stripping cast iron means removing the old seasoning down to bare metal, then building a new layer from scratch. It's the nuclear option, and it is the right one less often than the internet suggests.
 
 This guide covers when stripping is actually warranted, four methods with their real costs, and how to reseason afterwards.
 
@@ -172,3 +174,4 @@ The honest rule: **strip for contamination or failure, cook through everything e
 - [How to Fix a Rusty Cast Iron Pan Without Ruining It](/how-to-fix-a-rusty-cast-iron-pan/)
 - [Does Soap Ruin Cast Iron? What Actually Changed](/does-soap-ruin-cast-iron/)
 <!-- interlink:end -->
+

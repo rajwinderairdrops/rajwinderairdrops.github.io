@@ -47,7 +47,9 @@ faq:
     a: "Iron stores heat and conducts it slowly. Once the pan is hot, turning the flame down does not drop the temperature quickly. Move the pan off the heat instead."
   - q: "Can cast iron go in a hot oven?"
     a: "Yes, the whole pan is oven-safe including the handle. Silicone covers and wooden handles are not."
----Cast iron does not behave like aluminium or non-stick. It absorbs heat slowly, holds a lot of it, and releases it slowly. That's why a steak sears beautifully in it and why scrambled eggs turn grey in the same pan five minutes later.
+---
+
+Cast iron does not behave like aluminium or non-stick. It absorbs heat slowly, holds a lot of it, and releases it slowly. That's why a steak sears beautifully in it and why scrambled eggs turn grey in the same pan five minutes later.
 
 The fix is knowing what temperature you actually want, and understanding that the dial on your hob is not the same thing as the temperature of the pan.
 
@@ -176,3 +178,4 @@ A ridged pan needs its own preheat routine; the [grill pan guide](/how-to-use-a-
 - [How to Cook Steak in Cast Iron (The Only Method You Need)](/how-to-cook-steak-in-cast-iron/)
 - [How to Season Cast Iron in the Oven (Correct Method)](/how-to-season-cast-iron-in-the-oven/)
 <!-- interlink:end -->
+

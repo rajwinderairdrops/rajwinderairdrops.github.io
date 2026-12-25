@@ -40,6 +40,7 @@ def load(path: Path) -> dict:
     meta["_body"] = body
     meta["_path"] = path
     meta["_head"] = text[: end + 4]
+    meta["_raw"] = text
     meta["_slug"] = meta.get("slug") or path.stem
     return meta
 
@@ -105,9 +106,10 @@ def main() -> int:
             continue
         block = build_block(post, posts)
         new_body = f"{body}\n\n{block}\n" if block else f"{body}\n"
-        if new_body.strip() == post["_body"].strip():
+        new_text = f"{post['_head']}\n\n{new_body}\n"
+        if new_text == post["_raw"]:
             continue
-        post["_path"].write_text(f"{post['_head']}{new_body}", encoding="utf-8")
+        post["_path"].write_text(new_text, encoding="utf-8")
         written += 1
 
     if check_only:

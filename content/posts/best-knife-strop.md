@@ -54,7 +54,9 @@ faq:
     a: "After every sharpening session, and whenever the knife starts to drag on tomato skin. Twenty passes per side on a loaded strop restores most of the edge a week of cooking takes away."
   - q: "Can I over-strop?"
     a: "Yes. Too much pressure rounds the apex instead of polishing it, and the knife feels sharp but slides off food. Light pressure, fewer passes, and check with a paper cut."
----A strop is the step most home sharpeners skip, and it is the step that makes the difference between a knife that cuts and a knife that glides.
+---
+
+A strop is the step most home sharpeners skip, and it is the step that makes the difference between a knife that cuts and a knife that glides.
 
 The best knife strop is not the most expensive one. It's the one loaded with the right compound, used at the right angle, with light pressure. Here is how the three common types compare.
 
@@ -163,3 +165,4 @@ When you sharpen on a stone already, the strop is the cheapest improvement avail
 - [Kitchen Knife Sharpener: Which Type Actually Works](/kitchen-knife-sharpener/)
 - [Knife Sharpening Stone: How to Choose Grit, Size and Type](/knife-sharpening-stone/)
 <!-- interlink:end -->
+

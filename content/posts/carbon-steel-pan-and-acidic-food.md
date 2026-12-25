@@ -38,7 +38,9 @@ faq:
     a: "Wash and dry the pan, warm it, then wipe on a very thin coat of oil and heat until it just smokes. Repeat two or three times. The stripped patch will darken again over a week of normal cooking."
   - q: "Does lemon juice damage carbon steel the same way as tomato?"
     a: "Lemon is more acidic than tomato and acts faster. A squeeze over a finished dish in the pan is fine. Leaving lemon wedges sitting in the pan is not."
----Carbon steel and acid have a tense relationship, and most of the advice online swings between "never" and "it's fine". Both are wrong. What matters is how strong the acid is, how long it sits, and how thick the seasoning underneath is.
+---
+
+Carbon steel and acid have a tense relationship, and most of the advice online swings between "never" and "it's fine". Both are wrong. What matters is how strong the acid is, how long it sits, and how thick the seasoning underneath is.
 
 ## What the acid is actually touching
 
@@ -113,3 +115,4 @@ For the seasoning routine itself, see [how to season a carbon steel pan](/how-to
 - [How to Strip a Carbon Steel Pan (And Start Over)](/how-to-strip-a-carbon-steel-pan/)
 - [Carbon Steel Pan for Eggs: Building a Non-Stick Surface](/carbon-steel-pan-for-eggs/)
 <!-- interlink:end -->
+

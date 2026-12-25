@@ -41,7 +41,9 @@ faq:
     a: "Usually not. Moulded handles are bonded to a partial tang at the factory, and once that bond fails the handle is a replacement part. Some makers will re-handle the knife; most will not."
   - q: "How long should epoxy cure before washing the knife?"
     a: "Follow the label, and add time. A 30 minute epoxy reaches handling strength in about half an hour but full strength overnight. Keep the knife out of water for 24 hours."
----A knife handle that moves a millimetre today will move a centimetre under a hard chop. The blade does not care where your fingers are. Fix it before you cook again.
+---
+
+A knife handle that moves a millimetre today will move a centimetre under a hard chop. The blade does not care where your fingers are. Fix it before you cook again.
 
 What the repair looks like depends entirely on how the handle is built. Three constructions cover almost every kitchen knife.
 
@@ -119,3 +121,4 @@ For general upkeep that prevents this, see [knife care instructions](/knife-care
 - [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
 - [Broken Knife Tip Repair: Fix a Chipped or Snapped Tip](/knife-tip-repair/)
 <!-- interlink:end -->
+

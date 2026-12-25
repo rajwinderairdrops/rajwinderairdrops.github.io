@@ -47,7 +47,9 @@ faq:
     a: "Yes, but only for wet food. For vegetables they reduce usable surface and make scraping harder."
   - q: "Should a cutting board have feet?"
     a: "Feet lift it off the counter so the underside dries, but they stop you using both faces and they trap crumbs."
----A cutting board looks like a plain rectangle. The details on it decide whether it lasts twenty years or two, whether your knives stay sharp, and whether it slides while you are chopping.
+---
+
+A cutting board looks like a plain rectangle. The details on it decide whether it lasts twenty years or two, whether your knives stay sharp, and whether it slides while you are chopping.
 
 Here is what each design feature actually does.
 
@@ -205,3 +207,4 @@ A 2.5cm board on a damp towel or non-slip mat stays put. That stability is worth
 - [How to Choose a Cutting Board (That Won't Ruin Your Knife)](/how-to-choose-a-cutting-board/)
 - [Cutting Board Care Kit: Sand, Oil and Wax](/cutting-board-care-kit/)
 <!-- interlink:end -->
+

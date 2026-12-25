@@ -47,7 +47,9 @@ faq:
     a: "Yes, for boneless cuts. It struggles with bones, sinew and precise trimming because the tip is blunt."
   - q: "Why does a santoku have holes in the blade?"
     a: "Granton hollows reduce surface contact so wet slices do not stick. They do not make the knife sharper."
----The santoku is the most misunderstood knife in a home kitchen. People buy it as "a smaller chef's knife" and then wonder why it feels wrong when they try to rock through a bunch of parsley.
+---
+
+The santoku is the most misunderstood knife in a home kitchen. People buy it as "a smaller chef's knife" and then wonder why it feels wrong when they try to rock through a bunch of parsley.
 
 It's not a smaller chef's knife. It's a different tool with a different motion, and once you use it the way it was designed, it is genuinely excellent.
 
@@ -194,3 +196,4 @@ Ignore the marketing names. Three things decide whether a santoku is worth buyin
 - [Knife Safety in the Kitchen: Rules That Actually Help](/knife-safety-in-the-kitchen/)
 - [Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen](/santoku-vs-gyuto/)
 <!-- interlink:end -->
+

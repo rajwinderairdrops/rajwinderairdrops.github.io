@@ -70,7 +70,9 @@ faq:
     a: "A high-smoke-point oil for the sear, then butter added at the end for basting. Butter burns if it is the only fat from the start."
   - q: "How long should steak rest?"
     a: "Five to ten minutes, loosely covered. Resting lets the juices redistribute; cutting early loses them to the board."
----A steak cooked in cast iron at home beats most steaks cooked on a grill, and it is not close. The reason is contact: a heavy pan touches the whole surface of the meat, while a grill touches it in lines.
+---
+
+A steak cooked in cast iron at home beats most steaks cooked on a grill, and it is not close. The reason is contact: a heavy pan touches the whole surface of the meat, while a grill touches it in lines.
 
 Here is the method, and why each step is there.
 
@@ -203,3 +205,4 @@ The same searing logic works on fish: [how to cook fish in cast iron](/how-to-co
 - [How to Cook Fish in Cast Iron Without It Falling Apart](/how-to-cook-fish-in-cast-iron/)
 - [Cast Iron Pizza: A Better Crust Than Most Delivery](/cast-iron-pizza/)
 <!-- interlink:end -->
+

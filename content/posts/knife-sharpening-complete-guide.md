@@ -54,7 +54,9 @@ faq:
     a: "Water stones, yes, usually 5-15 minutes until bubbles stop. Diamond plates and oil stones, no."
   - q: "Can I sharpen a knife with a honing rod?"
     a: "No. A rod realigns a rolled edge. It cannot restore metal that has worn away, and using it as a substitute for sharpening delays the real work."
----This guide covers the whole subject in one place: what a sharp edge actually is, which tools do what, the angles, the technique, the maintenance between sharpenings, and how to diagnose a knife that refuses to cut.
+---
+
+This guide covers the whole subject in one place: what a sharp edge actually is, which tools do what, the angles, the technique, the maintenance between sharpenings, and how to diagnose a knife that refuses to cut.
 
 It's long because the subject is, not because length is a virtue. Sections are self-contained — read the part you need.
 
@@ -362,3 +364,4 @@ Not sure when a knife is due? [How often to sharpen a knife](/how-often-to-sharp
 - [How to Sharpen a Knife Without a Whetstone (What Actually Works)](/how-to-sharpen-a-knife-without-a-whetstone/)
 - [Honing vs Sharpening: Which One Does Your Knife Need?](/honing-rod-vs-whetstone/)
 <!-- interlink:end -->
+

@@ -50,7 +50,9 @@ faq:
     a: "Yes. Heat drives off moisture from the pores, which air drying cannot do."
   - q: "Why does my seasoning keep flaking?"
     a: "Usually too much oil per coat, or a temperature too low to polymerise it fully."
----Cast iron is famously hard to destroy and famously easy to mistreat. The pan survives almost anything, but the seasoning — the black layer that makes it non-stick — is thinner and more fragile than people assume.
+---
+
+Cast iron is famously hard to destroy and famously easy to mistreat. The pan survives almost anything, but the seasoning — the black layer that makes it non-stick — is thinner and more fragile than people assume.
 
 Most seasoning failures are not bad luck. They are one of nine specific habits, and every one of them takes seconds to avoid once you know what it is doing.
 
@@ -201,3 +203,4 @@ The pan is fine. Cast iron is far more forgiving of a bad night than people fear
 - [Does Soap Ruin Cast Iron? What Actually Changed](/does-soap-ruin-cast-iron/)
 - [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
 <!-- interlink:end -->
+

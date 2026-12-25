@@ -47,7 +47,9 @@ faq:
     a: "Only if it is enamelled. Bare cast iron reacts with acid and strips the seasoning. Use stainless or enamel for long tomato cooks."
   - q: "Is a Dutch oven worth it if I have a skillet?"
     a: "Yes, if you braise, bake bread, or deep fry. The lid and the depth do things a skillet cannot."
----A Dutch oven looks like a deep skillet with a lid. It's not. The depth, the heavy lid and the enclosed space change the physics of cooking, which is why the same pot turns up in braises, bread baking and deep frying.
+---
+
+A Dutch oven looks like a deep skillet with a lid. It's not. The depth, the heavy lid and the enclosed space change the physics of cooking, which is why the same pot turns up in braises, bread baking and deep frying.
 
 If you already own a skillet, the question is not "do I need both" but "what does the pot do that the pan cannot".
 
@@ -191,3 +193,4 @@ If you are choosing a pot rather than using one, the [Dutch oven buying guide](/
 - [Cast Iron Skillet with a Lid: When It Changes the Cooking](/cast-iron-skillet-with-lid/)
 - [Dutch Oven Pot Roast: The Cut, the Liquid, the Time](/dutch-oven-pot-roast/)
 <!-- interlink:end -->
+

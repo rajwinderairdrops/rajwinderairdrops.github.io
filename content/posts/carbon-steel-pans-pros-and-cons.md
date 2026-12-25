@@ -47,7 +47,9 @@ faq:
     a: "Yes, easily. It has no protective coating, so it must be dried fully after every wash."
   - q: "How long does carbon steel take to become non-stick?"
     a: "Two to six weeks of regular use for a serviceable season. A fully black, glassy surface takes months."
----Carbon steel is the pan that convinced professional kitchens to stop using cast iron for everything, and it has a set of trade-offs that almost no buying guide states plainly.
+---
+
+Carbon steel is the pan that convinced professional kitchens to stop using cast iron for everything, and it has a set of trade-offs that almost no buying guide states plainly.
 
 Here they are, both sides, without the enthusiast gloss.
 
@@ -194,3 +196,4 @@ If you own one pan, 28cm is the practical size. It sears two steaks, holds a ful
 - [Stainless Steel vs Carbon Steel Pans: Which Should You Buy?](/stainless-steel-vs-carbon-steel-pan/)
 - [Carbon Steel vs Cast Iron: Which Pan Fits Your Cooking?](/carbon-steel-vs-cast-iron/)
 <!-- interlink:end -->
+

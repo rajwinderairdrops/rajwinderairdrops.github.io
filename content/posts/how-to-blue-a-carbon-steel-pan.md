@@ -48,7 +48,9 @@ faq:
     a: "Yes, but the heat is concentrated in a ring and the pan may warp if you rush it. Move the pan every minute and give it time between passes."
   - q: "Does blueing make the pan non-stick?"
     a: "No. Blueing is corrosion protection, not a cooking surface. The non-stick layer comes from seasoning oil on top of it."
----Blueing is the step between a new carbon steel pan and a seasoned one. It's controlled oxidation: the surface turns blue-grey because a thin oxide layer forms, and that layer resists rust far better than bare steel.
+---
+
+Blueing is the step between a new carbon steel pan and a seasoned one. It's controlled oxidation: the surface turns blue-grey because a thin oxide layer forms, and that layer resists rust far better than bare steel.
 
 Learning how to blue a carbon steel pan takes twenty minutes and no special tools beyond a hob and a cloth.
 
@@ -166,3 +168,4 @@ What matters more is the habit afterwards: dry the pan every time, oil it lightl
 - [How to Season a Wok: Carbon Steel, Step by Step](/how-to-season-a-wok/)
 - [How to Strip a Carbon Steel Pan (And Start Over)](/how-to-strip-a-carbon-steel-pan/)
 <!-- interlink:end -->
+

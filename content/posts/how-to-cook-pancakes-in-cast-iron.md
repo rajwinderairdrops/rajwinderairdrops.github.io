@@ -48,7 +48,9 @@ faq:
     a: "Usually yes, a little. Cast iron holds heat but the surface dries between batches. Wipe a thin film of butter or oil with a paper towel every two or three pancakes."
   - q: "Can I use a new cast iron pan for pancakes?"
     a: "Yes, but expect sticking until the seasoning builds. Add a little more fat, keep the heat moderate, and do not move the pancake until the edges look dry."
----Pancakes are a good test of a cast iron pan. They need an even, moderate heat, a surface that releases, and a cook who does not flip too early. Get those right and the pan produces a crisp edge and a flat, even crumb.
+---
+
+Pancakes are a good test of a cast iron pan. They need an even, moderate heat, a surface that releases, and a cook who does not flip too early. Get those right and the pan produces a crisp edge and a flat, even crumb.
 
 Cooking pancakes in cast iron is mostly about temperature. The batter is simple; the pan is where the skill goes.
 
@@ -180,3 +182,4 @@ Stacking them on a plate steams the bottom ones. A rack in the oven keeps the ed
 - [How to Use a Cast Iron Grill Pan Without Burning Food](/how-to-use-a-cast-iron-grill-pan/)
 - [How to Cook Fish in Cast Iron Without It Falling Apart](/how-to-cook-fish-in-cast-iron/)
 <!-- interlink:end -->
+

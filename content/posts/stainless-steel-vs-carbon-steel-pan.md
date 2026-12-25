@@ -47,7 +47,9 @@ faq:
     a: "Stainless steel. Acid strips carbon steel seasoning and can give food a metallic taste. Deglaze a carbon steel pan with wine briefly, but do not simmer a tomato sauce in it."
   - q: "Which pan is more non-stick?"
     a: "A well-seasoned carbon steel pan, by a wide margin. Stainless is not non-stick at all, and food sticks until you learn to heat it properly."
----These two are often lumped together because both are bare metal with no applied coating. In use they are opposites.
+---
+
+These two are often lumped together because both are bare metal with no applied coating. In use they are opposites.
 
 Stainless steel is unreactive, indifferent to acid, and completely non-non-stick. Carbon steel is reactive, needs seasoning, and becomes genuinely non-stick. Choosing between them is really choosing which set of compromises you want.
 
@@ -164,3 +166,4 @@ For how these compare with cast iron, see [carbon steel vs cast iron](/carbon-st
 - [Carbon Steel Pans: Pros and Cons After Living With One](/carbon-steel-pans-pros-and-cons/)
 - [Cast Iron vs Non-Stick: Which Pan Should You Actually Own?](/cast-iron-vs-non-stick-pan/)
 <!-- interlink:end -->
+

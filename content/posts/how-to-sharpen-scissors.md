@@ -47,7 +47,9 @@ faq:
     a: "The blades are not meeting under tension. Either the pivot screw is loose, or one blade has a burr holding them apart."
   - q: "How often should scissors be sharpened?"
     a: "Kitchen shears used daily: every 3-6 months. Fabric scissors: yearly. Paper scissors: rarely."
----Scissors fail in two different ways, and only one of them is fixable by sharpening.
+---
+
+Scissors fail in two different ways, and only one of them is fixable by sharpening.
 
 If the blades do not meet, no amount of sharpening helps. If they meet and still do not cut, the bevel needs work.
 
@@ -182,3 +184,4 @@ The same applies to scalloping shears, buttonhole scissors and any pair with a s
 - [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
 - [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
 <!-- interlink:end -->
+

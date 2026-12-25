@@ -47,7 +47,9 @@ faq:
     a: "Two or three oven cycles is enough to start cooking. Real non-stick performance comes from months of cooking with fat, not from repeating the oven method."
   - q: "Should I use more oil to stop sticking?"
     a: "No. Too much oil creates a gummy layer that makes sticking worse. A thin film plus correct heat is the reliable combination."
----Cast iron can be genuinely non-stick. Not non-stick-coating non-stick, but close enough that eggs slide and fish releases in one piece.
+---
+
+Cast iron can be genuinely non-stick. Not non-stick-coating non-stick, but close enough that eggs slide and fish releases in one piece.
 
 The problem is that people chase this through seasoning alone, and seasoning is only half of it. The other half is temperature, and it is the half that most people get wrong.
 
@@ -152,3 +154,4 @@ A pan bought second-hand, stripped, or rusted is a different matter — that one
 - [Does Soap Ruin Cast Iron? What Actually Changed](/does-soap-ruin-cast-iron/)
 - [Cast Iron Pizza: A Better Crust Than Most Delivery](/cast-iron-pizza/)
 <!-- interlink:end -->
+
