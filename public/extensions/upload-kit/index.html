@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>AIThinking upload kit — copy each field</title>
+<meta name="description" content="Every Partner Center field for the AIThinking v1.0.6 upload, in order, with a copy button on each block.">
+<link rel="canonical" href="https://rajwinderairdrops.github.io/extensions/upload-kit/">
+<style>
+:root{--bg:#12100e;--card:#1c1916;--line:#2e2924;--ink:#f0eee9;--dim:#a39c92;--amber:#e2a04a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:820px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:1.7rem;line-height:1.2;margin:0 0 6px}
+.sub{color:var(--dim);margin:0 0 28px}
+h2{font-size:1.15rem;margin:38px 0 6px;padding-top:22px;border-top:1px solid var(--line)}
+h2 span{display:inline-block;background:var(--amber);color:#1a1510;font-weight:700;border-radius:6px;padding:1px 9px;margin-right:10px;font-size:.95rem}
+p.note{color:var(--dim);margin:4px 0 12px}
+.field{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:14px 0;overflow:hidden}
+.field header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.field header b{font-size:.92rem;letter-spacing:.02em;color:var(--amber);text-transform:uppercase}
+button{background:#2a241e;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+button:hover{border-color:var(--amber)}
+pre{margin:0;padding:14px;white-space:pre-wrap;word-wrap:break-word;font:14px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;color:#e8e4dd}
+a{color:var(--amber)}
+.tag{display:inline-block;font-size:.78rem;color:var(--dim);border:1px solid var(--line);border-radius:20px;padding:2px 10px;margin:0 6px 6px 0}
+.ok{color:#8fd68f}
+</style>
+</head>
+<body>
+<main>
+<h1>AIThinking — upload kit</h1>
+<p class="sub">Partner Center kholo, neeche diye order me fields bharo. Har box ke corner me <b>Copy</b> button hai.</p>
+
+<h2><span>1</span>Package upload</h2>
+<p class="note">Partner Center → AIThinking → Packages → Upload new package</p>
+<div class="field"><header><b>File</b></header><pre>aithinking-v1.0.6.zip</pre></div>
+
+<h2><span>2</span>Properties</h2>
+<div class="field"><header><b>Display name</b><button data-c="AIThinking">Copy</button></header><pre>AIThinking</pre></div>
+<div class="field"><header><b>Category</b><button data-c="Productivity">Copy</button></header><pre>Productivity</pre></div>
+<div class="field"><header><b>Privacy policy URL</b><button data-c="https://rajwinderairdrops.github.io/privacy/">Copy</button></header><pre>https://rajwinderairdrops.github.io/privacy/</pre></div>
+<div class="field"><header><b>Support / website URL</b><button data-c="https://rajwinderairdrops.github.io/aithinking-extension/">Copy</button></header><pre>https://rajwinderairdrops.github.io/aithinking-extension/</pre></div>
+<div class="field"><header><b>Support email</b><button data-c="tlatest58@gmail.com">Copy</button></header><pre>tlatest58@gmail.com</pre></div>
+
+<h2><span>3</span>Store listing</h2>
+<div class="field"><header><b>Short description</b><button data-c="Free ChatGPT helper: prompt library, scratch pad and session timer in one card. No account, no tracking.">Copy</button></header><pre>Free ChatGPT helper: prompt library, scratch pad and session timer in one card. No account, no tracking.</pre></div>
+
+<div class="field"><header><b>Full description</b><button id="cFull">Copy</button></header><pre id="full">AIThinking adds one small card beside ChatGPT, Claude, Gemini and the other AI chats: a prompt library, a scratch pad that survives a page reload, a session timer, and one-click copy of the last answer as clean text.
+
+WHY A CARD AND NOT A SIDEBAR
+A sidebar permanently steals width from the conversation. This card costs nothing when closed, which is most of the time.
+
+WHAT IT NEVER DOES
+- Does not send your prompts or answers to any server.
+- Does not ask for an email, phone number or payment.
+- Does not inject ads into the page or open pop-ups.
+- Does not read other tabs. Permission is limited to the AI chat sites listed.
+- Does not run in the background when the card is closed.
+
+FREE, WITH ONE BANNER
+A single sponsored banner sits inside the card, in an isolated frame that cannot read the page. That is what keeps the extension free.
+
+REMOVE THE BANNER
+AIThinking Pro is a one-time $3 purchase that removes the banner permanently. The free version keeps every feature; Pro only removes the ad.
+
+PRIVACY
+Notes stay in your browser. Nothing is uploaded. Full policy:
+https://rajwinderairdrops.github.io/privacy/
+
+SUPPORT
+tlatest58@gmail.com
+
+Version 1.0.6</pre></div>
+
+<div class="field"><header><b>Store logo</b></header><pre>aithinking-store-logo-300x300.png   (300 x 300)</pre></div>
+<div class="field"><header><b>Screenshots</b></header><pre>aithinking-screenshot-1280x800.png   (1280 x 800)  [main]
+aithinking-screenshot-640x400.png    (640 x 400)   [optional 2nd]</pre></div>
+<div class="field"><header><b>Small promotional tile</b></header><pre>aithinking-promo-440x280.png   (440 x 280)</pre></div>
+
+<h2><span>4</span>Permissions justification</h2>
+<div class="field"><header><b>Why each permission</b><button id="cPerm">Copy</button></header><pre id="perm">storage — saves your scratch pad notes and the card position in your own browser.
+sidePanel — draws the card beside the chat page.
+tabs — switches the card on when a supported AI chat tab is active.
+alarms — runs the session timer.
+host permissions — only the AI chat sites the card works on. No broad browsing access.</pre></div>
+
+<h2><span>5</span>Notes for certification</h2>
+<div class="field"><header><b>Reviewer notes</b><button id="cNotes">Copy</button></header><pre id="notes">AIThinking adds a small panel beside supported AI chat sites.
+
+Data: notes are stored locally with chrome.storage. No page content, prompt or answer leaves the browser.
+
+Ads: one sponsored banner is rendered inside a sandboxed iframe that cannot read the host page. Users can hide all ads instantly from the card, or remove them permanently with an optional $3 upgrade sold outside the store.
+
+Permissions: storage for the notes, sidePanel to draw the card, tabs to detect the active supported site, alarms for the timer, and host permissions limited to the listed AI chat domains.
+
+Testing: open any supported AI chat, click the AIThinking toolbar icon, type a note in the scratch pad, reload the page — the note persists.</pre></div>
+
+<h2><span>6</span>Pricing and availability</h2>
+<div class="field"><header><b>Pricing</b><button data-c="Free">Copy</button></header><pre>Free
+(The $3 Pro upgrade is sold on Gumroad, not through the store.)</pre></div>
+<div class="field"><header><b>Markets</b><button data-c="All markets">Copy</button></header><pre>All markets</pre></div>
+<div class="field"><header><b>Visibility</b><button data-c="Public">Copy</button></header><pre>Public</pre></div>
+
+<h2><span>7</span>Submit</h2>
+<p class="note">Sab bharne ke baad <b>Submit for review</b>. Review 1–7 din.</p>
+<p><span class="tag">Package ready</span><span class="tag">Text ready</span><span class="tag">Images ready</span><span class="tag ok">Bas paste karo</span></p>
+<p class="note">Assets download: <a href="/downloads/ext-upload-kit.txt">plain text version</a></p>
+</main>
+<script>
+const grab = (el) => el.innerText;
+document.querySelectorAll('button[data-c]').forEach(b => b.onclick = () => {
+  navigator.clipboard.writeText(b.dataset.c).then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1200); });
+});
+[['cFull','full'],['cPerm','perm'],['cNotes','notes']].forEach(([btn, id]) => {
+  const b = document.getElementById(btn);
+  b.onclick = () => navigator.clipboard.writeText(grab(document.getElementById(id)))
+    .then(() => { b.textContent = 'Copied'; setTimeout(() => b.textContent = 'Copy', 1200); });
+});
+</script>
+</body>
+</html>

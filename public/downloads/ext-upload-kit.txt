@@ -1,0 +1,82 @@
+AITHINKING v1.0.6 - PARTNER CENTER UPLOAD KIT
+Fill the fields in this order. Every block below is ready to paste.
+================================================================
+
+1. PACKAGE
+   Partner Center -> AIThinking -> Packages -> Upload new package
+   File: aithinking-v1.0.6.zip
+
+2. PROPERTIES
+   Display name ......... AIThinking
+   Category ............. Productivity
+   Privacy policy URL ... https://rajwinderairdrops.github.io/privacy/
+   Support URL .......... https://rajwinderairdrops.github.io/aithinking-extension/
+   Support email ........ tlatest58@gmail.com
+
+3. STORE LISTING
+   Short description (132 char max):
+   Free ChatGPT helper: prompt library, scratch pad and session timer in one card. No account, no tracking.
+
+   Full description:
+   --------------------------------------------------------------
+   AIThinking adds one small card beside ChatGPT, Claude, Gemini and the other AI chats: a prompt library, a scratch pad that survives a page reload, a session timer, and one-click copy of the last answer as clean text.
+
+   WHY A CARD AND NOT A SIDEBAR
+   A sidebar permanently steals width from the conversation. This card costs nothing when closed, which is most of the time.
+
+   WHAT IT NEVER DOES
+   - Does not send your prompts or answers to any server.
+   - Does not ask for an email, phone number or payment.
+   - Does not inject ads into the page or open pop-ups.
+   - Does not read other tabs. Permission is limited to the AI chat sites listed.
+   - Does not run in the background when the card is closed.
+
+   FREE, WITH ONE BANNER
+   A single sponsored banner sits inside the card, in an isolated frame that cannot read the page. That is what keeps the extension free.
+
+   REMOVE THE BANNER
+   AIThinking Pro is a one-time $3 purchase that removes the banner permanently. The free version keeps every feature; Pro only removes the ad.
+
+   PRIVACY
+   Notes stay in your browser. Nothing is uploaded. Full policy: https://rajwinderairdrops.github.io/privacy/
+
+   SUPPORT
+   tlatest58@gmail.com
+
+   Version 1.0.6
+   --------------------------------------------------------------
+
+   Store logo ....... aithinking-store-logo-300x300.png   (300x300)
+   Screenshot 1 ..... aithinking-screenshot-1280x800.png   (1280x800)
+   Screenshot 2 ..... aithinking-screenshot-640x400.png    (640x400, optional)
+   Promo tile ....... aithinking-promo-440x280.png         (440x280, optional)
+
+4. PERMISSIONS JUSTIFICATION
+   --------------------------------------------------------------
+   storage - saves your scratch pad notes and the card position in your own browser.
+   sidePanel - draws the card beside the chat page.
+   tabs - switches the card on when a supported AI chat tab is active.
+   alarms - runs the session timer.
+   host permissions - only the AI chat sites the card works on. No broad browsing access.
+   --------------------------------------------------------------
+
+5. NOTES FOR CERTIFICATION (paste whole block)
+   --------------------------------------------------------------
+   AIThinking adds a small panel beside supported AI chat sites.
+
+   Data: notes are stored locally with chrome.storage. No page content, prompt or answer leaves the browser.
+
+   Ads: one sponsored banner is rendered inside a sandboxed iframe that cannot read the host page. Users can hide all ads instantly from the card, or remove them permanently with an optional $3 upgrade sold outside the store.
+
+   Permissions: storage for the notes, sidePanel to draw the card, tabs to detect the active supported site, alarms for the timer, and host permissions limited to the listed AI chat domains.
+
+   Testing: open any supported AI chat, click the AIThinking toolbar icon, type a note in the scratch pad, reload the page - the note persists.
+   --------------------------------------------------------------
+
+6. PRICING AND AVAILABILITY
+   Pricing ..... Free  (the $3 Pro upgrade is sold on Gumroad, not the store)
+   Markets ..... All markets
+   Visibility .. Public
+
+7. SUBMIT
+   Click "Submit for review". Typical review time: 1 to 7 days.
