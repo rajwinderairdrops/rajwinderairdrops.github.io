@@ -54,9 +54,7 @@ faq:
     a: "Almost always too much oil, or heat that was too low to fully polymerise it. Strip the sticky patch with hot water and a scrubber, then redo it with a thinner coat at a higher temperature."
   - q: "Do I need to blue the pan first?"
     a: "Not for a skillet. Bluing is traditional for woks and helps prevent rust, but it is an optional step rather than a requirement."
----
-
-A new carbon steel pan is a piece of raw iron alloy with a protective factory film on it. It will rust if you look at it wrong, and eggs will weld themselves to it. Seasoning is what turns it into a pan you can actually cook on.
+---A new carbon steel pan is a piece of raw iron alloy with a protective factory film on it. It will rust if you look at it wrong, and eggs will weld themselves to it. Seasoning is what turns it into a pan you can actually cook on.
 
 The process is simple, but it fails in predictable ways. Here is the full method, then the four mistakes that cause almost every problem.
 
@@ -170,3 +168,11 @@ The same method works on a wok, with a few differences in [best carbon steel wok
 If yours has gone black unevenly, [why is my carbon steel pan black](/why-is-my-carbon-steel-pan-black/) explains what the colour means.
 
 Blueing before seasoning gives a head start; [how to blue a carbon steel pan](/how-to-blue-a-carbon-steel-pan/) covers it.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Clean a Carbon Steel Pan Without Stripping the Seasoning](/how-to-clean-a-carbon-steel-pan/)
+- [Why Is My Carbon Steel Pan Black? Three Different Things](/why-is-my-carbon-steel-pan-black/)
+- [How to Season a Wok: Carbon Steel, Step by Step](/how-to-season-a-wok/)
+<!-- interlink:end -->

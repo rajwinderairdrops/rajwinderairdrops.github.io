@@ -51,9 +51,7 @@ faq:
     a: "Hot water, a bamboo brush and a chainmail scrubber for stuck patches. Dry it on the hob, then wipe a thin film of oil across the surface while it is still warm."
   - q: "Will a 32cm lid fit my wok?"
     a: "Measure the inner diameter at the rim, not the widest point. A lid slightly smaller than the rim sits inside and seals; one the same size rests on top and lets steam escape."
----
-
-A wok is a cheap pan with an expensive habit: it only works when the tools around it fit. A lid that does not seal, a spatula that cannot reach the curve, and a brush that leaves sauce in the corner will each make the wok feel worse than it is.
+---A wok is a cheap pan with an expensive habit: it only works when the tools around it fit. A lid that does not seal, a spatula that cannot reach the curve, and a brush that leaves sauce in the corner will each make the wok feel worse than it is.
 
 The carbon steel wok accessories worth buying are the ones that match the shape. Here is the short list, and the reasoning behind each.
 
@@ -147,3 +145,11 @@ The three essential accessories cost less than a takeaway for two. Buy them with
 A wok with the wrong tools is a pan you stop using. That's the whole argument for spending a little on the things that touch it.
 
 *Related reading: [How to Choose a Carbon Steel Pan: A Buying Framework](/best-carbon-steel-pan/) - Thickness, handle fixing, pre-seasoning and size compared, as a specification framework rather than a list of invented test scores.*
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Best Carbon Steel Wok: Shape, Gauge and the Handle That Matters](/best-carbon-steel-wok/)
+- [Cast Iron Skillet Accessories: What Earns Counter Space](/cast-iron-skillet-accessories/)
+- [Stainless Steel vs Carbon Steel Pans: Which Should You Buy?](/stainless-steel-vs-carbon-steel-pan/)
+<!-- interlink:end -->

@@ -48,9 +48,7 @@ faq:
     a: "Firm fillets with skin: salmon, sea bass, bream, mackerel. Delicate fish such as sole or hake are harder and better suited to a non-stick or carbon steel pan until your technique is reliable."
   - q: "Can I cook fish in a new cast iron pan?"
     a: "You can, but expect sticking. Use more fat, keep the heat moderate, and start with oily fish such as salmon, which releases more easily than lean white fish."
----
-
-Fish is the hardest test of a cast iron pan and the clearest proof when the pan is right. A fillet that sticks is a pan that is not hot enough or a skin that is wet.
+---Fish is the hardest test of a cast iron pan and the clearest proof when the pan is right. A fillet that sticks is a pan that is not hot enough or a skin that is wet.
 
 Cooking fish in cast iron rewards three things: a dry surface, a hot pan, and the discipline not to touch it.
 
@@ -176,3 +174,11 @@ Fillets with the skin on are easier than skinless: the skin protects the flesh a
 Let the pan cool, then wipe it out with a cloth and hot water. Fish leaves little residue if the pan was hot enough.
 
 If the pan smells of fish, rub it with a cut lemon and rinse. Dry it on the hob, then wipe a drop of oil over the surface.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Cast Iron Temperature Guide: What Heat for What Food](/cast-iron-temperature-guide/)
+- [How to Cook Steak in Cast Iron (The Only Method You Need)](/how-to-cook-steak-in-cast-iron/)
+- [How to Cook Bacon in Cast Iron Without a Mess](/how-to-cook-bacon-in-cast-iron/)
+<!-- interlink:end -->

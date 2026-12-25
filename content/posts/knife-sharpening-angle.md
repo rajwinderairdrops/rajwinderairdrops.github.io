@@ -50,9 +50,7 @@ faq:
     a: "Most manufacturers quote the angle per side. A '20-degree edge' usually means 20° on each side, 40° included. Always check which convention a number uses before comparing it."
   - q: "Can I sharpen a 15-degree knife at 20 degrees?"
     a: "You can, but you will be grinding a new bevel. That removes more metal and takes longer. Pick one angle for a knife and stay with it."
----
-
-Short answer: **most Western kitchen knives are sharpened at 15–20° per side, and most Japanese knives at 10–15° per side.** If you want one number to start with, use 15° per side for a European chef's knife and 12–15° per side for a Japanese one.
+---Short answer: **most Western kitchen knives are sharpened at 15–20° per side, and most Japanese knives at 10–15° per side.** If you want one number to start with, use 15° per side for a European chef's knife and 12–15° per side for a Japanese one.
 
 But the number matters less than two things almost nobody mentions: whether the number is per side or inclusive, and whether you can hold it consistently. A wobbly 15° produces a worse edge than a steady 20°.
 
@@ -161,3 +159,11 @@ If you are choosing tools, read [whetstone vs honing rod vs pull-through](/whets
 The short version: pick an angle your steel can hold, hold it steadily, and stop changing your mind.
 
 This page covers one variable. The [complete sharpening guide](/knife-sharpening-complete-guide/) puts angle alongside grit, technique and maintenance.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Whetstone vs Honing Rod vs Pull-Through: What Each Does](/whetstone-vs-honing-rod-vs-pull-through/)
+- [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
+- [Honing vs Sharpening: Which One Does Your Knife Need?](/honing-rod-vs-whetstone/)
+<!-- interlink:end -->

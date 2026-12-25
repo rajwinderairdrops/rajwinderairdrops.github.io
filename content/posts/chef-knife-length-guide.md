@@ -48,9 +48,7 @@ faq:
     a: "15 to 18cm, with a handle that fits the hand without a gap. A short blade with a bulky handle is harder to control than a longer blade with a slim one."
   - q: "Does blade length affect cutting technique?"
     a: "Yes. A short knife encourages chopping with the tip; a long one encourages a rocking or slicing motion. Both work, but slicing keeps an edge longer."
----
-
-Chef knife length is the specification people under-think and then notice every day. Too short and you cannot cut through an onion in one stroke. Too long and the knife feels unwieldy on a small board.
+---Chef knife length is the specification people under-think and then notice every day. Too short and you cannot cut through an onion in one stroke. Too long and the knife feels unwieldy on a small board.
 
 Choosing a chef knife length comes down to four things: your board, your hand, your cooking and your counter space.
 
@@ -172,3 +170,11 @@ When you are choosing between two lengths, take the shorter one. A knife you con
 Most cooks who start with a 20cm blade eventually try a 24cm one and decide the extra reach is worth the extra weight. Very few go back to a 15cm blade as their main knife.
 
 Buy the knife that fits the kitchen you have now, not the one you plan to build.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Bread Knife vs Chef Knife: When Each One Wins](/bread-knife-vs-chef-knife/)
+- [Are Damascus Knives Worth It? What the Pattern Means](/are-damascus-knives-worth-it/)
+- [Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen](/santoku-vs-gyuto/)
+<!-- interlink:end -->

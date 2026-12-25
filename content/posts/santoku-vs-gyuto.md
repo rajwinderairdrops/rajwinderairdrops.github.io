@@ -47,9 +47,7 @@ faq:
     a: "For most home cooks, yes. It struggles with rocking through herbs and with precise tip work."
   - q: "Which is easier to sharpen?"
     a: "The santoku, because the flatter edge is easier to hold at a constant angle."
----
-
-Walk into any knife shop and you will be shown two knives: a santoku and a gyuto. Both are described as "the Japanese chef's knife", both cost roughly the same, and both will cut an onion.
+---Walk into any knife shop and you will be shown two knives: a santoku and a gyuto. Both are described as "the Japanese chef's knife", both cost roughly the same, and both will cut an onion.
 
 The difference is in the blade profile, and it decides how you cut rather than what you cut.
 
@@ -193,3 +191,11 @@ At the entry level you get hard steel, a thin grind, and a plain handle. At the 
 The practical jump is between entry and middle. The jump from middle to top is mostly aesthetics — real, but not something that changes how the knife cuts.
 
 Spend the difference on a good board and a stone instead. Those improve results more than a more expensive blade does.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Santoku vs Nakiri: The Vegetable Knife Question](/santoku-vs-nakiri/)
+- [Japanese vs Western Knives: Which Suits Your Cooking?](/japanese-vs-western-knives/)
+- [Santoku vs Chef's Knife: Which One Belongs in Your Kitchen](/santoku-vs-chef-knife/)
+<!-- interlink:end -->

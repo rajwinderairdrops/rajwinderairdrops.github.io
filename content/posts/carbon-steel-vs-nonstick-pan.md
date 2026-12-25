@@ -45,9 +45,7 @@ faq:
     a: "A coated pan typically lasts one to three years before the surface degrades. A carbon steel pan has no coating to fail and lasts decades if it is dried after washing."
   - q: "Which is better for high heat?"
     a: "Carbon steel, without question. Coated pans are usually rated to about 260°C (500°F) and release fumes above that. Carbon steel takes searing heat and can go under a grill."
----
-
-The choice between carbon steel and non-stick is not really about cooking. It's about what you are willing to trade: convenience now, or a pan that gets better with use.
+---The choice between carbon steel and non-stick is not really about cooking. It's about what you are willing to trade: convenience now, or a pan that gets better with use.
 
 Comparing carbon steel vs non stick honestly means accepting that each wins on different days.
 
@@ -162,3 +160,11 @@ There is a middle path: a stainless pan with a well-seasoned surface, or a ceram
 Neither changes the trade-off. Stainless sticks unless you learn heat control; ceramic coatings still degrade, just at a different temperature.
 
 The honest summary is that a coated pan is a consumable and a carbon steel pan is a tool. Buy the consumable if you want convenience; buy the tool if you want to keep it.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Carbon Steel Pans: Pros and Cons After Living With One](/carbon-steel-pans-pros-and-cons/)
+- [Carbon Steel on Induction: What Works and What Warps](/carbon-steel-on-induction/)
+- [Carbon Steel vs Cast Iron: Which Pan Fits Your Cooking?](/carbon-steel-vs-cast-iron/)
+<!-- interlink:end -->

@@ -47,9 +47,7 @@ faq:
     a: "Bamboo is harder and more silica-rich than maple, so it dulls an edge faster. It is fine as a serving board, less ideal for daily chopping."
   - q: "How often should I oil a wooden board?"
     a: "Monthly for a board in daily use, or whenever water stops beading on the surface."
----
-
-A cutting board is the surface your knife spends its life against. It decides, more than any honing routine, how long an edge lasts.
+---A cutting board is the surface your knife spends its life against. It decides, more than any honing routine, how long an edge lasts.
 
 The right board is soft enough to give under the blade, stable enough not to slide, and easy enough to clean that you actually clean it.
 
@@ -180,3 +178,11 @@ Check for cracks at the joints. Glue lines that are opening now will open furthe
 Run a fingernail across the surface. A board finished with a heavy varnish feels slick; one finished with oil feels like wood. Oil is the better finish because it can be renewed.
 
 A good board still needs feeding: the [cutting board care kit](/cutting-board-care-kit/) covers oil, wax and sanding.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Choose a Cutting Board (That Won't Ruin Your Knife)](/how-to-choose-a-cutting-board/)
+- [Cutting Board Designs: What Each Shape and Detail Is For](/cutting-board-designs/)
+- [Cutting Board Care Kit: Sand, Oil and Wax](/cutting-board-care-kit/)
+<!-- interlink:end -->

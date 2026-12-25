@@ -48,9 +48,7 @@ faq:
     a: "Mostly no. A smooth steel realigns an edge that has rolled. A ceramic or diamond rod removes a little metal, so it sharpens slowly. Neither replaces a stone for a worn edge."
   - q: "How long does sharpening take?"
     a: "Ten to fifteen minutes with a 1000-grit stone for maintenance, longer if the edge needs repair. A knife kept honed needs less time on the stone."
----
-
-Sharpening is maintenance, and like any maintenance it should follow the tool's condition rather than a schedule on a wall. A knife used daily on a wooden board needs the stone far more often than one used twice a week on plastic.
+---Sharpening is maintenance, and like any maintenance it should follow the tool's condition rather than a schedule on a wall. A knife used daily on a wooden board needs the stone far more often than one used twice a week on plastic.
 
 Knowing how often to sharpen a knife means knowing the four signs that an edge is worn rather than misaligned.
 
@@ -173,3 +171,11 @@ A shrinking interval means something else changed: a new glass board, a knife be
 Cooking gets faster. Onions cut in one stroke, herbs stay green, tomatoes do not bruise.
 
 It also gets safer, for the reason every chef repeats: a sharp blade goes where you aim it.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
+- [How to Carve a Chicken So Every Plate Gets Moist Meat](/how-to-carve-a-chicken/)
+- [How to Sharpen Scissors at Home (Kitchen Shears Too)](/how-to-sharpen-scissors/)
+<!-- interlink:end -->

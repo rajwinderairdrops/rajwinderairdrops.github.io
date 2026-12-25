@@ -45,9 +45,7 @@ faq:
     a: "No. Step back, keep your hands away, and let it fall. A dropped knife causes less damage than a caught one, and never try to grab it mid-air."
   - q: "What do I do if I cut myself?"
     a: "Wash the cut, apply pressure with a clean cloth for five minutes, and elevate. Seek medical help for deep cuts, cuts that will not stop bleeding, or anything involving numbness or a tendon."
----
-
-Knife safety is not about being careful. It's about habits that make care unnecessary: a grip that keeps fingers out of the blade's path, a board that does not move, and a rule about where the knife goes when you put it down.
+---Knife safety is not about being careful. It's about habits that make care unnecessary: a grip that keeps fingers out of the blade's path, a board that does not move, and a rule about where the knife goes when you put it down.
 
 Most kitchen cuts happen in three ways: a dull knife slipping, a hand in the wrong place, and a knife left somewhere unexpected.
 
@@ -161,3 +159,11 @@ Teach the claw grip and the walk-away rule before anything else. A cook who neve
 Many people are nervous with knives, and nervousness produces the tense grip that causes accidents.
 
 The fix is competence: a sharp knife, a still board, a claw grip and a deliberate pace. Confidence comes from the habits, not from being told to relax.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Knife Skills for Beginners: The Five Cuts That Matter](/knife-skills-for-beginners/)
+- [How Often Should You Sharpen a Knife? Signs It Is Due](/how-often-to-sharpen-a-knife/)
+- [How to Carve a Chicken So Every Plate Gets Moist Meat](/how-to-carve-a-chicken/)
+<!-- interlink:end -->

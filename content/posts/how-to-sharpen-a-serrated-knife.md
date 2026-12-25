@@ -47,9 +47,7 @@ faq:
     a: "Rarely. Serrated edges see less board contact because the points protect the scallops. Once or twice a year for home use is plenty."
   - q: "Why does my bread knife tear instead of slice?"
     a: "The scallops have dulled. Sharpen the flat side of the blade, not the teeth, and the points will cut again."
----
-
-Serrated knives are the most neglected knives in most kitchens, and the most commonly ruined by well-meaning sharpening.
+---Serrated knives are the most neglected knives in most kitchens, and the most commonly ruined by well-meaning sharpening.
 
 The good news: they are also the easiest to sharpen, once you know the one rule.
 
@@ -170,3 +168,11 @@ They are also cheap to replace, and a replacement with deep scallops will outper
 Serrated edges are one chapter of a larger subject, and the [complete sharpening guide](/knife-sharpening-complete-guide/) covers straight edges, grinds and angles.
 
 Choosing between blade types? [Bread knife versus chef knife](/bread-knife-vs-chef-knife/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Sharpen a Knife Without a Whetstone (What Actually Works)](/how-to-sharpen-a-knife-without-a-whetstone/)
+- [Knife Sharpening: The Complete Guide](/knife-sharpening-complete-guide/)
+- [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
+<!-- interlink:end -->

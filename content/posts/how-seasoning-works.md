@@ -52,9 +52,7 @@ faq:
     a: "The polymer degrades with overheating, is stripped by acid or long soaking, or is worn away by abrasion. It can always be rebuilt."
   - q: "Does seasoning contain the oil I cooked with?"
     a: "Yes, partly. Every time you cook with fat at high heat, some of it polymerises onto the existing layer, which is why a well-used pan improves over years."
----
-
-Seasoning is a plastic. Not a metaphor for one — an actual cross-linked polymer, formed when cooking oil oxidises and bonds to itself and to the iron beneath.
+---Seasoning is a plastic. Not a metaphor for one — an actual cross-linked polymer, formed when cooking oil oxidises and bonds to itself and to the iron beneath.
 
 Understanding the chemistry explains nearly every rule you have heard about cast iron and carbon steel, including why the rules seem contradictory.
 
@@ -175,3 +173,11 @@ The safety questions that do arise are about the iron underneath, not the season
 One practical point: a pan with flaking seasoning can shed flakes into food. Those flakes are not toxic, but they are unpleasant. Flaking means the layer has failed and needs repair, not that the pan is dangerous.
 
 *Related reading: [How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)](/how-to-clean-a-cast-iron-skillet/) - The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.*
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Does Soap Ruin Cast Iron? What Actually Changed](/does-soap-ruin-cast-iron/)
+- [How to Make a Cast Iron Pan Non-Stick (For Real, Not by Magic)](/how-to-make-a-cast-iron-pan-non-stick/)
+- [How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)](/how-to-clean-a-cast-iron-skillet/)
+<!-- interlink:end -->

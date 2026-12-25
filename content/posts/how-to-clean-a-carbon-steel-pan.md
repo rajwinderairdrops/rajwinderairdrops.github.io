@@ -50,9 +50,7 @@ faq:
     a: "No. The long hot wet cycle strips seasoning and leaves bare iron, which rusts immediately. Hand wash only."
   - q: "How do I remove burnt food without scrubbing off the seasoning?"
     a: "Simmer a centimetre of water in the pan for a minute, then scrape with a wooden spatula. The steam and heat lift the residue without abrasive damage."
----
-
-Cleaning carbon steel is faster than cleaning a non-stick pan, and the rules are simpler than the internet makes them sound: **hot water, a {{gear:cast iron scrub brush stiff|stiff brush}}, dry it on the stove, wipe on a film of oil.**
+---Cleaning carbon steel is faster than cleaning a non-stick pan, and the rules are simpler than the internet makes them sound: **hot water, a {{gear:cast iron scrub brush stiff|stiff brush}}, dry it on the stove, wipe on a film of oil.**
 
 The one thing that genuinely damages seasoning is not soap. It's water sitting on the pan for a long time.
 
@@ -172,3 +170,11 @@ Carbon steel holds fish smell in the seasoning more than cast iron does. Wash wi
 ## The weekly check
 
 Once a week, run a fingernail across the cooking surface. Smooth and hard is fine. Rough or sticky means residue, which needs a scrub rather than more oil.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Season a Carbon Steel Pan (Oven and Stovetop Methods)](/how-to-season-a-carbon-steel-pan/)
+- [Why Is My Carbon Steel Pan Black? Three Different Things](/why-is-my-carbon-steel-pan-black/)
+- [Acidic Food in a Carbon Steel Pan: What It Really Does to the Seasoning](/carbon-steel-pan-and-acidic-food/)
+<!-- interlink:end -->

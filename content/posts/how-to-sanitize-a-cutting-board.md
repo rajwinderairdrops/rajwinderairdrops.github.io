@@ -55,9 +55,7 @@ faq:
     a: "Yes. Three per cent hydrogen peroxide, the pharmacy strength, is effective against bacteria and leaves no chlorine taste. Spray, wait a minute, then rinse and dry. It darkens some woods if left wet, so use it sparingly on wood."
   - q: "Can I disinfect a cutting board with vinegar?"
     a: "Vinegar reduces bacteria but does not meet the standard for a sanitiser on its own. It is a reasonable regular wipe for wood, which bleach damages, but after raw meat use a proper sanitiser."
----
-
-The cutting board is the most contaminated object in most kitchens, and it is the one people clean least carefully. Sponges get replaced, counters get wiped, and the board gets a quick rinse and put away wet.
+---The cutting board is the most contaminated object in most kitchens, and it is the one people clean least carefully. Sponges get replaced, counters get wiped, and the board gets a quick rinse and put away wet.
 
 That rinse does almost nothing. What follows is what actually works, by material, and why some common advice makes things worse.
 
@@ -241,3 +239,11 @@ The stakes change. Use separate boards, wash at the highest safe temperature, an
 Wood is still fine for vegetables and bread. It's raw meat where the extra caution is worth it.
 
 For the marks that are cosmetic rather than dirty, [how to remove stains from a cutting board](/how-to-remove-stains-from-a-cutting-board/).
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Get Smells Out of a Cutting Board (Garlic, Fish, Onion)](/how-to-remove-smell-from-a-cutting-board/)
+- [How to Remove Stains from a Cutting Board](/how-to-remove-stains-from-a-cutting-board/)
+- [A Cracked Wooden Cutting Board: When Glue Works and When It Does Not](/how-to-repair-a-cracked-cutting-board/)
+<!-- interlink:end -->

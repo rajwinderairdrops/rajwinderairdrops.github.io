@@ -50,9 +50,7 @@ faq:
     a: "With daily use and proper technique, two to four weeks. With the oven seasoning method done several times first, it can be usable for eggs on day one."
   - q: "Should I use butter or oil for eggs in carbon steel?"
     a: "Either, but butter browns and can burn. A neutral high-smoke-point oil for the base layer, with butter added at the end for flavour, gives the most control."
----
-
-Eggs are the honest test of a carbon steel pan. They are protein-rich, they set at low temperature, and they will find and bond to any bare spot in a seasoning layer.
+---Eggs are the honest test of a carbon steel pan. They are protein-rich, they set at low temperature, and they will find and bond to any bare spot in a seasoning layer.
 
 If eggs slide, the pan is ready. If they stick, something specific is wrong, and it is usually fixable in one cooking session.
 
@@ -185,3 +183,11 @@ When you cook eggs twice a week, that timeline stretches. If you cook them daily
 If eggs still stick after all of this, [how to make a cast iron pan non-stick](/how-to-make-a-cast-iron-pan-non-stick/) covers the temperature test in detail.
 
 *Related reading: [How to Blue a Carbon Steel Pan (and Why It Helps)](/how-to-blue-a-carbon-steel-pan/) - Blueing is controlled oxidation that protects carbon steel before seasoning. How to do it on a hob, what temperatures it needs, and what can go wrong.*
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Blue a Carbon Steel Pan (and Why It Helps)](/how-to-blue-a-carbon-steel-pan/)
+- [How to Season a Wok: Carbon Steel, Step by Step](/how-to-season-a-wok/)
+- [How to Season a Carbon Steel Pan (Oven and Stovetop Methods)](/how-to-season-a-carbon-steel-pan/)
+<!-- interlink:end -->

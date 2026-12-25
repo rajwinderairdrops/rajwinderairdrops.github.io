@@ -38,9 +38,7 @@ faq:
     a: "Wash and dry the pan, warm it, then wipe on a very thin coat of oil and heat until it just smokes. Repeat two or three times. The stripped patch will darken again over a week of normal cooking."
   - q: "Does lemon juice damage carbon steel the same way as tomato?"
     a: "Lemon is more acidic than tomato and acts faster. A squeeze over a finished dish in the pan is fine. Leaving lemon wedges sitting in the pan is not."
----
-
-Carbon steel and acid have a tense relationship, and most of the advice online swings between "never" and "it's fine". Both are wrong. What matters is how strong the acid is, how long it sits, and how thick the seasoning underneath is.
+---Carbon steel and acid have a tense relationship, and most of the advice online swings between "never" and "it's fine". Both are wrong. What matters is how strong the acid is, how long it sits, and how thick the seasoning underneath is.
 
 ## What the acid is actually touching
 
@@ -107,3 +105,11 @@ The trick is quantity and time. A tablespoon or two, scraped with a wooden spoon
 Enameled cast iron, stainless steel and ceramic-lined pans are acid-proof. If you cook tomato-heavy food weekly, one enameled pot covers the gap and lets the carbon steel do what it is good at: searing, frying and stir-frying.
 
 For the seasoning routine itself, see [how to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/). If your pan has already gone patchy or rusty, [carbon steel pan rust repair](/carbon-steel-pan-rust-repair/) walks through the fix.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Clean a Carbon Steel Pan Without Stripping the Seasoning](/how-to-clean-a-carbon-steel-pan/)
+- [How to Strip a Carbon Steel Pan (And Start Over)](/how-to-strip-a-carbon-steel-pan/)
+- [Carbon Steel Pan for Eggs: Building a Non-Stick Surface](/carbon-steel-pan-for-eggs/)
+<!-- interlink:end -->

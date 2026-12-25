@@ -120,6 +120,30 @@ GRADIENT = {
 }
 
 
+# One palette per post, chosen from the slug, so no two neighbouring cards in a
+# listing look like the same picture. Each pair runs dark -> brighter in the
+# same family, which keeps the white heading readable.
+PALETTES = [
+    ((12, 34, 24), (28, 122, 74)),      # deep green
+    ((20, 30, 60), (58, 96, 190)),      # indigo
+    ((58, 14, 20), (176, 42, 52)),      # dark red
+    ((66, 32, 6), (214, 122, 30)),      # burnt orange
+    ((52, 44, 4), (188, 160, 34)),      # dark gold
+    ((10, 44, 48), (22, 128, 128)),     # teal
+    ((44, 16, 56), (128, 60, 160)),     # plum
+    ((26, 40, 16), (96, 142, 48)),      # olive
+    ((60, 20, 44), (186, 54, 112)),     # raspberry
+    ((18, 26, 34), (74, 106, 132)),     # slate blue
+    ((64, 26, 12), (198, 84, 38)),      # terracotta
+    ((16, 36, 44), (36, 118, 142)),     # petrol
+]
+
+
+def palette_for(seed_text: str) -> tuple[tuple[int, int, int], tuple[int, int, int]]:
+    """Deterministic per-slug palette: same post, same colours, every build."""
+    return PALETTES[sum(ord(c) for c in seed_text) % len(PALETTES)]
+
+
 def gradient(w: int, h: int, c1, c2) -> Image.Image:
     img = Image.new("RGB", (w, h))
     d = ImageDraw.Draw(img)
@@ -193,8 +217,9 @@ def title_font(text: str, size: int) -> ImageFont.FreeTypeFont:
 
 
 def make_featured(title: str, category: str, seed: int, w: int = 1200, h: int = 630,
-                  add_grain: bool = False, with_title: bool = True) -> Image.Image:
-    c1, c2 = GRADIENT.get(category, ((124, 45, 18), (234, 88, 12)))
+                  add_grain: bool = False, with_title: bool = True,
+                  palette: tuple | None = None) -> Image.Image:
+    c1, c2 = palette or GRADIENT.get(category, PALETTES[seed % len(PALETTES)])
     img = gradient(w, h, c1, c2)
 
     # light bloom so the flat gradient has depth
@@ -347,7 +372,7 @@ def main() -> None:
     logo.resize((32, 32), Image.LANCZOS).save(OUT / "favicon-32.png", optimize=True)
 
     count = 0
-    for path in sorted(POSTS.glob("*.md")):
+    for idx, path in enumerate(sorted(POSTS.glob("*.md"))):
         fm = frontmatter(path)
         if fm.get("status") != "published":
             continue
@@ -357,11 +382,12 @@ def main() -> None:
         slug = fm.get("slug") or path.stem
         cat = fm.get("category", "")
         seed = sum(ord(c) for c in slug)
-        art = make_featured(title, cat, seed, with_title=False)
+        pal = PALETTES[idx % len(PALETTES)]
+        art = make_featured(title, cat, seed, with_title=False, palette=pal)
         art.save(POST_OUT / f"{slug}.png", optimize=True)
-        make_featured(title, cat, seed, 640, 336, add_grain=False, with_title=False).save(
+        make_featured(title, cat, seed, 640, 336, add_grain=False, with_title=False, palette=pal).save(
             POST_OUT / f"{slug}-640.png", optimize=True)
-        make_featured(title, cat, seed).save(OG_OUT / f"{slug}.png", optimize=True)
+        make_featured(title, cat, seed, palette=pal).save(OG_OUT / f"{slug}.png", optimize=True)
         count += 1
         print(f"  {slug}  ({cat})")
 

@@ -50,9 +50,7 @@ faq:
     a: "It can take a finer edge because it is softer and easier to abrade on a stone. That advantage lasts until the edge rolls, which happens sooner than on a hard stainless steel."
   - q: "Which is better for a beginner?"
     a: "Stainless. It tolerates being left wet, does not need oiling, and holds an edge longer between sharpening sessions."
----
-
-This is one of the oldest arguments in knife circles, and it usually gets answered with enthusiasm rather than accuracy.
+---This is one of the oldest arguments in knife circles, and it usually gets answered with enthusiasm rather than accuracy.
 
 The honest version: carbon steel takes a better edge, stainless steel keeps a usable edge longer, and the choice depends on whether you enjoy maintenance or want to ignore the knife.
 
@@ -153,3 +151,11 @@ For how each steel behaves on a stone, the [knife sharpening guide](/knife-sharp
 Whichever steel you choose, the [knife care kit guide](/knife-care-kit/) covers keeping it dry, covered and sharp.
 
 On patterned blades, [are Damascus knives worth it](/are-damascus-knives-worth-it/) answers the value question.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [Stainless Steel vs Carbon Steel Pans: Which Should You Buy?](/stainless-steel-vs-carbon-steel-pan/)
+- [Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen](/santoku-vs-gyuto/)
+- [Carbon Steel vs Non-Stick: Which Pan Earns the Space](/carbon-steel-vs-nonstick-pan/)
+<!-- interlink:end -->

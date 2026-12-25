@@ -50,9 +50,7 @@ faq:
     a: "Yes, but expect the patina to darken quickly and the blade to react for the first few weeks. Cut, rinse, dry immediately. Do not leave lemon juice or tomatoes on the blade."
   - q: "Is a rusty carbon steel knife ruined?"
     a: "Almost never. Surface rust is iron oxide on the surface and comes off with an abrasive pad or fine abrasive. Only deep pitting, where metal has been eaten away, affects the blade permanently."
----
-
-Carbon steel takes a keener edge than most stainless steel and keeps it longer. The price is that it rusts, stains, and reacts with acidic food.
+---Carbon steel takes a keener edge than most stainless steel and keeps it longer. The price is that it rusts, stains, and reacts with acidic food.
 
 That trade is worth it to most cooks who try it, because the maintenance is genuinely small: **wash, dry, oil.** Two minutes, once per use.
 
@@ -171,3 +169,11 @@ A well-kept carbon steel knife after a year has an even dark patina, no rust, a 
 A neglected one has rust spots, a shrunken handle, and a blade that needs twenty minutes on a coarse stone to restore. The difference between the two is about two minutes a week.
 
 Sharpening is the other half of care, and the [complete sharpening guide](/knife-sharpening-complete-guide/) covers the full routine.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Remove Rust From a Knife (and Stop It Coming Back)](/how-to-remove-rust-from-a-knife/)
+- [Carbon Steel vs Stainless Knives: Which Holds an Edge?](/carbon-steel-vs-stainless-steel-knife/)
+- [Why Does My Knife Go Dull So Fast? Six Real Causes](/why-does-my-knife-go-dull-so-fast/)
+<!-- interlink:end -->
