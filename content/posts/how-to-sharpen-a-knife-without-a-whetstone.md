@@ -64,7 +64,7 @@ How to do it:
 - Draw the edge across the rough ring, heel to tip, ten to fifteen strokes per side.
 - Keep the pressure light. You are refining an edge, not grinding one.
 
-What it will not do: repair a chipped edge, reset a bevel, or produce a polished edge. It is a rescue for a knife that is dull but not damaged.
+What it will not do: repair a chipped edge, reset a bevel, or produce a polished edge. It's a rescue for a knife that is dull but not damaged.
 
 ## 2. A honing rod
 
@@ -78,7 +78,7 @@ For technique, see [how to use a honing rod](/how-to-use-a-honing-rod/).
 
 ## 3. Wet sandpaper on a flat surface
 
-This genuinely works, and it is how many woodworkers sharpen. It is also messy and slow to set up.
+This genuinely works, and it is how many woodworkers sharpen. It's also messy and slow to set up.
 
 | Grit | Purpose |
 |---|---|
@@ -95,7 +95,7 @@ The limitation is that paper tears and loads up quickly, and holding a consisten
 
 A {{gear:diamond sharpening plate 400 1000|small diamond plate}} is the most honest "without a whetstone" option, because it is a whetstone in a different form. It stays flat, needs no soaking, and cuts fast.
 
-A credit-card-sized diamond sharpener lives in a wallet or a drawer and will bring a dull knife back to usable in a couple of minutes. It is not pleasant to use and the angle is hard to control, but it works.
+A credit-card-sized diamond sharpener lives in a wallet or a drawer and will bring a dull knife back to usable in a couple of minutes. It's not pleasant to use and the angle is hard to control, but it works.
 
 ## 5. A pull-through sharpener
 

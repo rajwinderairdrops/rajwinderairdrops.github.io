@@ -159,7 +159,7 @@ A stone that needs soaking for ten minutes is normal for the softer Japanese typ
 
 The burr is the proof you have reached the edge. Sharpen one side until a thin ridge forms on the opposite side, then swap.
 
-Feel for it with a fingertip moving across the edge, never along it. If you feel a slight catch on one side only, the burr has formed there.
+Feel for it with a fingertip moving across the edge, never along it. When you feel a slight catch on one side only, the burr has formed there.
 
 Most beginners polish the bevel for twenty minutes without ever forming a burr, then conclude the stone does not work. The burr is the test, not the time.
 

@@ -67,7 +67,7 @@ An edge is a wedge. The **included angle** is the total angle of that wedge. The
 
 Manufacturers usually quote per side. Hobbyist forums often quote included. When you compare two recommendations and one says "sharpen at 15" and the other says "sharpen at 30", there is a decent chance they agree with each other and are using different conventions.
 
-If you are unsure what a knife was ground at, look at the factory bevel with a bright light and a magnifier. The bevel is the polished band at the very edge. Its width tells you a lot: a wide bevel on a thin blade means a low angle, a narrow bevel on a thick blade means a steep one.
+When you are unsure what a knife was ground at, look at the factory bevel with a bright light and a magnifier. The bevel is the polished band at the very edge. Its width tells you a lot: a wide bevel on a thin blade means a low angle, a narrow bevel on a thick blade means a steep one.
 
 ## Typical angles by knife type
 
@@ -128,7 +128,7 @@ If the points are worn, the knife is usually finished. Re-cutting serrations is 
 
 A yanagiba or a traditional deba is ground on one face and hollowed on the back. The "angle" is not symmetric, the back is lapped flat, and the bevel is worked with the blade nearly flat to the stone. Trying to sharpen one like a Western knife destroys the geometry.
 
-If you own a single-bevel knife and have not been taught the technique, pay someone who has, or practise on a cheap one first. This is the one case where the honest advice is "do not learn on the good knife".
+When you own a single-bevel knife and have not been taught the technique, pay someone who has, or practise on a cheap one first. This is the one case where the honest advice is "do not learn on the good knife".
 
 ## A worked example
 

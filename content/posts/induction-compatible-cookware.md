@@ -73,7 +73,7 @@ The simplest is solid magnetic steel. Carbon steel and cast iron are entirely fe
 
 The next is a magnetic stainless base: a layer of magnetic grade, often 400-series stainless, bonded to the bottom of a non-magnetic body, often 304. This works well, and the magnetic layer is what heats.
 
-The third is an encapsulated disc base — a separate aluminium or copper disc bonded to the base with a magnetic stainless outer layer. It is common on budget pans. It works, but the disc can separate with age and heat transfer into the pan body is less efficient.
+The third is an encapsulated disc base — a separate aluminium or copper disc bonded to the base with a magnetic stainless outer layer. It's common on budget pans. It works, but the disc can separate with age and heat transfer into the pan body is less efficient.
 
 | Construction | Induction performance | Durability |
 |---|---|---|
@@ -137,7 +137,7 @@ Compatibility only means the pan will heat. These determine whether it heats wel
 
 Induction is more efficient than gas because heat is generated in the pan rather than around it. That efficiency depends on the pan: a poorly matched pan wastes energy through poor contact, and a pan with a small base on a large ring loses heat at the edges.
 
-The most efficient combination is a flat-based, magnetic pan whose base matches the ring diameter. That is usually cast iron, carbon steel, or a good clad stainless pan.
+The most efficient combination is a flat-based, magnetic pan whose base matches the ring diameter. That's usually cast iron, carbon steel, or a good clad stainless pan.
 
 For hob-specific guidance, see [cast iron on induction and glass tops](/cast-iron-on-induction-and-glass-tops/).
 

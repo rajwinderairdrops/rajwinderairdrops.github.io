@@ -105,7 +105,7 @@ Put the pan in the oven and run a self-clean cycle at roughly 500 °C. The old s
 **Pros:** no chemicals, no equipment.
 **Cons:** the heat is brutal. Thin or already-stressed pans can warp or crack. It produces a lot of smoke and smell. It can also leave a grey ash layer that needs scrubbing.
 
-Use this only if you have no other option and the pan is thick and sound. Do not use it on a pan with any existing crack.
+Use this only if you have no other option and the pan is thick and sound. Don't use it on a pan with any existing crack.
 
 ## Method 4: Vinegar and elbow grease
 
@@ -157,7 +157,7 @@ Avoid simmering tomato sauce, boiling water, and acidic deglazing for the first 
 
 ## Was it worth it?
 
-If you stripped a flaking pan and it now cooks cleanly, yes. If you stripped a pan that only had a dull patch, you spent a weekend removing seasoning you could have kept.
+If you stripped a flaking pan and it now cooks cleanly, yes. When you stripped a pan that only had a dull patch, you spent a weekend removing seasoning you could have kept.
 
 The honest rule: **strip for contamination or failure, cook through everything else.**
 

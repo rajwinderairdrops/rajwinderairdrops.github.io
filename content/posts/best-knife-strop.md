@@ -58,12 +58,11 @@ faq:
 
 A strop is the step most home sharpeners skip, and it is the step that makes the difference between a knife that cuts and a knife that glides.
 
-The best knife strop is not the most expensive one. It is the one loaded with the right compound, used at the right angle, with light pressure. Here is how the three common types compare.
+The best knife strop is not the most expensive one. It's the one loaded with the right compound, used at the right angle, with light pressure. Here is how the three common types compare.
 
 I have not tested these strops. This is a specification guide: what each material does to an edge, and which questions decide the purchase.
 
-## The short answer
-
+## The quick version
 Buy **a leather strop with a stick of polishing compound**. It costs less than a whetstone, lasts years, and finishes an edge better than any rod.
 
 Add a **diamond file** only if you sharpen harder steels and need to reach the area behind the edge without a full stone progression.
@@ -84,9 +83,9 @@ That is also why a strop is not a sharpener. If the apex is worn flat, no amount
 | Balsa on wood | Firm, flat | More | Straight edges, hard steel |
 | Diamond file | Very firm | A lot | Repairing behind the edge |
 
-**Leather** compresses under the edge, which lets it follow a curve and reach the whole bevel. It is the safest place to learn, because a slightly wrong angle still polishes.
+**Leather** compresses under the edge, which lets it follow a curve and reach the whole bevel. It's the safest place to learn, because a slightly wrong angle still polishes.
 
-**Balsa** is stiff. It cuts faster with compound and keeps a straight edge straight. It is less forgiving of a wobbling wrist.
+**Balsa** is stiff. It cuts faster with compound and keeps a straight edge straight. It's less forgiving of a wobbling wrist.
 
 **Diamond files** are not really strops. They are fine sharpeners for touching up behind the edge without setting up a stone. Useful, but a separate job.
 
@@ -139,7 +138,7 @@ Three tools, three different jobs, and choosing wrong wastes time or metal.
 
 **Hone** when the edge has rolled from board contact and the knife feels blunt but looks fine. A few light passes on ceramic restore alignment in seconds.
 
-**Sharpen** when the knife cannot cut paper, or when the edge reflects light along its length. That is worn steel, and only abrasion fixes it.
+**Sharpen** when the knife cannot cut paper, or when the edge reflects light along its length. That's worn steel, and only abrasion fixes it.
 
 The order in a working kitchen is usually: strop after each sharpening, hone weekly, sharpen every few months.
 
@@ -157,4 +156,4 @@ Resurface it once every few years. Light sanding with fine paper removes the loa
 
 A strop, a stick of compound and a cloth cost less than one mid-range knife, and they will finish every edge in the kitchen for a decade.
 
-If you sharpen on a stone already, the strop is the cheapest improvement available. If you do not sharpen yet, buy the stone first; a strop on a dull knife polishes nothing.
+When you sharpen on a stone already, the strop is the cheapest improvement available. If you do not sharpen yet, buy the stone first; a strop on a dull knife polishes nothing.

@@ -51,7 +51,7 @@ faq:
 
 A wooden board is a working surface, not a piece of furniture. It gets wet, cut and washed several times a day, and the oil is what stops it drying out and splitting.
 
-Most board damage is not from knives. It is from wood that dried out.
+Most board damage is not from knives. It's from wood that dried out.
 
 ## Why wood needs oil
 
@@ -157,7 +157,7 @@ Once or twice a year, a board benefits from more than washing.
 
 Sprinkle coarse salt across the surface, rub it in with half a lemon cut side down, and work it over the whole board for a few minutes. The salt scours, the acid lifts odour, and the lemon oil leaves a fresh smell.
 
-Rinse thoroughly, dry on edge, and re-oil. Do not do this weekly — the acid is hard on the wood.
+Rinse thoroughly, dry on edge, and re-oil. Don't do this weekly — the acid is hard on the wood.
 
 ## Storing a board
 

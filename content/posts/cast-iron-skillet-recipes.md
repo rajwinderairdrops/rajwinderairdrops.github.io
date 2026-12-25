@@ -49,7 +49,7 @@ faq:
     a: "It comes with a factory seasoning that works. Season it again if food sticks or the surface looks dull."
 ---
 
-Cast iron is not a universal pan. It is extremely good at a specific set of jobs and mediocre at others, and the recipes that suit it are the ones that need heat held steady and given up slowly.
+Cast iron is not a universal pan. It's extremely good at a specific set of jobs and mediocre at others, and the recipes that suit it are the ones that need heat held steady and given up slowly.
 
 Here are ten that work, why they work, and the one that reliably fails.
 
@@ -127,7 +127,7 @@ Preheat on medium, not high. High heat heats the surface faster than the body of
 
 A {{gear:stiff nylon brush|stiff brush}} and hot water between dishes is enough. Dry on the hob, oil thinly, and the pan is ready for the next one.
 
-Do not wash with soap and then leave it wet. Do not soak it. A {{gear:silicone handle cover|handle cover}} prevents the burn that comes from grabbing a pan that has just come out of the oven.
+Do not wash with soap and then leave it wet. Don't soak it. A {{gear:silicone handle cover|handle cover}} prevents the burn that comes from grabbing a pan that has just come out of the oven.
 
 ## The pans worth owning
 
@@ -159,7 +159,7 @@ For bread and cornbread, a splash of water on the crust and five minutes in a ho
 
 ## Cleaning between courses
 
-If you are cooking several recipes in one session, the pan needs to come back to temperature quickly.
+When you are cooking several recipes in one session, the pan needs to come back to temperature quickly.
 
 Tip out the food, add a cup of hot water, and put it back on medium heat for a minute. Scrape with a spatula, pour the water away, wipe with a cloth, and the pan is ready. No soap, no scrubbing, no waiting for it to cool.
 

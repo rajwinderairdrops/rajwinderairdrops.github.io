@@ -50,14 +50,13 @@ faq:
     a: "No, it improves it. Fat polymerises on the surface with every batch. The only risk is salt-heavy bacon left sitting in the pan, which can pit the seasoning if you leave it for hours."
 ---
 
-Bacon is the traditional first cook in a cast iron pan for a good reason: it renders a lot of fat, and fat is what builds seasoning. It is also forgiving, which makes it a good place to learn heat control.
+Bacon is the traditional first cook in a cast iron pan for a good reason: it renders a lot of fat, and fat is what builds seasoning. It's also forgiving, which makes it a good place to learn heat control.
 
 Cooking bacon in cast iron is simple once you know whether to start cold or hot, how to lay the strips, and what to do with the fat afterwards.
 
 I have not tested these pans. This is a technique guide based on how cast iron holds heat and how bacon renders.
 
-## The short answer
-
+## Short answer
 Lay the strips in a **cold or barely warm** pan, set it on medium, and turn them once. Pour off the fat as it accumulates, and stop when the strips are the colour you want.
 
 That method gives flat, crisp bacon without the curling and spitting that comes from a screaming hot pan.
@@ -90,7 +89,7 @@ A splatter guard helps, but it also traps steam. Use one with a vent, or lay a s
 
 ## Turning, and when to stop
 
-Turn once, about four minutes in, when the underside is golden and the fat has rendered. Do not turn repeatedly; each turn cools the surface and slows the crisping.
+Turn once, about four minutes in, when the underside is golden and the fat has rendered. Don't turn repeatedly; each turn cools the surface and slows the crisping.
 
 Bacon keeps cooking after it leaves the pan, because the fat is hot. Pull it slightly before it looks done and rest it on paper for a minute.
 
@@ -104,7 +103,7 @@ Keep it in the fridge. Bacon fat keeps for weeks and is one of the best frying f
 
 Never pour it down the sink. It sets at room temperature and blocks pipes.
 
-Leave a teaspoon in the pan and cook the eggs in it. That is the whole point of cooking bacon first.
+Leave a teaspoon in the pan and cook the eggs in it. That's the whole point of cooking bacon first.
 
 ## Cleaning the pan afterwards
 

@@ -53,7 +53,7 @@ The good news is that flaking has four identifiable causes, and three of them ar
 
 ## What seasoning actually is
 
-Seasoning is not a coating sitting on the iron. It is oil that has polymerised — the molecules have cross-linked into a hard, bonded plastic-like film that is chemically attached to the metal.
+Seasoning is not a coating sitting on the iron. It's oil that has polymerised — the molecules have cross-linked into a hard, bonded plastic-like film that is chemically attached to the metal.
 
 That distinction matters because it explains all four failure modes. A properly polymerised film does not flake. It can be scratched, worn, or chemically stripped, but it does not lift in sheets.
 
@@ -96,7 +96,7 @@ Oils differ in how well they polymerise.
 | Butter | Useless for seasoning |
 | "Vegetable oil" blends | Variable, often soft |
 
-Flaxseed is popular in seasoning guides because it produces the hardest film. It is also the most unforgiving: too thick and it flakes in sheets.
+Flaxseed is popular in seasoning guides because it produces the hardest film. It's also the most unforgiving: too thick and it flakes in sheets.
 
 A {{gear:flaxseed oil food grade|flaxseed oil}} works well in genuinely thin coats. If you are starting out, {{gear:food grade mineral oil|solid shortening}} is more forgiving.
 
@@ -125,7 +125,7 @@ Long tomato simmers belong in stainless or enamel. A quick deglaze is fine.
 
 ## The reseason that holds
 
-1. **Scrub.** Warm water, stiff brush, and a {{gear:cast iron chainmail scrubber|chainmail scrubber}} for the loose material. Do not strip the whole pan unless most of it is failing.
+1. **Scrub.** Warm water, stiff brush, and a {{gear:cast iron chainmail scrubber|chainmail scrubber}} for the loose material. Don't strip the whole pan unless most of it is failing.
 2. **Dry completely** on the hob over medium heat, two minutes, until no moisture remains.
 3. **Oil thin.** A few drops, wiped over the whole surface with a {{gear:lint free cloths kitchen|lint-free cloth}}, then wiped again to remove the excess.
 4. **Bake at 230-250°C (446-482°F)** upside down for one hour, with foil on the rack below.
@@ -143,7 +143,7 @@ Strip it back to bare iron only if:
 - Flaking has been recurring through several reseason attempts
 - The seasoning is uneven in thickness across the base
 
-Full method in [how to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/). It is a bigger job and usually unnecessary.
+Full method in [how to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/). It's a bigger job and usually unnecessary.
 
 ## Preventing it next time
 
@@ -158,8 +158,8 @@ The single change that prevents most flaking is the second wipe. Almost everyone
 
 ## What flaking is not
 
-It is not rust, not mould, and not dangerous. Polymerised oil is food-safe; eating a flake is harmless, if unpleasant.
+It's not rust, not mould, and not dangerous. Polymerised oil is food-safe; eating a flake is harmless, if unpleasant.
 
-It is also not a reason to throw the pan away. Cast iron is recoverable from almost any state short of a crack, and a cracked pan is the only genuinely dead one.
+It's also not a reason to throw the pan away. Cast iron is recoverable from almost any state short of a crack, and a cracked pan is the only genuinely dead one.
 
 For the maintenance routine that avoids this, see [cast iron cleaning mistakes](/cast-iron-cleaning-mistakes/) and [how to season cast iron in the oven](/how-to-season-cast-iron-in-the-oven/).

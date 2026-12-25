@@ -62,9 +62,8 @@ The cutting board care kit is small: oil, wax, sandpaper and a cloth. Here is wh
 
 I have not tested these products. This is a specification guide: what a board needs, and how to recognise the point where care stops helping.
 
-## The short answer
-
-Buy **food-grade mineral oil, a wax conditioner, 220 and 320 grit sandpaper, and a lint-free cloth**. That is the whole kit.
+## Answer first
+Buy **food-grade mineral oil, a wax conditioner, 220 and 320 grit sandpaper, and a lint-free cloth**. That's the whole kit.
 
 Oil once a month for a board in daily use. Wax after oiling. Sand once a year, or whenever the surface feels furry under a fingernail.
 
@@ -74,7 +73,7 @@ Wood is a bundle of cells that swell with water and shrink as it dries. Every ca
 
 **Oil** replaces the water in the surface cells, so water has less room to enter. It also keeps the timber supple, which is what prevents cracks.
 
-**Wax** sits on top of the oiled surface and slows water further. It is the difference between a board that needs oiling monthly and one that lasts six months between coats.
+**Wax** sits on top of the oiled surface and slows water further. It's the difference between a board that needs oiling monthly and one that lasts six months between coats.
 
 **Sanding** removes the raised grain, the knife scores and the stains that oil cannot lift. It also opens the surface so the next coat penetrates.
 
@@ -82,7 +81,7 @@ Wood is a bundle of cells that swell with water and shrink as it dries. Every ca
 
 ## Oil, wax and conditioner: what the labels mean
 
-**Food-grade mineral oil** is the base. It is inert, odourless, does not go rancid and never polymerises. A {{gear:food grade mineral oil cutting board|plain mineral oil}} is all a dry board needs.
+**Food-grade mineral oil** is the base. It's inert, odourless, does not go rancid and never polymerises. A {{gear:food grade mineral oil cutting board|plain mineral oil}} is all a dry board needs.
 
 **Board oil** is usually mineral oil with a small amount of wax or a drying agent. It penetrates a little less and protects a little more.
 
@@ -138,7 +137,7 @@ Thin boards under 2cm warp quickly and cannot be resurfaced many times. A 4cm bo
 
 ## Edge grain, end grain and why it changes the care
 
-An edge-grain board is glued with the fibres running lengthways. It is dense, cheap to make, and takes oil slowly. Sanding is straightforward and the surface stays flat for years.
+An edge-grain board is glued with the fibres running lengthways. It's dense, cheap to make, and takes oil slowly. Sanding is straightforward and the surface stays flat for years.
 
 An end-grain board shows the fibres as a checkerboard of squares. Those exposed ends absorb shock, which is why knives last longer on them, and they also absorb oil and water faster. Care is the same in principle, heavier in practice: more oil, more often, and never left wet.
 
@@ -148,7 +147,7 @@ A reversible board with two faces is the practical middle ground. Use one face f
 
 Wood has a natural advantage: studies of kitchen surfaces have found that bacteria applied to wooden boards die off faster than on plastic. That does not make a dirty board safe, but it explains why wood is not the risk many people assume.
 
-The routine is simple. Wash with hot water and mild soap after raw meat. Dry on edge. Do not soak, do not bleach, and do not put it in a dishwasher.
+The routine is simple. Wash with hot water and mild soap after raw meat. Dry on edge. Don't soak, do not bleach, and do not put it in a dishwasher.
 
 For a board that has held raw chicken, a vinegar wipe followed by a rinse is a reasonable extra step. Let it dry fully before the next use.
 
@@ -164,4 +163,4 @@ If a board has already cupped slightly, oil both faces and leave it on edge in a
 
 The kit costs less than a replacement board and lasts years. A litre of mineral oil will treat a board twenty times; a block of wax lasts longer than that.
 
-Buy the oil first, add wax when the board looks dull between coats, and keep a sheet of 220 grit in the drawer for the day the surface goes furry. That is the entire maintenance budget.
+Buy the oil first, add wax when the board looks dull between coats, and keep a sheet of 220 grit in the drawer for the day the surface goes furry. That's the entire maintenance budget.

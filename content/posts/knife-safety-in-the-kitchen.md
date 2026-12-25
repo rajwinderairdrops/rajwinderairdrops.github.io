@@ -47,14 +47,13 @@ faq:
     a: "Wash the cut, apply pressure with a clean cloth for five minutes, and elevate. Seek medical help for deep cuts, cuts that will not stop bleeding, or anything involving numbness or a tendon."
 ---
 
-Knife safety is not about being careful. It is about habits that make care unnecessary: a grip that keeps fingers out of the blade's path, a board that does not move, and a rule about where the knife goes when you put it down.
+Knife safety is not about being careful. It's about habits that make care unnecessary: a grip that keeps fingers out of the blade's path, a board that does not move, and a rule about where the knife goes when you put it down.
 
 Most kitchen cuts happen in three ways: a dull knife slipping, a hand in the wrong place, and a knife left somewhere unexpected.
 
 I have not tested safety equipment. This is a guide to habits, based on how kitchen injuries usually happen.
 
-## The short answer
-
+## The quick version
 Keep the knife **sharp**, use the **claw grip**, keep the **board still**, and **never leave a knife in a sink**. Those four rules prevent almost every home injury.
 
 ## Rule one: a sharp knife is safer
@@ -125,7 +124,7 @@ In a shared kitchen, say "knife" when you move behind someone, and never assume 
 
 ## If a cut happens
 
-Wash the cut under running water, apply pressure with a clean cloth for five minutes, and elevate the hand.
+Wash the cut under running water, apply pressure with a clean cloth for five minutes, and improve the hand.
 
 Most kitchen cuts are small and stop with pressure. Seek medical help for deep cuts, cuts that will not stop bleeding after ten minutes, cuts with something embedded, or any cut with numbness, weakness or an inability to bend a finger — that can mean a tendon injury.
 
@@ -151,7 +150,7 @@ Keep it in a drawer, not above the hob, and check it once a year.
 
 Pull-through sharpeners remove a lot of metal and leave a burr. A burred edge feels sharp and slips sideways, which is how people cut themselves on a knife that "seemed fine".
 
-A rod or a stone leaves a cleaner apex. If you use a pull-through, at least strop the burr off on a piece of wood or leather before using the knife.
+A rod or a stone leaves a cleaner apex. When you use a pull-through, at least strop the burr off on a piece of wood or leather before using the knife.
 
 ## What to teach first
 

@@ -134,13 +134,13 @@ Light scratches from nylon pads are normal and mostly invisible when the pan is 
 
 Deeper scratches from steel wool or a metal scourer cannot be removed at home. They are permanent, though they do not affect performance.
 
-To restore shine to a dull but unscratched pan, a stainless-steel polish or the same oxalic cleanser used for heat tint will bring back the surface. Do not use it on a brushed finish — it will make the brushed areas look patchy.
+To restore shine to a dull but unscratched pan, a stainless-steel polish or the same oxalic cleanser used for heat tint will bring back the surface. Don't use it on a brushed finish — it will make the brushed areas look patchy.
 
 ## Why stainless is worth the fuss
 
 Stainless is the one pan material that tolerates acid, deglazing, dishwasher detergent, high heat and long soaking without any permanent consequence. It has no coating to fail and no seasoning to rebuild.
 
-The trade-off is that it is not non-stick, and food will stick until you learn heat control. That is a technique problem rather than a pan problem — covered in [why food sticks to stainless steel](/why-food-sticks-to-stainless-steel/).
+The trade-off is that it is not non-stick, and food will stick until you learn heat control. That's a technique problem rather than a pan problem — covered in [why food sticks to stainless steel](/why-food-sticks-to-stainless-steel/).
 
 For how it compares with the other common materials, see [stainless steel vs carbon steel pans](/stainless-steel-vs-carbon-steel-pan/).
 

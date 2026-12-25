@@ -49,7 +49,7 @@ faq:
     a: "Granton hollows reduce surface contact so food sticks less. They are not serrations and do not affect sharpening."
 ---
 
-People describe the santoku as a short chef's knife. That is wrong, and it leads to buying the wrong one.
+People describe the santoku as a short chef's knife. That's wrong, and it leads to buying the wrong one.
 
 The santoku has a different profile, a different balance and a different cutting motion. Understanding the difference tells you which to buy — and why many cooks keep both.
 
@@ -139,7 +139,7 @@ That is four knives, not a block of twelve. See [how to sharpen a serrated knife
 
 For either shape, the criteria are the same: a comfortable handle, a blade that is thin behind the edge, and steel you can sharpen. Brand matters less than geometry.
 
-If you are choosing between the two and cannot decide, handle both. The one that feels balanced in your hand is the one you will use — and a knife you use is worth more than one whose specifications are better.
+When you are choosing between the two and cannot decide, handle both. The one that feels balanced in your hand is the one you will use — and a knife you use is worth more than one whose specifications are better.
 
 For Western versus Japanese profiles more broadly, see [japanese vs western knives](/japanese-vs-western-knives/). For grip, which matters more than the knife, [how to hold a knife](/how-to-hold-a-knife/).
 
@@ -165,10 +165,10 @@ For most home cooks, the practical answer is a 20cm chef's knife as the main kni
 
 ## Which one for a small kitchen
 
-If you have one knife and limited space, the santoku is the easier choice. It is shorter, lighter, and the flat profile means it does not need a rocking motion that a small board cannot accommodate.
+If you have one knife and limited space, the santoku is the easier choice. It's shorter, lighter, and the flat profile means it does not need a rocking motion that a small board cannot accommodate.
 
-If you have room for two, buy the chef's knife first and the santoku second. The chef's knife covers more ground; the santoku is a pleasure once the basics are handled.
+When you have room for two, buy the chef's knife first and the santoku second. The chef's knife covers more ground; the santoku is a pleasure once the basics are handled.
 
 If you are buying a set rather than one knife, [kitchen knife set](/kitchen-knife-set/) explains which pieces are worth paying for.
 
-If you are buying rather than comparing, the [first Japanese knife guide](/best-japanese-knife/) covers steel, grind and handle.
+When you are buying rather than comparing, the [first Japanese knife guide](/best-japanese-knife/) covers steel, grind and handle.

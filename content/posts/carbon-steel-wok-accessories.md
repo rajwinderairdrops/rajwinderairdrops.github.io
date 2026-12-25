@@ -59,8 +59,7 @@ The carbon steel wok accessories worth buying are the ones that match the shape.
 
 I have not tested these specific items. This is a specification guide: what each accessory has to do, and how to check that it will.
 
-## The short answer
-
+## In one line
 Buy **a lid that sits inside the rim, a bamboo brush, and a thin metal spatula**. Add tongs if you cook noodles or lift food from oil.
 
 That covers steaming, cleaning and the actual cooking motion. Everything else — wok stands, dedicated wok scrubbers, multi-tool sets — is optional.
@@ -135,7 +134,7 @@ Accessories fail more often on size than on quality.
 
 Scrub the factory coating off with hot water and a brush before the first cook. Most carbon steel woks ship with a protective oil that tastes of machine shop.
 
-Dry the wok on the hob, then heat it until it just smokes and wipe oil across the inside with a cloth held in tongs. Repeat twice. That is the seasoning layer these accessories exist to protect.
+Dry the wok on the hob, then heat it until it just smokes and wipe oil across the inside with a cloth held in tongs. Repeat twice. That's the seasoning layer these accessories exist to protect.
 
 Cook something fatty first: pork, eggs, or a shallow fry. The first week builds the surface, and a wok that is washed gently and dried properly will turn black and slick within a month of regular use.
 
@@ -145,6 +144,6 @@ After that, the routine is short: rinse with hot water and the bamboo brush, scr
 
 The three essential accessories cost less than a takeaway for two. Buy them with the wok rather than after the first difficult dinner, and the pan will feel right from the first stir-fry.
 
-A wok with the wrong tools is a pan you stop using. That is the whole argument for spending a little on the things that touch it.
+A wok with the wrong tools is a pan you stop using. That's the whole argument for spending a little on the things that touch it.
 
 *Related reading: [How to Choose a Carbon Steel Pan: A Buying Framework](/best-carbon-steel-pan/) - Thickness, handle fixing, pre-seasoning and size compared, as a specification framework rather than a list of invented test scores.*

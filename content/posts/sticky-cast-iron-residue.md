@@ -114,7 +114,7 @@ One coat is usually enough for a repair. Repeat if the surface still feels tacky
 
 ## Why stripping is rarely necessary
 
-A full strip removes everything, including good seasoning that took years to build. That is a lot of work to fix a problem that is usually confined to the top layer.
+A full strip removes everything, including good seasoning that took years to build. That's a lot of work to fix a problem that is usually confined to the top layer.
 
 Strip completely only when:
 

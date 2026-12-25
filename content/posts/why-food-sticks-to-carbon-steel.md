@@ -126,7 +126,7 @@ Sometimes it is. Signs that the layer is the problem rather than the heat:
 
 In that case, add a thin stovetop layer or two — the method is in [how to season a carbon steel pan](/how-to-season-a-carbon-steel-pan/) — and give it a week of cooking before judging it.
 
-If the coating is flaking in sheets or sticky no matter what you do, strip it and start again. That is a twenty-minute job, not a new pan.
+If the coating is flaking in sheets or sticky no matter what you do, strip it and start again. That's a twenty-minute job, not a new pan.
 
 ## Deglazing without wrecking the layer
 

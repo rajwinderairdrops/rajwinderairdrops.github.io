@@ -67,7 +67,7 @@ Three-ply is a sandwich: stainless steel on the cooking surface, an aluminium co
 
 Five-ply adds more sheets. All-Clad's own description of D5 is three layers of stainless steel and two of aluminium, alternating. Made In builds its clad frying pan from five layers and specifies the total at 2.7 mm.
 
-The one thing a bonded pan cannot fix is a pan that has already dished. That is a separate problem, covered in [why stainless steel warps](/why-does-stainless-steel-warp/).
+The one thing a bonded pan cannot fix is a pan that has already dished. That's a separate problem, covered in [why stainless steel warps](/why-does-stainless-steel-warp/).
 
 That is the whole difference in construction terms: more sheets, thinner ones.
 
@@ -109,7 +109,7 @@ If you are buying for induction, do not trust the word "clad". Take a magnet to 
 
 A 3-ply skillet from a reputable maker and a 5-ply skillet from the same maker do the same job. The 5-ply costs more, weighs more, and heats more slowly.
 
-Spend the difference where it changes the cooking: a heavier pan for searing and braising, a lighter one for eggs and fish. One good 3-ply skillet plus one thick-based sauté pan covers more ground than two 5-ply skillets in different sizes. If you are weighing clad stainless against a seasoned pan, [the comparison is about release, not heat](/stainless-steel-vs-carbon-steel-pan/).
+Spend the difference where it changes the cooking: a heavier pan for searing and braising, a lighter one for eggs and fish. One good 3-ply skillet plus one thick-based sauté pan covers more ground than two 5-ply skillets in different sizes. When you are weighing clad stainless against a seasoned pan, [the comparison is about release, not heat](/stainless-steel-vs-carbon-steel-pan/).
 
 Skip the set. Sets pad the count with pans whose size you will not use, and the ply count in the set is usually the cheapest one in the range.
 

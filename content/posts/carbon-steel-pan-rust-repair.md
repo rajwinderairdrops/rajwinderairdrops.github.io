@@ -52,7 +52,7 @@ faq:
     a: "Yes, but it also attacks the steel. Use a 1:1 dilution for no more than 30 minutes, and rinse thoroughly afterwards."
 ---
 
-Carbon steel is a thin sheet of iron alloy, usually 1.5–3 mm. Cast iron has bulk to spare; carbon steel does not. That is why rust on carbon steel deserves more urgency — a pitted cast iron pan is still a pan, while a pitted carbon steel pan can develop thin spots that warp or burn through.
+Carbon steel is a thin sheet of iron alloy, usually 1.5–3 mm. Cast iron has bulk to spare; carbon steel does not. That's why rust on carbon steel deserves more urgency — a pitted cast iron pan is still a pan, while a pitted carbon steel pan can develop thin spots that warp or burn through.
 
 The good news: surface rust is a fifteen-minute fix.
 

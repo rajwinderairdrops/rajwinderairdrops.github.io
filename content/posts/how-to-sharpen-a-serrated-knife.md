@@ -59,7 +59,7 @@ The good news: they are also the easiest to sharpen, once you know the one rule.
 
 A serrated knife is a series of small points. Each point does the cutting, and the scallops between them clear the material. The bevel is on the *flat* side of the blade — the side that faces the food when you slice.
 
-If you sharpen the toothed side, you grind the points down and the knife stops cutting. That is the mistake almost everyone makes.
+When you sharpen the toothed side, you grind the points down and the knife stops cutting. That's the mistake almost everyone makes.
 
 ## Method 1: a tapered rod
 
@@ -89,7 +89,7 @@ This is the method to use if you only sharpen a serrated knife once a year and d
 
 For a badly dulled bread knife and no equipment, wet-and-dry paper on a flat surface works the same way as the stone method: lay the blade flat, raise the spine slightly, stroke along the length.
 
-It is not elegant, but it will restore a bread knife to usable condition in a few minutes.
+It's not elegant, but it will restore a bread knife to usable condition in a few minutes.
 
 ## What not to do
 

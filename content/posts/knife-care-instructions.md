@@ -64,11 +64,11 @@ Warm water, no soaking. Dry with a cloth straight away, working from spine to ed
 
 Water is the main enemy. On carbon steel it causes visible rust within an hour. On stainless it damages the handle joint and the bolster over months.
 
-### 2. Do not leave it in the sink
+### 2. Don't leave it in the sink
 
 A knife in a sink is a cut waiting to happen, and it is sitting in water while it waits. Wash it, dry it, put it away.
 
-### 3. Do not put it in the dishwasher
+### 3. Don't put it in the dishwasher
 
 Heat softens handle adhesives, detergent attacks steel, and the basket lets blades knock against each other. A single dishwasher cycle can dull an edge and shrink a wooden handle.
 
@@ -169,8 +169,7 @@ That is the entire routine. It takes less time per year than one episode of a co
 
 At that point the knife is a letter opener. Replace it.
 
-## The short answer
-
+## The short version
 Rinse, dry, store dry. Hone weekly. Sharpen every few months. Never dishwasher, never sink, never glass boards.
 
 Do those five things and a modest knife will outlast an expensive one that gets treated badly.
@@ -183,7 +182,7 @@ A sharp knife bites into what you are cutting and stays where you put it. A dull
 
 Every safety briefing in a professional kitchen says the same thing: the dullest knife is the most dangerous one in the room.
 
-So sharpening is not vanity. It is the single most effective safety measure in the kitchen, and it costs ten minutes every few months.
+So sharpening is not vanity. It's the single most effective safety measure in the kitchen, and it costs ten minutes every few months.
 
 ## Water, salt and the handle
 

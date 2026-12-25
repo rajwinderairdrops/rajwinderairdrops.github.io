@@ -77,7 +77,7 @@ This step is what separates a wok from a frying pan. Heating bare carbon steel t
 
 Do this outdoors or with an extractor fan running. A carbon steel wok at this temperature produces smoke and a smell.
 
-If you have an electric or induction hob, the wok will only blue where it contacts the ring. That is acceptable; the rest blues over time as you cook.
+When you have an electric or induction hob, the wok will only blue where it contacts the ring. That's acceptable; the rest blues over time as you cook.
 
 ## Stage 2: Build the first oil layer
 

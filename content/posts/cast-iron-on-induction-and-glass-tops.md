@@ -150,7 +150,7 @@ Induction changes how you use a heavy pan in three practical ways.
 
 Cast iron leaves marks on glass ceramic, and they are usually polymerised oil rather than scratches.
 
-For oil marks: let the hob cool, apply a ceramic hob cleaner, leave it a minute, and wipe with a clean cloth. Do not scrub a hot surface.
+For oil marks: let the hob cool, apply a ceramic hob cleaner, leave it a minute, and wipe with a clean cloth. Don't scrub a hot surface.
 
 For actual scratches: they cannot be removed. They are cosmetic and do not affect function. Prevention is the only fix — lift the pan rather than sliding it.
 

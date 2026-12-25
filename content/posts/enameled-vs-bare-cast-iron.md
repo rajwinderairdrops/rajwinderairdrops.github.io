@@ -51,7 +51,7 @@ faq:
     a: "You can, but long simmers of acidic food are the reason enamel exists. Vitreous enamel resists acidic and alkaline ingredients, so a tomato sauce or a wine braise belongs in the enameled pot, not the seasoned skillet."
 ---
 
-Enameled cast iron is bare cast iron with a fired glass coating bonded to it. The coating stops rust, ends the seasoning routine and tolerates acid. Bare iron takes higher searing heat and costs a third as much. That is the whole enameled vs cast iron trade, and everything below is the detail behind it.
+Enameled cast iron is bare cast iron with a fired glass coating bonded to it. The coating stops rust, ends the seasoning routine and tolerates acid. Bare iron takes higher searing heat and costs a third as much. That's the whole enameled vs cast iron trade, and everything below is the detail behind it.
 
 ## Short answer
 
@@ -127,7 +127,7 @@ If that list describes your cooking, the bare skillet is not a compromise. The [
 - **Serving.** It goes from oven to table and looks presentable.
 - **No maintenance.** Nothing to reseason, per Lodge, even on black interiors.
 
-A 5.5 to 6-quart round Dutch oven covers most of this. If you want the size logic before you buy, the [Dutch oven buying guide](/best-cast-iron-dutch-oven/) and the [cast iron Dutch oven explainer](/cast-iron-dutch-oven/) go deeper than this page needs to.
+A 5.5 to 6-quart round Dutch oven covers most of this. When you want the size logic before you buy, the [Dutch oven buying guide](/best-cast-iron-dutch-oven/) and the [cast iron Dutch oven explainer](/cast-iron-dutch-oven/) go deeper than this page needs to.
 
 ## Two ways to ruin enamel
 
@@ -141,7 +141,7 @@ One enameled Dutch oven, 5.5 to 6 quarts, round, with a lid that fits without wo
 
 Do not buy a set. A set usually pairs one pot you will use with three you will not, and the enameled piece is the expensive one.
 
-If you already own a bare skillet and cook only with it, you do not need enamel. The [seasoning guide](/how-seasoning-works/) will do more for your cooking than a new pot.
+When you already own a bare skillet and cook only with it, you do not need enamel. The [seasoning guide](/how-seasoning-works/) will do more for your cooking than a new pot.
 
 ## FAQ
 

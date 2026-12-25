@@ -56,8 +56,7 @@ Knowing how to remove stains from a cutting board means knowing which stains res
 
 I have not tested these methods in a lab. This is a practical guide to what lifts each kind of mark.
 
-## The short answer
-
+## Short answer
 **Fresh pigment stains:** salt and lemon, or bicarbonate paste, left for ten minutes and scrubbed.
 
 **Old oil marks:** a light sanding followed by oiling.
@@ -68,7 +67,7 @@ I have not tested these methods in a lab. This is a practical guide to what lift
 
 Wood is porous. Every cut opens fibres, and anything with colour and oil — turmeric, beetroot, paprika, tomato, berry juice — can enter and bind.
 
-A well-oiled board absorbs far less, because the oil fills the surface. That is why the answer to most stain questions is: seal the board and use a separate board for the worst offenders.
+A well-oiled board absorbs far less, because the oil fills the surface. That's why the answer to most stain questions is: seal the board and use a separate board for the worst offenders.
 
 ## Turmeric, the hardest case
 
@@ -160,7 +159,7 @@ Oil end grain more often than edge grain: monthly rather than quarterly.
 
 A board used daily will never look new. The goal is a surface that is clean, flat and sealed, not one that is unmarked.
 
-Oil it monthly, sand it yearly, and keep the turmeric on the plastic board. That is the whole maintenance plan.
+Oil it monthly, sand it yearly, and keep the turmeric on the plastic board. That's the whole maintenance plan.
 
 ## When to stop trying
 

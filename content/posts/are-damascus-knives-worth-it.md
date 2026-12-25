@@ -56,8 +56,7 @@ But "are Damascus knives worth it" is a question about value, and value depends 
 
 I have not tested these knives. This is an explanation of what Damascus means, so the premium is a choice rather than a guess.
 
-## The short answer
-
+## The short version
 **Worth it if you want the look and the knife is well made.** Not worth it if you are paying extra expecting a sharper or longer-lasting edge.
 
 A plain blade with good steel and a thin grind will outcut a patterned blade with a thick one, at half the price.

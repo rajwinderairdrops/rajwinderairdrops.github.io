@@ -85,7 +85,7 @@ Get them wrong and no amount of herbs rescues it.
 
 **Chuck** is the answer, and it is not close.
 
-Chuck comes from the shoulder, which works hard. It is full of collagen and connective tissue, and it is tough when cooked fast. Over two to three hours at a low temperature, that collagen breaks down into gelatine, which is what gives a good pot roast its texture: soft but still meat, not mush.
+Chuck comes from the shoulder, which works hard. It's full of collagen and connective tissue, and it is tough when cooked fast. Over two to three hours at a low temperature, that collagen breaks down into gelatine, which is what gives a good pot roast its texture: soft but still meat, not mush.
 
 | Cut | Result |
 |---|---|
@@ -95,7 +95,7 @@ Chuck comes from the shoulder, which works hard. It is full of collagen and conn
 | Shin / shank | Excellent flavour, but shreds rather than slices |
 | Rib | Rich and tender, expensive for a braise |
 
-Round is the common mistake. It is cheap, it looks like a roast, and it comes out dry because there is nothing in it to melt.
+Round is the common mistake. It's cheap, it looks like a roast, and it comes out dry because there is nothing in it to melt.
 
 ## The liquid level
 
@@ -179,7 +179,7 @@ The braising liquid is already a sauce; it just needs finishing.
 
 Skim the fat from the surface — a ladle or a jug with the spout at the bottom both work. Taste it. It will usually need salt and a squeeze of something acidic: a teaspoon of vinegar or a little wine.
 
-Reduce it uncovered for ten minutes if it is thin. Do not add flour unless you want a thicker, glossier gravy; a reduction tastes cleaner.
+Reduce it uncovered for ten minutes if it is thin. Don't add flour unless you want a thicker, glossier gravy; a reduction tastes cleaner.
 
 ## Cooking it a day ahead
 

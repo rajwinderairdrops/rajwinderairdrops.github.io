@@ -162,7 +162,7 @@ That rhythm means you sharpen when the knife needs it rather than on a calendar,
 
 ## A note on other people's knives
 
-If you cook at someone else's house, their knives will be dull, and their idea of sharp will be different from yours. Do not sharpen someone else's knife without asking — you may take off more metal than they want, and a knife can be sentimental.
+If you cook at someone else's house, their knives will be dull, and their idea of sharp will be different from yours. Don't sharpen someone else's knife without asking — you may take off more metal than they want, and a knife can be sentimental.
 
 Offer to hone it instead. It's reversible, it takes thirty seconds, and it usually produces a dramatic improvement that makes the case for you.
 

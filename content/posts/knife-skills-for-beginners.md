@@ -49,7 +49,7 @@ faq:
     a: "The grip and the claw take a week of cooking. Speed comes over months and should not be chased."
 ---
 
-Most cooking advice about knife skills is about speed. That is the wrong thing to learn first.
+Most cooking advice about knife skills is about speed. That's the wrong thing to learn first.
 
 Speed is a by-product of three things done correctly: a grip that controls the knife, a guide hand that is never in danger, and a small number of cuts practised until they are automatic.
 
@@ -159,7 +159,7 @@ A 12cm utility knife and a stable board are enough. Children copy the grip they 
 
 ## When the knife is the problem
 
-If cutting feels like effort, the knife is dull or the board is wrong. It is almost never the cook.
+If cutting feels like effort, the knife is dull or the board is wrong. It's almost never the cook.
 
 Ten strokes on a rod and a board that grips will make more difference to your speed than any technique video.
 

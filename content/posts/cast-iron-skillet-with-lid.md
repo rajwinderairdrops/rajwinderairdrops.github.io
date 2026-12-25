@@ -88,7 +88,7 @@ The pattern: lids are for moisture retention. Any time you want a dry, crisp sur
 | Weight | Lighter | Heavier |
 | Cost | Lower | Higher |
 
-If you already own a skillet, buying the matching lid is cheaper than buying a Dutch oven. If you braise whole chickens or bake large loaves, the Dutch oven is the tool.
+When you already own a skillet, buying the matching lid is cheaper than buying a Dutch oven. If you braise whole chickens or bake large loaves, the Dutch oven is the tool.
 
 See [cast iron Dutch oven](/cast-iron-dutch-oven/) for the other side of that comparison.
 
@@ -148,7 +148,7 @@ A guard is a mesh disc that lets steam escape while catching droplets. A lid tra
 
 ## Weight and heat retention
 
-A cast iron lid is heavy, and that weight is the point: it presses down, seals, and reflects heat back onto the food. That is why bread baked in a lidded cast iron pan has a better crust than bread baked under a glass lid.
+A cast iron lid is heavy, and that weight is the point: it presses down, seals, and reflects heat back onto the food. That's why bread baked in a lidded cast iron pan has a better crust than bread baked under a glass lid.
 
 A glass lid is lighter, lets you watch, and does not hold heat. For a slow hob braise, the difference is small. For oven baking, it is noticeable.
 
@@ -156,7 +156,7 @@ A glass lid is lighter, lets you watch, and does not hold heat. For a slow hob b
 
 Store the lid upside down on the pan, or beside it on a shelf. Never store it flat on a damp surface — the inside of a lid collects condensation and rusts first.
 
-If the lid has a rim, dry that rim specifically. It is the part that corrodes while the rest of the pan looks fine.
+If the lid has a rim, dry that rim specifically. It's the part that corrodes while the rest of the pan looks fine.
 
 ## Two pans, one lid
 

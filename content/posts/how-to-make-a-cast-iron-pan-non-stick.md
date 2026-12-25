@@ -85,7 +85,7 @@ If temperature is right and food still sticks, look at the layer itself.
 
 **Patchy.** Bare spots of iron between seasoned areas grab. Fix: cook with fat in those areas, or re-season the pan evenly.
 
-**Burnt carbon.** A rough, crusty layer is carbon, not seasoning. It is abrasive and sticky at once. Fix: simmer water and baking soda, scrub, re-oil.
+**Burnt carbon.** A rough, crusty layer is carbon, not seasoning. It's abrasive and sticky at once. Fix: simmer water and baking soda, scrub, re-oil.
 
 ## The correct cooking sequence
 
@@ -141,7 +141,7 @@ For the underlying mechanism, see [how seasoning works](/how-seasoning-works/) a
 
 Modern cast iron is sold pre-seasoned, which means you can cook on it the day you buy it. That factory layer is thin and often uneven, so it behaves more like a starting point than a finished surface.
 
-Two things are worth doing anyway. Wash the pan with hot water to remove factory residue, dry it on the hob, and wipe a thin film of oil around the interior before the first cook. That is not a full seasoning — it is just giving the existing layer something to build on.
+Two things are worth doing anyway. Wash the pan with hot water to remove factory residue, dry it on the hob, and wipe a thin film of oil around the interior before the first cook. That's not a full seasoning — it is just giving the existing layer something to build on.
 
 If you want a stronger base, one oven cycle at 230°C (446°F) for an hour with a very thin coat of oil will even out the factory layer. More than one is wasted effort; the pan will not become non-stick in the oven, only through cooking.
 

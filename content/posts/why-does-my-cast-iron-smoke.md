@@ -56,8 +56,7 @@ The question behind "why does my cast iron smoke" is usually one of three: the p
 
 I have not tested these pans in a lab. This is an explanation of what smoke means, based on how oil and iron behave.
 
-## The short answer
-
+## Short answer
 Most cast iron smoke comes from **a pan hotter than the oil's smoke point**. Cast iron holds heat far better than aluminium, so a pan that reads medium on the dial keeps climbing after the dial is turned down.
 
 Turn the heat down, add oil that tolerates the temperature you want, and the smoke stops.

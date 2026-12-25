@@ -53,8 +53,7 @@ Understanding carbon steel on induction means understanding two things: how the 
 
 I have not tested these pans on a laboratory bench. This is an explanation of how induction heats a pan, and what to check before buying.
 
-## The short answer
-
+## In one line
 Carbon steel works well on induction **if the pan is at least 2.5mm thick and the base is flat**. Heat it on medium, not high, and let it come up to temperature gradually.
 
 Thin pans heat fast and warp. Warped pans do not sit flat, and a pan that does not sit flat does not heat evenly on glass.
@@ -121,11 +120,11 @@ A round-bottomed wok needs a ring and heats poorly. [How to season a wok](/how-t
 
 ## Noise, and what it tells you
 
-An induction hob makes a faint hum with any ferrous pan. That is the coil vibrating, and it is normal.
+An induction hob makes a faint hum with any ferrous pan. That's the coil vibrating, and it is normal.
 
 A pan that rattles, buzzes loudly or clicks is telling you something else. Rattling means the base is not flat against the glass. Loud buzzing often means a thin base flexing under the field. Clicking is usually the hob cycling power because the pan cannot absorb more.
 
-If the noise changes when you press the rim, the base is warped. That is the earliest warning you get, and it is worth acting on before the pan dishes further.
+If the noise changes when you press the rim, the base is warped. That's the earliest warning you get, and it is worth acting on before the pan dishes further.
 
 ## Matching pan size to ring
 
@@ -133,7 +132,7 @@ Induction rings are marked with a diameter, usually between 16 and 21cm on domes
 
 A pan much smaller than the ring wastes energy and can trigger a pan-detection error. A pan much larger than the ring heats unevenly and warps at the ring boundary.
 
-For a 21cm ring, a 24 to 28cm pan is the sensible range. That is most carbon steel skillets, which is why the combination works.
+For a 21cm ring, a 24 to 28cm pan is the sensible range. That's most carbon steel skillets, which is why the combination works.
 
 ## Using an induction pan in the oven
 
@@ -147,4 +146,4 @@ A pan that has just come off an induction ring is hot at the base and cooler at 
 
 Induction with carbon steel is the most controllable combination in a home kitchen: precise, fast, and hot enough to sear at {{gear:infrared thermometer cooking|250°C (482°F)}}.
 
-It is also the least forgiving of a cheap pan. Buy thickness, keep the base flat, and the hob will do everything the marketing promised.
+It's also the least forgiving of a cheap pan. Buy thickness, keep the base flat, and the hob will do everything the marketing promised.

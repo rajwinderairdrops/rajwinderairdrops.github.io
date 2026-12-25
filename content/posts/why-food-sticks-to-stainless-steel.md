@@ -55,7 +55,7 @@ The fix is a sequence — dry pan, preheat, water test, fat, dry food, patience 
 
 ## What stainless steel actually is
 
-Stainless steel is an iron alloy with at least about 10.5% chromium. The chromium forms a thin, self-healing oxide layer on the surface that resists rust and staining. That is why stainless pans do not need seasoning and why they survive acidic food that would strip a carbon steel pan.
+Stainless steel is an iron alloy with at least about 10.5% chromium. The chromium forms a thin, self-healing oxide layer on the surface that resists rust and staining. That's why stainless pans do not need seasoning and why they survive acidic food that would strip a carbon steel pan.
 
 But that same passive layer is smooth, hard, and chemically unreactive. There is no soft polymer to fill microscopic gaps, and no oil layer bonded to the metal. Food sits directly on steel. If the conditions are wrong, protein binds to it.
 
@@ -141,7 +141,7 @@ For eggs and delicate proteins, [carbon steel](/why-food-sticks-to-carbon-steel/
 
 ## The one-paragraph version
 
-Preheat the empty pan on medium for two to three minutes. Flick water in and wait for beads that skate. Add fat, let it shimmer. Add dry, room-temperature food, and do not touch it until it releases. That is the whole technique, and it works on any stainless pan.
+Preheat the empty pan on medium for two to three minutes. Flick water in and wait for beads that skate. Add fat, let it shimmer. Add dry, room-temperature food, and do not touch it until it releases. That's the whole technique, and it works on any stainless pan.
 
 ## Related reading
 

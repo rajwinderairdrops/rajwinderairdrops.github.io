@@ -80,7 +80,7 @@ A groove routed around the perimeter catches liquid from a roast or a watermelon
 **Works well for:** roast chicken, steak, watermelon, tomatoes in quantity.
 **Works badly for:** chopping vegetables — the groove reduces usable area, catches bits, and makes it harder to scrape food into a pan.
 
-**Verdict:** useful on a carving board, annoying on a prep board. If you buy one board, skip the groove. If you buy two, put the groove on the carving one.
+**Verdict:** useful on a carving board, annoying on a prep board. If you buy one board, skip the groove. When you buy two, put the groove on the carving one.
 
 ## Handles and cut-outs
 
@@ -101,11 +101,11 @@ Small rubber or wooden feet lift the board off the counter.
 
 ## Reversible versus one-sided
 
-A reversible board gives you two faces: one for vegetables, one for raw meat. That is genuinely useful and costs nothing.
+A reversible board gives you two faces: one for vegetables, one for raw meat. That's genuinely useful and costs nothing.
 
 A board with feet or a groove is one-sided. You trade flexibility for a feature.
 
-**Verdict:** for a first board, reversible. It is the cheapest way to separate raw meat from everything else.
+**Verdict:** for a first board, reversible. It's the cheapest way to separate raw meat from everything else.
 
 ## Thickness
 
@@ -165,8 +165,7 @@ Use a {{gear:food grade mineral oil cutting board|food-safe mineral oil}} monthl
 
 Full routine in [how to care for a wooden cutting board](/how-to-care-for-a-wooden-cutting-board/) and [how to disinfect a cutting board](/how-to-sanitize-a-cutting-board/).
 
-## The short answer
-
+## What you need to know
 Buy a **large, reversible, 2.5cm-thick wooden board** — edge grain if budget matters, end grain if your knives are good.
 
 Skip the groove, handle and feet unless you have a specific reason for them. Spend the money on size instead; a big plain board beats a small clever one every time.

@@ -15,7 +15,7 @@ affiliate: false
 
 Most people using ChatGPT keep a second window open for everything the chat box does not do: a scratch pad, a list of prompts, a timer so they remember to stop. AIThinking puts that into one small card that sits on top of the ChatGPT page and opens when you need it.
 
-It is a browser extension for Chrome and Microsoft Edge. It takes a few seconds to install, asks for no account, and does not read your conversations.
+It's a browser extension for Chrome and Microsoft Edge. It takes a few seconds to install, asks for no account, and does not read your conversations.
 
 ## What the card does
 
@@ -37,7 +37,7 @@ Worth being clear about, because browser extensions have earned a bad reputation
 - It does not inject ads into the page, pop windows open, or change search results.
 - It does not run in the background when the card is closed.
 
-The extension contains a single sponsored banner inside the card. That is how it stays free. It is a plain banner, the same kind you see on a website, and it never covers the chat.
+The extension contains a single sponsored banner inside the card. That's how it stays free. It's a plain banner, the same kind you see on a website, and it never covers the chat.
 
 ## Requirements
 

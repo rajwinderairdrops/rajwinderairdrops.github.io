@@ -49,9 +49,9 @@ faq:
     a: "Only with a rod-shaped or triangular stone that fits the scallops, and only on the flat back side of most serrated knives. A flat bench stone will flatten the teeth instead of sharpening them."
 ---
 
-A whetstone removes metal. That is the whole idea, and it is why the technique matters more than the stone: hold a consistent angle, work both sides evenly, and stop when the edge is uniform.
+A whetstone removes metal. That's the whole idea, and it is why the technique matters more than the stone: hold a consistent angle, work both sides evenly, and stop when the edge is uniform.
 
-Everything else — soaking, slurry, stroke direction — is secondary. If you get the angle and the burr right, a cheap stone will sharpen a knife. If you get them wrong, an expensive one will not.
+Everything else — soaking, slurry, stroke direction — is secondary. If you get the angle and the burr right, a cheap stone will sharpen a knife. When you get them wrong, an expensive one will not.
 
 ## What you need
 
@@ -83,7 +83,7 @@ Keep the pressure light. Heavy pressure digs grooves into the stone and removes 
 
 This is the step people skip, and it is the one that tells you whether the work is done.
 
-After a set of strokes on one side, run a fingertip **across** the edge — never along it — from the spine toward the edge. On the side you have been working, you should feel a slight roughness or a wire edge along the whole length. That is the burr, and it means you have ground all the way to the apex.
+After a set of strokes on one side, run a fingertip **across** the edge — never along it — from the spine toward the edge. On the side you have been working, you should feel a slight roughness or a wire edge along the whole length. That's the burr, and it means you have ground all the way to the apex.
 
 If the burr is only present in the middle of the blade, keep going at the heel and tip. If there is no burr, keep going on that side.
 
@@ -93,7 +93,7 @@ Then flip the knife and do the same number of strokes on the other side until yo
 
 Switch to the fine stone, soaked and lubricated. Use the same angle and lighter pressure. Five to eight alternating strokes per side is enough.
 
-Alternating strokes at this stage — one stroke each side, back and forth — is what removes the burr and leaves a clean apex. Do not press hard; you are polishing, not shaping.
+Alternating strokes at this stage — one stroke each side, back and forth — is what removes the burr and leaves a clean apex. Don't press hard; you are polishing, not shaping.
 
 ## Step 5: Test the edge
 
@@ -134,7 +134,7 @@ A chipped or badly worn edge needs more work than maintenance sharpening, and th
 3. **Match the other side.** Grind the opposite side until the bevels meet again.
 4. **Then progress** to 1000 and 3000 as normal.
 
-A chip that is a millimetre deep may take ten minutes on a coarse stone. That is normal. What is not normal is spending an hour because you started on a 1000-grit stone and are polishing instead of grinding.
+A chip that is a millimetre deep may take ten minutes on a coarse stone. That's normal. What is not normal is spending an hour because you started on a 1000-grit stone and are polishing instead of grinding.
 
 Judgement call: if removing the chip would take more than about a millimetre of blade width, consider whether the knife is worth it. Repeated deep repairs shorten a blade's life permanently.
 
@@ -142,7 +142,7 @@ Judgement call: if removing the chip would take more than about a millimetre of 
 
 A dished stone is the most common reason sharpening stops working.
 
-Check flatness with a straight edge across the stone, in both directions, every few sessions. If you can see light under the middle, it is dished.
+Check flatness with a straight edge across the stone, in both directions, every few sessions. When you can see light under the middle, it is dished.
 
 Flatten with a diamond flattening plate, or with wet 220-grit sandpaper on a flat surface such as a glass sheet. Work in a figure-eight pattern over the whole surface until it is flat again.
 

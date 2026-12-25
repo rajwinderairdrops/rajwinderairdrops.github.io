@@ -69,7 +69,7 @@ The guiding hand is where cuts happen, so it gets its own technique.
 
 Curl your fingertips under and let the **knuckles** face the blade. The flat of the blade rests against the middle knuckle and rides up and down it as you cut. Your fingertips are behind the knuckles, out of the blade's path.
 
-This feels awkward for about ten minutes and then becomes automatic. It is also the single biggest safety improvement a home cook can make.
+This feels awkward for about ten minutes and then becomes automatic. It's also the single biggest safety improvement a home cook can make.
 
 ## The cutting motion
 
@@ -97,7 +97,7 @@ A sharp knife does the work. If you are pressing hard, the knife is dull — see
 
 ## Which knife to learn on
 
-A 20cm chef's knife is the right tool to practise with. It is long enough to rock, heavy enough to feel stable, and the guide hand has room to work without being crowded.
+A 20cm chef's knife is the right tool to practise with. It's long enough to rock, heavy enough to feel stable, and the guide hand has room to work without being crowded.
 
 A small paring knife is actually harder to learn on, because there is no room for the guide hand and the blade is too short for the rocking motion.
 

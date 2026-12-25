@@ -56,15 +56,14 @@ Knowing how often to sharpen a knife means knowing the four signs that an edge i
 
 I have not tested specific knives. This is a maintenance guide, based on how edges wear and what restores them.
 
-## The short answer
-
+## Short answer
 **Daily use: every two to four months. Twice a week: every six months. Weekly honing in between.**
 
 If honing no longer brings the edge back, sharpen. If the knife cannot cut paper cleanly, sharpen now.
 
 ## Hone versus sharpen, in one paragraph
 
-A honing rod pushes a rolled edge back into line. That is realignment, and it takes twenty seconds.
+A honing rod pushes a rolled edge back into line. That's realignment, and it takes twenty seconds.
 
 Sharpening grinds a new apex on a worn edge. That takes a stone and ten minutes.
 
@@ -78,7 +77,7 @@ Confusing the two is why people either sharpen too often, wearing a knife away, 
 
 **The light test.** Look along the edge under a lamp. A bright line along the apex means the edge is rounded and reflecting light: it needs a stone.
 
-**The thumbnail test.** Lightly draw the edge across a thumbnail at a shallow angle. It should bite and not slide. Do not push; this is a feel test.
+**The thumbnail test.** Lightly draw the edge across a thumbnail at a shallow angle. It should bite and not slide. Don't push; this is a feel test.
 
 Two failed tests means sharpen. One failed test means hone first and re-test.
 
@@ -113,7 +112,7 @@ Three habits prevent it:
 
 1. Use the finest grit that will do the job. A 1000-grit stone for maintenance, a 400 only for repair.
 2. Use light pressure. Pressure removes metal fast and does not improve the edge.
-3. Do not chase a burr on every session. If the knife cuts paper after a few passes, stop.
+3. Don't chase a burr on every session. If the knife cuts paper after a few passes, stop.
 
 [Knife sharpening complete guide](/knife-sharpening-complete-guide/) covers the full sequence from repair to polish, and [whetstone grits explained](/whetstone-grits-explained/) explains which stone does what.
 

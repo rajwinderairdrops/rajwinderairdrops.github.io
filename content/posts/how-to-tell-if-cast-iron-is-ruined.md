@@ -70,7 +70,7 @@ But "almost always repairable" is not "always". Here is how to tell which situat
 
 ## Rust
 
-Rust is the most common panic and the least serious problem. It is iron oxide sitting on the surface, and it forms whenever the pan is left damp.
+Rust is the most common panic and the least serious problem. It's iron oxide sitting on the surface, and it forms whenever the pan is left damp.
 
 **What to do:** scrub with {{gear:fine steel wool 0000|steel wool}} and hot water until the orange is gone and you see grey iron. Dry on the hob over low heat. Oil immediately and re-season.
 
@@ -116,7 +116,7 @@ Check for cracks by looking at the walls and the handle junction in good light. 
 
 A warped base wobbles on a flat surface. On gas, a slight wobble is tolerable. On induction or ceramic, poor contact means uneven heating and, on induction, the pan may not register at all.
 
-**Verdict:** usable on gas if the wobble is small. Do not try to straighten it at home — cast iron needs controlled heat and pressure, and a home attempt usually makes it worse or cracks it.
+**Verdict:** usable on gas if the wobble is small. Don't try to straighten it at home — cast iron needs controlled heat and pressure, and a home attempt usually makes it worse or cracks it.
 
 ## Enamelled cast iron
 
@@ -141,7 +141,7 @@ Everything else — rust, flakes, stickiness, carbon, dull grey metal — is a w
 
 A stripped and re-seasoned pan starts dark grey and uneven. After a month of cooking with fat it evens out. After a year it is black and glossy and better than it was.
 
-Old cast iron is usually better iron than new cast iron: smoother, thinner, and better finished. That is why a rusted pan found in a garage is worth an afternoon.
+Old cast iron is usually better iron than new cast iron: smoother, thinner, and better finished. That's why a rusted pan found in a garage is worth an afternoon.
 
 For the repair process, see [how to fix a rusty cast iron pan](/how-to-fix-a-rusty-cast-iron-pan/) and [how to strip and reseason cast iron](/how-to-strip-and-reseason-cast-iron/). For daily care that prevents all of this, see [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/).
 
@@ -155,7 +155,7 @@ For a usable pan, old iron is often better than new. Vintage skillets were machi
 
 ## A note on lead and unknown history
 
-Cast iron from unknown sources occasionally turns up with lead contamination, usually from pans used for melting lead in a workshop rather than for cooking. It is rare, and it is worth knowing about if you buy scrap iron.
+Cast iron from unknown sources occasionally turns up with lead contamination, usually from pans used for melting lead in a workshop rather than for cooking. It's rare, and it is worth knowing about if you buy scrap iron.
 
 Cheap lead test swabs are available. For a pan of unknown history that you intend to cook on daily, testing is a reasonable precaution, and a positive result means the pan is decorative only.
 

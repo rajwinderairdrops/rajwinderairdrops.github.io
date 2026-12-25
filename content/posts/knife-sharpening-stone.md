@@ -174,8 +174,7 @@ Dry a water stone before storing it. Store flat, not on edge, and away from fros
 
 Diamond plates store anywhere; just do not drop them, as the steel plate can warp.
 
-## The short answer
-
+## The quick version
 Buy a **1000/6000 combination water stone, 18-20cm long, plus a holder and a flattening stone**.
 
 That is the entire purchase. Everything else — diamond plates, natural stones, 10000 grit polishers — is a later decision made by someone who already knows how to sharpen.
@@ -206,7 +205,7 @@ Professional kitchens often prefer harder stones because volume punishes soft on
 
 ## What you actually need on day one
 
-A single 1000 grit stone, 18-20cm, plus a holder. That is it.
+A single 1000 grit stone, 18-20cm, plus a holder. That's it.
 
 Do not buy a five-stone progression. Buy one, learn the burr, and only add grits when you can explain what you are missing.
 

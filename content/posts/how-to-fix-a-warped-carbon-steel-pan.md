@@ -82,7 +82,7 @@ Work on a warm pan, not a hot one and never a cold one. Warm steel moves; cold s
 
 **For a dish:** the same warm-up, then tap the base from the inside with a hardwood mallet, working around the centre in a spiral. Light taps. You are persuading the metal, not forging it.
 
-**Do not** hammer cold steel with a steel hammer. It work-hardens the base, dents it, and puts the bow back the moment it heats up again. Do not clamp a pan in a vice and lean on the handle; the rim is the weakest part of the assembly and it is what holds the base in plane.
+**Do not** hammer cold steel with a steel hammer. It work-hardens the base, dents it, and puts the bow back the moment it heats up again. Don't clamp a pan in a vice and lean on the handle; the rim is the weakest part of the assembly and it is what holds the base in plane.
 
 If the pan is flat to within about a millimetre after cooling, cook with it. If it springs back to the same bow on the next heat cycle, the base has taken a set and the repair is not going to hold.
 
@@ -95,10 +95,10 @@ Induction is where flatness stops being cosmetic. An induction hob does not heat
 ## Preventing the next warp
 
 - Preheat on medium, not high, and give the pan two to three minutes rather than thirty seconds at full flame.
-- Never leave an empty pan on a live burner. If you are waiting for food, take the pan off.
+- Never leave an empty pan on a live burner. When you are waiting for food, take the pan off.
 - Let the pan cool on the hob before it meets water. A splash of hot water into a hot pan to deglaze is fine; a cold tap on a dry, screaming pan is not.
 - Match the pan to the ring. A wide pan on a small burner concentrates heat in the middle.
-- Dry the pan on low heat after washing, then wipe a thin film of oil over it. That is the same routine that keeps rust away, covered in our [carbon steel rust repair guide](/carbon-steel-pan-rust-repair/).
+- Dry the pan on low heat after washing, then wipe a thin film of oil over it. That's the same routine that keeps rust away, covered in our [carbon steel rust repair guide](/carbon-steel-pan-rust-repair/).
 
 Thick bases resist all of this better than thin ones, which is the one place where pan weight earns its keep. If you are buying, the gauge is worth checking before the brand. Our [carbon steel buying guide](/best-carbon-steel-pan/) explains what the millimetre figures mean in practice.
 
@@ -106,7 +106,7 @@ Thick bases resist all of this better than thin ones, which is the one place whe
 
 Replace the pan when the base will not stay flat through a heat cycle, when the base has cracked at the rim weld, or when the pan has been flattened so many times that the cooking surface has thinned into a dip you can feel with a fingertip. Carbon steel is a consumable with a long life, not an immortal one, and a pan that will not sit on your hob is not doing its job.
 
-If the pan is otherwise sound, a warped one still has a place: keep it for the gas burner, the grill, or the oven, where a base out of plane does not matter. That is a better outcome than another pan in the recycling bin.
+If the pan is otherwise sound, a warped one still has a place: keep it for the gas burner, the grill, or the oven, where a base out of plane does not matter. That's a better outcome than another pan in the recycling bin.
 
 ## FAQ
 

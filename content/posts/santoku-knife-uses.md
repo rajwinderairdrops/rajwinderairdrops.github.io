@@ -51,7 +51,7 @@ faq:
 
 The santoku is the most misunderstood knife in a home kitchen. People buy it as "a smaller chef's knife" and then wonder why it feels wrong when they try to rock through a bunch of parsley.
 
-It is not a smaller chef's knife. It is a different tool with a different motion, and once you use it the way it was designed, it is genuinely excellent.
+It's not a smaller chef's knife. It's a different tool with a different motion, and once you use it the way it was designed, it is genuinely excellent.
 
 ## What the shape is for
 
@@ -116,7 +116,7 @@ They work by reducing contact area, so wet slices — cucumber, courgette, potat
 
 ## Size: 16cm or 18cm
 
-**16cm** suits smaller hands, small boards, and small kitchens. It is very controllable.
+**16cm** suits smaller hands, small boards, and small kitchens. It's very controllable.
 
 **18cm** is the common size and covers more ground per stroke. On a 30cm board it feels right; on a 40cm board it feels short.
 
@@ -128,7 +128,7 @@ Use the pinch grip — thumb and forefinger on the blade in front of the handle.
 
 The motion is: tip down, straight cut, slight forward push. Lift, move the guide hand back, repeat.
 
-Do not rock. If you find yourself rocking, you want a chef's knife.
+Do not rock. When you find yourself rocking, you want a chef's knife.
 
 ## Sharpening
 
@@ -162,9 +162,8 @@ Use wood or soft plastic. Never glass, stone, or bamboo-laminate that has dried 
 
 For a first Japanese knife with no strong preference, a gyuto is more flexible. For a second knife, or for a vegetable-heavy kitchen, the santoku is the better tool.
 
-## The short answer
-
-A santoku is a vegetable and boneless-protein knife built for straight chopping on a board. It is excellent at that and mediocre at anything needing a point.
+## Answer first
+A santoku is a vegetable and boneless-protein knife built for straight chopping on a board. It's excellent at that and mediocre at anything needing a point.
 
 Buy it for what it does, not as a substitute for a chef's knife. If you want the comparison with the chef's knife, see [santoku vs chef knife](/santoku-vs-chef-knife/); for the nakiri, see [santoku vs nakiri](/santoku-vs-nakiri/).
 

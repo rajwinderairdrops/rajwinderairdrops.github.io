@@ -84,11 +84,11 @@ This is the loaf that made no-knead bread famous, and it is genuinely hard to ru
 | Instant yeast | 3g |
 | Salt | 8g |
 
-That is 75% hydration, which is wet. The dough will look wrong — shaggy, sticky, not like bread dough. That is correct.
+That is 75% hydration, which is wet. The dough will look wrong — shaggy, sticky, not like bread dough. That's correct.
 
 ## Method
 
-**1. Mix.** Combine everything in a bowl. Stir with a spoon until no dry flour remains, about 30 seconds. Do not knead.
+**1. Mix.** Combine everything in a bowl. Stir with a spoon until no dry flour remains, about 30 seconds. Don't knead.
 
 **2. Rest.** Cover with a plate or cling film. Leave 12-18 hours at room temperature, roughly 18-21°C (64-70°F).
 
@@ -112,7 +112,7 @@ A domestic oven vents steam. Without steam, the crust sets early, the loaf canno
 
 A sealed Dutch oven traps the steam the dough releases in the first ten minutes. The crust stays flexible, the loaf springs up, and then you remove the lid so the dry heat can brown it.
 
-That is the entire trick. It is why this recipe produces bakery-style results in an ordinary oven.
+That is the entire trick. It's why this recipe produces bakery-style results in an ordinary oven.
 
 ## What goes wrong
 

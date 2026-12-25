@@ -62,19 +62,18 @@ The best honing rod is the one matched to your knife's steel and your patience. 
 
 I have not tested these rods hands-on. This is a specification guide: what each material does to an edge, and which questions decide the purchase.
 
-## The short answer
-
+## Short answer
 For most home cooks with Western knives, a **fine ceramic rod around 25cm** is the sensible buy. It realigns the edge, refines it slightly, and is gentle enough to use weekly.
 
 For Japanese knives at 60 HRC or above, stay with ceramic and use light pressure. For soft steel that rolls constantly, a **diamond rod** corrects faster, at the cost of more metal.
 
-A smooth steel rod, the kind that comes with a knife block, does the least. It is not useless, but it is the weakest of the three.
+A smooth steel rod, the kind that comes with a knife block, does the least. It's not useless, but it is the weakest of the three.
 
 ## What a rod does that a stone does not
 
 A stone grinds a new apex. A rod works on the edge that already exists.
 
-When you cut, the very edge rolls to one side. It is still there, just bent, which is why the knife feels blunt while looking fine. A few light strokes on a rod push that edge back to centre, and the knife cuts again.
+When you cut, the very edge rolls to one side. It's still there, just bent, which is why the knife feels blunt while looking fine. A few light strokes on a rod push that edge back to centre, and the knife cuts again.
 
 That is why honing is a maintenance habit and sharpening is a repair. The distinction matters when you are deciding what to buy: a rod will not rescue a dull knife, and a stone is overkill for an edge that only needs straightening.
 
@@ -106,13 +105,13 @@ Set the blade at roughly 15 to 20 degrees per side — about the angle of two st
 
 Five or six strokes per side is plenty for maintenance. Twenty strokes with force does not make the knife sharper; it removes metal and rounds the shoulder of the bevel.
 
-If you cannot hold a steady angle, a {{gear:knife sharpening angle guide|sharpening angle guide}} removes the guesswork while you build the feel. It is a learning aid, not a permanent fixture.
+When you cannot hold a steady angle, a {{gear:knife sharpening angle guide|sharpening angle guide}} removes the guesswork while you build the feel. It's a learning aid, not a permanent fixture.
 
 Wipe the rod with a {{gear:lint free cloths|lint-free cloth}} after use; metal particles left on a ceramic rod scratch the next blade. A drop of {{gear:camellia oil knife|camellia oil}} on a carbon steel blade after honing keeps the exposed edge from spotting, especially in humid weather.
 
 ## Ceramic, diamond or steel in practice
 
-**Ceramic** is the best all-rounder. A {{gear:ceramic honing rod fine|fine ceramic rod}} is what most kitchens should own. Fine ceramic removes so little metal that weekly use does no meaningful harm, and it leaves a polished edge that glides through onions. It is brittle: drop it and it chips or snaps.
+**Ceramic** is the best all-rounder. A {{gear:ceramic honing rod fine|fine ceramic rod}} is what most kitchens should own. Fine ceramic removes so little metal that weekly use does no meaningful harm, and it leaves a polished edge that glides through onions. It's brittle: drop it and it chips or snaps.
 
 **Diamond** — a {{gear:diamond honing rod|diamond rod}} — is the practical choice for soft stainless that rolls after one session, and for anyone who wants a rod to do light sharpening. It cuts fast, so use fewer strokes and lighter pressure. On a thin Japanese blade, it removes more metal than most owners want to lose.
 
@@ -146,4 +145,4 @@ Cut on wood or plastic, not glass, and the rod has less work to do. [How to hold
 
 A good ceramic rod costs less than one decent knife and lasts decades. Diamond costs a little more and wears out eventually, because the grit is bonded to the surface rather than being the surface.
 
-Buy the rod that matches your steel, use light pressure, and keep it clean. That is the whole technique.
+Buy the rod that matches your steel, use light pressure, and keep it clean. That's the whole technique.

@@ -53,13 +53,12 @@ This comparison gets argued about emotionally. It should not. The two pans are g
 
 What follows is the comparison that actually affects daily use, not the marketing version.
 
-## The short answer
+## The short version
+**Non-stick** wins for eggs, fish, and anything delicate, for the first year or two. It's light, cheap and forgiving.
 
-**Non-stick** wins for eggs, fish, and anything delicate, for the first year or two. It is light, cheap and forgiving.
+**Cast iron** wins for searing, baking, frying, and anything you want to last. It's heavy, cheap in the long run, and effectively permanent.
 
-**Cast iron** wins for searing, baking, frying, and anything you want to last. It is heavy, cheap in the long run, and effectively permanent.
-
-If you can only own one pan and you cook eggs often, non-stick. If you can only own one pan and you cook everything else, cast iron.
+When you can only own one pan and you cook eggs often, non-stick. If you can only own one pan and you cook everything else, cast iron.
 
 ## The comparison
 
@@ -121,7 +120,7 @@ For non-stick, buy cheap and replace often rather than expensive and hope. A mid
 
 ## One thing to stop doing
 
-Do not use a non-stick pan for high-heat searing and then complain that it lost its coating. That is the pan doing exactly what its specifications say it will do.
+Do not use a non-stick pan for high-heat searing and then complain that it lost its coating. That's the pan doing exactly what its specifications say it will do.
 
 Match the pan to the job. That single habit will outlast any brand recommendation.
 
@@ -135,7 +134,7 @@ They are free of PFAS, which is a real advantage. But the coating is a sol-gel c
 
 They are also less tolerant of fat than PTFE — ceramic performs best with a little oil, despite being sold as the oil-free option — and they degrade at similar temperatures.
 
-The honest comparison: ceramic non-stick is a reasonable choice if avoiding PFAS matters to you, at the cost of a shorter useful life. It is not a pan you will keep, and it is not a competitor to cast iron in any respect except convenience.
+The honest comparison: ceramic non-stick is a reasonable choice if avoiding PFAS matters to you, at the cost of a shorter useful life. It's not a pan you will keep, and it is not a competitor to cast iron in any respect except convenience.
 
 ## Keeping both is the sensible answer
 

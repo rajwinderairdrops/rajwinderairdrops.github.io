@@ -54,7 +54,7 @@ faq:
 
 Cast iron rust is usually a drama about nothing. The pan is a solid lump of iron; a bloom of orange on the surface does not mean it is ruined. In most cases you can have it cooking again in under half an hour.
 
-The exception is pitting — rust that has eaten into the metal. That is worth assessing before you spend time on it.
+The exception is pitting — rust that has eaten into the metal. That's worth assessing before you spend time on it.
 
 ## First, work out which problem you have
 

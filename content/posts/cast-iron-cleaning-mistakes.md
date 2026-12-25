@@ -70,7 +70,7 @@ Most seasoning failures are not bad luck. They are one of nine specific habits, 
 
 **What happens:** a cloth cannot reach moisture inside the pores. The pan goes away faintly damp, and the next time you take it out there is a bloom of orange rust in the middle.
 
-**Instead:** dry on the hob over medium heat for two minutes, until the surface is uniformly dry and slightly hot. Then wipe a thin film of oil while it is still warm. That is the whole routine.
+**Instead:** dry on the hob over medium heat for two minutes, until the surface is uniformly dry and slightly hot. Then wipe a thin film of oil while it is still warm. That's the whole routine.
 
 A {{gear:lint free cloths kitchen|lint-free cloth}} helps, because lint stuck in the seasoning burns on next use.
 
@@ -157,7 +157,7 @@ More on this in [does soap ruin cast iron](/does-soap-ruin-cast-iron/).
 | Thin oil wipe while warm | 20s |
 | Store with a cloth between pans | 5s |
 
-Three to five minutes, once per use. That is the entire maintenance cost of cast iron.
+Three to five minutes, once per use. That's the entire maintenance cost of cast iron.
 
 ## Warning signs to act on
 
@@ -172,7 +172,7 @@ The {{gear:food grade mineral oil|mineral oil}} is for the outside and the handl
 
 ## The short version
 
-Dry it on the hob. Oil it thinly. Do not soak it. Do not shock it with cold water. Do not simmer acid in it for hours. Do not put it in the dishwasher.
+Dry it on the hob. Oil it thinly. Don't soak it. Don't shock it with cold water. Don't simmer acid in it for hours. Don't put it in the dishwasher.
 
 Everything else — soap, scrubbing, stacking with a cloth — is fine within reason. Cast iron rewards a small amount of consistency far more than it punishes occasional carelessness.
 
@@ -180,9 +180,9 @@ For the positive version of this routine, see [how to clean a cast iron skillet]
 
 ## What a good seasoning looks like
 
-It is worth knowing what you are aiming for, because "non-stick" is vague.
+It's worth knowing what you are aiming for, because "non-stick" is vague.
 
-A healthy seasoning is matte black, hard, and slightly uneven. It is not glassy, and it is not thick. Run a fingernail across it and it should feel like a smooth ceramic, not like a layer you could peel.
+A healthy seasoning is matte black, hard, and slightly uneven. It's not glassy, and it is not thick. Run a fingernail across it and it should feel like a smooth ceramic, not like a layer you could peel.
 
 Unevenness is normal and does not affect performance. The patches catch up with use.
 

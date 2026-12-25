@@ -105,9 +105,9 @@ Sometimes reseasoning on top of old seasoning is the wrong move: flaking layers,
 
 Stripping means removing the polymerised layer entirely. Two methods dominate, and the [guide to stripping and reseasoning cast iron](/how-to-strip-and-reseason-cast-iron/) compares them in detail. The short version:
 
-**Lye.** Sodium hydroxide breaks down polymerised oil. It is also, per Wikipedia's chemistry reference, a highly corrosive base that decomposes lipids and proteins at room temperature and can cause severe chemical burns at high concentration. Gloves, eye protection and ventilation are not optional. A lye bath takes days, not minutes.
+**Lye.** Sodium hydroxide breaks down polymerised oil. It's also, per Wikipedia's chemistry reference, a highly corrosive base that decomposes lipids and proteins at room temperature and can cause severe chemical burns at high concentration. Gloves, eye protection and ventilation are not optional. A lye bath takes days, not minutes.
 
-**Electrolysis.** A electrolytic bath pulls rust and old seasoning off with current. It is faster and it also removes rust, but it needs equipment and space.
+**Electrolysis.** A electrolytic bath pulls rust and old seasoning off with current. It's faster and it also removes rust, but it needs equipment and space.
 
 **Heat.** A self-cleaning oven cycle runs hot enough to burn seasoning off; Wikipedia puts the breakdown temperature of old seasoning at roughly 500 °C. It also stresses the iron and can leave a pan that needs immediate oiling, so treat it as a last resort rather than a shortcut.
 
@@ -123,17 +123,17 @@ If the pan only has light rust and patchy seasoning, skip this section. Strip on
 
 ## What "restored" actually looks like
 
-A working vintage skillet is not uniformly black. It is dark brown to black on the cooking surface, often lighter at the walls, with a dull sheen rather than gloss. Lodge describes uneven coverage as normal and says the pan darkens with use.
+A working vintage skillet is not uniformly black. It's dark brown to black on the cooking surface, often lighter at the walls, with a dull sheen rather than gloss. Lodge describes uneven coverage as normal and says the pan darkens with use.
 
 The real test is cooking, not appearance. Fry an egg in a little butter. If it releases with a nudge, the seasoning is doing its job. If it tears and sticks, the pan is either too cool or the layer is too thin — both are cooking problems before they are restoration problems.
 
-For the deeper version of that skill, the [oven seasoning method](/how-to-season-cast-iron-in-the-oven/) and the [seasoning flaking troubleshooting page](/cast-iron-seasoning-flaking/) cover the layer itself. If you are deciding whether a pan is beyond saving, the [is it ruined test](/how-to-tell-if-cast-iron-is-ruined/) is the shorter read.
+For the deeper version of that skill, the [oven seasoning method](/how-to-season-cast-iron-in-the-oven/) and the [seasoning flaking troubleshooting page](/cast-iron-seasoning-flaking/) cover the layer itself. When you are deciding whether a pan is beyond saving, the [is it ruined test](/how-to-tell-if-cast-iron-is-ruined/) is the shorter read.
 
 ## Value, honestly
 
-Restoring an old skillet is worth doing because a good pan costs nothing to keep. It is not a reliable way to make money. Unmarked pans are common, condition matters more than age, and a stripped pan loses the surface that collectors look for.
+Restoring an old skillet is worth doing because a good pan costs nothing to keep. It's not a reliable way to make money. Unmarked pans are common, condition matters more than age, and a stripped pan loses the surface that collectors look for.
 
-If you want a user, restore whatever you found and cook in it. If you think you have found something collectible, clean it minimally, photograph the marks, and get an opinion before you strip anything.
+When you want a user, restore whatever you found and cook in it. If you think you have found something collectible, clean it minimally, photograph the marks, and get an opinion before you strip anything.
 
 ## FAQ
 

@@ -56,11 +56,10 @@ Cooking fish in cast iron rewards three things: a dry surface, a hot pan, and th
 
 I have not tested these pans. This is a technique guide based on how protein bonds to hot metal.
 
-## The short answer
-
+## The quick version
 Dry the skin thoroughly, salt it, and put the fillet **skin-side down** in a pan at {{gear:infrared thermometer cooking|200°C (392°F)}}. Press it flat for five seconds, then leave it for two to three minutes until the skin releases on its own.
 
-Flip for thirty seconds, baste with butter, and rest. That is the whole method.
+Flip for thirty seconds, baste with butter, and rest. That's the whole method.
 
 ## Why fish sticks
 
@@ -90,7 +89,7 @@ Do not flour the skin. Flour burns at searing temperature and creates a layer th
 
 Preheat the pan dry on medium for five minutes, then add a tablespoon of oil with a high smoke point.
 
-Cast iron holds heat, so the temperature barely drops when the fish goes in. That is its advantage over thin pans: the skin crisps instead of steaming.
+Cast iron holds heat, so the temperature barely drops when the fish goes in. That's its advantage over thin pans: the skin crisps instead of steaming.
 
 Use enough fat to film the base. Too little and the skin scorches; too much and it fries.
 
@@ -160,7 +159,7 @@ Do not add acid to a hot pan with the fish still in it: the skin softens.
 
 ## A note on expectations
 
-A well-seasoned cast iron pan sears fish better than any non-stick pan, because it holds heat. It is also less forgiving: a coated pan will release a wet fillet, and cast iron will not.
+A well-seasoned cast iron pan sears fish better than any non-stick pan, because it holds heat. It's also less forgiving: a coated pan will release a wet fillet, and cast iron will not.
 
 Learn on salmon, which forgives, and move to white fish once the technique is reliable.
 

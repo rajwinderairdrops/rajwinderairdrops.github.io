@@ -56,17 +56,16 @@ The best knife block is the one that holds your knives without touching their ed
 
 I have not tested these products. This is a specification guide: what each storage method does to a blade, and which questions decide the choice.
 
-## The short answer
-
+## The short version
 For most kitchens, a **magnetic strip on the wall** is the best storage: it uses no counter space, keeps edges clear of everything, and lets a washed knife dry in the air.
 
-If you have no free wall, buy a **universal block with bristles or rods** rather than a slotted wooden block. It takes the knives you own and can be cleaned.
+When you have no free wall, buy a **universal block with bristles or rods** rather than a slotted wooden block. It takes the knives you own and can be cleaned.
 
 For anything that leaves the kitchen, a **knife roll or hard case** is the only safe option.
 
 ## Why bundled blocks are usually a bad deal
 
-A block with fourteen knives costs less than three good knives bought separately. That is not a bargain; it is a hint about what is inside.
+A block with fourteen knives costs less than three good knives bought separately. That's not a bargain; it is a hint about what is inside.
 
 The knives in a bundled set are typically stamped from thin steel, with soft edges that roll quickly and handles that loosen. The block itself is often the most valuable part of the package.
 
@@ -149,7 +148,7 @@ A magnetic strip has the same rule in reverse: mount it where nobody brushes pas
 
 A universal block with bristles or rods can be rinsed and left to drain. Do that monthly, and more often in a humid kitchen.
 
-A wooden slotted block cannot be washed. Vacuum the slots, wipe the outside with a barely damp cloth, and accept that the inside is not cleanable. That is one more argument for the universal type.
+A wooden slotted block cannot be washed. Vacuum the slots, wipe the outside with a barely damp cloth, and accept that the inside is not cleanable. That's one more argument for the universal type.
 
 A magnetic strip needs a wipe with a damp cloth to remove grease and flour dust. A strip that is never cleaned leaves a film on the face of every knife you hang on it.
 

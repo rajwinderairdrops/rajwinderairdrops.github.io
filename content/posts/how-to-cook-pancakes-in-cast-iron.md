@@ -56,8 +56,7 @@ Cooking pancakes in cast iron is mostly about temperature. The batter is simple;
 
 I have not tested these pans. This is a technique guide based on how cast iron holds heat and how batter sets.
 
-## The short answer
-
+## What you need to know
 Preheat the pan on **medium-low for five minutes**, until a water drop sizzles and disappears in a second. Wipe a thin film of fat, pour the batter, and wait until the surface is covered in bubbles before flipping.
 
 A cast iron pan at the right temperature gives a lacy edge and even browning. Too hot and the outside burns before the middle sets.
@@ -98,7 +97,7 @@ Between pancakes, wipe the pan with a fresh film. The surface dries as it sits, 
 
 Pour from a ladle held close to the surface, in one spot, and let the batter spread. A 60ml ladle gives a 10cm pancake.
 
-Wait for bubbles. When the surface is covered in small bubbles and the edges look dry and matte, the underside is set. That is the moment to flip.
+Wait for bubbles. When the surface is covered in small bubbles and the edges look dry and matte, the underside is set. That's the moment to flip.
 
 Slide the spatula under the whole pancake, not the edge. A {{gear:stainless steel spatula flat|thin metal spatula}} works better than a thick plastic one.
 

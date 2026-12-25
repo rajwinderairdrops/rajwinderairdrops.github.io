@@ -49,7 +49,7 @@ faq:
     a: "Yes, if you braise, bake bread, or deep fry. The lid and the depth do things a skillet cannot."
 ---
 
-A Dutch oven looks like a deep skillet with a lid. It is not. The depth, the heavy lid and the enclosed space change the physics of cooking, which is why the same pot turns up in braises, bread baking and deep frying.
+A Dutch oven looks like a deep skillet with a lid. It's not. The depth, the heavy lid and the enclosed space change the physics of cooking, which is why the same pot turns up in braises, bread baking and deep frying.
 
 If you already own a skillet, the question is not "do I need both" but "what does the pot do that the pan cannot".
 
@@ -113,7 +113,7 @@ Use a thermometer, keep the oil below the smoke point, and never fill past two-t
 | Price | Lower | Higher |
 | Best for | Bread, frying, braising | Tomato, wine, dairy |
 
-If you want one pot and cook everything, enamel is more forgiving. If you bake bread and fry, bare iron is better and lasts longer.
+When you want one pot and cook everything, enamel is more forgiving. If you bake bread and fry, bare iron is better and lasts longer.
 
 ## Sizes worth knowing
 
@@ -129,7 +129,7 @@ Buy the 5-6 litre. Smaller pots overflow when you brown in batches; larger ones 
 
 **Bare cast iron:** wash with hot water and a {{gear:cast iron chainmail scrubber|chainmail scrubber}}, dry on the hob, oil thinly. Same routine as a skillet — see [how to clean a cast iron skillet](/how-to-clean-a-cast-iron-skillet/).
 
-**Enamel:** hand wash, no metal utensils, no thermal shock. Do not heat an empty enamelled pot hard; the enamel can craze.
+**Enamel:** hand wash, no metal utensils, no thermal shock. Don't heat an empty enamelled pot hard; the enamel can craze.
 
 **The lid:** a cast iron lid is heavy and hot. A {{gear:dutch oven lid lifter|lid lifter}} or a {{gear:dutch oven lid lifter|silicone knob}} prevents the burn that everyone gets once.
 
@@ -158,9 +158,9 @@ For one pot, buy the Dutch oven. For a second, buy a braiser, because the wide b
 
 ## Cooking on coals
 
-A camp Dutch oven has legs and a rimmed lid so coals can sit on top as well as underneath. That is a different design from a kitchen Dutch oven, which has a flat base and no legs.
+A camp Dutch oven has legs and a rimmed lid so coals can sit on top as well as underneath. That's a different design from a kitchen Dutch oven, which has a flat base and no legs.
 
-A kitchen pot can be used over coals, but the flat base sits directly on the embers and the heat is uneven. If you want to cook outdoors regularly, buy the camp version.
+A kitchen pot can be used over coals, but the flat base sits directly on the embers and the heat is uneven. When you want to cook outdoors regularly, buy the camp version.
 
 ## The first seasoning of a new bare pot
 

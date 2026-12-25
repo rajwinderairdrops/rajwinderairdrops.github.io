@@ -85,7 +85,7 @@ Three things happen that do not happen on a tray:
 
 **Stored heat.** The pan holds enough energy to keep the base cooking hard even when cold dough lands on it. A thin tray loses that heat instantly.
 
-**Oil contact.** Oil between the pan and the dough fries the base. That is where the crisp comes from.
+**Oil contact.** Oil between the pan and the dough fries the base. That's where the crisp comes from.
 
 **Confinement.** The walls hold the cheese and toppings in place, so you can be generous without anything sliding off.
 
@@ -187,7 +187,7 @@ Low-moisture mozzarella is the default because it melts without flooding the bas
 
 A small amount of a hard cheese — parmesan, pecorino — added under the mozzarella adds salt and savouriness without extra moisture.
 
-Avoid pre-shredded cheese if you can. It is coated in starch to stop clumping, and that starch makes it melt poorly.
+Avoid pre-shredded cheese if you can. It's coated in starch to stop clumping, and that starch makes it melt poorly.
 
 ## Toppings that work and toppings that flood
 

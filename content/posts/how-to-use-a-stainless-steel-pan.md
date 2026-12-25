@@ -53,8 +53,7 @@ Learning how to use a stainless steel pan is mostly learning two habits: preheat
 
 I have not tested specific pans. This is a technique guide, based on how clad stainless behaves on a domestic hob.
 
-## The short answer
-
+## Short answer
 Heat the dry pan on **medium for two to three minutes**, until a drop of water beads and skates. Add oil, wait ten seconds, then add **dry** food and do not touch it for two minutes.
 
 If the food is stuck when you try to move it, it is not ready. If it releases cleanly, it has formed a crust and will keep releasing.
@@ -67,7 +66,7 @@ Water on a hot pan behaves in three distinct ways, and each tells you the temper
 
 **Around 120 to 160°C (248 to 320°F):** the water sizzles and evaporates fast. The pan is warming but not ready.
 
-**Above about 190°C (374°F):** a drop forms a bead and skates across the surface on its own layer of steam. That is the Leidenfrost point, and it is the signal that the metal is hot enough to keep protein from bonding.
+**Above about 190°C (374°F):** a drop forms a bead and skates across the surface on its own layer of steam. That's the Leidenfrost point, and it is the signal that the metal is hot enough to keep protein from bonding.
 
 Flick three or four drops and watch. When they skate, add the oil.
 

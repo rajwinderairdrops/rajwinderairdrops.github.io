@@ -96,7 +96,7 @@ The fix — wipe the oil off until the pan looks dry — is not fussiness. It's 
 
 Four mechanisms, and each maps to a piece of advice you have heard.
 
-Overheating is the fastest. Above roughly 300°C (572°F) the polymer itself begins to break down and carbonise, so a pan left empty on a high flame burns its seasoning off. That is where the warning about heating a dry pan comes from.
+Overheating is the fastest. Above roughly 300°C (572°F) the polymer itself begins to break down and carbonise, so a pan left empty on a high flame burns its seasoning off. That's where the warning about heating a dry pan comes from.
 
 Acid is the most common cause in a normal kitchen. It catalyses hydrolysis of the polymer chains and breaks them apart, so a tomato sauce simmered for an hour in a cast iron pan will strip a thin seasoning. A well-established layer survives a short exposure.
 
@@ -118,7 +118,7 @@ Two things happen.
 
 First, the polymer surface is hydrophobic and relatively smooth at the microscopic scale, so water-based food has less to grip.
 
-Second, and more importantly, the layer is filled with oil that has polymerised into a surface that repels the proteins in food. Egg protein, which bonds aggressively to bare iron, has nothing to bond to.
+Second, and more the layer is filled with oil that has polymerised into a surface that repels the proteins in food. Egg protein, which bonds aggressively to bare iron, has nothing to bond to.
 
 That is also why a thin seasoning fails specifically on eggs: the bare spots are where the protein finds iron.
 

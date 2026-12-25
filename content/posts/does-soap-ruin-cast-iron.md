@@ -72,7 +72,7 @@ Here is what actually happened, what soap does now, and what really damages a pa
 
 ## Where the rule came from
 
-Older soap was made by saponifying fat with **lye** — sodium hydroxide. Lye is strongly alkaline, and alkaline solutions attack polymerised oil. That is precisely why lye is the standard method for stripping cast iron today.
+Older soap was made by saponifying fat with **lye** — sodium hydroxide. Lye is strongly alkaline, and alkaline solutions attack polymerised oil. That's precisely why lye is the standard method for stripping cast iron today.
 
 So when someone's grandmother said "never use soap on the skillet", she was protecting a seasoning layer from a genuinely caustic substance. The advice was correct for her soap.
 
@@ -147,7 +147,7 @@ A hot pan does kill a lot of surface bacteria, but it does not clean the pan, an
 
 ## The bottom line
 
-Wash your cast iron with hot water and a little soap. Dry it on the stove. Oil it lightly. Do not soak it, do not put it in the dishwasher, and do not simmer tomatoes in it for an hour on a two-week-old seasoning.
+Wash your cast iron with hot water and a little soap. Dry it on the stove. Oil it lightly. Don't soak it, do not put it in the dishwasher, and do not simmer tomatoes in it for an hour on a two-week-old seasoning.
 
 Everything else is folklore.
 
@@ -161,7 +161,7 @@ Everything else is folklore.
 
 Soap itself is not the issue, but scrubbing with detergent and an abrasive on a very young layer will remove it. A pan seasoned a week ago has a thin, fragile film; a pan seasoned for a year has a layer that shrugs off a normal wash.
 
-If you are in the first month, use hot water and a brush, and save the soap for when the pan has a proper black surface.
+When you are in the first month, use hot water and a brush, and save the soap for when the pan has a proper black surface.
 
 ## What soap actually removes
 

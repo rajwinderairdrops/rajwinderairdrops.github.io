@@ -51,7 +51,7 @@ faq:
 
 A knife bag solves one problem: moving knives safely from one place to another. If the knives never leave the kitchen, a bag is a worse solution than a strip or a drawer insert.
 
-So the first question is not which bag. It is whether you need one at all.
+So the first question is not which bag. It's whether you need one at all.
 
 ## Do you need one
 
@@ -89,7 +89,7 @@ For most people, a {{gear:canvas knife roll 8 slot|canvas roll}} is the right an
 
 ## The material question
 
-**Canvas** is the standard. It is light, dries quickly, and tolerates being wet. A {{gear:canvas knife roll 8 slot|waxed canvas}} version resists water better, at the cost of being stiffer and heavier.
+**Canvas** is the standard. It's light, dries quickly, and tolerates being wet. A {{gear:canvas knife roll 8 slot|waxed canvas}} version resists water better, at the cost of being stiffer and heavier.
 
 **Leather** looks better and costs more. It also holds moisture longer, which is a genuine rust risk for carbon steel.
 
@@ -141,9 +141,9 @@ For carbon steel, a thin film of oil before packing is worth the two minutes.
 
 ## Weight and carry
 
-A canvas roll with four knives weighs around 1.5-2kg. That is fine on a shoulder strap and annoying in a hand for a long walk.
+A canvas roll with four knives weighs around 1.5-2kg. That's fine on a shoulder strap and annoying in a hand for a long walk.
 
-If you carry daily, a roll with a shoulder strap beats a case with a handle. If you carry occasionally, a handle is enough.
+When you carry daily, a roll with a shoulder strap beats a case with a handle. If you carry occasionally, a handle is enough.
 
 ## Cleaning a knife bag
 
@@ -154,8 +154,7 @@ If you carry daily, a roll with a shoulder strap beats a case with a handle. If 
 
 A bag that smells musty is holding moisture and needs to dry in sunlight for an hour.
 
-## The short answer
-
+## In one line
 Buy a **canvas roll with fully enclosing slots**, and guard every knife inside it.
 
 Store knives on a strip or in a drawer insert at home; use the bag only for transport. Dry everything before it goes in, and never close a wet bag.
@@ -188,9 +187,9 @@ The last one matters more than people expect. A musty bag means the fabric is ho
 
 ## When the bag becomes the storage
 
-Some people end up storing knives in the roll because they have nowhere else. That is a compromise worth naming.
+Some people end up storing knives in the roll because they have nowhere else. That's a compromise worth naming.
 
-A closed roll is a humid pocket. If it is genuinely your only option, leave the roll open on a shelf rather than rolled up, and keep the knives dry and oiled. It is not ideal, but open-and-unrolled is much better than closed-and-damp.
+A closed roll is a humid pocket. If it is genuinely your only option, leave the roll open on a shelf rather than rolled up, and keep the knives dry and oiled. It's not ideal, but open-and-unrolled is much better than closed-and-damp.
 
 The better answer is a wall strip if there is any wall at all. See how to store kitchen knives.
 

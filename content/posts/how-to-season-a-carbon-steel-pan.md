@@ -87,7 +87,7 @@ This is the method to use for a first seasoning, because the heat is even and th
 3. **Wipe it all off.** Use a clean dry paper towel and remove as much as you can. What is left is the right amount.
 4. **Bake upside down** on the middle rack for **one hour**, with a sheet of foil on the rack below to catch drips.
 5. **Turn the oven off and let the pan cool inside.** Sudden cooling can warp thin steel.
-6. **Repeat three or four times.** Each round adds a layer. Do not try to build thickness with one heavy coat.
+6. **Repeat three or four times.** Each round adds a layer. Don't try to build thickness with one heavy coat.
 
 After four rounds the pan will be amber to brown, dry to the touch, and slightly glossy. It's ready to cook on.
 
@@ -100,7 +100,7 @@ Use this to touch up a patchy pan or to add a layer quickly.
 3. Wait for the pan to smoke. When it does, wipe the oil around for 30–60 seconds, then remove the pan from the heat and keep wiping until it stops smoking.
 4. Let it cool, then repeat two or three times.
 
-The stovetop method heats the base far more than the walls, so the sides stay pale. That is normal. The oven method exists because of it.
+The stovetop method heats the base far more than the walls, so the sides stay pale. That's normal. The oven method exists because of it.
 
 ## Optional: blueing, mostly for woks
 
@@ -108,7 +108,7 @@ Carbon steel turns blue, then straw, then purple when heated to roughly 290 °C 
 
 To blue a wok: scrub it bare, dry it, then heat it over the highest flame you have while rotating it so the whole bowl colours evenly. It will smoke and smell. Do this outdoors or with serious ventilation.
 
-For a flat skillet this step is optional. If you skip it, the pan still seasons fine. If you attempt it on a thin pan on a weak burner, you will get an uneven blotchy result rather than a problem — it seasons over eventually.
+For a flat skillet this step is optional. If you skip it, the pan still seasons fine. When you attempt it on a thin pan on a weak burner, you will get an uneven blotchy result rather than a problem — it seasons over eventually.
 
 ## Which oil
 
@@ -163,7 +163,7 @@ Once the pan is seasoned, the next problem is usually food sticking, and that is
 
 If you are still deciding between materials, [carbon steel vs cast iron](/carbon-steel-vs-cast-iron/) compares them on weight, heat response, and what they are actually good at.
 
-If you are choosing between models, [best carbon steel pan](/best-carbon-steel-pan/) covers the thickness and handle differences that actually matter.
+When you are choosing between models, [best carbon steel pan](/best-carbon-steel-pan/) covers the thickness and handle differences that actually matter.
 
 The same method works on a wok, with a few differences in [best carbon steel wok](/best-carbon-steel-wok/).
 

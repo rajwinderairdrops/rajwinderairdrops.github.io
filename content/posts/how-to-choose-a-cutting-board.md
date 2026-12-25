@@ -138,11 +138,11 @@ Some cooks add a third small board for garlic, chilli and strong flavours so the
 
 ## Care
 
-**Wood:** wash with hot soapy water, rinse, dry immediately standing on edge. Never soak, never dishwasher. Oil with food-safe mineral oil when the surface looks dry — every few weeks for a board in daily use. Do not use olive or vegetable oil, which goes rancid.
+**Wood:** wash with hot soapy water, rinse, dry immediately standing on edge. Never soak, never dishwasher. Oil with food-safe mineral oil when the surface looks dry — every few weeks for a board in daily use. Don't use olive or vegetable oil, which goes rancid.
 
 **Plastic:** dishwasher is fine. Replace when deeply scored.
 
-**Bamboo:** like wood but it dries faster and needs less oil. Do not soak.
+**Bamboo:** like wood but it dries faster and needs less oil. Don't soak.
 
 ## How to check a board before you buy it
 
@@ -164,7 +164,7 @@ Then ask what it is finished with. Food-safe mineral oil and beeswax are correct
 
 ## What to buy first
 
-If you are buying one board: a large edge-grain hardwood board, at least 2 cm thick, with a juice groove only if the size allows. Add a cheap plastic board for raw meat.
+When you are buying one board: a large edge-grain hardwood board, at least 2 cm thick, with a juice groove only if the size allows. Add a cheap plastic board for raw meat.
 
 If you already have good knives and use them daily, end grain is the upgrade that pays for itself in edge retention.
 

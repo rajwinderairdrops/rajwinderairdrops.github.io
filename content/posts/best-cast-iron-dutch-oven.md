@@ -62,8 +62,7 @@ What follows is how to choose one, and which specifications change what you can 
 
 I have not tested these pots side by side in a lab. This is a specification guide: what the numbers mean, and where paying more stops buying anything.
 
-## The short answer
-
+## What you need to know
 Buy **bare cast iron, 4 to 5 litres, with a flat lid that sits into a rim and two loop handles**. Expect it to weigh between five and seven kilos when empty.
 
 That single pot handles a loaf at {{gear:oven thermometer stainless|230°C (446°F)}}, a chicken braised at {{gear:lodge cast iron dutch oven|160°C (320°F)}}, and shallow frying on the stovetop. Enamelled versions cost three to five times more and cannot take the same heat.
@@ -114,7 +113,7 @@ That is why one pot can replace a braiser, a bread cloche and a deep fryer, and 
 
 Hot water, a stiff brush, and a cloth is the entire routine. A {{gear:cast iron scrub brush stiff|stiff brush}} lifts food from a hot pot without soap, and a {{gear:pan scraper plastic cast iron|nylon scraper}} handles the burnt patch that a braise sometimes leaves behind.
 
-Dry it on the hob for a minute, then wipe a drop of {{gear:food grade mineral oil|mineral oil}} across the surface with a {{gear:lint free cloths|lint-free cloth}}. That is the whole maintenance schedule. If the seasoning ever looks thin or patchy, [how seasoning works](/how-seasoning-works/) explains what is happening at the surface, and [whether soap ruins cast iron](/does-soap-ruin-cast-iron/) settles the question people ask most.
+Dry it on the hob for a minute, then wipe a drop of {{gear:food grade mineral oil|mineral oil}} across the surface with a {{gear:lint free cloths|lint-free cloth}}. That's the whole maintenance schedule. If the seasoning ever looks thin or patchy, [how seasoning works](/how-seasoning-works/) explains what is happening at the surface, and [whether soap ruins cast iron](/does-soap-ruin-cast-iron/) settles the question people ask most.
 
 ## Where cheap pots actually fail
 
@@ -138,7 +137,7 @@ Avoid anything with a chip out of the cooking surface, and anything that smells 
 
 ## How heavy is too heavy
 
-A full five-litre pot weighs around ten kilos. That is fine for the oven and awkward for the sink. If you have wrist or shoulder trouble, weigh the empty pot in the shop before buying, and consider the four-litre size instead.
+A full five-litre pot weighs around ten kilos. That's fine for the oven and awkward for the sink. If you have wrist or shoulder trouble, weigh the empty pot in the shop before buying, and consider the four-litre size instead.
 
 Weight is also why the pot should live somewhere you can reach with two hands. A Dutch oven stored at shoulder height gets used rarely; the same pot at waist height in a bottom cupboard gets used weekly, because lifting it out is not a decision.
 

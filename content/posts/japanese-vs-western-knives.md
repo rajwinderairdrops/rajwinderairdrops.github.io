@@ -112,7 +112,7 @@ Neither is more hygienic when properly maintained. The Western full tang is more
 
 For a first serious knife, buy a Western-style chef's knife in a mid-range stainless steel, 20cm. It handles every common task, tolerates mistakes, and tells you over a year what you actually reach for.
 
-If you then find yourself slicing more than chopping, add a Japanese knife — a gyuto or a santoku — and keep the Western knife for the jobs that would damage it. That pair covers more ground than either alone, and it is what most professional kitchens end up with.
+When you then find yourself slicing more than chopping, add a Japanese knife — a gyuto or a santoku — and keep the Western knife for the jobs that would damage it. That pair covers more ground than either alone, and it is what most professional kitchens end up with.
 
 What I would not do is buy a hard, thin Japanese knife as a first knife and use it on a glass board. It will chip, and the repair removes metal you cannot put back.
 
@@ -134,7 +134,7 @@ Single-bevel knives require:
 - Keeping the back flat with occasional light work
 - A technique that does not twist the blade in the cut
 
-They also steer in the cut, because the asymmetric geometry pushes the blade to one side. That is a feature for precise work and a nuisance for general cooking.
+They also steer in the cut, because the asymmetric geometry pushes the blade to one side. That's a feature for precise work and a nuisance for general cooking.
 
 For a home cook, double-bevel Japanese knives — gyuto, santoku, petty — are the practical choice. They behave like Western knives in use, with the thinner geometry and harder steel of Japanese blades.
 
@@ -172,7 +172,7 @@ For all their differences, both traditions agree on maintenance:
 - Sharpen at a consistent angle
 - Do not put knives in a dishwasher
 
-A cheap knife maintained this way will outperform an expensive knife maintained badly. That is the most useful thing to know before spending money on either tradition.
+A cheap knife maintained this way will outperform an expensive knife maintained badly. That's the most useful thing to know before spending money on either tradition.
 
 The geometry decides the angle you sharpen at, and the [complete sharpening guide](/knife-sharpening-complete-guide/) gives the numbers by knife type.
 
