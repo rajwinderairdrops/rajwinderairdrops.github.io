@@ -131,6 +131,7 @@ export function seoHead({
   }
   if (config.features.ads && config.adsense.client) {
     analytics.push(
+      `<meta name="google-adsense-account" content="${esc(config.adsense.client)}">`,
       `<script async crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(config.adsense.client)}"></script>`,
     );
   }
