@@ -110,8 +110,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [दुर्लभ बीमारी नीति में पाँच और बीमारियाँ जुड़ीं, अब 68](/durlabh-bimari-niti-update-2026-12-26/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
 - [राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया](/ration-card-me-naam-kaise-jode/)
-- [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
 <!-- interlink:end -->
 
