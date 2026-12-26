@@ -10,13 +10,13 @@ Cutting Board Designs: What Each Shape and Detail Is For
 
 ## Pinterest Desc
 
-Juice grooves, handles, feet, reversible faces, end grain. Which design features earn their place and which are decoration. Practical, source-backed guide — save it for later.
+Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain. Which design features earn their place and which are decoration. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Cutting Board Designs: What Each Shape and Detail Is For
 
-Juice grooves, handles, feet, reversible faces, end grain.
+Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Cutting Board Designs: What Each Shape and Detail Is For
 
-Juice grooves, handles, feet, reversible faces, end grain.
+Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain.
 
 https://rajwinderairdrops.github.io/cutting-board-designs/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/cutting-board-designs/
 
 Cutting Board Designs: What Each Shape and Detail Is For
 
-Juice grooves, handles, feet, reversible faces, end grain.
+Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/cutting-board-designs/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Juice grooves, handles, feet, reversible faces, end grain.
+Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/cutting-board-designs/
 
 ## Quora
 
-Juice grooves, handles, feet, reversible faces, end grain.
+Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/cutting-board-designs/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Cutting Board Designs: What Each Shape and Detail Is For
 
-Juice grooves, handles, feet, reversible faces, end grain.
+Cutting board designs: Juice grooves, handles, feet, reversible faces, end grain.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/cutting-board-designs/)
 

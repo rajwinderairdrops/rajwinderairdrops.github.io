@@ -18,7 +18,8 @@ from pathlib import Path
 
 import yaml
 
-from make_images import GRADIENT, SANS, SANS_BOLD, SERIF_BOLD, font, gradient, motif, wrap
+from make_images import (GRADIENT, SANS, SANS_BOLD, SERIF_BOLD, font, gradient, has_devanagari,
+                         motif, title_font, wrap)
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -90,12 +91,12 @@ def make_pin(title: str, category: str, seed_text: str) -> Image.Image:
     d.rounded_rectangle([pad, 108, pad + lw + 40, 152], radius=22, fill=(255, 255, 255))
     d.text((pad + 20, 118), label, font=font(SANS_BOLD, 22), fill=c1)
 
-    tf = font(SERIF_BOLD, 70)
+    tf = title_font(title, 64 if has_devanagari(title) else 70)
     lines = wrap(d, title, tf, w - pad * 2)
     y = 860
     for line in lines[:6]:
         d.text((pad, y), line, font=tf, fill=(255, 255, 255))
-        y += 88
+        y += int(tf.size * 1.3)
 
     d.text((pad, h - 108), "rajwinderairdrops.github.io", font=font(SANS_BOLD, 30), fill=(255, 255, 255))
     return img
@@ -108,6 +109,7 @@ def main() -> None:
     caps.mkdir(parents=True, exist_ok=True)
 
     rows = []
+    public_rows = []
     for path in sorted(POSTS.glob("*.md")):
         raw = path.read_text()
         m = raw.split("---")
@@ -136,6 +138,7 @@ def main() -> None:
         sections.append("## Image\n\n```\npromotion/pins/%s.png\n```\n" % slug)
         (caps / f"{slug}.md").write_text("\n".join(sections))
         rows.append((slug, fm["title"], fm.get("category", ""), url))
+        public_rows.append((fm["title"], slug, url, fm.get("description", ""), hashtags(tags)))
 
     index = ["# Promotion kit\n", f"{len(rows)} articles. Pin images in `pins/`, copy in `captions/`.\n",
              "| Article | Category | Pin | Copy | Live |", "|---|---|---|---|---|"]
@@ -143,9 +146,48 @@ def main() -> None:
         index.append(f"| {title} | {cat} | `pins/{slug}.png` | `captions/{slug}.md` | [open]({url}) |")
     (OUT / "index.md").write_text("\n".join(index) + "\n")
 
+    publish_public(pins, public_rows)
+
     (OUT / "manifest.json").write_text(json.dumps(
         [{"slug": s, "title": t, "category": c, "url": u} for s, t, c, u in rows], indent=2) + "\n")
     print(f"Promotion kit: {len(rows)} pins + {len(rows)} caption files -> {OUT}")
+
+
+def publish_public(pins: Path, rows) -> None:
+    """Copy pins and refresh the bulk sheet the owner uploads by hand.
+
+    Existing sheet rows are kept as they are: the owner has already sorted those
+    into boards, and a regenerated board name would move them.
+    """
+    import csv
+
+    pub_pins = ROOT / "public/pins"
+    pub_pins.mkdir(parents=True, exist_ok=True)
+    for png in pins.glob("*.png"):
+        target = pub_pins / png.name
+        if not target.exists() or target.stat().st_size != png.stat().st_size:
+            target.write_bytes(png.read_bytes())
+
+    sheet = ROOT / "public/pinterest-bulk.csv"
+    existing = {}
+    if sheet.exists():
+        with sheet.open(newline="", encoding="utf-8") as fh:
+            for row in csv.DictReader(fh):
+                existing[row["Link"].split("?")[0]] = row
+
+    media = f"{SITE}/pins/"
+    with sheet.open("w", newline="", encoding="utf-8") as fh:
+        writer = csv.writer(fh)
+        writer.writerow(["Title", "Media URL", "Link", "Description", "Board"])
+        for row in existing.values():
+            writer.writerow([row["Title"], row["Media URL"], row["Link"], row["Description"], row["Board"]])
+        for title, slug, url, desc, tags in rows:
+            if url.split("?")[0] in existing:
+                continue
+            writer.writerow([title, f"{media}{slug}.png",
+                             f"{url}?utm_source=pinterest&utm_medium=social",
+                             f"{desc} {tags}".strip(), "Kitchen Craft"])
+    print(f"Public pins: {len(list(pub_pins.glob('*.png')))} files, sheet {sheet.name}")
 
 
 if __name__ == "__main__":

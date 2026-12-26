@@ -10,13 +10,13 @@ Wok vs Frying Pan: What Each One Actually Cooks Better
 
 ## Pinterest Desc
 
-A wok is not a big frying pan and a frying pan is not a wok. How shape changes heat, why tossing matters, and which one a small kitchen should own. Practical, source-backed guide — save it for later.
+Wok vs frying pan: a wok is not a big frying pan. High heat, tossing, steaming and browning compared, plus which one earns the cupboard space in a home kitchen. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Wok vs Frying Pan: What Each One Actually Cooks Better
 
-A wok is not a big frying pan and a frying pan is not a wok.
+Wok vs frying pan: a wok is not a big frying pan.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Wok vs Frying Pan: What Each One Actually Cooks Better
 
-A wok is not a big frying pan and a frying pan is not a wok.
+Wok vs frying pan: a wok is not a big frying pan.
 
 https://rajwinderairdrops.github.io/wok-vs-frying-pan/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/wok-vs-frying-pan/
 
 Wok vs Frying Pan: What Each One Actually Cooks Better
 
-A wok is not a big frying pan and a frying pan is not a wok.
+Wok vs frying pan: a wok is not a big frying pan.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/wok-vs-frying-pan/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-A wok is not a big frying pan and a frying pan is not a wok.
+Wok vs frying pan: a wok is not a big frying pan.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/wok-vs-frying-pan/
 
 ## Quora
 
-A wok is not a big frying pan and a frying pan is not a wok.
+Wok vs frying pan: a wok is not a big frying pan.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/wok-vs-frying-pan/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Wok vs Frying Pan: What Each One Actually Cooks Better
 
-A wok is not a big frying pan and a frying pan is not a wok.
+Wok vs frying pan: a wok is not a big frying pan.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/wok-vs-frying-pan/)
 

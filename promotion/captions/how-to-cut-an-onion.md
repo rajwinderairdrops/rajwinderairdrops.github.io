@@ -10,13 +10,13 @@ How to Cut an Onion Without Crying (And Cut It Right)
 
 ## Pinterest Desc
 
-The cut that stops the tears is the same cut that dices faster. Root intact, sharp knife, and the claw that keeps your fingers. Practical, source-backed guide — save it for later.
+How to cut an onion: The cut that stops the tears is the same cut that dices faster. Root intact, sharp knife, and the claw that keeps your fingers. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Cut an Onion Without Crying (And Cut It Right)
 
-The cut that stops the tears is the same cut that dices faster.
+How to cut an onion: The cut that stops the tears is the same cut that dices faster.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Cut an Onion Without Crying (And Cut It Right)
 
-The cut that stops the tears is the same cut that dices faster.
+How to cut an onion: The cut that stops the tears is the same cut that dices faster.
 
 https://rajwinderairdrops.github.io/how-to-cut-an-onion/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-cut-an-onion/
 
 How to Cut an Onion Without Crying (And Cut It Right)
 
-The cut that stops the tears is the same cut that dices faster.
+How to cut an onion: The cut that stops the tears is the same cut that dices faster.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-cut-an-onion/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-The cut that stops the tears is the same cut that dices faster.
+How to cut an onion: The cut that stops the tears is the same cut that dices faster.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-cut-an-onion/
 
 ## Quora
 
-The cut that stops the tears is the same cut that dices faster.
+How to cut an onion: The cut that stops the tears is the same cut that dices faster.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-cut-an-onion/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Cut an Onion Without Crying (And Cut It Right)
 
-The cut that stops the tears is the same cut that dices faster.
+How to cut an onion: The cut that stops the tears is the same cut that dices faster.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-cut-an-onion/)
 

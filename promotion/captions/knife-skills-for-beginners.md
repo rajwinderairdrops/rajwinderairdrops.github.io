@@ -10,13 +10,13 @@ Knife Skills for Beginners: The Five Cuts That Matter
 
 ## Pinterest Desc
 
-Grip, guide hand and five cuts cover almost every recipe. The claw, the rock chop, and why a sharp knife is safer than a dull one. Practical, source-backed guide — save it for later.
+Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe. The claw, the rock chop, and why a sharp knife is safer than a dull one. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Knife Skills for Beginners: The Five Cuts That Matter
 
-Grip, guide hand and five cuts cover almost every recipe.
+Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Knife Skills for Beginners: The Five Cuts That Matter
 
-Grip, guide hand and five cuts cover almost every recipe.
+Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe.
 
 https://rajwinderairdrops.github.io/knife-skills-for-beginners/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/knife-skills-for-beginners/
 
 Knife Skills for Beginners: The Five Cuts That Matter
 
-Grip, guide hand and five cuts cover almost every recipe.
+Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/knife-skills-for-beginners/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Grip, guide hand and five cuts cover almost every recipe.
+Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/knife-skills-for-beginners/
 
 ## Quora
 
-Grip, guide hand and five cuts cover almost every recipe.
+Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/knife-skills-for-beginners/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Knife Skills for Beginners: The Five Cuts That Matter
 
-Grip, guide hand and five cuts cover almost every recipe.
+Knife skills for beginners: Grip, guide hand and five cuts cover almost every recipe.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/knife-skills-for-beginners/)
 

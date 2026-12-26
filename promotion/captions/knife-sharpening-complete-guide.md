@@ -10,13 +10,13 @@ Knife Sharpening: The Complete Guide
 
 ## Pinterest Desc
 
-Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp. Practical, source-backed guide — save it for later.
+Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Knife Sharpening: The Complete Guide
 
-Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
+Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Knife Sharpening: The Complete Guide
 
-Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
+Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
 
 https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/
 
 Knife Sharpening: The Complete Guide
 
-Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
+Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
+Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/
 
 ## Quora
 
-Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
+Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Knife Sharpening: The Complete Guide
 
-Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
+Knife sharpening: Angles, stones, honing and burr removal in one guide, from what each tool does to the test that proves the edge is sharp.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/knife-sharpening-complete-guide/)
 

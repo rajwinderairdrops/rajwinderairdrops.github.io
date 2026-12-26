@@ -10,13 +10,13 @@ Cast Iron vs Non-Stick: Which Pan Should You Actually Own?
 
 ## Pinterest Desc
 
-Non-stick is easier for a year, cast iron is better for thirty. The comparison that matters is coating lifespan, heat, safety and what you cook. Practical, source-backed guide — save it for later.
+Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty. Weight, heat, eggs, cleaning and the one case where non-stick is the right call. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Cast Iron vs Non-Stick: Which Pan Should You Actually Own?
 
-Non-stick is easier for a year, cast iron is better for thirty.
+Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Cast Iron vs Non-Stick: Which Pan Should You Actually Own?
 
-Non-stick is easier for a year, cast iron is better for thirty.
+Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty.
 
 https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/
 
 Cast Iron vs Non-Stick: Which Pan Should You Actually Own?
 
-Non-stick is easier for a year, cast iron is better for thirty.
+Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Non-stick is easier for a year, cast iron is better for thirty.
+Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/
 
 ## Quora
 
-Non-stick is easier for a year, cast iron is better for thirty.
+Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Cast Iron vs Non-Stick: Which Pan Should You Actually Own?
 
-Non-stick is easier for a year, cast iron is better for thirty.
+Cast iron vs non-stick: non-stick wins for a year, cast iron for thirty.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/cast-iron-vs-non-stick-pan/)
 

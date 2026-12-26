@@ -10,13 +10,13 @@ Why Does Stainless Steel Warp, and Can It Be Fixed?
 
 ## Pinterest Desc
 
-A warped pan rocks, heats unevenly and burns food in one spot. What causes stainless steel to warp, how to avoid it, and when a pan is beyond repair. Practical, source-backed guide — save it for later.
+Why does stainless steel warp: a hot pan under cold water, an empty pan on high heat, or a thin base. How to tell warp from a spun base, and what can be flattened. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Why Does Stainless Steel Warp, and Can It Be Fixed?
 
-A warped pan rocks, heats unevenly and burns food in one spot.
+Why does stainless steel warp: a hot pan under cold water, an empty pan on high heat, or a thin base.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Why Does Stainless Steel Warp, and Can It Be Fixed?
 
-A warped pan rocks, heats unevenly and burns food in one spot.
+Why does stainless steel warp: a hot pan under cold water, an empty pan on high heat, or a thin base.
 
 https://rajwinderairdrops.github.io/why-does-stainless-steel-warp/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/why-does-stainless-steel-warp/
 
 Why Does Stainless Steel Warp, and Can It Be Fixed?
 
-A warped pan rocks, heats unevenly and burns food in one spot.
+Why does stainless steel warp: a hot pan under cold water, an empty pan on high heat, or a thin base.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/why-does-stainless-steel-warp/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-A warped pan rocks, heats unevenly and burns food in one spot.
+Why does stainless steel warp: a hot pan under cold water, an empty pan on high heat, or a thin base.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/why-does-stainless-steel-warp/
 
 ## Quora
 
-A warped pan rocks, heats unevenly and burns food in one spot.
+Why does stainless steel warp: a hot pan under cold water, an empty pan on high heat, or a thin base.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/why-does-stainless-steel-warp/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Why Does Stainless Steel Warp, and Can It Be Fixed?
 
-A warped pan rocks, heats unevenly and burns food in one spot.
+Why does stainless steel warp: a hot pan under cold water, an empty pan on high heat, or a thin base.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/why-does-stainless-steel-warp/)
 

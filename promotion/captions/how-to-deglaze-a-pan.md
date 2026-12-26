@@ -10,13 +10,13 @@ How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce)
 
 ## Pinterest Desc
 
-The fond on the bottom of the pan is the best sauce you are not making. How to deglaze with wine, stock or water, and how to avoid ruining it. Practical, source-backed guide — save it for later.
+How to deglaze a pan: the browned fond is the best sauce you are not making. Which liquid to use for wine, stock, butter or cream, and why the pan must be hot. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce)
 
-The fond on the bottom of the pan is the best sauce you are not making.
+How to deglaze a pan: the browned fond is the best sauce you are not making.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce)
 
-The fond on the bottom of the pan is the best sauce you are not making.
+How to deglaze a pan: the browned fond is the best sauce you are not making.
 
 https://rajwinderairdrops.github.io/how-to-deglaze-a-pan/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-deglaze-a-pan/
 
 How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce)
 
-The fond on the bottom of the pan is the best sauce you are not making.
+How to deglaze a pan: the browned fond is the best sauce you are not making.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-deglaze-a-pan/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-The fond on the bottom of the pan is the best sauce you are not making.
+How to deglaze a pan: the browned fond is the best sauce you are not making.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-deglaze-a-pan/
 
 ## Quora
 
-The fond on the bottom of the pan is the best sauce you are not making.
+How to deglaze a pan: the browned fond is the best sauce you are not making.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-deglaze-a-pan/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce)
 
-The fond on the bottom of the pan is the best sauce you are not making.
+How to deglaze a pan: the browned fond is the best sauce you are not making.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-deglaze-a-pan/)
 

@@ -10,13 +10,13 @@ How to Sharpen a Knife Without a Whetstone (What Actually Works)
 
 ## Pinterest Desc
 
-A mug, sandpaper, a honing rod, a pull-through, or a professional. Which improvised methods restore an edge and which quietly ruin it. Practical, source-backed guide — save it for later.
+How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Sharpen a Knife Without a Whetstone (What Actually Works)
 
-A mug, sandpaper, a honing rod, a pull-through, or a professional.
+How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Sharpen a Knife Without a Whetstone (What Actually Works)
 
-A mug, sandpaper, a honing rod, a pull-through, or a professional.
+How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional.
 
 https://rajwinderairdrops.github.io/how-to-sharpen-a-knife-without-a-whetstone/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-sharpen-a-knife-without-a-whetstone/
 
 How to Sharpen a Knife Without a Whetstone (What Actually Works)
 
-A mug, sandpaper, a honing rod, a pull-through, or a professional.
+How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-sharpen-a-knife-without-a-whetstone/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-A mug, sandpaper, a honing rod, a pull-through, or a professional.
+How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-sharpen-a-knife-without-a-whetstone/
 
 ## Quora
 
-A mug, sandpaper, a honing rod, a pull-through, or a professional.
+How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-sharpen-a-knife-without-a-whetstone/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Sharpen a Knife Without a Whetstone (What Actually Works)
 
-A mug, sandpaper, a honing rod, a pull-through, or a professional.
+How to sharpen a knife without a whetstone: A mug, sandpaper, a honing rod, a pull-through, or a professional.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-sharpen-a-knife-without-a-whetstone/)
 

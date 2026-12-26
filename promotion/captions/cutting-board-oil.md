@@ -10,13 +10,13 @@ Cutting Board Oil: What to Use, What Ruins Wood
 
 ## Pinterest Desc
 
-Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks. Practical, source-backed guide — save it for later.
+Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Cutting Board Oil: What to Use, What Ruins Wood
 
-Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
+Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Cutting Board Oil: What to Use, What Ruins Wood
 
-Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
+Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
 
 https://rajwinderairdrops.github.io/cutting-board-oil/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/cutting-board-oil/
 
 Cutting Board Oil: What to Use, What Ruins Wood
 
-Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
+Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/cutting-board-oil/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
+Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/cutting-board-oil/
 
 ## Quora
 
-Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
+Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/cutting-board-oil/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Cutting Board Oil: What to Use, What Ruins Wood
 
-Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
+Cutting board oil: Which oils actually protect a board, which ones go rancid, and how often a board needs oiling before it cracks.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/cutting-board-oil/)
 

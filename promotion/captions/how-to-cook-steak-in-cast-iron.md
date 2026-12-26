@@ -10,13 +10,13 @@ How to Cook Steak in Cast Iron (The Only Method You Need)
 
 ## Pinterest Desc
 
-Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it. Practical, source-backed guide — save it for later.
+How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Cook Steak in Cast Iron (The Only Method You Need)
 
-Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
+How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Cook Steak in Cast Iron (The Only Method You Need)
 
-Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
+How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
 
 https://rajwinderairdrops.github.io/how-to-cook-steak-in-cast-iron/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-cook-steak-in-cast-iron/
 
 How to Cook Steak in Cast Iron (The Only Method You Need)
 
-Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
+How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-cook-steak-in-cast-iron/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
+How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-cook-steak-in-cast-iron/
 
 ## Quora
 
-Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
+How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-cook-steak-in-cast-iron/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Cook Steak in Cast Iron (The Only Method You Need)
 
-Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
+How to cook steak in cast iron: Why cast iron beats a grill for steak at home, the dry-brine that costs nothing, and the butter-baste that finishes it.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-cook-steak-in-cast-iron/)
 

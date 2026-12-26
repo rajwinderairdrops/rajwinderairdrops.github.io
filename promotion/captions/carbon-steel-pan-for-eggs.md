@@ -10,13 +10,13 @@ Carbon Steel Pan for Eggs: Building a Non-Stick Surface
 
 ## Pinterest Desc
 
-Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong. How to build the layer and cook them cleanly. Practical, source-backed guide — save it for later.
+Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Carbon Steel Pan for Eggs: Building a Non-Stick Surface
 
-Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
+Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Carbon Steel Pan for Eggs: Building a Non-Stick Surface
 
-Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
+Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
 
 https://rajwinderairdrops.github.io/carbon-steel-pan-for-eggs/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/carbon-steel-pan-for-eggs/
 
 Carbon Steel Pan for Eggs: Building a Non-Stick Surface
 
-Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
+Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/carbon-steel-pan-for-eggs/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
+Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/carbon-steel-pan-for-eggs/
 
 ## Quora
 
-Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
+Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/carbon-steel-pan-for-eggs/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Carbon Steel Pan for Eggs: Building a Non-Stick Surface
 
-Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
+Carbon steel pan for eggs: Eggs stick to new carbon steel because the seasoning is thin, not because the pan is wrong.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/carbon-steel-pan-for-eggs/)
 

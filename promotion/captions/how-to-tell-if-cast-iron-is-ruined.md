@@ -10,13 +10,13 @@ How to Tell If Cast Iron Is Ruined (And What Can Be Saved)
 
 ## Pinterest Desc
 
-Rust, cracks, warping and flaking seasoning look like the end of a pan. Most of it is repairable, and a few things are genuinely finished. Practical, source-backed guide — save it for later.
+Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not. What can be saved, what cannot, and how to test each fault. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Tell If Cast Iron Is Ruined (And What Can Be Saved)
 
-Rust, cracks, warping and flaking seasoning look like the end of a pan.
+Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Tell If Cast Iron Is Ruined (And What Can Be Saved)
 
-Rust, cracks, warping and flaking seasoning look like the end of a pan.
+Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not.
 
 https://rajwinderairdrops.github.io/how-to-tell-if-cast-iron-is-ruined/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-tell-if-cast-iron-is-ruined/
 
 How to Tell If Cast Iron Is Ruined (And What Can Be Saved)
 
-Rust, cracks, warping and flaking seasoning look like the end of a pan.
+Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-tell-if-cast-iron-is-ruined/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Rust, cracks, warping and flaking seasoning look like the end of a pan.
+Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-tell-if-cast-iron-is-ruined/
 
 ## Quora
 
-Rust, cracks, warping and flaking seasoning look like the end of a pan.
+Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-tell-if-cast-iron-is-ruined/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Tell If Cast Iron Is Ruined (And What Can Be Saved)
 
-Rust, cracks, warping and flaking seasoning look like the end of a pan.
+Is my cast iron ruined? Rust, cracks, warp and flaking seasoning look fatal but mostly are not.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-tell-if-cast-iron-is-ruined/)
 

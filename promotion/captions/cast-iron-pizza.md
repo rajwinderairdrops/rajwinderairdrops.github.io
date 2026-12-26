@@ -10,13 +10,13 @@ Cast Iron Pizza: A Better Crust Than Most Delivery
 
 ## Pinterest Desc
 
-Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base. Practical, source-backed guide — save it for later.
+Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Cast Iron Pizza: A Better Crust Than Most Delivery
 
-Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
+Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Cast Iron Pizza: A Better Crust Than Most Delivery
 
-Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
+Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
 
 https://rajwinderairdrops.github.io/cast-iron-pizza/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/cast-iron-pizza/
 
 Cast Iron Pizza: A Better Crust Than Most Delivery
 
-Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
+Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/cast-iron-pizza/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
+Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/cast-iron-pizza/
 
 ## Quora
 
-Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
+Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/cast-iron-pizza/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Cast Iron Pizza: A Better Crust Than Most Delivery
 
-Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
+Cast iron pizza: Why a cast iron pan makes better pizza at home than a stone, the no-knead dough that works, and the order of assembly that stops a soggy base.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/cast-iron-pizza/)
 

@@ -10,13 +10,13 @@ How Often Should You Sharpen a Knife? Signs It Is Due
 
 ## Pinterest Desc
 
-Sharpening frequency depends on use, board and steel, not a calendar. The four tests that tell you an edge needs a stone, and how to avoid over-sharpening. Practical, source-backed guide — save it for later.
+How often to sharpen a knife depends on use, board and steel, not the calendar. The signs an edge is due, and a weekly check that takes seconds. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How Often Should You Sharpen a Knife? Signs It Is Due
 
-Sharpening frequency depends on use, board and steel, not a calendar.
+How often to sharpen a knife depends on use, board and steel, not the calendar.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How Often Should You Sharpen a Knife? Signs It Is Due
 
-Sharpening frequency depends on use, board and steel, not a calendar.
+How often to sharpen a knife depends on use, board and steel, not the calendar.
 
 https://rajwinderairdrops.github.io/how-often-to-sharpen-a-knife/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-often-to-sharpen-a-knife/
 
 How Often Should You Sharpen a Knife? Signs It Is Due
 
-Sharpening frequency depends on use, board and steel, not a calendar.
+How often to sharpen a knife depends on use, board and steel, not the calendar.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-often-to-sharpen-a-knife/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Sharpening frequency depends on use, board and steel, not a calendar.
+How often to sharpen a knife depends on use, board and steel, not the calendar.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-often-to-sharpen-a-knife/
 
 ## Quora
 
-Sharpening frequency depends on use, board and steel, not a calendar.
+How often to sharpen a knife depends on use, board and steel, not the calendar.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-often-to-sharpen-a-knife/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How Often Should You Sharpen a Knife? Signs It Is Due
 
-Sharpening frequency depends on use, board and steel, not a calendar.
+How often to sharpen a knife depends on use, board and steel, not the calendar.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-often-to-sharpen-a-knife/)
 

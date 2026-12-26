@@ -10,13 +10,13 @@ Sticky Cast Iron: Why It Happens and How to Fix It
 
 ## Pinterest Desc
 
-A tacky surface means too much oil, too little heat, or both. How to tell which one, and how to rescue the pan without stripping it completely. Practical, source-backed guide — save it for later.
+Sticky cast iron residue: a tacky pan means too much oil, too little heat, or both. How to strip it with salt and heat, then season so the layer sets hard. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Sticky Cast Iron: Why It Happens and How to Fix It
 
-A tacky surface means too much oil, too little heat, or both.
+Sticky cast iron residue: a tacky pan means too much oil, too little heat, or both.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Sticky Cast Iron: Why It Happens and How to Fix It
 
-A tacky surface means too much oil, too little heat, or both.
+Sticky cast iron residue: a tacky pan means too much oil, too little heat, or both.
 
 https://rajwinderairdrops.github.io/sticky-cast-iron-residue/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/sticky-cast-iron-residue/
 
 Sticky Cast Iron: Why It Happens and How to Fix It
 
-A tacky surface means too much oil, too little heat, or both.
+Sticky cast iron residue: a tacky pan means too much oil, too little heat, or both.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/sticky-cast-iron-residue/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-A tacky surface means too much oil, too little heat, or both.
+Sticky cast iron residue: a tacky pan means too much oil, too little heat, or both.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/sticky-cast-iron-residue/
 
 ## Quora
 
-A tacky surface means too much oil, too little heat, or both.
+Sticky cast iron residue: a tacky pan means too much oil, too little heat, or both.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/sticky-cast-iron-residue/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Sticky Cast Iron: Why It Happens and How to Fix It
 
-A tacky surface means too much oil, too little heat, or both.
+Sticky cast iron residue: a tacky pan means too much oil, too little heat, or both.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/sticky-cast-iron-residue/)
 

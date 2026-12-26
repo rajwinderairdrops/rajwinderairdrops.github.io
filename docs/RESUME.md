@@ -144,7 +144,14 @@ git pull
 python3 pipeline/make_images.py         # 145 covers + brand assets
 python3 pipeline/interlink.py --check   # every published post links onward
 python3 pipeline/template_listing.py    # listings + pins for the shop
+python3 pipeline/promo_kit.py           # 153 pins + bulk sheet for Pinterest
 node site/build.mjs                     # 145 posts
 python3 pipeline/quality_gate.py        # RESULT: PASS
 python3 tests/test_site.py              # 0 failures
 ```
+
+**Promotion is generated, not written by hand.** `promo_kit.py` now also copies
+`public/pins/<slug>.png` and appends new rows to `public/pinterest-bulk.csv`,
+keeping rows that are already there so the owner's existing boards stay put.
+Hindi pins needed `title_font`, not the Latin serif - the first batch came out
+as empty boxes.
