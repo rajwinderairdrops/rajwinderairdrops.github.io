@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-26T06:04:03.150Z",
+  "builtAt": "2026-12-26T07:27:49.557Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 151,
+  "publishedPosts": 153,
   "pages": 7,
   "categories": [
     {
@@ -42,15 +42,15 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 10
+      "count": 11
     },
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 13
+      "count": 14
     }
   ],
-  "tags": 184,
+  "tags": 185,
   "warnings": [],
   "posts": [
     {
@@ -94,6 +94,16 @@
       "hasSources": true
     },
     {
+      "slug": "durlabh-bimari-niti-update-2026-12-26",
+      "title": "दुर्लभ बीमारी नीति में पाँच और बीमारियाँ जुड़ीं, अब 68",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "words": 1529,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "shadi-ke-budget-mein-sona",
       "title": "शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में",
       "published": "2026-12-26",
@@ -109,6 +119,16 @@
       "published": "2026-12-26",
       "updated": "2026-12-26",
       "words": 1263,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sone-chandi-bhav-update-2026-12-26",
+      "title": "सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "words": 1506,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -218,7 +238,7 @@
       "title": "आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1025,
+      "words": 1027,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -238,7 +258,7 @@
       "title": "चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1359,
+      "words": 1361,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -298,7 +318,7 @@
       "title": "सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 965,
+      "words": 967,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
