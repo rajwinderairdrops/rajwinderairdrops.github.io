@@ -114,8 +114,8 @@ For the care routine that prevents splitting, see [how to care for a wooden cutt
 <!-- interlink:start -->
 ## Keep reading
 
+- [Black Mold on a Cutting Board: Sand It Back or Retire It](/black-mold-on-a-cutting-board/)
 - [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
 - [Cutting Board Holder: Four Ways to Store a Board Flat](/cutting-board-holder/)
-- [How to Get Smells Out of a Cutting Board (Garlic, Fish, Onion)](/how-to-remove-smell-from-a-cutting-board/)
 <!-- interlink:end -->
 

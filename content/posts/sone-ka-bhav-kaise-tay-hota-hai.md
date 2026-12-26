@@ -113,6 +113,6 @@ faq:
 
 - [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
 - [मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका](/making-charge-kam-kaise-kare/)
-- [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
+- [सोने का सिक्का या गहना: किसमें पैसा कम डूबता है](/sone-ka-sikka-ya-gahna/)
 <!-- interlink:end -->
 

@@ -130,8 +130,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
+- [चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब](/chandi-mein-nivesh-ke-vikalp/)
 - [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
-- [सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट](/sone-girvi-rakhne-se-pehle-kya-janche/)
 <!-- interlink:end -->
 

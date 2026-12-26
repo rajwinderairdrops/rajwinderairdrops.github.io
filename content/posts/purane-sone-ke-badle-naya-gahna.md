@@ -138,8 +138,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [सोने का सिक्का या गहना: किसमें पैसा कम डूबता है](/sone-ka-sikka-ya-gahna/)
 - [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
-- [सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट](/sone-girvi-rakhne-se-pehle-kya-janche/)
+- [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
 <!-- interlink:end -->
 
