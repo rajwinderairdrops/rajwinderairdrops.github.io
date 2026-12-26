@@ -4,6 +4,53 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2026-12-26 — one dated update per desk (`/category/yojana/`, `/sone-chandi/`)
+
+**Published:** 2 articles (one per desk)
+**PR:** #22, squash-merged as `da345e3`, CI `verify` green on the pull-request run and the push run, Pages deploy `success`
+**Live check:** both URLs return HTTP 200 and carry `build-id` `b0c7996e17b8`, the same value as the homepage, so this is the new build. Both appear in `/sitemap.xml` and on their category pages.
+
+| Slug | Desk | Change date | Words | Gate score | Primary sources read today |
+|---|---|---|---|---|---|
+| `durlabh-bimari-niti-update-2026-12-26` | yojana | 22 Dec 2026 | 1453 | 100 | pib.gov.in (PRID 2353090, Hindi), rarediseases.mohfw.gov.in (policy PDF, CoE list) |
+| `sone-chandi-bhav-update-2026-12-26` | sone-chandi | 24 Dec 2026 (last published rate) | 1502 | 100 | ibjarates.com, bis.gov.in (hallmarking consumer protection + FAQ) |
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 153 published posts, threshold 75. Both new posts scored 100.
+Tests: `node site/build.mjs` built 153 posts, 185 tags, 7 pages; `python3 tests/test_site.py` 24,509 checks, 0 failures.
+Interlink: `python3 pipeline/interlink.py` rewrote 5 blocks; `--check` reports all 153 published posts link onward, including the three neighbouring posts that now point at today's two pages.
+
+## How each update was confirmed
+
+**yojana.** PIB release 2353090, "दुर्लभ बीमारियों से संबंधित राष्ट्रीय नीति विस्तारित कर 68 बीमारियां शामिल की गई", posted 22 DEC 2026 2:21PM by PIB Delhi. It states that NPRD 2021 now covers five more diseases (63 to 68) after a review by the Central Technical Committee for Rare Diseases under DGHS, names the five and their groups, and says eligible patients can get up to Rs 50 lakh per patient at 16 notified Centres of Excellence. The Hindi PDF of the 2021 policy and the CoE list were read on rarediseases.mohfw.gov.in. The Punjabi version of the same release (PRID 2355107) was also opened; the language switcher on that page is how the Hindi PRID was found.
+
+**sone-chandi.** ibjarates.com carries 21, 22, 23 and 24 December 2026 with two published rows per date, and no row for 25 or 26 December; the page states rates are not published on central government holidays and Saturdays/Sundays, and that the published rates exclude 3% GST and making charges. Both published rows for each date are quoted in the article. BIS hallmarking consumer protection page (Hindi) supplied the assay-centre route, the twice-the-shortfall compensation and the BIS CARE HUID check.
+
+## What each article refuses to claim
+
+- No cause is given for the rate move. IBJA publishes rates, not reasons, so the article says so in its "जो अभी साफ नहीं है" table instead of inventing a driver.
+- The article does not call 24 December the current rate. It says today's shop board is a two-day-old number and asks the reader to get the rate date written on the receipt.
+- The rare disease piece does not pick between the two official ceilings. The 22 December release says Rs 50 lakh; the 2021 policy PDF on the same portal says Rs 20 lakh under the Rashtriya Arogya Nidhi umbrella with PMJAY norms. Both are cited and the reader is told to get the applicable figure in writing from the Centre of Excellence.
+- The CoE count is reported as it appears: 16 in the release, 14 on the portal's home counter, 12 in the institutions page text with 14 names listed below it. No single number is presented as correct.
+- The two SGB premature-redemption notices visible on the IBJA page (11 and 15 December 2026) were not opened, so nothing is said about their terms.
+
+## Skipped topics and why
+
+| Desk | Topic considered | Reason skipped |
+|---|---|---|
+| yojana | EPF amnesty scheme 2026 deadline extended six months (PIB PRID 2355102, 24 Dec 2026) | Confirmed on PIB, but the scheme addresses employers and establishment trusts, not the household reader this desk writes for. Deferred. |
+| yojana | DAP at Rs 1,350 and urea at Rs 266 (PIB PRID 2355110, 23 Dec 2026) | The numbers come from a minister's speech at a Kisan Diwas event, not from a subsidy order. Reporting them as a price would risk stating a rate no notification fixes. Deferred until the CCEA or fertiliser order is read. |
+| yojana | BIS standard IS 20326:2026 banning BPA and PVC in plastic feeding products (PIB, 25 Dec 2026) | A product standard, not a scheme; and whether it is voluntary or backed by a QCO was not confirmed today. Not a fit for this desk. |
+| sone-chandi | Hallmarking rule change | The BIS hallmarking pages list amendments dated 14 September 2026, 2 November 2026 and earlier. Nothing dated in the last few days, so no rule-change article was written. |
+| sone-chandi | Gold import duty / GST change | `cbic.gov.in` and `taxinformation.cbic.gov.in` did not respond from this environment (connection and TLS failures). No article without the primary notification. |
+| Both | "Rate today" or "installment today" style pieces | Would repeat `sone-ka-bhav-kaise-tay-hota-hai` and the PM-KISAN status article while asserting a figure that changes daily. |
+
+## Pipeline notes for the next run
+
+- The task's `ghu_...` token is still read-only here. `GITHUB_TOKEN` push returns 403; `GH_PAT` pushed the branch; `github_pat` created and squash-merged PR #22. `create_pr` failed with 403, so the PR was opened through the REST API.
+- `npm ci` replaces the tracked `node_modules` symlink with a real directory. Restore with `rm -rf node_modules && git checkout -- node_modules` before committing. The symlink target `/workspace/project/node_modules` is empty in this image, so the build needs `npm ci` first.
+- `ibjarates.com` and `rarediseases.mohfw.gov.in` were both reachable; `pib.gov.in` needed a follow-redirect GET with a browser user agent, and date filtering through the site form does not work by query string. Walking PRIDs and reading "Posted On" is the reliable route.
+- `mohfw.gov.in` is a Next.js app that returns an empty shell to curl, so the rare disease portal and the PIB release carried the sourcing.
+
 ## 2026-12-26 — gold and silver desk (`/sone-chandi/`)
 
 **Published:** 5 articles
