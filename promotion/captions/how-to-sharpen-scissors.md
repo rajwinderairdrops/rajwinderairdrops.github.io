@@ -10,13 +10,13 @@ How to Sharpen Scissors at Home (Kitchen Shears Too)
 
 ## Pinterest Desc
 
-Scissors are two single-bevel blades that only cut when they meet. What to do with a sharpening stone, and why most scissors cannot be fixed. Practical, source-backed guide — save it for later.
+How to sharpen scissors at home: two single-bevel blades that only cut when they meet. Foil, sandpaper and stone methods, plus kitchen shears with a serrated edge. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Sharpen Scissors at Home (Kitchen Shears Too)
 
-Scissors are two single-bevel blades that only cut when they meet.
+How to sharpen scissors at home: two single-bevel blades that only cut when they meet.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Sharpen Scissors at Home (Kitchen Shears Too)
 
-Scissors are two single-bevel blades that only cut when they meet.
+How to sharpen scissors at home: two single-bevel blades that only cut when they meet.
 
 https://rajwinderairdrops.github.io/how-to-sharpen-scissors/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-sharpen-scissors/
 
 How to Sharpen Scissors at Home (Kitchen Shears Too)
 
-Scissors are two single-bevel blades that only cut when they meet.
+How to sharpen scissors at home: two single-bevel blades that only cut when they meet.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-sharpen-scissors/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Scissors are two single-bevel blades that only cut when they meet.
+How to sharpen scissors at home: two single-bevel blades that only cut when they meet.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-sharpen-scissors/
 
 ## Quora
 
-Scissors are two single-bevel blades that only cut when they meet.
+How to sharpen scissors at home: two single-bevel blades that only cut when they meet.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-sharpen-scissors/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Sharpen Scissors at Home (Kitchen Shears Too)
 
-Scissors are two single-bevel blades that only cut when they meet.
+How to sharpen scissors at home: two single-bevel blades that only cut when they meet.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-sharpen-scissors/)
 

@@ -10,13 +10,13 @@ Knife Care Instructions: The Routine That Keeps an Edge
 
 ## Pinterest Desc
 
-Daily, weekly and monthly. What to do after every use, what never to do, and how to store a knife so it stays sharp for years. Practical, source-backed guide — save it for later.
+Knife care instructions: Daily, weekly and monthly. What to do after every use, what never to do, and how to store a knife so it stays sharp for years. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Knife Care Instructions: The Routine That Keeps an Edge
 
-Daily, weekly and monthly.
+Knife care instructions: Daily, weekly and monthly.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Knife Care Instructions: The Routine That Keeps an Edge
 
-Daily, weekly and monthly.
+Knife care instructions: Daily, weekly and monthly.
 
 https://rajwinderairdrops.github.io/knife-care-instructions/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/knife-care-instructions/
 
 Knife Care Instructions: The Routine That Keeps an Edge
 
-Daily, weekly and monthly.
+Knife care instructions: Daily, weekly and monthly.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/knife-care-instructions/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Daily, weekly and monthly.
+Knife care instructions: Daily, weekly and monthly.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/knife-care-instructions/
 
 ## Quora
 
-Daily, weekly and monthly.
+Knife care instructions: Daily, weekly and monthly.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/knife-care-instructions/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Knife Care Instructions: The Routine That Keeps an Edge
 
-Daily, weekly and monthly.
+Knife care instructions: Daily, weekly and monthly.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/knife-care-instructions/)
 

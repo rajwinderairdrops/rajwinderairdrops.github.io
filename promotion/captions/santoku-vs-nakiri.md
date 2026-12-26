@@ -10,13 +10,13 @@ Santoku vs Nakiri: The Vegetable Knife Question
 
 ## Pinterest Desc
 
-Both are flat, tall and Japanese. One can cut meat and one cannot. Why the nakiri is the better vegetable tool and the worse only knife. Practical, source-backed guide — save it for later.
+Santoku vs nakiri: Both are flat, tall and Japanese. One can cut meat and one cannot. Why the nakiri is the better vegetable tool and the worse only knife. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Santoku vs Nakiri: The Vegetable Knife Question
 
-Both are flat, tall and Japanese.
+Santoku vs nakiri: Both are flat, tall and Japanese.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Santoku vs Nakiri: The Vegetable Knife Question
 
-Both are flat, tall and Japanese.
+Santoku vs nakiri: Both are flat, tall and Japanese.
 
 https://rajwinderairdrops.github.io/santoku-vs-nakiri/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/santoku-vs-nakiri/
 
 Santoku vs Nakiri: The Vegetable Knife Question
 
-Both are flat, tall and Japanese.
+Santoku vs nakiri: Both are flat, tall and Japanese.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/santoku-vs-nakiri/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Both are flat, tall and Japanese.
+Santoku vs nakiri: Both are flat, tall and Japanese.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/santoku-vs-nakiri/
 
 ## Quora
 
-Both are flat, tall and Japanese.
+Santoku vs nakiri: Both are flat, tall and Japanese.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/santoku-vs-nakiri/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Santoku vs Nakiri: The Vegetable Knife Question
 
-Both are flat, tall and Japanese.
+Santoku vs nakiri: Both are flat, tall and Japanese.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/santoku-vs-nakiri/)
 

@@ -10,13 +10,13 @@ Santoku Knife Uses: What It Does Well and What It Cannot Do
 
 ## Pinterest Desc
 
-The santoku is not a smaller chef's knife. What the flat profile and dropped tip are actually for, and the four jobs it handles badly. Practical, source-backed guide — save it for later.
+Santoku knife uses: The santoku is not a smaller chef's knife. What the flat profile and dropped tip are actually for, and the four jobs it handles badly. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Santoku Knife Uses: What It Does Well and What It Cannot Do
 
-The santoku is not a smaller chef's knife.
+Santoku knife uses: The santoku is not a smaller chef's knife.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Santoku Knife Uses: What It Does Well and What It Cannot Do
 
-The santoku is not a smaller chef's knife.
+Santoku knife uses: The santoku is not a smaller chef's knife.
 
 https://rajwinderairdrops.github.io/santoku-knife-uses/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/santoku-knife-uses/
 
 Santoku Knife Uses: What It Does Well and What It Cannot Do
 
-The santoku is not a smaller chef's knife.
+Santoku knife uses: The santoku is not a smaller chef's knife.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/santoku-knife-uses/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-The santoku is not a smaller chef's knife.
+Santoku knife uses: The santoku is not a smaller chef's knife.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/santoku-knife-uses/
 
 ## Quora
 
-The santoku is not a smaller chef's knife.
+Santoku knife uses: The santoku is not a smaller chef's knife.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/santoku-knife-uses/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Santoku Knife Uses: What It Does Well and What It Cannot Do
 
-The santoku is not a smaller chef's knife.
+Santoku knife uses: The santoku is not a smaller chef's knife.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/santoku-knife-uses/)
 

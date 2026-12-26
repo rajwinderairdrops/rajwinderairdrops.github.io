@@ -10,13 +10,13 @@ Carbon Steel vs Non-Stick: Which Pan Earns the Space
 
 ## Pinterest Desc
 
-Non-stick is easy for a year and then it is landfill. Carbon steel is awkward for a month and then it is better than anything. An honest comparison. Practical, source-backed guide — save it for later.
+Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill. Carbon steel is awkward for a month and then it is better than anything. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Carbon Steel vs Non-Stick: Which Pan Earns the Space
 
-Non-stick is easy for a year and then it is landfill.
+Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Carbon Steel vs Non-Stick: Which Pan Earns the Space
 
-Non-stick is easy for a year and then it is landfill.
+Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill.
 
 https://rajwinderairdrops.github.io/carbon-steel-vs-nonstick-pan/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/carbon-steel-vs-nonstick-pan/
 
 Carbon Steel vs Non-Stick: Which Pan Earns the Space
 
-Non-stick is easy for a year and then it is landfill.
+Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/carbon-steel-vs-nonstick-pan/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Non-stick is easy for a year and then it is landfill.
+Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/carbon-steel-vs-nonstick-pan/
 
 ## Quora
 
-Non-stick is easy for a year and then it is landfill.
+Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/carbon-steel-vs-nonstick-pan/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Carbon Steel vs Non-Stick: Which Pan Earns the Space
 
-Non-stick is easy for a year and then it is landfill.
+Carbon steel vs non stick: Non-stick is easy for a year and then it is landfill.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/carbon-steel-vs-nonstick-pan/)
 

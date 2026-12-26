@@ -10,13 +10,13 @@ How to Clean Stainless Steel Pans (Without Scratching Them)
 
 ## Pinterest Desc
 
-Burnt-on food, rainbow heat tint and hard-water spots all have different fixes. What works, what scratches, and why steel wool is the wrong tool. Practical, source-backed guide — save it for later.
+How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Clean Stainless Steel Pans (Without Scratching Them)
 
-Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
+How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Clean Stainless Steel Pans (Without Scratching Them)
 
-Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
+How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
 
 https://rajwinderairdrops.github.io/how-to-clean-stainless-steel-pans/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-clean-stainless-steel-pans/
 
 How to Clean Stainless Steel Pans (Without Scratching Them)
 
-Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
+How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-clean-stainless-steel-pans/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
+How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-clean-stainless-steel-pans/
 
 ## Quora
 
-Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
+How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-clean-stainless-steel-pans/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Clean Stainless Steel Pans (Without Scratching Them)
 
-Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
+How to clean stainless steel pans: Burnt-on food, rainbow heat tint and hard-water spots all have different fixes.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-clean-stainless-steel-pans/)
 

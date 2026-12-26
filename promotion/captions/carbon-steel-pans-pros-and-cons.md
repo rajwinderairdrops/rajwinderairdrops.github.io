@@ -10,13 +10,13 @@ Carbon Steel Pans: Pros and Cons After Living With One
 
 ## Pinterest Desc
 
-The honest list. What carbon steel does better than cast iron, where it fails, and who should not buy one at all. Practical, source-backed guide — save it for later.
+Carbon steel pans pros and cons: The honest list. What carbon steel does better than cast iron, where it fails, and who should not buy one at all. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Carbon Steel Pans: Pros and Cons After Living With One
 
-The honest list.
+Carbon steel pans pros and cons: The honest list.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Carbon Steel Pans: Pros and Cons After Living With One
 
-The honest list.
+Carbon steel pans pros and cons: The honest list.
 
 https://rajwinderairdrops.github.io/carbon-steel-pans-pros-and-cons/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/carbon-steel-pans-pros-and-cons/
 
 Carbon Steel Pans: Pros and Cons After Living With One
 
-The honest list.
+Carbon steel pans pros and cons: The honest list.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/carbon-steel-pans-pros-and-cons/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-The honest list.
+Carbon steel pans pros and cons: The honest list.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/carbon-steel-pans-pros-and-cons/
 
 ## Quora
 
-The honest list.
+Carbon steel pans pros and cons: The honest list.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/carbon-steel-pans-pros-and-cons/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Carbon Steel Pans: Pros and Cons After Living With One
 
-The honest list.
+Carbon steel pans pros and cons: The honest list.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/carbon-steel-pans-pros-and-cons/)
 

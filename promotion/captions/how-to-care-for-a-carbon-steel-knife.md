@@ -10,13 +10,13 @@ How to Care for a Carbon Steel Knife (Daily Routine)
 
 ## Pinterest Desc
 
-Carbon steel knives rust, stain and cut better than stainless. A two-minute routine that builds a patina and stops the rust before it starts. Practical, source-backed guide — save it for later.
+How to care for a carbon steel knife: wash and dry it the same minute, oil the blade, keep it out of the dishwasher, and let the patina form. The daily routine. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Care for a Carbon Steel Knife (Daily Routine)
 
-Carbon steel knives rust, stain and cut better than stainless.
+How to care for a carbon steel knife: wash and dry it the same minute, oil the blade, keep it out of the dishwasher, and let the patina form.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Care for a Carbon Steel Knife (Daily Routine)
 
-Carbon steel knives rust, stain and cut better than stainless.
+How to care for a carbon steel knife: wash and dry it the same minute, oil the blade, keep it out of the dishwasher, and let the patina form.
 
 https://rajwinderairdrops.github.io/how-to-care-for-a-carbon-steel-knife/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-care-for-a-carbon-steel-knife/
 
 How to Care for a Carbon Steel Knife (Daily Routine)
 
-Carbon steel knives rust, stain and cut better than stainless.
+How to care for a carbon steel knife: wash and dry it the same minute, oil the blade, keep it out of the dishwasher, and let the patina form.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-care-for-a-carbon-steel-knife/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Carbon steel knives rust, stain and cut better than stainless.
+How to care for a carbon steel knife: wash and dry it the same minute, oil the blade, keep it out of the dishwasher, and let the patina form.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-care-for-a-carbon-steel-knife/
 
 ## Quora
 
-Carbon steel knives rust, stain and cut better than stainless.
+How to care for a carbon steel knife: wash and dry it the same minute, oil the blade, keep it out of the dishwasher, and let the patina form.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-care-for-a-carbon-steel-knife/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Care for a Carbon Steel Knife (Daily Routine)
 
-Carbon steel knives rust, stain and cut better than stainless.
+How to care for a carbon steel knife: wash and dry it the same minute, oil the blade, keep it out of the dishwasher, and let the patina form.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-care-for-a-carbon-steel-knife/)
 

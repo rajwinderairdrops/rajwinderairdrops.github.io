@@ -10,13 +10,13 @@ How to Season a Carbon Steel Pan (Oven and Stovetop Methods)
 
 ## Pinterest Desc
 
-A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky. Practical, source-backed guide — save it for later.
+How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Season a Carbon Steel Pan (Oven and Stovetop Methods)
 
-A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
+How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Season a Carbon Steel Pan (Oven and Stovetop Methods)
 
-A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
+How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
 
 https://rajwinderairdrops.github.io/how-to-season-a-carbon-steel-pan/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-season-a-carbon-steel-pan/
 
 How to Season a Carbon Steel Pan (Oven and Stovetop Methods)
 
-A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
+How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-season-a-carbon-steel-pan/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
+How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-season-a-carbon-steel-pan/
 
 ## Quora
 
-A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
+How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-season-a-carbon-steel-pan/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Season a Carbon Steel Pan (Oven and Stovetop Methods)
 
-A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
+How to season carbon steel pan: A step-by-step seasoning method for carbon steel, why thin coats beat thick ones, and the four mistakes that make pans sticky.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-season-a-carbon-steel-pan/)
 

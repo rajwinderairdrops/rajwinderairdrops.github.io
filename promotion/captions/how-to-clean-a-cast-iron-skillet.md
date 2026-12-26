@@ -10,13 +10,13 @@ How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)
 
 ## Pinterest Desc
 
-The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore. Practical, source-backed guide — save it for later.
+How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)
 
-The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
+How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)
 
-The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
+How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
 
 https://rajwinderairdrops.github.io/how-to-clean-a-cast-iron-skillet/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-clean-a-cast-iron-skillet/
 
 How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)
 
-The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
+How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-clean-a-cast-iron-skillet/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
+How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-clean-a-cast-iron-skillet/
 
 ## Quora
 
-The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
+How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-clean-a-cast-iron-skillet/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Clean a Cast Iron Skillet (Without Ruining the Seasoning)
 
-The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
+How to clean a cast iron skillet: The daily wash, the stuck-food rescue, and the deep clean, plus what actually damages seasoning and what is harmless folklore.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-clean-a-cast-iron-skillet/)
 

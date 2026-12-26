@@ -10,13 +10,13 @@ Honing Rod vs Strop: Two Tools, Two Different Jobs
 
 ## Pinterest Desc
 
-Neither sharpens. One realigns an edge, the other polishes it. Which one your knife actually needs, and why using the wrong one wastes time. Practical, source-backed guide — save it for later.
+Honing rod vs strop: neither one sharpens. A rod realigns a rolled edge in seconds, a strop polishes it. Which to use, when, and why the order matters. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Honing Rod vs Strop: Two Tools, Two Different Jobs
 
-Neither sharpens.
+Honing rod vs strop: neither one sharpens.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Honing Rod vs Strop: Two Tools, Two Different Jobs
 
-Neither sharpens.
+Honing rod vs strop: neither one sharpens.
 
 https://rajwinderairdrops.github.io/honing-rod-vs-strop/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/honing-rod-vs-strop/
 
 Honing Rod vs Strop: Two Tools, Two Different Jobs
 
-Neither sharpens.
+Honing rod vs strop: neither one sharpens.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/honing-rod-vs-strop/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Neither sharpens.
+Honing rod vs strop: neither one sharpens.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/honing-rod-vs-strop/
 
 ## Quora
 
-Neither sharpens.
+Honing rod vs strop: neither one sharpens.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/honing-rod-vs-strop/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Honing Rod vs Strop: Two Tools, Two Different Jobs
 
-Neither sharpens.
+Honing rod vs strop: neither one sharpens.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/honing-rod-vs-strop/)
 

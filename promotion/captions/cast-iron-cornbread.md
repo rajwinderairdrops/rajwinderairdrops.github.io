@@ -10,13 +10,13 @@ Cast Iron Cornbread: The Preheated-Pan Trick
 
 ## Pinterest Desc
 
-Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it. Practical, source-backed guide — save it for later.
+Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 Cast Iron Cornbread: The Preheated-Pan Trick
 
-Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
+Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 Cast Iron Cornbread: The Preheated-Pan Trick
 
-Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
+Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
 
 https://rajwinderairdrops.github.io/cast-iron-cornbread/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/cast-iron-cornbread/
 
 Cast Iron Cornbread: The Preheated-Pan Trick
 
-Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
+Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/cast-iron-cornbread/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
+Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/cast-iron-cornbread/
 
 ## Quora
 
-Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
+Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/cast-iron-cornbread/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 Cast Iron Cornbread: The Preheated-Pan Trick
 
-Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
+Cast iron cornbread: Why restaurant cornbread has a crisp crust and yours does not, the ratio that keeps it from crumbling, and the pan technique that does it.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/cast-iron-cornbread/)
 

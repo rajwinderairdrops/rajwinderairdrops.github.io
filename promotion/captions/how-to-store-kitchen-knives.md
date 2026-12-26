@@ -10,13 +10,13 @@ How to Store Kitchen Knives So the Edges Stay Sharp
 
 ## Pinterest Desc
 
-Magnetic strips, drawer inserts, blocks and blade guards compared. Which storage actually protects an edge, and which quietly dulls it. Practical, source-backed guide — save it for later.
+How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Store Kitchen Knives So the Edges Stay Sharp
 
-Magnetic strips, drawer inserts, blocks and blade guards compared.
+How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Store Kitchen Knives So the Edges Stay Sharp
 
-Magnetic strips, drawer inserts, blocks and blade guards compared.
+How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife.
 
 https://rajwinderairdrops.github.io/how-to-store-kitchen-knives/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-store-kitchen-knives/
 
 How to Store Kitchen Knives So the Edges Stay Sharp
 
-Magnetic strips, drawer inserts, blocks and blade guards compared.
+How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-store-kitchen-knives/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-Magnetic strips, drawer inserts, blocks and blade guards compared.
+How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-store-kitchen-knives/
 
 ## Quora
 
-Magnetic strips, drawer inserts, blocks and blade guards compared.
+How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-store-kitchen-knives/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Store Kitchen Knives So the Edges Stay Sharp
 
-Magnetic strips, drawer inserts, blocks and blade guards compared.
+How to store kitchen knives so edges stay sharp: magnetic strips, drawer inserts, sayas, blocks and blade guards compared, and the habits that quietly dull a knife.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-store-kitchen-knives/)
 

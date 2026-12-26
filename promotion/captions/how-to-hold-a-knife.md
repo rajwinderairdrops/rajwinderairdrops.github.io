@@ -10,13 +10,13 @@ How to Hold a Knife Properly (The Pinch Grip, Explained)
 
 ## Pinterest Desc
 
-The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be. Practical, source-backed guide — save it for later.
+How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be. Practical, source-backed guide — save it for later.
 
 ## Instagram
 
 How to Hold a Knife Properly (The Pinch Grip, Explained)
 
-The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
+How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
 
 Full guide on the site — link in bio.
 
@@ -26,7 +26,7 @@ Full guide on the site — link in bio.
 
 How to Hold a Knife Properly (The Pinch Grip, Explained)
 
-The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
+How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
 
 https://rajwinderairdrops.github.io/how-to-hold-a-knife/
 
@@ -34,7 +34,7 @@ https://rajwinderairdrops.github.io/how-to-hold-a-knife/
 
 How to Hold a Knife Properly (The Pinch Grip, Explained)
 
-The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
+How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
 
 No fluff, no invented scores — just what works and why: https://rajwinderairdrops.github.io/how-to-hold-a-knife/
 
@@ -42,13 +42,13 @@ No fluff, no invented scores — just what works and why: https://rajwinderairdr
 
 The part people usually get wrong:
 
-The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
+How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
 
 Wrote up the full reasoning here if useful: https://rajwinderairdrops.github.io/how-to-hold-a-knife/
 
 ## Quora
 
-The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
+How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
 
 I wrote a longer answer covering the failure modes and the fix in detail: https://rajwinderairdrops.github.io/how-to-hold-a-knife/
 
@@ -56,7 +56,7 @@ I wrote a longer answer covering the failure modes and the fix in detail: https:
 
 How to Hold a Knife Properly (The Pinch Grip, Explained)
 
-The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
+How to hold a knife: The grip that gives control, the claw that keeps your fingertips, and why the hammer grip makes every cut harder than it needs to be.
 
 (This is a short version — the full guide with sources is on my site: https://rajwinderairdrops.github.io/how-to-hold-a-knife/)
 
