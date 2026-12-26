@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-26T03:37:55.079Z",
+  "builtAt": "2026-12-26T06:04:03.150Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 146,
+  "publishedPosts": 151,
   "pages": 7,
   "categories": [
     {
@@ -47,10 +47,10 @@
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 8
+      "count": 13
     }
   ],
-  "tags": 183,
+  "tags": 184,
   "warnings": [],
   "posts": [
     {
@@ -58,8 +58,58 @@
       "title": "Black Mold on a Cutting Board: Sand It Back or Retire It",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1317,
+      "words": 1363,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gold-loan-ya-personal-loan",
+      "title": "गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "words": 1422,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "ghar-par-sone-ki-shuddhata-kaise-janche",
+      "title": "घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "words": 1321,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "chandi-mein-nivesh-ke-vikalp",
+      "title": "चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "words": 1237,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "shadi-ke-budget-mein-sona",
+      "title": "शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "words": 1326,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sone-ka-sikka-ya-gahna",
+      "title": "सोने का सिक्का या गहना: किसमें पैसा कम डूबता है",
+      "published": "2026-12-26",
+      "updated": "2026-12-26",
+      "words": 1263,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
@@ -68,7 +118,7 @@
       "title": "22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 855,
+      "words": 854,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -208,7 +258,7 @@
       "title": "पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1339,
+      "words": 1338,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -218,7 +268,7 @@
       "title": "मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1360,
+      "words": 1359,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -238,7 +288,7 @@
       "title": "सॉवरेन गोल्ड बॉन्ड क्या है: खरीदने से पहले की जाँच",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1318,
+      "words": 1315,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -248,7 +298,7 @@
       "title": "सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 967,
+      "words": 965,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -258,7 +308,7 @@
       "title": "सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 798,
+      "words": 795,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -268,7 +318,7 @@
       "title": "हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1261,
+      "words": 1260,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true

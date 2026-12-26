@@ -127,3 +127,12 @@ Bamboo's antimicrobial reputation is printed on packaging everywhere, but the st
 For black that is not alive — old stains, iron marks, tannin shadows — the [stain removal method](/how-to-remove-stains-from-a-cutting-board/) deals with it. For a board that is clean but not sanitary, [disinfecting a cutting board](/how-to-sanitize-a-cutting-board/) covers the food-safety side.
 
 If it smells musty from the doorway, it is not a cleaning job any more.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [A Cracked Wooden Cutting Board: When Glue Works and When It Does Not](/how-to-repair-a-cracked-cutting-board/)
+- [How to Get Smells Out of a Cutting Board (Garlic, Fish, Onion)](/how-to-remove-smell-from-a-cutting-board/)
+- [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
+<!-- interlink:end -->
+
