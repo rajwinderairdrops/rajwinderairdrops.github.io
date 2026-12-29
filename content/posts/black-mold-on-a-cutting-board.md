@@ -132,7 +132,7 @@ If it smells musty from the doorway, it is not a cleaning job any more.
 ## Keep reading
 
 - [A Cracked Wooden Cutting Board: When Glue Works and When It Does Not](/how-to-repair-a-cracked-cutting-board/)
+- [How to Fix a Warped Cutting Board Without Making It Worse](/how-to-fix-a-warped-cutting-board/)
 - [How to Get Smells Out of a Cutting Board (Garlic, Fish, Onion)](/how-to-remove-smell-from-a-cutting-board/)
-- [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
 <!-- interlink:end -->
 

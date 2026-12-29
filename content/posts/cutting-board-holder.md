@@ -187,8 +187,8 @@ The better answer for two boards in a small kitchen is a wall mount, because it 
 <!-- interlink:start -->
 ## Keep reading
 
+- [How to Fix a Warped Cutting Board Without Making It Worse](/how-to-fix-a-warped-cutting-board/)
 - [How to Remove Stains from a Cutting Board](/how-to-remove-stains-from-a-cutting-board/)
 - [A Cracked Wooden Cutting Board: When Glue Works and When It Does Not](/how-to-repair-a-cracked-cutting-board/)
-- [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
 <!-- interlink:end -->
 
