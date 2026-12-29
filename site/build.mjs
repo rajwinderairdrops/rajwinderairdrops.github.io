@@ -648,6 +648,7 @@ User-agent: GPTBot
 Allow: /
 
 Sitemap: ${config.url}/sitemap.xml
+Sitemap: ${config.url}/sitemap_index.xml
 `,
 );
 
