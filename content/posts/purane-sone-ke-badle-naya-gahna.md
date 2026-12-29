@@ -138,8 +138,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [सोना बेचने के नियम: नकद में बेचने से पहले की जाँच](/sone-ko-nakad-bechna-niyam/)
 - [सोने का सिक्का या गहना: किसमें पैसा कम डूबता है](/sone-ka-sikka-ya-gahna/)
 - [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
-- [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
 <!-- interlink:end -->
 

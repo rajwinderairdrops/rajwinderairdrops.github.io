@@ -134,8 +134,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
 - [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
 - [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
-- [शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में](/shadi-ke-budget-mein-sona/)
 <!-- interlink:end -->
 

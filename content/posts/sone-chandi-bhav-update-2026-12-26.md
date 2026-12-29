@@ -120,6 +120,6 @@ faq:
 
 - [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
 - [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
-- [मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका](/making-charge-kam-kaise-kare/)
+- [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
 <!-- interlink:end -->
 

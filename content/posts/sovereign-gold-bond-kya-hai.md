@@ -130,8 +130,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [गोल्ड ETF या सोना: किसे किस काम के लिए रखें](/gold-etf-ya-sona/)
 - [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
 - [चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब](/chandi-mein-nivesh-ke-vikalp/)
-- [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
 <!-- interlink:end -->
 

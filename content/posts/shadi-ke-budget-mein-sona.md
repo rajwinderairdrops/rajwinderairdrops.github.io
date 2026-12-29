@@ -123,7 +123,7 @@ faq:
 ## और पढ़ें
 
 - [सोने का सिक्का या गहना: किसमें पैसा कम डूबता है](/sone-ka-sikka-ya-gahna/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
-- [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
+- [ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच](/gahne-online-kharidna/)
+- [गोल्ड ETF या सोना: किसे किस काम के लिए रखें](/gold-etf-ya-sona/)
 <!-- interlink:end -->
 

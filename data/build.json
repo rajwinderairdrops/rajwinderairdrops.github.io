@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-29T03:38:08.322Z",
+  "builtAt": "2026-12-29T06:00:47.820Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 154,
+  "publishedPosts": 159,
   "pages": 7,
   "categories": [
     {
@@ -47,7 +47,7 @@
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 14
+      "count": 19
     }
   ],
   "tags": 185,
@@ -60,6 +60,56 @@
       "updated": "2026-12-29",
       "words": 1307,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gahne-online-kharidna",
+      "title": "ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1571,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gahne-ka-bima",
+      "title": "गहनों का बीमा: पॉलिसी लेने से क्लेम तक की जाँच",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1513,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gold-etf-ya-sona",
+      "title": "गोल्ड ETF या सोना: किसे किस काम के लिए रखें",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1699,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "brand-ya-local-jeweller",
+      "title": "ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1346,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sone-ko-nakad-bechna-niyam",
+      "title": "सोना बेचने के नियम: नकद में बेचने से पहले की जाँच",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1802,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
@@ -98,7 +148,7 @@
       "title": "चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1237,
+      "words": 1236,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -118,7 +168,7 @@
       "title": "शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1326,
+      "words": 1322,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -128,7 +178,7 @@
       "title": "सोने का सिक्का या गहना: किसमें पैसा कम डूबता है",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1263,
+      "words": 1264,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -138,7 +188,7 @@
       "title": "सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1506,
+      "words": 1505,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -298,7 +348,7 @@
       "title": "मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1359,
+      "words": 1358,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -318,7 +368,7 @@
       "title": "सॉवरेन गोल्ड बॉन्ड क्या है: खरीदने से पहले की जाँच",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1315,
+      "words": 1313,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -338,7 +388,7 @@
       "title": "सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 795,
+      "words": 792,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -348,7 +398,7 @@
       "title": "हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1260,
+      "words": 1258,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
