@@ -118,11 +118,7 @@ export const config = {
     darkMode: true,
     comments: Boolean(process.env.SUPABASE_URL),
     newsletter: Boolean(process.env.NEWSLETTER_ENDPOINT),
-    ads: Boolean(
-      process.env.ADSENSE_CLIENT ||
-        ads.adsterra?.bannerKey ||
-        ads.monetag?.zone,
-    ),
+    ads: Boolean(process.env.ADSENSE_CLIENT || ads.adsterra?.bannerKey),
   },
   analytics: {
     // Cloudflare Web Analytics: free, cookieless. Paste the token from the dashboard.
@@ -144,11 +140,11 @@ export const config = {
       listing: process.env.ADSENSE_SLOT_LISTING || ads.adsense?.slots?.listing || '',
     },
   },
-  /**
-   * Two networks run before AdSense exists: Adsterra banners and a Monetag zone. Each renders
-   * once per page, in one named slot, because both vendors ship a global-scoped script that
-   * misbehaves when it appears twice on the same page.
-   */
+  // Which network fills the slots. Adsterra until AdSense approves the site, then flip
+  // ADS_MODE=adsense (or ads.json mode) and paste the AdSense unit ids. Listing pages and
+  // the extensions hub stay on Adsterra in both modes: one network per page, so a Google
+  // unit never shares a page with another vendor's script.
+  adsMode: process.env.ADS_MODE || ads.mode || 'adsterra',
   adsterra: {
     bannerKey: process.env.ADSTERRA_BANNER_KEY || ads.adsterra?.bannerKey || '',
     // Adsterra iframe banners are fixed size; 300x250 fits every phone.
@@ -158,11 +154,6 @@ export const config = {
     slots: ads.adsterra?.slots || [ads.adsterra?.slot || 'articleTop', 'listing'],
     // Adsterra pays the publisher id back in ads.txt; empty means no line is written.
     publisher: process.env.ADSTERRA_PUBLISHER || ads.adsterra?.publisher || '',
-  },
-  monetag: {
-    zone: process.env.MONETAG_ZONE || ads.monetag?.zone || '',
-    slots: ads.monetag?.slots || [ads.monetag?.slot || 'articleEnd'],
-    publisher: process.env.MONETAG_PUBLISHER || ads.monetag?.publisher || '',
   },
   adsPreview: process.env.ADS_PREVIEW === '1' || ads.preview === true,
   newsletter: {

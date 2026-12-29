@@ -22,9 +22,9 @@ function beforeNth(html, needle, n) {
 export function injectExtensionAds(html, config) {
   if (html.includes('ad--articleTop')) return html;
 
-  const top = adUnit(config, 'articleTop', 'extension top, below the title', 280);
-  const mid = adUnit(config, 'articleMid', 'extension middle, after the second section', 280);
-  const end = adUnit(config, 'articleEnd', 'extension end, before the footer', 280);
+  const top = adUnit(config, 'articleTop', 'extension top, below the title', 280, { network: 'adsterra' });
+  const mid = adUnit(config, 'articleMid', 'extension middle, after the second section', 280, { network: 'adsterra' });
+  const end = adUnit(config, 'articleEnd', 'extension end, before the footer', 280, { network: 'adsterra' });
   if (!top && !mid && !end) return html;
 
   let out = html.replace('</head>', `${STYLE}</head>`);
