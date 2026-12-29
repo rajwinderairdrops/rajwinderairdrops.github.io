@@ -136,7 +136,7 @@ eKYC का मतलब है आधार से पहचान की प�
 ## और पढ़ें
 
 - [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
+- [PM किसान eKYC कैसे करें: तीन तरीके और 24 घंटे का नियम](/pm-kisan-ekyc-kaise-kare/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
-- [PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान](/pm-awas-yojana-status-kaise-dekhe/)
 <!-- interlink:end -->
 
