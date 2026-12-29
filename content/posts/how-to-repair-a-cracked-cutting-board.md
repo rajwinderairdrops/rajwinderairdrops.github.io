@@ -114,8 +114,8 @@ For the care routine that prevents splitting, see [how to care for a wooden cutt
 <!-- interlink:start -->
 ## Keep reading
 
+- [How to Fix a Warped Cutting Board Without Making It Worse](/how-to-fix-a-warped-cutting-board/)
 - [Black Mold on a Cutting Board: Sand It Back or Retire It](/black-mold-on-a-cutting-board/)
 - [How to Disinfect a Cutting Board (Wood, Plastic, Bamboo)](/how-to-sanitize-a-cutting-board/)
-- [Cutting Board Holder: Four Ways to Store a Board Flat](/cutting-board-holder/)
 <!-- interlink:end -->
 

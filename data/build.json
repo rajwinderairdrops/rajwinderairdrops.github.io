@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-28T15:05:48.156Z",
+  "builtAt": "2026-12-29T03:38:08.322Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 153,
+  "publishedPosts": 154,
   "pages": 7,
   "categories": [
     {
@@ -32,7 +32,7 @@
     {
       "slug": "care-repair",
       "name": "Care & Repair",
-      "count": 18
+      "count": 19
     },
     {
       "slug": "techniques",
@@ -54,11 +54,21 @@
   "warnings": [],
   "posts": [
     {
+      "slug": "how-to-fix-a-warped-cutting-board",
+      "title": "How to Fix a Warped Cutting Board Without Making It Worse",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1307,
+      "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "black-mold-on-a-cutting-board",
       "title": "Black Mold on a Cutting Board: Sand It Back or Retire It",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1363,
+      "words": 1365,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true
@@ -388,7 +398,7 @@
       "title": "A Cracked Wooden Cutting Board: When Glue Works and When It Does Not",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 781,
+      "words": 782,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true
@@ -798,7 +808,7 @@
       "title": "Cutting Board Holder: Four Ways to Store a Board Flat",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1136,
+      "words": 1138,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true
