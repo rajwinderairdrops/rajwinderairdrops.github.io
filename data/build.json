@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-29T07:35:42.886Z",
+  "builtAt": "2026-12-29T12:26:25.699Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 161,
+  "publishedPosts": 174,
   "pages": 7,
   "categories": [
     {
@@ -42,15 +42,25 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 12
+      "count": 19
     },
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 20
+      "count": 22
+    },
+    {
+      "slug": "tech",
+      "name": "टेक",
+      "count": 2
+    },
+    {
+      "slug": "finance",
+      "name": "पैसा",
+      "count": 2
     }
   ],
-  "tags": 185,
+  "tags": 199,
   "warnings": [],
   "posts": [
     {
@@ -64,12 +74,72 @@
       "hasSources": true
     },
     {
+      "slug": "digilocker-mein-dastavez-kaise-rakhe",
+      "title": "DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 961,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "google-account-2-step-verification",
+      "title": "Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 880,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "how-to-fix-a-warped-cutting-board",
       "title": "How to Fix a Warped Cutting Board Without Making It Worse",
       "published": "2026-12-29",
       "updated": "2026-12-29",
       "words": 1307,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "nps-mein-kaun-kya-karta-hai",
+      "title": "NPS में कौन क्या करता है: POP, CRA, ट्रस्ट और एन्युइटी की भूमिका",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 995,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "pan-me-naam-ya-pata-kaise-sudhare",
+      "title": "PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1444,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "pm-kisan-ekyc-kaise-kare",
+      "title": "PM किसान eKYC कैसे करें: तीन तरीके और 24 घंटे का नियम",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1118,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "aadhaar-me-pata-kaise-badle",
+      "title": "आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1510,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
@@ -89,6 +159,16 @@
       "published": "2026-12-29",
       "updated": "2026-12-29",
       "words": 1571,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gahna-banwana-ya-thik-karana",
+      "title": "गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 934,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -114,6 +194,36 @@
       "hasSources": true
     },
     {
+      "slug": "jeevan-pramaan-life-certificate-kaise-le",
+      "title": "जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1510,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "pm-fasal-bima-claim-kaise-kare",
+      "title": "फसल बीमा का क्लेम: सूचना से स्टेटस तक का रास्ता",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1587,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "bank-se-shikayat-kahan-kare",
+      "title": "बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 831,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "brand-ya-local-jeweller",
       "title": "ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें",
       "published": "2026-12-29",
@@ -124,11 +234,41 @@
       "hasSources": true
     },
     {
+      "slug": "rashan-card-jankari-kahan-dekhe",
+      "title": "राशन कार्ड की जानकारी कहाँ देखें: राज्य पोर्टल, मेरा राशन और शिकायत",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1066,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "voter-id-me-pata-kaise-badle",
+      "title": "वोटर आईडी में पता बदलना: Form 8 का पूरा तरीका",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1624,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "sone-ko-nakad-bechna-niyam",
       "title": "सोना बेचने के नियम: नकद में बेचने से पहले की जाँच",
       "published": "2026-12-29",
       "updated": "2026-12-29",
       "words": 1802,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sone-par-hallmark-teen-nishan",
+      "title": "सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1128,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -288,7 +428,7 @@
       "title": "PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1254,
+      "words": 1258,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -378,7 +518,7 @@
       "title": "राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 973,
+      "words": 977,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -418,7 +558,7 @@
       "title": "हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1258,
+      "words": 1262,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
