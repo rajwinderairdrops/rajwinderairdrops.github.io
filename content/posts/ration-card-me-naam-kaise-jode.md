@@ -106,8 +106,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [राशन कार्ड की जानकारी कहाँ देखें: राज्य पोर्टल, मेरा राशन और शिकायत](/rashan-card-jankari-kahan-dekhe/)
 - [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
-- [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
 <!-- interlink:end -->
 

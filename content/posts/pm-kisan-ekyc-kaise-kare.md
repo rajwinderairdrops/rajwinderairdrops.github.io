@@ -135,3 +135,12 @@ eKYC की पुष्टि और किस्त आने में फर
 - [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
 - [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
+
+<!-- interlink:start -->
+## और पढ़ें
+
+- [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
+- [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
+- [PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान](/pm-awas-yojana-status-kaise-dekhe/)
+<!-- interlink:end -->
+

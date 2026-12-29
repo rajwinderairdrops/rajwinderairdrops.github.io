@@ -118,3 +118,12 @@ sources:
 - [सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं](/sone-par-hallmark-teen-nishan/)
 - [मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका](/making-charge-kam-kaise-kare/)
 - [पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब](/purane-sone-ke-badle-naya-gahna/)
+
+<!-- interlink:start -->
+## और पढ़ें
+
+- [सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव](/sone-chandi-bhav-update-2026-12-26/)
+- [शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में](/shadi-ke-budget-mein-sona/)
+- [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
+<!-- interlink:end -->
+

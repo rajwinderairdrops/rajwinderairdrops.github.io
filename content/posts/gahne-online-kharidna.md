@@ -158,6 +158,6 @@ faq:
 
 - [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
 - [शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में](/shadi-ke-budget-mein-sona/)
-- [गहनों का बीमा: पॉलिसी लेने से क्लेम तक की जाँच](/gahne-ka-bima/)
+- [गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त](/gahna-banwana-ya-thik-karana/)
 <!-- interlink:end -->
 

@@ -132,8 +132,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं](/sone-par-hallmark-teen-nishan/)
 - [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
 - [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
-- [ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच](/gahne-online-kharidna/)
 <!-- interlink:end -->
 

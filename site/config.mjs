@@ -57,6 +57,22 @@ export const config = {
       sameAs: [],
     },
     {
+      slug: 'tech-desk',
+      name: 'टेक डेस्क',
+      role: 'Editorial desk',
+      bio: 'यह डेस्क फोन, ऐप और इंटरनेट से जुड़ी जानकारी सिर्फ आधिकारिक पेज, कंपनी के दस्तावेज और सरकारी पोर्टल से लेकर लिखती है। जो बात जाँच में नहीं आती, वह लेख में नहीं आती।',
+      expertise: ['स्मार्टफोन और ऐप', 'इंटरनेट और सुरक्षा', 'सरकारी डिजिटल सेवाएं'],
+      sameAs: [],
+    },
+    {
+      slug: 'finance-desk',
+      name: 'पैसा डेस्क',
+      role: 'Editorial desk',
+      bio: 'यह डेस्क बैंक, बचत, कर्ज और टैक्स की बात आरबीआई, बैंकों के आधिकारिक पेज और सरकारी अधिसूचनाओं से लेकर लिखती है। ब्याज दर या शुल्क का दावा तब तक नहीं किया जाता जब तक आधिकारिक पेज पर न दिखे।',
+      expertise: ['बैंक खाता और बचत', 'कर्ज और क्रेडिट स्कोर', 'टैक्स और बीमा'],
+      sameAs: [],
+    },
+    {
       slug: 'editorial-team',
       name: 'The Hone & Season Test Kitchen',
       role: 'Editorial team',
@@ -73,6 +89,8 @@ export const config = {
     { label: 'Care & Repair', href: '/category/care-repair/' },
     { label: 'सरकारी योजना', href: '/category/yojana/' },
     { label: 'सोना-चांदी', href: '/sone-chandi/' },
+    { label: 'टेक', href: '/category/tech/' },
+    { label: 'पैसा', href: '/category/finance/' },
     { label: 'टेम्पलेट', href: '/templates/' },
   ],
   categories: [
@@ -85,6 +103,8 @@ export const config = {
     { slug: 'techniques', name: 'Techniques', description: 'Heat control, deglazing, and the moves that make a tool work.' },
     { slug: 'yojana', name: 'सरकारी योजना', description: 'सरकारी योजनाओं और स्कॉलरशिप की जानकारी, आधिकारिक पोर्टल के साथ।' },
     { slug: 'sone-chandi', name: 'सोना-चांदी', description: 'सोने-चांदी के भाव, हॉलमार्किंग, मेकिंग चार्ज और खरीदने से पहले की जाँच।' },
+    { slug: 'tech', name: 'टेक', description: 'फोन, ऐप और इंटरनेट की जानकारी, आधिकारिक पेज और साफ कदमों के साथ।' },
+    { slug: 'finance', name: 'पैसा', description: 'बैंक, बचत, कर्ज और टैक्स की साफ जानकारी, आधिकारिक नियमों के साथ।' },
   ],
   social: {
     // Leave empty to hide the link.

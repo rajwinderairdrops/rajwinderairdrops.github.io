@@ -6,6 +6,7 @@ import { loadPosts, loadPages, authorFor, relatedPosts, tagIndex, searchIndex, e
 import { renderMarkdown } from './lib/markdown.mjs';
 import { escapeHtml as esc, isoDate, formatDate } from './lib/frontmatter.mjs';
 import { layout, seoHead, articleTemplate, listingTemplate, postCard, breadcrumbs, gearBlock, gearLink, adUnit } from './lib/templates.mjs';
+import { injectExtensionAdsDir } from './lib/extension-ads.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 
@@ -712,6 +713,7 @@ function copyDir(src, dest) {
 
 copyDir(path.join(ROOT, 'site/src/assets'), path.join(DIST, 'assets'));
 copyDir(path.join(ROOT, 'public'), DIST);
+const adsInjected = injectExtensionAdsDir(path.join(DIST, 'extensions'), config);
 
 const css = fs.readFileSync(path.join(ROOT, 'site/src/styles/main.css'), 'utf8');
 const minCss = css
