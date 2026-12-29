@@ -113,7 +113,7 @@ faq:
 ## और पढ़ें
 
 - [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
+- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
 - [दुर्लभ बीमारी नीति में पाँच और बीमारियाँ जुड़ीं, अब 68](/durlabh-bimari-niti-update-2026-12-26/)
-- [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
 <!-- interlink:end -->
 

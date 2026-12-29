@@ -106,6 +106,6 @@ OTR यानी वन टाइम रजिस्ट्रेशन। पह
 
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
 - [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
-- [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
+- [PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना](/pan-me-naam-ya-pata-kaise-sudhare/)
 <!-- interlink:end -->
 

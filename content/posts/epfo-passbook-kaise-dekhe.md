@@ -120,6 +120,6 @@ EPFO कभी फोन करके आधार, पैन, बैंक व�
 
 - [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
-- [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
+- [PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना](/pan-me-naam-ya-pata-kaise-sudhare/)
 <!-- interlink:end -->
 

@@ -113,7 +113,7 @@ Google के मुताबिक, 2-स्टेप सत्यापन म
 ## और पढ़ें
 
 - [DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क](/digilocker-mein-dastavez-kaise-rakhe/)
+- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
 - [NSP स्कॉलरशिप कैसे अप्लाई करें: OTR से स्टेटस तक](/nsp-scholarship-apply-kaise-kare/)
-- [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
 <!-- interlink:end -->
 

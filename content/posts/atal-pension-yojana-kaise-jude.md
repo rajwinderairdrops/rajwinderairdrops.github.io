@@ -124,8 +124,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
 - [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
 - [एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा](/nps-voting-niyam-update-2026-12-29/)
-- [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
 <!-- interlink:end -->
 

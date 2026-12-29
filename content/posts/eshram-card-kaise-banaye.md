@@ -102,7 +102,7 @@ e-Shram कार्ड बनवाना पंद्रह-बीस मि�
 ## और पढ़ें
 
 - [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
+- [PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना](/pan-me-naam-ya-pata-kaise-sudhare/)
 - [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
-- [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
 <!-- interlink:end -->
 

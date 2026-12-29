@@ -115,7 +115,7 @@ Common Registration Facility यानी CRF उन परिवारों �
 ## और पढ़ें
 
 - [राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया](/ration-card-me-naam-kaise-jode/)
-- [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
-- [दुर्लभ बीमारी नीति में पाँच और बीमारियाँ जुड़ीं, अब 68](/durlabh-bimari-niti-update-2026-12-26/)
+- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
+- [फसल बीमा का क्लेम: सूचना से स्टेटस तक का रास्ता](/pm-fasal-bima-claim-kaise-kare/)
 <!-- interlink:end -->
 
