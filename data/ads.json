@@ -7,6 +7,8 @@
     "height": 250,
     "slots": [
       "articleTop",
+      "articleMid",
+      "articleEnd",
       "listing"
     ],
     "publisher": "2626170"
