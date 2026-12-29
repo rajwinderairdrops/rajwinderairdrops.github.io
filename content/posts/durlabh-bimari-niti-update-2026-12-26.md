@@ -109,6 +109,6 @@ faq:
 
 - [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
 - [एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा](/nps-voting-niyam-update-2026-12-29/)
-- [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
+- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
 <!-- interlink:end -->
 

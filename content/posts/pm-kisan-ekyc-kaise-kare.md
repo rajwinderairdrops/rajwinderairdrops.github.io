@@ -139,8 +139,8 @@ eKYC की पुष्टि और किस्त आने में फर
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
+- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
 - [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
-- [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
-- [PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान](/pm-awas-yojana-status-kaise-dekhe/)
 <!-- interlink:end -->
 

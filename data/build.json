@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-29T12:26:25.699Z",
+  "builtAt": "2026-12-29T13:41:37.479Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 174,
+  "publishedPosts": 177,
   "pages": 7,
   "categories": [
     {
@@ -57,10 +57,10 @@
     {
       "slug": "finance",
       "name": "पैसा",
-      "count": 2
+      "count": 5
     }
   ],
-  "tags": 199,
+  "tags": 201,
   "warnings": [],
   "posts": [
     {
@@ -84,11 +84,21 @@
       "hasSources": true
     },
     {
+      "slug": "fd-samay-se-pehle-todne-par-kya-katta-hai",
+      "title": "FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1588,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "google-account-2-step-verification",
       "title": "Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 880,
+      "words": 881,
       "category": "tech",
       "hasImage": true,
       "hasSources": true
@@ -108,7 +118,7 @@
       "title": "NPS में कौन क्या करता है: POP, CRA, ट्रस्ट और एन्युइटी की भूमिका",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 995,
+      "words": 1005,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -128,8 +138,18 @@
       "title": "PM किसान eKYC कैसे करें: तीन तरीके और 24 घंटे का नियम",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1118,
+      "words": 1121,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "rd-aur-fd-mein-fark",
+      "title": "RD और FD में फर्क: मासिक किस्त या एकमुश्त, शर्तें किसकी कड़ी हैं",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1693,
+      "category": "finance",
       "hasImage": true,
       "hasSources": true
     },
@@ -148,7 +168,7 @@
       "title": "एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1560,
+      "words": 1561,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -214,11 +234,21 @@
       "hasSources": true
     },
     {
+      "slug": "bachat-khate-ka-byaj-kaise-tay-hota-hai",
+      "title": "बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1446,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "bank-se-shikayat-kahan-kare",
       "title": "बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 831,
+      "words": 836,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -238,7 +268,7 @@
       "title": "राशन कार्ड की जानकारी कहाँ देखें: राज्य पोर्टल, मेरा राशन और शिकायत",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1066,
+      "words": 1067,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -318,7 +348,7 @@
       "title": "दुर्लभ बीमारी नीति में पाँच और बीमारियाँ जुड़ीं, अब 68",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1528,
+      "words": 1527,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -388,7 +418,7 @@
       "title": "e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 814,
+      "words": 813,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -418,7 +448,7 @@
       "title": "NSP स्कॉलरशिप कैसे अप्लाई करें: OTR से स्टेटस तक",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 858,
+      "words": 857,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -448,7 +478,7 @@
       "title": "अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1236,
+      "words": 1237,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true

@@ -120,8 +120,8 @@ PMAY आवास स्टेटस देखने की जरूरत त�
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [फसल बीमा का क्लेम: सूचना से स्टेटस तक का रास्ता](/pm-fasal-bima-claim-kaise-kare/)
 - [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
-- [राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया](/ration-card-me-naam-kaise-jode/)
-- [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
+- [PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना](/pan-me-naam-ya-pata-kaise-sudhare/)
 <!-- interlink:end -->
 

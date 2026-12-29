@@ -126,6 +126,6 @@ DigiLocker कोई निजी ऐप नहीं है। यह भार
 
 - [Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें](/google-account-2-step-verification/)
 - [PM किसान eKYC कैसे करें: तीन तरीके और 24 घंटे का नियम](/pm-kisan-ekyc-kaise-kare/)
-- [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
+- [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
 <!-- interlink:end -->
 
