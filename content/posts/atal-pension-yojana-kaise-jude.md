@@ -125,7 +125,7 @@ faq:
 ## और पढ़ें
 
 - [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
+- [एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा](/nps-voting-niyam-update-2026-12-29/)
 - [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
-- [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
 <!-- interlink:end -->
 
