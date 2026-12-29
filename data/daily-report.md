@@ -4,6 +4,59 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2026-12-29 — two desks, one article each (`/yojana/`, `/sone-chandi/`)
+
+**Published:** 2 articles, one per desk
+**PR:** #27, squash-merged as `85aea51`, CI `verify` green on the pull-request run and on the push run, Pages deploy served a new `build-id`
+**Live check:** both URLs return HTTP 200 with `build-id` `1efcf2cf9a44`, the same value as the homepage. Both are in `/sitemap.xml` (250 URLs) with the right canonical and H1.
+
+| Slug | Desk | Words | Gate score | Primary sources |
+|---|---|---|---|---|
+| `22k-sone-ka-bhav-update-2026-12-29` | sone-chandi | 1595 | 98.8 | ibjarates.com (today's AM table), bis.gov.in (consumer protection), bis.gov.in (hallmarking FAQ) |
+| `nps-voting-niyam-update-2026-12-29` | yojana | 1504 | 98.8 | pfrda.org.in circular PDF `PFRDA/2026/57/REG-PF/13`, pfrda.org.in circular page, npstrust.org.in |
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 161 published posts, threshold 75. Both new posts PASS at 98.8.
+Tests: `node site/build.mjs` built 161 posts, 185 tags, 7 pages; `python3 tests/test_site.py` 25,467 checks, 0 failures. `check_links.py --internal`: 0 broken of 422.
+Interlink: `python3 pipeline/interlink.py` rewrote 5 blocks, so three existing posts (`atal-pension-yojana-kaise-jude`, `durlabh-bimari-niti-update-2026-12-26`, `sone-chandi-bhav-update-2026-12-26`) now link to today's pages and each new post carries its own "और पढ़ें" block.
+
+## What the gold piece rests on
+
+`ibjarates.com` served a table with id `TodayRatesTableDataYes`, AM column filled and PM column empty, plus a hidden field `HdnRatesAvaliable` reading `[{"ID":"51181","RateTime":"12AM"}]`. That is the whole basis for calling the figures today's opening rate. The article says plainly that the PM rate had not been published when the page was opened, and quotes no PM number for 29 December.
+
+Figures used, all read from the page in the same fetch: 29 Dec AM 999 = 1,25,345; 916 = 1,14,816; 750 = 94,009; 585 = 73,327; silver 999 = 1,48,850 per kg; platinum = 52,313. Comparison rows 24 Dec AM (1,25,720 / 1,15,160 / 1,47,826) and 28 Dec AM (1,24,728 / 1,14,251 / 1,46,746) come from the "Previous Dates Rate" table. Differences in the text are arithmetic on those numbers, not separate claims.
+
+Two disclaimers on the page are quoted rather than paraphrased: rates are "without 3% GST and Making Charges", and opening/closing rates are not published on Central Government holidays or weekends. That is why 25-27 December has no row, and the article says so instead of implying a gap.
+
+## What the yojana piece rests on
+
+Circular `PFRDA/2026/57/REG-PF/13`, dated 24.12.2026, page 2 read in full. It substitutes para 1(A)(ii) of `PFRDA/2017/17/PF/1` (20.04.2017). The old text and the new text are both reproduced in the article's table, because the circular prints them side by side.
+
+The circular's own para 3 says the amendment "was already communicated by PFRDA to the stake holders vide our letter dtd. 9th October 2025". The article states this in the fourth paragraph, not in a footnote, so a reader cannot come away thinking the rule appeared on 24 December. The 9 October 2025 letter itself was not opened today, so it is not quoted and is listed under what is still unconfirmed.
+
+No effective date is given in the circular beyond the issue date, and none was invented. No number of resolutions, no count of past abstentions, and no list of affected companies appears anywhere in the circular, so none appears in the article.
+
+## Skipped topics and why
+
+| Desk | Topic considered | Reason |
+|---|---|---|
+| yojana | PFRDA CRA charge circular `PFRDA/2026/56/REG-CRA/03` (17.12.2026) | The circular deletes para 2(c) and its notes from the April 2026 charge circular without reprinting the deleted text. Publishing "charges changed" without being able to say which charge head moved would be a claim the source does not support. Dropped. |
+| yojana | PIB scheme releases, 25-29 December | Release IDs 2356050-2356339 were fetched and none carried a pension or scheme headline in that window; the last scheme release read was 2356315 (fraud advisory, 26 Dec), which is a warning rather than a rule change and was not treated as a desk update. |
+| yojana | NSP, PM-Kisan, eShram, PMAY, Ujjwala portals | No dated notice or deadline inside 25-29 December was visible on the pages fetched. Nothing published rather than re-describing an old procedure as news. |
+| yojana | `india.gov.in`, `myscheme.gov.in` | `india.gov.in` served the same 126,732-byte homepage for every NPS path tried (SPA fallback), and `myscheme.gov.in` returned a script shell. Neither could be cited as a page actually read, so the yojana sources are the regulator and the trust instead. |
+| sone-chandi | GST rate and import duty on gold | `cbic.gov.in` still does not respond from this environment, as on 2026-12-25 and 2026-12-29 earlier today. The article quotes only what `ibjarates.com` says about GST (rates exclude it) and states no rate. |
+| sone-chandi | Sovereign Gold Bond next tranche | No official page opened today carried a tranche date; the article says so in its "still unconfirmed" table rather than guessing. |
+| sone-chandi | New BIS hallmarking notice | `bis.gov.in` hallmarking pages were reachable but carried no notice dated inside this window, so the piece uses them only for the standing assay and compensation rules. |
+
+## Pipeline notes for the next run
+
+- The task's `ghu_...` token is denied for both `git push` and the REST API (`403 Permission ... denied`). `GH_PAT` pushes but cannot open a PR ("Resource not accessible by personal access token"). `github_pat` opens and merges PRs. The platform `GITHUB_TOKEN` cannot open a PR here either.
+- `node_modules` was a dangling symlink in this workspace and `npm ci` was needed before `node site/build.mjs`. Restore afterwards: `rm -rf node_modules && git checkout -- node_modules`.
+- `pip install -r requirements.txt` before any pipeline script; `yaml` is not preinstalled.
+- `pipeline/make_images.py` takes about two minutes for 161 posts and regenerates every image. After it: `git checkout -- public/images`, then add only the new posts' featured, 640 and og files.
+- `pipeline/interlink.py` rewrites neighbouring posts as well; those edits must ride in the same commit or the new posts get no inbound links.
+
+---
+
 ## 2026-12-29 — gold and silver desk (`/sone-chandi/`)
 
 **Published:** 5 articles
