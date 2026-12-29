@@ -119,7 +119,7 @@ faq:
 ## और पढ़ें
 
 - [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
+- [सोना बेचने के नियम: नकद में बेचने से पहले की जाँच](/sone-ko-nakad-bechna-niyam/)
 - [चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब](/chandi-mein-nivesh-ke-vikalp/)
-- [पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब](/purane-sone-ke-badle-naya-gahna/)
 <!-- interlink:end -->
 

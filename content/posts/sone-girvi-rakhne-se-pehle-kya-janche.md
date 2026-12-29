@@ -103,6 +103,6 @@ faq:
 
 - [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
 - [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
-- [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
+- [ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच](/gahne-online-kharidna/)
 <!-- interlink:end -->
 
