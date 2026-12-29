@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-29T06:00:47.820Z",
+  "builtAt": "2026-12-29T07:35:42.886Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 159,
+  "publishedPosts": 161,
   "pages": 7,
   "categories": [
     {
@@ -42,17 +42,27 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 11
+      "count": 12
     },
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 19
+      "count": 20
     }
   ],
   "tags": 185,
   "warnings": [],
   "posts": [
+    {
+      "slug": "22k-sone-ka-bhav-update-2026-12-29",
+      "title": "22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1628,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "how-to-fix-a-warped-cutting-board",
       "title": "How to Fix a Warped Cutting Board Without Making It Worse",
@@ -60,6 +70,16 @@
       "updated": "2026-12-29",
       "words": 1307,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "nps-voting-niyam-update-2026-12-29",
+      "title": "एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा",
+      "published": "2026-12-29",
+      "updated": "2026-12-29",
+      "words": 1560,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
@@ -158,7 +178,7 @@
       "title": "दुर्लभ बीमारी नीति में पाँच और बीमारियाँ जुड़ीं, अब 68",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1529,
+      "words": 1528,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -188,7 +208,7 @@
       "title": "सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1505,
+      "words": 1508,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -288,7 +308,7 @@
       "title": "अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1235,
+      "words": 1236,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
