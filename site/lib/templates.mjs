@@ -219,23 +219,23 @@ function footerStore(affiliates) {
  * on the same page either does nothing or throws. AdSense fills whatever is left once a slot id
  * exists. Nothing renders until a real id does, so an unconfigured site ships no dead boxes.
  */
-export function adUnit(config, slotKey, label, minHeight) {
+export function adUnit(config, slotKey, label, minHeight, opts = {}) {
   const parts = [];
+  const forced = opts.network === 'adsterra';
+  const mode = forced ? 'adsterra' : config?.adsMode || 'adsterra';
+  const adsenseSlot = config?.adsense?.slots?.[slotKey];
+  const useAdsense = mode === 'adsense' && Boolean(config?.adsense?.client && adsenseSlot);
+  const useAdsterra =
+    !useAdsense && Boolean(config?.adsterra?.bannerKey && config.adsterra.slots?.includes(slotKey));
 
-  if (config?.adsterra?.bannerKey && config.adsterra.slots?.includes(slotKey)) {
+  if (useAdsterra) {
     const { bannerKey, width, height } = config.adsterra;
     parts.push(`<script type="text/javascript">atOptions = {'key':'${esc(bannerKey)}','format':'iframe','height':${Number(height)},'width':${Number(width)},'params':{}};</script>
 <script type="text/javascript" src="https://www.highperformanceformat.com/${esc(bannerKey)}/invoke.js"></script>`);
   }
 
-  if (config?.monetag?.zone && config.monetag.slots?.includes(slotKey)) {
-    const zone = config.monetag.zone;
-    parts.push(`<script src="https://libtl.com/sdk.js" data-zone="${esc(zone)}" data-sdk="show_${esc(zone)}"></script>`);
-  }
-
-  const slot = config?.adsense?.slots?.[slotKey];
-  if (config?.adsense?.client && slot) {
-    parts.push(`<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(config.adsense.client)}" data-ad-slot="${esc(slot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  if (useAdsense) {
+    parts.push(`<ins class="adsbygoogle" style="display:block" data-ad-client="${esc(config.adsense.client)}" data-ad-slot="${esc(adsenseSlot)}" data-ad-format="auto" data-full-width-responsive="true"></ins>
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>`);
   }
 
@@ -244,15 +244,11 @@ export function adUnit(config, slotKey, label, minHeight) {
     parts.push(`<p class="ad__placeholder">Ad slot: ${esc(label)}</p>`);
   }
 
-  // Only a banner unit fills the box. Monetag's in-page push renders its own floating element
-  // elsewhere on the page, so reserving height here would leave a blank gap and a stranded label.
-  const fillsBox = Boolean(
-    (config?.adsterra?.bannerKey && config.adsterra.slots?.includes(slotKey)) ||
-      (config?.adsense?.client && config.adsense.slots?.[slotKey]) ||
-      config?.adsPreview,
-  );
+  const fillsBox = useAdsterra || useAdsense || Boolean(config?.adsPreview);
   const box = fillsBox
-    ? ` style="min-height:${Number(minHeight)}px"\n    >\n    <p class="ad__label">Advertisement</p>`
+    ? ` style="min-height:${Number(minHeight)}px"
+    >
+    <p class="ad__label">Advertisement</p>`
     : '>';
 
   return `<aside class="ad ad--${esc(slotKey)}" aria-label="Advertisement"${box}

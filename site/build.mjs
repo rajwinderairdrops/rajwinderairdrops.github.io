@@ -46,7 +46,7 @@ const ADS = {
   top: adUnit(config, 'articleTop', 'article top, below the table of contents', 280),
   mid: adUnit(config, 'articleMid', 'article middle, after the second section', 280),
   end: adUnit(config, 'articleEnd', 'article end, before the FAQ', 280),
-  listing: adUnit(config, 'listing', 'listing page, after the first row of cards', 250),
+  listing: adUnit(config, 'listing', 'listing page, after the first row of cards', 250, { network: 'adsterra' }),
 };
 const DIST = path.join(ROOT, 'dist');
 const NOW = new Date();
@@ -660,7 +660,6 @@ if (config.adsense.client) {
   adsLines.push(`google.com, ${config.adsense.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0`);
 }
 if (config.adsterra.publisher) adsLines.push(`adsterra.com, ${config.adsterra.publisher}, DIRECT`);
-if (config.monetag.publisher) adsLines.push(`monetag.com, ${config.monetag.publisher}, DIRECT`);
 if (adsLines.length) {
   write('ads.txt', `# ${config.name}\n${adsLines.join('\n')}\n`);
 }
