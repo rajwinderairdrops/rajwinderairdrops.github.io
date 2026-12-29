@@ -156,3 +156,12 @@ Full resume notes live in `docs/RESUME.md`.
   Never render a buy button for a product that does not exist yet.
 * Payment and delivery stay with the marketplace (Payhip/Gumroad). The repo
   writes copy and pictures; it never handles money.
+* Search Console is verified for `https://rajwinderairdrops.github.io/rajwinder-gpt-rewards/`,
+  a different project, not for the articles site at the account root. Every
+  sitemap submitted there resolves under that prefix, so `/sitemap.xml` and `/`
+  report "Couldn't fetch" while the articles site is never read. The root
+  property has to be added before any indexing request means anything.
+* Ads: `data/ads.json` decides which slots render. A slot with no network
+  configured is dropped silently, so an article can ship with two boxes instead
+  of three. `articleTop`, `articleMid` and `articleEnd` must all be present in
+  the Adsterra slot list.
