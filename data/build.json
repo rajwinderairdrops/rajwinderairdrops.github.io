@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-30T03:37:50.238Z",
+  "builtAt": "2026-12-30T05:51:41.573Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 181,
+  "publishedPosts": 186,
   "pages": 7,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 19
+      "count": 24
     },
     {
       "slug": "sone-chandi",
@@ -60,7 +60,7 @@
       "count": 5
     }
   ],
-  "tags": 206,
+  "tags": 209,
   "warnings": [],
   "posts": [
     {
@@ -74,12 +74,32 @@
       "hasSources": true
     },
     {
+      "slug": "pmjjby-claim-kaise-kare",
+      "title": "PMJJBY क्लेम कैसे करें: कागज, बैंक और नामांकन",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1409,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "aadhaar-biometric-lock-kaise-kare",
       "title": "आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें",
       "published": "2026-12-30",
       "updated": "2026-12-30",
       "words": 1288,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "aadhaar-me-janmtithi-kaise-sudhare",
+      "title": "आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1393,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
@@ -100,6 +120,36 @@
       "updated": "2026-12-30",
       "words": 1488,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "ek-rashtra-ek-rashan-card-kaise-kaam-karta-hai",
+      "title": "एक राष्ट्र एक राशन कार्ड: दूसरे राज्य में राशन कैसे लें",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1447,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "naya-voter-id-kaise-banaye",
+      "title": "नया वोटर आईडी कैसे बनवाएं: Form 6 का पूरा तरीका",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1337,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sukanya-samriddhi-account-kaise-khole",
+      "title": "सुकन्या समृद्धि खाता कैसे खोलें: कागज, जमा और नियम",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1626,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
