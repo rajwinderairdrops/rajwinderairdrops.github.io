@@ -202,6 +202,10 @@ Full resume notes live in `docs/RESUME.md`.
   runs the same filters and the PDF writer in a real browser and prints PASS lines,
   which is the only place canvas behaviour is covered. Open it after touching
   `pixels.js` or `pdf.js`.
+* Extensions ship as **free builds**: `FREE_BUILD = true` in `extensions/kit/license.js` makes
+  `loadState` return Pro for everyone, so there is no trial, no licence box and no Gumroad call. The gate
+  code stays intact and tested (`freeBuild: false` in tests exercises it) for a future direct sale.
+  Store copy in `docs/store/` must stay free-only while this flag is true.
 * The studio's global switch is `public/media-studio/config.json`, fetched at
   start-up; `DEFAULT_PLAN` in `plan.js` is only the fallback when that fetch fails.
   Flip it with `python3 scripts/studio-plan.py on|off --free resize,image-to-pdf`,

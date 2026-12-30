@@ -1,3 +1,5 @@
+import { FREE_BUILD } from "./lib/kit/license.js";
+
 const $ = (id) => document.getElementById(id);
 
 function send(type, payload = {}) {
@@ -30,9 +32,8 @@ function render(state) {
     sites.append(row);
   }
   const plan = $("plan");
-  plan.textContent = state.license.status === "active" ? "Pro" : state.license.status;
+  plan.textContent = FREE_BUILD ? "Free" : state.license.status === "active" ? "Pro" : state.license.status;
   plan.className = `badge ${state.license.entitlement === "pro" ? "ok" : "warn"}`;
-  $("license-block").hidden = state.license.entitlement === "pro";
   if (state.license.daysLeft) {
     $("status").textContent = `${state.license.status} · ${state.license.daysLeft} day(s) left in this window`;
   }
@@ -44,21 +45,6 @@ async function boot() {
   render(await send("state:get"));
 }
 
-$("activate").addEventListener("click", async () => {
-  const key = $("key").value.trim();
-  if (!key) {
-    $("status").textContent = "Paste the licence key from your Gumroad receipt.";
-    return;
-  }
-  $("status").textContent = "Checking with Gumroad…";
-  const res = await send("license:activate", { key });
-  if (res && res.ok) {
-    $("status").textContent = "Pro activated.";
-    render(res.summary);
-  } else {
-    $("status").textContent = `Not activated: ${(res && res.message) || "unknown error"}`;
-  }
-});
 
 $("csv").addEventListener("click", async () => {
   const res = await send("history:csv");

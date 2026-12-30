@@ -9,6 +9,13 @@
  * everything is testable in node with a Map.
  */
 
+/**
+ * Store releases ship free: every feature is open and nothing ever calls Gumroad.
+ * The trial and licence machinery below stays intact and tested, so a direct-sale
+ * build only has to flip this one constant.
+ */
+export const FREE_BUILD = true;
+
 export const TRIAL_DAYS = 7;
 export const RECHECK_DAYS = 7;
 export const OFFLINE_GRACE_DAYS = 7;
@@ -25,7 +32,7 @@ function daysBetween(a, b) {
  * @param {Date} input.now
  * @param {{free:object, pro:object}} input.features per-product feature flags
  */
-export function evaluate({ installAt, record, now = new Date(), features }) {
+export function evaluate({ installAt, record, now = new Date(), features, freeBuild = false }) {
   const trialStart = installAt instanceof Date ? installAt : now;
   const trialLeft = TRIAL_DAYS - daysBetween(trialStart, now);
   const out = (status, daysLeft, entitlement, reason) => ({
@@ -36,6 +43,7 @@ export function evaluate({ installAt, record, now = new Date(), features }) {
     features: features[entitlement],
   });
 
+  if (freeBuild) return out("free", 0, "pro", "free_build");
   if (record && record.ok) {
     if (record.cancelled || record.ended) return out("expired", 0, "free", "subscription_ended");
     const checkedAt = record.checkedAt ? new Date(record.checkedAt) : now;
@@ -108,18 +116,18 @@ export async function verifyKey({ key, productId, fetchImpl = fetch, now = new D
 }
 
 /** Minimal storage surface: async get(keys)->object, async set(obj). */
-export async function loadState({ storage, productId, features, now = new Date() }) {
+export async function loadState({ storage, productId, features, now = new Date(), freeBuild = FREE_BUILD }) {
   const stored = await storage.get(["installAt", "license"]);
   let installAt = stored.installAt ? new Date(stored.installAt) : null;
   if (!installAt) {
     installAt = now;
     await storage.set({ installAt: installAt.toISOString() });
   }
-  const licence = evaluate({ installAt, record: stored.license || null, now, features });
+  const licence = evaluate({ installAt, record: stored.license || null, now, features, freeBuild });
   return { installAt, record: stored.license || null, productId, licence };
 }
 
-export async function activate({ storage, key, productId, features, now = new Date(), fetchImpl }) {
+export async function activate({ storage, key, productId, features, now = new Date(), fetchImpl, freeBuild = FREE_BUILD }) {
   const res = await verifyKey({ key, productId, now, fetchImpl });
   if (!res.ok) return res;
   await storage.set({ license: res.record });
@@ -128,6 +136,6 @@ export async function activate({ storage, key, productId, features, now = new Da
   return {
     ok: true,
     record: res.record,
-    licence: evaluate({ installAt, record: res.record, now, features }),
+    licence: evaluate({ installAt, record: res.record, now, features, freeBuild }),
   };
 }
