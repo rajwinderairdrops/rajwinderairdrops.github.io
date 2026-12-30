@@ -122,8 +122,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा](/aadhaar-me-janmtithi-kaise-sudhare/)
 - [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
 - [आधार में मोबाइल नंबर कैसे अपडेट करें: केंद्र, ऐप और जरूरी शर्तें](/aadhaar-mobile-number-kaise-update-kare/)
-- [DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क](/digilocker-mein-dastavez-kaise-rakhe/)
 <!-- interlink:end -->
 

@@ -152,6 +152,6 @@ faq:
 
 - [PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान](/pm-awas-yojana-status-kaise-dekhe/)
 - [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
-- [उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका](/ujjwala-gas-connection-kaise-le/)
+- [PMJJBY क्लेम कैसे करें: कागज, बैंक और नामांकन](/pmjjby-claim-kaise-kare/)
 <!-- interlink:end -->
 

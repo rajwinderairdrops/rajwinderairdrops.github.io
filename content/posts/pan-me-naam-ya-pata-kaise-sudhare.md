@@ -144,7 +144,7 @@ faq:
 ## और पढ़ें
 
 - [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
+- [आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा](/aadhaar-me-janmtithi-kaise-sudhare/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
-- [राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया](/ration-card-me-naam-kaise-jode/)
 <!-- interlink:end -->
 

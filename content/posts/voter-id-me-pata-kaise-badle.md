@@ -143,8 +143,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [नया वोटर आईडी कैसे बनवाएं: Form 6 का पूरा तरीका](/naya-voter-id-kaise-banaye/)
 - [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
 - [PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना](/pan-me-naam-ya-pata-kaise-sudhare/)
-- [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
 <!-- interlink:end -->
 
