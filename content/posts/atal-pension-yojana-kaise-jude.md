@@ -125,7 +125,7 @@ faq:
 ## और पढ़ें
 
 - [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
+- [पेटीएम अटल पेंशन योजना: PoP रद्द, 29 दिसंबर से क्या बदला](/apy-paytm-pop-cancel-update-2026-12-30/)
 - [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
-- [एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा](/nps-voting-niyam-update-2026-12-29/)
 <!-- interlink:end -->
 

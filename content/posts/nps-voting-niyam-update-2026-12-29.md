@@ -112,8 +112,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [पेटीएम अटल पेंशन योजना: PoP रद्द, 29 दिसंबर से क्या बदला](/apy-paytm-pop-cancel-update-2026-12-30/)
 - [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
 - [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
-- [दुर्लभ बीमारी नीति में पाँच और बीमारियाँ जुड़ीं, अब 68](/durlabh-bimari-niti-update-2026-12-26/)
 <!-- interlink:end -->
 
