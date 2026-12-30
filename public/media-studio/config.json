@@ -1,5 +1,5 @@
 {
-  "proEnabled": true,
+  "proEnabled": false,
   "free": [
     "resize",
     "image-to-pdf"
