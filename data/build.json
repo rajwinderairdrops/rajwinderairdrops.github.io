@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-30T05:55:46.150Z",
+  "builtAt": "2026-12-30T07:27:24.211Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 191,
+  "publishedPosts": 193,
   "pages": 7,
   "categories": [
     {
@@ -42,12 +42,12 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 24
+      "count": 25
     },
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 27
+      "count": 28
     },
     {
       "slug": "tech",
@@ -174,6 +174,16 @@
       "hasSources": true
     },
     {
+      "slug": "apy-paytm-pop-cancel-update-2026-12-30",
+      "title": "पेटीएम अटल पेंशन योजना: PoP रद्द, 29 दिसंबर से क्या बदला",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1664,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "shehar-me-sone-ka-bhav",
       "title": "शहर में सोने का भाव: एक ही दिन तीन रेट क्यों",
       "published": "2026-12-30",
@@ -204,11 +214,21 @@
       "hasSources": true
     },
     {
+      "slug": "sone-chandi-bhav-update-2026-12-30",
+      "title": "सोने-चांदी का भाव 30 दिसंबर: एक दिन में बड़ी गिरावट",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1583,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "22k-sone-ka-bhav-update-2026-12-29",
       "title": "22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1627,
+      "words": 1626,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -258,7 +278,7 @@
       "title": "NPS में कौन क्या करता है: POP, CRA, ट्रस्ट और एन्युइटी की भूमिका",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1005,
+      "words": 1003,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -308,7 +328,7 @@
       "title": "एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1561,
+      "words": 1562,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -518,7 +538,7 @@
       "title": "सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1508,
+      "words": 1506,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -618,7 +638,7 @@
       "title": "अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1237,
+      "words": 1239,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true

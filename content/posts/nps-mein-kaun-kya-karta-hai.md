@@ -126,8 +126,8 @@ PFRDA के पन्ने पर लिखा है कि NPS से नि
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [पेटीएम अटल पेंशन योजना: PoP रद्द, 29 दिसंबर से क्या बदला](/apy-paytm-pop-cancel-update-2026-12-30/)
 - [बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम](/bank-se-shikayat-kahan-kare/)
 - [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
-- [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
 <!-- interlink:end -->
 
