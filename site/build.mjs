@@ -376,7 +376,13 @@ const packCards = catalogue.packs
     const cta = pack.buy_url
       ? `<a class="btn" href="${pack.buy_url}" rel="sponsored nofollow noopener">खरीदें · ₹${pack.price_inr}</a>`
       : `<span class="chip">जल्द उपलब्ध</span>`;
+    const sample = pack.sample
+      ? `<a class="card__sample" href="${pack.sample}" aria-label="${pack.name_hi} का नमूना">
+    <img src="${pack.sample}" alt="${pack.name_hi} का नमूना पेज" loading="lazy" width="600" height="849">
+  </a>`
+      : '';
     return `<article class="card">
+  ${sample}
   <div class="card__body">
     <p class="eyebrow"><span class="chip">Canva टेम्पलेट</span></p>
     <h3 class="card__title">${pack.name_hi}</h3>

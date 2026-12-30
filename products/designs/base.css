@@ -1,0 +1,38 @@
+@font-face { font-family: 'Inter'; src: url('../fonts/Inter.ttf') format('truetype'); font-weight: 100 900; }
+@font-face { font-family: 'Playfair'; src: url('../fonts/Playfair.ttf') format('truetype'); font-weight: 400 900; }
+@font-face { font-family: 'Poppins'; src: url('../fonts/PoppinsSB.ttf') format('truetype'); font-weight: 600; }
+@font-face { font-family: 'Deva'; src: url('../fonts/NotoSansDevanagari.ttf') format('truetype'); font-weight: 400 700; }
+
+:root {
+  --ink: #1b1b1f;
+  --muted: #6b6b76;
+  --line: #d8d5cf;
+  --accent: #8c2f39;
+  --accent-soft: #f3e7e4;
+  --paper: #fffdfa;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', 'Deva', sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  -webkit-font-smoothing: antialiased;
+}
+
+.deva, [lang="hi"] { font-family: 'Deva', 'Inter', sans-serif; }
+
+.sheet {
+  width: 210mm;
+  height: 297mm;
+  padding: 16mm 16mm 14mm;
+  position: relative;
+  overflow: hidden;
+}
+
+@media print { .sheet { page-break-after: always; } }
+
+h1, h2, h3 { font-weight: 600; }
+
+a { color: inherit; text-decoration: none; }

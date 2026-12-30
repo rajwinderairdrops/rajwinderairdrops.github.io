@@ -1,0 +1,49 @@
+<!doctype html><html lang="hi" data-size="square"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #12212e; }
+  .post { width: 210mm; height: 210mm; position: relative; overflow: hidden;
+          background: linear-gradient(150deg, #12212e 0%, #1d3b4f 55%, #2f5d6b 100%); color: #f4efe6; padding: 18mm; }
+  .glow { position: absolute; width: 120mm; height: 120mm; border-radius: 50%; right: -40mm; top: -40mm;
+          background: radial-gradient(circle, rgba(240,180,90,.35) 0%, rgba(240,180,90,0) 70%); }
+  .kicker { font-size: 8.4pt; letter-spacing: .3em; text-transform: uppercase; color: #f0b45a; }
+  .head { font-family: 'Deva', serif; font-size: 38pt; line-height: 1.18; margin-top: 8mm; }
+  .sub { font-family: 'Deva', serif; font-size: 12pt; color: #cfd9dc; margin-top: 6mm; line-height: 1.7; max-width: 130mm; }
+  .price { margin-top: 12mm; display: inline-block; border: 1px solid rgba(240,180,90,.55); border-radius: 2mm;
+           padding: 5mm 8mm; }
+  .price .old { font-size: 10pt; color: #9fb0b5; text-decoration: line-through; }
+  .price .now { font-family: 'Poppins', sans-serif; font-size: 26pt; color: #f0b45a; line-height: 1.1; }
+  .price .off { font-size: 8.6pt; letter-spacing: .16em; text-transform: uppercase; color: #cfd9dc; margin-top: 1mm; }
+    .watermark { position: absolute; right: -6mm; bottom: 34mm; font-family: 'Poppins', sans-serif;
+               font-size: 96pt; color: rgba(255,255,255,.06); line-height: 1; }
+  .chips { margin-top: 10mm; display: flex; gap: 4mm; flex-wrap: wrap; }
+  .chip { font-size: 8.6pt; border: 1px solid rgba(207,217,220,.35); border-radius: 12mm; padding: 2mm 5mm; color: #cfd9dc; }
+  .cta { position: absolute; left: 18mm; right: 18mm; bottom: 18mm; display: flex; justify-content: space-between;
+         align-items: flex-end; border-top: 1px solid rgba(255,255,255,.18); padding-top: 6mm; }
+  .cta .wa { font-family: 'Poppins', sans-serif; font-size: 12pt; }
+  .cta .wa small { display: block; font-family: 'Inter', sans-serif; font-size: 7.6pt; letter-spacing: .2em;
+                   text-transform: uppercase; color: #9fb0b5; margin-bottom: 1.5mm; }
+  .cta .shop { text-align: right; font-size: 8.4pt; letter-spacing: .18em; text-transform: uppercase; color: #cfd9dc; }
+</style></head><body>
+<div class="post">
+  <div class="glow"></div>
+  <div class="kicker">Diwali sale &middot; 3 days only</div>
+  <div class="head">साड़ी पर<br>40% छूट</div>
+  <div class="sub deva">सूरत की नई कलेक्शन, हर साड़ी पर पूरा फ़ालतू मार्कअप हटाया हुआ। स्टॉक सीमित है।</div>
+  <div class="price">
+    <div class="old">₹ 2,499</div>
+    <div class="now">₹ 1,499</div>
+    <div class="off">Free delivery</div>
+  </div>
+  <div class="chips deva">
+    <span class="chip">100% कॉटन सिल्क</span>
+    <span class="chip">हैंडवर्क ज़री</span>
+    <span class="chip">7 रंग उपलब्ध</span>
+    <span class="chip">7 दिन में रिटर्न</span>
+  </div>
+  <div class="watermark">40%</div>
+  <div class="cta">
+    <div class="wa"><small>Order on WhatsApp</small>98765 43210</div>
+    <div class="shop">Sharma Sarees<br>Jaipur</div>
+  </div>
+</div></body></html>

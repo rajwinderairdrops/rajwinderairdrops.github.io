@@ -1,0 +1,50 @@
+<!doctype html><html lang="hi" data-size="a5"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #fdf8ef; }
+  .card { width: 148mm; height: 210mm; position: relative; background: #fdf8ef; padding: 16mm 14mm;
+          overflow: hidden; text-align: center; }
+  .border { position: absolute; inset: 6mm; border: 1.4px solid #b08d57; }
+  .border::after { content: ""; position: absolute; inset: 2mm; border: .6px solid #cdb489; }
+  .corner { position: absolute; width: 7mm; height: 7mm; border: .8px solid #b08d57; opacity: .7; }
+  .shloka { font-family: 'Deva', serif; font-size: 8.6pt; text-align: center; color: #8a6a3b; letter-spacing: .02em; }
+  .invite { text-align: center; font-family: 'Deva', serif; font-size: 8pt; color: #9a8360; margin-top: 6mm; }
+  .couple { font-family: 'Playfair', serif; font-size: 23pt; color: #57262b; line-height: 1.35; margin-top: 8mm; }
+  .couple .amp { font-style: italic; color: #b08d57; font-size: 15pt; }
+  .names-hi { font-family: 'Deva', serif; font-size: 12pt; color: #6d3a33; margin-top: 3mm; }
+  .rule { width: 34mm; height: 1px; background: #cdb489; margin: 9mm auto; position: relative; }
+  .rule::after { content: "\2756"; position: absolute; left: 50%; top: -2.6mm; transform: translateX(-50%);
+                 background: #fdf8ef; padding: 0 2mm; color: #b08d57; font-size: 7pt; }
+  .when { font-family: 'Poppins', sans-serif; font-size: 11pt; color: #57262b; }
+  .when small { display: block; font-family: 'Inter', sans-serif; font-size: 7.6pt; letter-spacing: .16em;
+                text-transform: uppercase; color: #9a8360; margin-top: 1.6mm; }
+  .where { font-size: 8.8pt; color: #6b5f4d; margin-top: 7mm; line-height: 1.9; }
+  .events { margin-top: 11mm; display: flex; justify-content: center; gap: 6mm; }
+  .events div { font-size: 7.8pt; color: #6b5f4d; line-height: 1.6; }
+  .events b { display: block; font-size: 8pt; color: #57262b; letter-spacing: .06em; }
+  .closing { margin-top: 12mm; font-family: 'Deva', serif; font-size: 9.4pt; color: #6d3a33; line-height: 1.9; }
+  .closing .orn { display: block; color: #b08d57; font-size: 9pt; margin-bottom: 2mm; }
+  .foot { position: absolute; left: 14mm; right: 14mm; bottom: 14mm; text-align: center; font-size: 7.8pt; color: #9a8360; }
+</style></head><body>
+<div class="card">
+  <div class="border"></div>
+  <div class="corner" style="left:9mm;top:9mm;border-right:none;border-bottom:none"></div>
+  <div class="corner" style="right:9mm;top:9mm;border-left:none;border-bottom:none"></div>
+  <div class="corner" style="left:9mm;bottom:9mm;border-right:none;border-top:none"></div>
+  <div class="corner" style="right:9mm;bottom:9mm;border-left:none;border-top:none"></div>
+
+  <div class="shloka">॥ श्री गणेशाय नमः ॥</div>
+  <div class="invite">सादर आमंत्रण</div>
+  <div class="couple">Ritika <span class="amp">&amp;</span><br>Aditya</div>
+  <div class="names-hi">रितिका एवं आदित्य</div>
+  <div class="rule"></div>
+  <div class="when">गुरुवार, 26 नवंबर 2026
+    <small>Shubh Muhurat &middot; 8:15 pm</small></div>
+  <div class="where deva">शादी का समारोह<br>राजपूत सभा भवन, सिविल लाइन्स, जयपुर<br>बारात आगमन &middot; शाम 7:00 बजे</div>
+  <div class="events deva">
+    <div><b>मेहंदी</b>24 नवंबर<br>घर पर, शाम 5 बजे</div>
+    <div><b>हल्दी</b>25 नवंबर<br>घर पर, सुबह 11 बजे</div>
+  </div>
+  <div class="closing deva"><span class="orn">&#10086;</span>आपके आगमन की प्रतीक्षा में<br>शर्मा एवं गुप्ता परिवार</div>
+  <div class="foot deva">संपर्क &middot; 98765 43210 &middot; जयपुर</div>
+</div></body></html>
