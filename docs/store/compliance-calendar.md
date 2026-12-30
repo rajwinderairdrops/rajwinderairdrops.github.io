@@ -1,61 +1,60 @@
 # Store listing — India Compliance Calendar
 
 Package: `public/extensions/e/compliance-calendar/compliance-calendar-1.0.0.zip`
+Same archive for Edge Add-ons, Opera and Firefox AMO. The extension is free with no paid tier, so there is
+no licence key, no trial countdown and no purchase link anywhere in the package.
 
-- Display name: `India Compliance Calendar`
-- Category: Productivity / Business tools
+- Display name (45 char limit): `India Compliance Calendar`
+- Category: Productivity
 - Language: English (India)
+- Price: free
 
 ## Short description (132 char limit)
 
-`GST, TDS, PF and ITR due dates in one list, weekend dates moved to Monday, with a reminder before every filing. Offline.`
+`Every GST, TDS, PF, advance tax and ITR due date in one list, weekend dates moved to Monday, with a reminder before each one. Works offline.`
 
 ## Full description
 
-Every filing date, already worked out.
+- Monthly: TDS/TCS (7th), GSTR-1 (11th), PF and ESI (15th), GSTR-3B (20th)
+- Quarterly and annual: TDS returns, four advance tax instalments, ITR for audited and non-audited cases, the tax audit report, GSTR-9/9C
+- Weekend dates move to the next working day and the row says so
+- Tick an entry when it is filed; the tick is remembered per occurrence
+- A browser notification 30 days before each date
+- Full-year view, a 30-day warning and CSV export
 
-GSTR-1 on the 11th, GSTR-3B on the 20th, TDS and TCS on the 7th, PF and ESI on the 15th, advance tax four times a year, TDS returns each quarter, ITR in July, the tax audit report in September, GSTR-9 in December. The list is written once and kept current, and when a date lands on a Saturday or Sunday it moves to the next working day with a note saying it did.
-
-WHAT IT DOES
-- Monthly dates: TDS/TCS, GSTR-1, PF and ESI, GSTR-3B
-- Quarterly and annual: TDS returns, four advance tax instalments, ITR for audited and non-audited cases, the tax audit report, GSTR-9 and 9C
-- Weekend adjustment, labelled on the row so you know the date moved
-- Tick an entry when you file it; the tick is remembered for that occurrence only
-- A browser notification 7 days before a due date, 30 days on Pro
-- Free: 60-day view, 7-day warning. Pro: full year, 30-day warning, CSV export
-
-HONEST LIMITS
-This is a calendar, not tax advice. Governments extend deadlines by notification, and this extension does not know about an extension until it is updated. Confirm on the portal before filing. Rows exist for the counts that matter to a small business; state VAT and professional tax are not included.
+EVERYTHING IS INCLUDED
+There is no paid tier, no trial and no licence key. Every feature listed above works from the first minute,
+and nothing in the extension asks for money.
 
 PRIVACY
-Everything is computed on your machine. No account, no server, no tracking. The only network call is the optional weekly licence check with Gumroad.
+Everything stays in your browser's own storage. There is no login, no cloud backup, no analytics, no
+third-party script and no network request at all: the extension works offline from the moment it is
+installed.
 
-## Permission justification (Chrome review)
+## Permission justification
 
 | Permission | Why |
 | --- | --- |
-| `storage` | Saves filed ticks and reminder bookkeeping |
-| `alarms` | Runs the reminder check every six hours |
-| `notifications` | Shows the reminder |
-| `host_permissions: https://api.gumroad.com/*` | Verifies the optional Pro licence |
+| `storage` | Remembers which entries you have filed |
+| `alarms` | Checks the calendar once a day |
+| `notifications` | Shows the reminder before a due date |
 
-No content scripts, no tabs access, no remote code, no calendar access request.
+No remote code, no `eval`, no inline handlers, no CDN script.
 
 ## Reviewer test steps
 
-1. Load the zip and open the popup.
-2. Confirm the list shows upcoming monthly entries (TDS on the 7th, GSTR-1 on the 11th, PF/ESI on the 15th, GSTR-3B on the 20th) with notes.
-3. Find an entry whose published date fell on a weekend and confirm the row says the date moved.
-4. Tick an entry, close and reopen the popup, confirm the tick is still there.
-5. Press "Check reminders now" and confirm a notification for anything inside the warning window.
+1. Load the zip as unpacked, click the toolbar icon and press 'Check reminders now' to allow notifications.
+2. Confirm the list shows this month's entries with TDS/TCS on the 7th, GSTR-1 on the 11th, PF and ESI on the 15th and GSTR-3B on the 20th.
+3. Find a month where a due date lands on a Sunday and confirm the row shows the next working day with a note.
+4. Tick GSTR-1 and reopen the popup: the tick is still there.
+5. Press 'Export CSV' and confirm the year's dates download.
 
 ## Screenshots to capture
 
-1. Popup with a month of entries, one ticked
-2. A moved weekend date with its label
-3. A notification
-4. Pro view showing the full year
+1. This month's list with the next date highlighted
+2. A weekend date moved to Monday
+3. Ticked entries
+4. The reminder notification
+5. CSV export
 
-## Pricing
-
-Free tier as above. Pro: full-year view, 30-day warning, CSV export. Licence on Gumroad, verified weekly, 7-day offline grace.
+Capture at 1280x800, one per step above, with the real extension UI and no marketing text baked in.

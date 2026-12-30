@@ -1,59 +1,59 @@
 # Store listing — Text Expander
 
 Package: `public/extensions/e/text-expander/text-expander-1.0.0.zip`
+Same archive for Edge Add-ons, Opera and Firefox AMO. The extension is free with no paid tier, so there is
+no licence key, no trial countdown and no purchase link anywhere in the package.
 
-- Display name: `Text Expander — snippets anywhere`
+- Display name (45 char limit): `Text Expander — snippets anywhere`
 - Category: Productivity
-- Language: English, Hindi
+- Language: English (India)
+- Price: free
 
 ## Short description (132 char limit)
 
-`Type a trigger like ;addr in Gmail, WhatsApp Web or any form and your full text appears. Snippets stay on your device.`
+`Type a short trigger like ;addr in Gmail, WhatsApp Web or any form and it becomes your full address or reply. Stored on your device, no account.`
 
 ## Full description
 
-Stop retyping the same paragraph.
+- Type ;trigger and press space: the snippet replaces it in place
+- Works in Gmail, WhatsApp Web, Google Docs, CRMs and every form, including rich text editors
+- Any prefix you like: ;addr, /bank, :thanks
+- Search, edit and delete snippets in the popup, and import a list from a spreadsheet
+- A per-site switch turns expansion off where you do not want it
+- Unlimited snippets, import and export, folders
 
-Set a trigger once, then type it anywhere you type: `;addr` becomes your full address, `;bank` becomes the account details, `;dispatch` becomes the delivery message with tracking. Press space and the trigger is replaced in place.
-
-WHERE IT WORKS
-Gmail, Google Docs, WhatsApp Web, Slack, LinkedIn, Shopify, Zoho, Tally web, support desks and plain HTML forms. Anything with a text box: input fields, textareas and rich editors such as Gmail's compose window.
-
-HOW IT WORKS
-1. Click the extension, add a trigger and its replacement text
-2. Type the trigger in any field and press space, tab or enter
-3. The trigger disappears, your text appears, the cursor lands at the end
-
-Also in the box: search across snippets, edit or delete in one click, and an import box that accepts a pasted spreadsheet column (`trigger<TAB>text`). Pro adds unlimited snippets, import and export, and folders.
+EVERYTHING IS INCLUDED
+There is no paid tier, no trial and no licence key. Every feature listed above works from the first minute,
+and nothing in the extension asks for money.
 
 PRIVACY
-Snippets are stored in this browser only. The extension reads a few characters before your cursor when you press space, compares them with your trigger list, and does nothing else. No page content is stored, no keystroke is logged, nothing is uploaded.
+Everything stays in your browser's own storage. There is no login, no cloud backup, no analytics, no
+third-party script and no network request at all: the extension works offline from the moment it is
+installed.
 
-## Permission justification (Chrome review)
+## Permission justification
 
 | Permission | Why |
 | --- | --- |
-| `storage` | Keeps your snippets in local storage |
-| `host_permissions: https://api.gumroad.com/*` | Verifies the optional Pro licence |
-| Content script on `<all_urls>` | Expansion has to run in whichever page you type in |
+| `storage` | Keeps your snippets and the per-site switches on your device |
+| `host_permissions: all sites` | Needed to notice a trigger and replace it inside the page you are typing in. Text is read only at the moment you type a trigger |
 
-No clipboard access, no network calls except the weekly licence check, no remote code.
+No remote code, no `eval`, no inline handlers, no CDN script.
 
 ## Reviewer test steps
 
-1. Load the zip, click the icon, add trigger `;addr` with the text `12 Nehru Road, Ludhiana 141001`.
-2. Open any page with a text box (for example the extension popup is not enough: use `https://www.google.com` search box, or any form).
-3. Type `;addr` and press space. Confirm the text is replaced and the caret sits after it.
-4. Add a second snippet with a `/` prefix, confirm both prefixes work.
-5. Type a trigger inside a word, for example `see;addr`, and confirm nothing is replaced.
+1. Load the zip as unpacked, click the toolbar icon and add a snippet: trigger ;addr, body your address.
+2. Open any page with a text box, type ;addr and press space.
+3. Confirm the trigger is replaced by the body and that Ctrl+Z restores the trigger.
+4. Type ;addr inside a password field and confirm nothing happens.
+5. In the popup, add ;addr for one site to the blocked list and confirm it no longer expands there.
 
 ## Screenshots to capture
 
-1. Popup with three snippets listed
-2. Expansion before/after in a Gmail compose window
-3. Import box with a pasted list
-4. Pro badge after activation
+1. Popup with a few snippets
+2. Before and after in a Gmail compose box
+3. The per-site switch list
+4. Import from CSV
+5. Folders in the popup
 
-## Pricing
-
-Free: 20 snippets. Pro: unlimited, import/export, folders. Licence on Gumroad, verified weekly.
+Capture at 1280x800, one per step above, with the real extension UI and no marketing text baked in.

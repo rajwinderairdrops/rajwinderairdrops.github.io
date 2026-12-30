@@ -1,3 +1,5 @@
+import { FREE_BUILD } from "./lib/kit/license.js";
+
 import { isDone, toCsv } from "./lib/calendar.js";
 import { formatDay } from "./lib/kit/dates.js";
 
@@ -18,7 +20,7 @@ function escapeHtml(value) {
 }
 
 function render() {
-  $("plan").textContent = pro() ? "Pro" : "Free";
+  $("plan").textContent = FREE_BUILD ? "Free" : pro() ? "Pro" : "Free";
   $("plan").className = `badge ${pro() ? "ok" : "warn"}`;
   $("csv").disabled = !pro();
   const pending = entries.filter((entry) => !isDone(done, entry.key));
@@ -89,14 +91,6 @@ $("csv").addEventListener("click", () => {
   a.download = `compliance-${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
   URL.revokeObjectURL(a.href);
-});
-$("activate").addEventListener("click", async () => {
-  const key = $("key").value.trim();
-  if (!key) return ($("licence-msg").textContent = "Paste the key from your receipt.");
-  $("licence-msg").textContent = "Checking…";
-  const res = await ask("license:activate", { key });
-  $("licence-msg").textContent = res && res.ok ? "Pro activated." : `Not accepted: ${(res && res.message) || "error"}`;
-  if (res && res.ok) refresh();
 });
 
 refresh();

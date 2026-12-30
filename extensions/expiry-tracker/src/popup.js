@@ -1,3 +1,5 @@
+import { FREE_BUILD } from "./lib/kit/license.js";
+
 import {
   CATEGORIES,
   FREE_ITEMS,
@@ -38,7 +40,7 @@ function fillSelects() {
 function render() {
   const rows = sortItems(items, new Date(), leadDays());
   const counts = summarise(items, new Date(), leadDays());
-  $("plan").textContent = pro() ? "Pro" : `${items.length}/${FREE_ITEMS}`;
+  $("plan").textContent = FREE_BUILD ? "Free" : pro() ? "Pro" : `${items.length}/${FREE_ITEMS}`;
   $("plan").className = `badge ${pro() ? "ok" : "warn"}`;
   $("summary").textContent = counts.total
     ? `${counts.overdue} overdue · ${counts.today} today · ${counts.soon} within ${leadDays()} days`
@@ -168,14 +170,6 @@ $("csv").addEventListener("click", () => {
   a.download = `expiry-${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
   URL.revokeObjectURL(a.href);
-});
-$("activate").addEventListener("click", async () => {
-  const key = $("key").value.trim();
-  if (!key) return ($("licence-msg").textContent = "Paste the key from your receipt.");
-  $("licence-msg").textContent = "Checking…";
-  const res = await ask("license:activate", { key });
-  $("licence-msg").textContent = res && res.ok ? "Pro activated." : `Not accepted: ${(res && res.message) || "error"}`;
-  if (res && res.ok) refresh();
 });
 
 (async () => {

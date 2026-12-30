@@ -1,3 +1,5 @@
+import { FREE_BUILD } from "./lib/kit/license.js";
+
 const $ = (id) => document.getElementById(id);
 
 function ask(type, payload = {}) {
@@ -11,12 +13,15 @@ async function refresh() {
     return;
   }
   const { licence, documentCount } = state;
-  const label = {
-    trial: `Trial · ${licence.daysLeft} day${licence.daysLeft === 1 ? "" : "s"} left`,
-    active: "Pro · active",
-    grace: `Pro · offline, ${licence.daysLeft} days left`,
-    expired: "Free plan",
-  }[licence.status];
+  const label = FREE_BUILD
+    ? "Free · everything unlocked"
+    : {
+        trial: `Trial · ${licence.daysLeft} day${licence.daysLeft === 1 ? "" : "s"} left`,
+        active: "Pro · active",
+        grace: `Pro · offline, ${licence.daysLeft} days left`,
+        expired: "Free plan",
+        free: "Free · everything unlocked",
+      }[licence.status];
   $("plan").textContent = label;
   $("count").textContent = `${documentCount} document${documentCount === 1 ? "" : "s"} saved on this device.`;
 }
@@ -26,20 +31,5 @@ $("open").addEventListener("click", async () => {
   window.close();
 });
 
-$("activate").addEventListener("click", async () => {
-  const key = $("key").value.trim();
-  if (!key) {
-    $("licence-msg").textContent = "Paste the key from your Gumroad receipt.";
-    return;
-  }
-  $("licence-msg").textContent = "Checking…";
-  const res = await ask("license:activate", { key });
-  if (res && res.ok) {
-    $("licence-msg").textContent = "Pro activated on this device.";
-    await refresh();
-  } else {
-    $("licence-msg").textContent = `Not accepted: ${(res && res.message) || "unknown error"}`;
-  }
-});
 
 refresh();

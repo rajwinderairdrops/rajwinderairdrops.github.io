@@ -1,3 +1,5 @@
+import { FREE_BUILD } from "./lib/kit/license.js";
+
 const { FREE_SNIPPETS, canAddSnippet, normaliseSnippet, parseImport, searchSnippets, serialise } =
   globalThis.HSExpand;
 const $ = (id) => document.getElementById(id);
@@ -21,7 +23,7 @@ async function saveAll(next) {
 function render() {
   const list = $("list");
   const rows = searchSnippets(snippets, query);
-  $("plan").textContent = pro() ? "Pro" : `${snippets.length}/${FREE_SNIPPETS}`;
+  $("plan").textContent = FREE_BUILD ? "Free" : pro() ? "Pro" : `${snippets.length}/${FREE_SNIPPETS}`;
   $("plan").className = `badge ${pro() ? "ok" : "warn"}`;
   $("import").disabled = !pro();
   $("export").disabled = !pro();
@@ -121,14 +123,6 @@ $("import").addEventListener("click", async () => {
 $("export").addEventListener("click", () => {
   $("io").value = serialise(snippets);
   $("msg").textContent = "Export written above.";
-});
-$("activate").addEventListener("click", async () => {
-  const key = $("key").value.trim();
-  if (!key) return ($("licence-msg").textContent = "Paste the key from your receipt.");
-  $("licence-msg").textContent = "Checking…";
-  const res = await ask("license:activate", { key });
-  $("licence-msg").textContent = res && res.ok ? "Pro activated." : `Not accepted: ${(res && res.message) || "error"}`;
-  if (res && res.ok) refresh();
 });
 
 STORE.get(["snippets"]).then((stored) => {

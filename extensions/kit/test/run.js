@@ -5,6 +5,7 @@ import crypto from "node:crypto";
 import { execFileSync } from "node:child_process";
 
 import {
+  FREE_BUILD,
   OFFLINE_GRACE_DAYS,
   RECHECK_DAYS,
   TRIAL_DAYS,
@@ -159,9 +160,9 @@ await check("a network failure does not throw into the caller", async () => {
 
 await check("loadState stamps the install date once", async () => {
   const store = memoryStore();
-  const first = await loadState({ storage: store, productId: "P", features, now: day(2026, 12, 1) });
+  const first = await loadState({ storage: store, productId: "P", features, now: day(2026, 12, 1), freeBuild: false });
   assert.equal(dayKey(first.installAt), "2026-12-01");
-  const second = await loadState({ storage: store, productId: "P", features, now: day(2026, 12, 5) });
+  const second = await loadState({ storage: store, productId: "P", features, now: day(2026, 12, 5), freeBuild: false });
   assert.equal(dayKey(second.installAt), "2026-12-01");
   assert.equal(second.licence.status, "trial");
 });
@@ -205,6 +206,43 @@ await check("every extension carries an identical copy of the kit", () => {
     const copy = path.join(root, entry.name, "src/lib/kit/license.js");
     if (!fs.existsSync(copy)) continue;
     assert.equal(digest(copy), source, `${entry.name} has a stale kit copy`);
+  }
+});
+
+await check("the store build is free: no trial, no key, every feature open", async () => {
+  assert.equal(FREE_BUILD, true, "store zips must ship unlocked");
+
+  const store = memoryStore();
+  const state = await loadState({ storage: store, productId: "P", features, now: day(2026, 12, 1) });
+  assert.equal(state.licence.status, "free");
+  assert.equal(state.licence.reason, "free_build");
+  assert.equal(state.licence.entitlement, "pro");
+  assert.deepEqual(state.licence.features, features.pro);
+
+  const later = await loadState({ storage: store, productId: "P", features, now: day(2027, 6, 1) });
+  assert.equal(later.licence.entitlement, "pro", "never drops to the capped set");
+
+  const cancelled = evaluate({
+    installAt: day(2026, 1, 1),
+    record: { ok: true, cancelled: true, checkedAt: day(2026, 12, 1).toISOString() },
+    now: day(2026, 12, 2),
+    features,
+    freeBuild: true,
+  });
+  assert.equal(cancelled.entitlement, "pro", "a dead licence cannot lock the free build");
+});
+
+await check("no store build mentions Gumroad or a key in its popup", () => {
+  const root = path.join(import.meta.dirname, "..", "..");
+  for (const slug of ["ai-limit-guard", "invoice-maker", "text-expander", "expiry-tracker", "compliance-calendar"]) {
+    const dir = path.join(root, slug, "src");
+    const popupHtml = fs.readFileSync(path.join(dir, "popup.html"), "utf8");
+    const popupJs = fs.readFileSync(path.join(dir, "popup.js"), "utf8");
+    assert.match(popupJs, /import \{ FREE_BUILD \}/, `${slug} does not import the free flag`);
+    assert.match(popupJs, /FREE_BUILD/, `${slug} does not use the flag`);
+    assert.equal(/Activate Pro/.test(popupHtml), false, `${slug} still shows an Activate Pro box`);
+    assert.equal(/id="key"/.test(popupHtml), false, `${slug} still asks for a key`);
+    assert.equal(/Gumroad/i.test(popupHtml + popupJs), false, `${slug} still mentions Gumroad in the popup`);
   }
 });
 

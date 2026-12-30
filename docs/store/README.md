@@ -1,70 +1,67 @@
-# Publishing checklist
+# Free publishing kit
 
-Everything is on `main` and live. Tomorrow only the accounts are missing.
+Everything is free, on `main` and live. No paid tier, no licence key, no Gumroad product: the zips ship
+unlocked (`FREE_BUILD = true` in `extensions/kit/license.js`), so a reviewer or a user never sees a price.
+
+Chrome Web Store is deliberately skipped for now. Edge, Opera and Firefox are the three that matter, and the
+earlier extensions already cleared Edge and Firefox, so those two accounts exist.
 
 ## Zips ready to upload
 
-| Extension | Zip | Free limit | Store name (45 char) |
-| --- | --- | --- | --- |
-| AI Limit Guard | `public/extensions/e/ai-limit-guard/ai-limit-guard-1.0.0.zip` | daily meter, no limits | `AI Limit Guard — daily AI meter` |
-| GST Invoice & Quote Maker | `public/extensions/e/invoice-maker/invoice-maker-1.0.0.zip` | 5 documents a month | `GST Invoice & Quote Maker` |
-| Text Expander | `public/extensions/e/text-expander/text-expander-1.0.0.zip` | 20 snippets | `Text Expander — snippets anywhere` |
-| Expiry & Renewal Tracker | `public/extensions/e/expiry-tracker/expiry-tracker-1.0.0.zip` | 10 items, 30-day warning | `Expiry & Renewal Tracker` |
-| India Compliance Calendar | `public/extensions/e/compliance-calendar/compliance-calendar-1.0.0.zip` | 60-day view, 7-day warning | `India Compliance Calendar` |
+| Extension | Zip | Store name (45 char limit) |
+| --- | --- | --- |
+| AI Limit Guard | `public/extensions/e/ai-limit-guard/ai-limit-guard-1.0.0.zip` | `AI Limit Guard — daily AI meter` |
+| GST Invoice & Quote Maker | `public/extensions/e/invoice-maker/invoice-maker-1.0.0.zip` | `GST Invoice & Quote Maker` |
+| Text Expander | `public/extensions/e/text-expander/text-expander-1.0.0.zip` | `Text Expander — snippets anywhere` |
+| Expiry & Renewal Tracker | `public/extensions/e/expiry-tracker/expiry-tracker-1.0.0.zip` | `Expiry & Renewal Tracker` |
+| India Compliance Calendar | `public/extensions/e/compliance-calendar/compliance-calendar-1.0.0.zip` | `India Compliance Calendar` |
 
-All five also ship together in `public/extensions/bundle/raju369-extensions-<date>.zip` for a direct sale.
-Rebuild after any code change with `python3 scripts/build-extension-zips.py`; CI fails if a zip is stale.
+All five also ship together in `public/extensions/bundle/raju369-extensions-<date>.zip` for anyone who wants the
+set in one download. Rebuild after any code change with `python3 scripts/build-extension-zips.py`; CI fails if a
+zip is stale. Each zip is the same file for all three stores.
 
-## Chrome Web Store
-
-1. One-time: pay the 5 USD developer fee at https://chrome.google.com/webstore/devconsole, verify the account email.
-2. Upload the zip. Set the name from the table above, paste the short description (132 characters) from
-   `docs/store/<slug>.md`, then the full description.
-3. Category: Productivity. Language: English (India). Add the screenshots listed in the same file (1280x800).
-4. Privacy: declare `storage`, `alarms`, `notifications` and the Gumroad host permission with the one-line
-   justification already written in `docs/store/<slug>.md`. Tick "does not collect user data" — it is true, the
-   licence check sends only the key.
-5. Paste the reviewer test steps — they are already in the file and they work offline.
-6. Submit. Review takes 1 to 5 days for a new developer account; the first extension usually takes longest.
+Per-extension copy — short description, full description, permission reasons, reviewer steps and the screenshot
+shot list — is in `docs/store/<slug>.md`. Nothing in those files mentions money.
 
 ## Edge Add-ons
 
-https://partner.microsoft.com/dashboard/microsoftedge — free, the same zip uploads unchanged, review is usually
-under 48 hours.
+https://partner.microsoft.com/dashboard/microsoftedge — free.
 
-## Opera and Firefox
+1. New extension → upload the zip.
+2. Name from the table, short description from `docs/store/<slug>.md`, full description below it.
+3. Category Productivity, language English (India), price free.
+4. Store listing: the five screenshots from the file, 1280x800.
+5. Notes for certification: paste the reviewer steps. Say "works offline, no network requests, no user data
+   collected" — it is true for these builds.
+6. Submit. Review is usually under 48 hours, and an account that already has approvals moves faster.
 
-- Opera: https://addons.opera.com/developer/ — free, same zip.
-- Firefox: https://addons.mozilla.org/developers/ — upload the zip, choose "On your own" for signing, and accept
-  that `host_permissions` become optional in Firefox. MV3 service workers need `background.scripts` fallback if
-  AMO asks for it; the manifests are MV3 only today, so expect one round of feedback here.
+## Opera
 
-## Gumroad, one product per extension
+https://addons.opera.com/developer/ — free, same zip, same copy. Opera reviews in a few days and accepts MV3.
 
-1. Create the product, type "Digital product", price the Pro plan (`$3 / month` or `₹149 / month`).
-2. Turn on "Generate a unique license key per sale" in the product's advanced settings.
-3. Copy the product id from the product URL (`https://gumroad.com/l/<id>` or the API) and put it in the extension's
-   `src/lib/kit/license.js` `PRODUCT_ID` constant, then run
-   `node extensions/kit/sync.mjs && python3 scripts/build-extension-zips.py`.
-4. Add the buy URL to `public/media-studio/app.js` (`DEFAULT_PLAN.buyUrl` in `public/media-studio/lib/plan.js`) when
-   the studio Pro plan starts.
-5. Test the key end to end: buy with a 100% discount code, paste the key into the popup, confirm Pro unlocks, then
-   refund the test purchase.
+## Firefox AMO
 
-## Switching Media Studio to Pro (when the traffic crosses 10k)
+https://addons.mozilla.org/developers/ — free.
 
-One switch, two ways to press it:
+1. Submit a new add-on, upload the zip, choose "On your own" for signing.
+2. AMO shows every `host_permissions` entry to the user as optional; keep the justification text from
+   `docs/store/<slug>.md` in the notes to reviewer.
+3. If AMO asks for a `background.scripts` fallback, add it to that one manifest and rebuild the zip — the
+   manifests are MV3 only today, so expect one round of feedback on the first submission.
 
-1. **From the page:** open `https://rajwinderairdrops.github.io/media-studio/?admin=1`. Press
-   "Lock everything and turn Pro on" — every tool locks and the Pro plan goes live in this browser.
-   Tick any tool to keep it free; it opens instantly. The panel then prints the matching `config.json`
-   plus a copy button.
-2. **For every visitor:** run the **Studio plan** workflow once with the same values
-   (Actions → Studio plan → Run workflow, `pro = on`, `free = resize,image-to-pdf`), or ask me to flip it.
-   The workflow rewrites `public/media-studio/config.json`, commits it, and the Pages deploy follows.
-   Command line equivalent: `python3 scripts/studio-plan.py on --free resize,image-to-pdf`.
+## Free places to list, no payment and no account gate
 
-Before locking, fill `buyUrl` (and `productId`) in `config.json`; until then the Pro dialog honestly says
-the buy link is not set up. Keep resize and image to PDF free — they are the two that bring the traffic —
-and remember that client-side gating is soft: a determined visitor can read the source. The licence check
-exists to make paying easy, not to stop piracy.
+- This site: `/extensions/` hub, one landing page per extension, all zipped and indexed in `sitemap.xml`
+- GitHub: the repository itself, `public/extensions/bundle/README.txt` explains install steps
+- Edge, Opera, Firefox listings above (all free to publish, no fee)
+- Free extension directories that accept a URL submission: `alternativeto.net`, `producthunt.com` (free launch),
+  `extension.ninja`, `chrome-stats.com` (mirrors Edge/Opera listings automatically)
+- Reddit and forums where the tool answers a real question: r/IndiaTax, r/IndiaInvestments, r/productivity,
+  r/firefox — link the landing page, not the zip
+
+## Media Studio
+
+Free right now, and it stays free until the traffic justifies a paid tier. The switch already exists for that
+day: `public/media-studio/config.json` with `proEnabled: false`, the owner panel at `?admin=1`, and the
+**Studio plan** workflow (`python3 scripts/studio-plan.py on|off --free resize,image-to-pdf`). Do nothing and
+the studio stays open. See the bottom of `AGENTS.md` for the mechanics.
