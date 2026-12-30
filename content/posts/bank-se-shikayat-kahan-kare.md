@@ -124,6 +124,6 @@ RBI के पन्ने पर साफ लिखा है कि कोई
 
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
 - [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
-- [सॉवरेन गोल्ड बॉन्ड क्या है: खरीदने से पहले की जाँच](/sovereign-gold-bond-kya-hai/)
+- [NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है](/neft-rtgs-imps-upi-mein-fark/)
 <!-- interlink:end -->
 
