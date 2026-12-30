@@ -4,6 +4,54 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2026-12-30 — gold and silver desk, five articles (`/sone-chandi/`)
+
+**Published:** 5 articles
+**PR:** #43, squash-merged as `5c312f5`, CI `verify` green on the pull-request run and again on the push run, Pages deploy served a new `build-id`
+**Live check:** all five URLs return HTTP 200 with `build-id` `1d7455f8bd8d`, the same value as the homepage, and each page renders its H1.
+
+| Slug | Words | Gate score | Primary sources |
+|---|---|---|---|
+| `digital-gold-kharidne-ke-khatre` | 1225 | 100.0 | rbi.org.in, bis.gov.in (hallmarking FAQ), consumerhelpline.gov.in, india.gov.in |
+| `gold-savings-scheme-ya-fd` | 1335 | 100.0 | rbi.org.in, dicgc.org.in, bis.gov.in, consumerhelpline.gov.in |
+| `18-carat-sone-ke-gahne` | 1136 | 100.0 | bis.gov.in (FAQ), bis.gov.in (consumer protection), ibjarates.com, consumerhelpline.gov.in |
+| `shehar-me-sone-ka-bhav` | 1185 | 100.0 | ibjarates.com, bis.gov.in, rbi.org.in, consumerhelpline.gov.in |
+| `sone-par-gst-ka-hisaab` | 1156 | 100.0 | gst.gov.in, bis.gov.in (FAQ and consumer protection), consumerhelpline.gov.in |
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 191 published posts, threshold 75. All five new posts PASS at 100.0.
+Tests: `node site/build.mjs` built 191 posts, 211 tags, 7 pages; `python3 tests/test_site.py` 31,758 checks, 0 failures. `check_links.py --internal`: 0 broken of 491.
+Interlink: `python3 pipeline/interlink.py` rewrote 16 blocks before the first push, then 9 more after merging updated main, so the new pages have inbound links from existing gold-desk posts and carry their own "और पढ़ें" blocks.
+
+## What the five pieces rest on
+
+- `bis.gov.in` FAQ read in Hindi: permitted hallmarking grades 14, 18 and 22 carat under IS 1417:2016, amended to six grades (14, 18, 20, 22, 23, 24); bill must carry item detail, net precious-metal weight, carat and fineness, and hallmarking fee; registered jeweller must keep a 10x magnifier; pair items each need their own hallmark.
+- `bis.gov.in` consumer-protection page: consumer may get any hallmark/unhallmarked item assayed at a BIS-recognised centre for a fee; compensation for lower purity is twice the shortfall value plus twice the testing fee; HUID verification is in the BIS CARE app.
+- `ibjarates.com`: rates are per 10 g for gold and per kg for silver, published AM and PM, exclusive of GST and making charges, and not published on weekends or Central Government holidays. Used for the structure of the quote, not for any figure.
+- `dicgc.org.in` and `rbi.org.in`: bank deposits carry deposit insurance; a jeweller's monthly scheme is not a deposit. The article says this without printing the cover limit.
+- `gst.gov.in`: rate finder exists, so the GST piece prints no rate and tells the reader to check HSN and rate on the day of purchase. `cbic.gov.in` still returned `000` from this environment, as on 25 and 29 December, so it is not cited.
+
+No current gold or silver rate appears in any of the five. No date, instalment count, rupee amount or deadline was invented. Where a threshold could change (DICGC cover, GST rate), the text names the official page instead of a number.
+
+## Skipped topics and why
+
+| Topic considered | Reason |
+|---|---|
+| Silver coin buying | Drafted in full, then dropped. `chandi-mein-nivesh-ke-vikalp` already owns the coin/bar/jewellery/paper comparison and `chandi-ka-bhav-per-kg-kaise-tay-hota-hai` owns purity and premium arithmetic. A third silver page would answer the same intent. |
+| Gold melting loss | Already the core of `purane-sone-ke-badle-naya-gahna` and appears in `sone-ko-nakad-bechna-niyam`. No separate intent left. |
+| Selling broken jewellery | Same two pages cover assay, deduction and bill; a standalone piece would cannibalise them. |
+| Gold loan redemption and auction | Three existing posts already split this ground (`gold-loan-ya-personal-loan`, `sone-girvi-rakhne-se-pehle-kya-janche`, `gold-loan` cluster). |
+| Today's gold rate | Two dated rate updates already exist. The brief forbids stating a current rate, and an evergreen explainer does not need the AM/PM table. |
+| GST rate on gold | The rate itself was not published. `cbic.gov.in` did not respond and a rate can change, so the article explains the invoice arithmetic and sends the reader to the GST rate finder. |
+
+## Pipeline notes for the next run
+
+- Main moved from `be3d0d3` to `15b6e69` (PR #42) while this branch was open. The merge conflicted only in `data/build.json`; it was regenerated after `interlink.py`, not hand-merged.
+- `node_modules` is a tracked symlink to `/workspace/project`; `npm ci` is required before `node site/build.mjs`, then `rm -rf node_modules && git checkout -- node_modules` restores the symlink. Check `git status` for it before committing.
+- `make_images.py` regenerated 186 images in about 100 seconds; `git checkout -- public/images` plus re-adding the five new slugs left 15 image files in the commit.
+- `interlink.py --check` still reports three pre-existing Aadhaar posts with fewer than two hand-written links. They are not part of this desk and were left untouched; CI does not run `--check`.
+
+---
+
 ## 2026-12-29 — two desks, one article each (`/yojana/`, `/sone-chandi/`)
 
 **Published:** 2 articles, one per desk
