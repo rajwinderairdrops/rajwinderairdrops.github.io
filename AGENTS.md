@@ -165,3 +165,16 @@ Full resume notes live in `docs/RESUME.md`.
   configured is dropped silently, so an article can ship with two boxes instead
   of three. `articleTop`, `articleMid` and `articleEnd` must all be present in
   the Adsterra slot list.
+* Extensions live in `extensions/<slug>/` as unpacked MV3 source; the marketing
+  page is hand-written HTML in `public/extensions/e/<slug>/index.html` and must
+  keep an `</h1>`, at least three `<h2>` and a `<footer>`, because
+  `site/lib/extension-ads.mjs` injects the three Adsterra slots at those anchors.
+* Every new extension ships a zip next to its page so it can be installed with
+  "Load unpacked" without waiting for store review, and adds itself to
+  `public/extensions/sitemap.xml` and the card grid in `public/extensions/index.html`.
+* `node extensions/<slug>/test/*.js` runs in CI. Content scripts cannot use ES
+  module imports, so shared helpers are duplicated there and a test enforces it.
+* Paid tiers use `monetization/` for licence rules and Gumroad's
+  `POST /v2/licenses/verify` from the service worker: verify once a week, seven
+  days of offline grace, `subscription_cancelled_at` or `subscription_ended_at`
+  drops the user back to free at the next check.
