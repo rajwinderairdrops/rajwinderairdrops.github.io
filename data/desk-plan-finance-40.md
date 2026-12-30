@@ -1,7 +1,8 @@
 # Finance desk: 40 articles
 
-Published so far: 4 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
-`fd-samay-se-pehle-todne-par-kya-katta-hai`, `rd-aur-fd-mein-fark`). Rows 5-40 are the queue.
+Published so far: 7 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
+`fd-samay-se-pehle-todne-par-kya-katta-hai`, `rd-aur-fd-mein-fark`, `neft-rtgs-imps-upi-mein-fark`,
+`upi-ki-seema-aur-shulk`, `credit-score-kaise-sudharta-hai`). Rows 8-40 are the queue.
 Rates, fees and slabs move, so no row may quote a number unless an official page
 printed that number on the day of writing.
 
@@ -10,9 +11,9 @@ printed that number on the day of writing.
 | 2 | बचत खाते का ब्याज कैसे तय होता है | rbi.org.in (savings deposit directions) | published 2026-12-29 as `bachat-khate-ka-byaj-kaise-tay-hota-hai` |
 | 3 | FD समय से पहले तोड़ने पर क्या कटता है | बैंक के आधिकारिक पेज (बैंक ऑफ़ बड़ौदा, HDFC) + RBI | published 2026-12-29 as `fd-samay-se-pehle-todne-par-kya-katta-hai` |
 | 4 | RD और FD में फर्क | बैंक के आधिकारिक पेज (HDFC RD, बैंक ऑफ़ बड़ौदा FD) | published 2026-12-29 as `rd-aur-fd-mein-fark` |
-| 5 | NEFT, RTGS, IMPS और UPI में फर्क | rbi.org.in, npci.org.in | queued |
-| 6 | UPI की सीमा और शुल्क | npci.org.in | queued |
-| 7 | क्रेडिट स्कोर कैसे सुधरता है | rbi.org.in, cibil.com | queued |
+| 5 | NEFT, RTGS, IMPS और UPI में फर्क | rbi.org.in, npci.org.in | published 2026-12-30 as `neft-rtgs-imps-upi-mein-fark` |
+| 6 | UPI की सीमा और शुल्क | npci.org.in | published 2026-12-30 as `upi-ki-seema-aur-shulk` |
+| 7 | क्रेडिट स्कोर कैसे सुधरता है | rbi.org.in, cibil.com | published 2026-12-30 as `credit-score-kaise-sudharta-hai` (cibil.com Cloudflare-blocked, RBI directions only) |
 | 8 | मुफ्त क्रेडिट रिपोर्ट कहाँ से लें | rbi.org.in, cibil.com | queued |
 | 9 | क्रेडिट कार्ड बिल न भरने पर क्या होता है | rbi.org.in (credit card directions) | queued |
 | 10 | क्रेडिट कार्ड का ब्याज कैसे जुड़ता है | rbi.org.in, बैंक के पेज | queued |
