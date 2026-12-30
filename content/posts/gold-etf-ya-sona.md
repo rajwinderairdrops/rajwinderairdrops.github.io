@@ -154,8 +154,8 @@ ETF और गहना, दोनों सोने से जुड़े ह
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [डिजिटल गोल्ड के जोखिम: खरीदने से पहले का हिसाब](/digital-gold-kharidne-ke-khatre/)
 - [सॉवरेन गोल्ड बॉन्ड क्या है: खरीदने से पहले की जाँच](/sovereign-gold-bond-kya-hai/)
 - [चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब](/chandi-mein-nivesh-ke-vikalp/)
-- [शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में](/shadi-ke-budget-mein-sona/)
 <!-- interlink:end -->
 

@@ -156,8 +156,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [18 कैरेट सोने के गहने: किसे और क्यों](/18-carat-sone-ke-gahne/)
 - [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
 - [शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में](/shadi-ke-budget-mein-sona/)
-- [गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त](/gahna-banwana-ya-thik-karana/)
 <!-- interlink:end -->
 

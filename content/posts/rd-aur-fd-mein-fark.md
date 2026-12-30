@@ -129,6 +129,6 @@ FD में तस्वीर दूसरी है। RBI के डाय�
 
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
 - [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
-- [बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम](/bank-se-shikayat-kahan-kare/)
+- [गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है](/gold-savings-scheme-ya-fd/)
 <!-- interlink:end -->
 
