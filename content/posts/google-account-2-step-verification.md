@@ -112,8 +112,8 @@ Google के मुताबिक, 2-स्टेप सत्यापन म
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
+- [आधार में मोबाइल नंबर कैसे अपडेट करें: केंद्र, ऐप और जरूरी शर्तें](/aadhaar-mobile-number-kaise-update-kare/)
 - [DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क](/digilocker-mein-dastavez-kaise-rakhe/)
-- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
-- [NSP स्कॉलरशिप कैसे अप्लाई करें: OTR से स्टेटस तक](/nsp-scholarship-apply-kaise-kare/)
 <!-- interlink:end -->
 

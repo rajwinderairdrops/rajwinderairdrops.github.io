@@ -124,8 +124,8 @@ DigiLocker कोई निजी ऐप नहीं है। यह भार
 <!-- interlink:start -->
 ## और पढ़ें
 
-- [Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें](/google-account-2-step-verification/)
-- [PM किसान eKYC कैसे करें: तीन तरीके और 24 घंटे का नियम](/pm-kisan-ekyc-kaise-kare/)
-- [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
+- [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
+- [आधार में नाम कैसे सुधारें: दो बार की सीमा, कागज और गजट का रास्ता](/aadhaar-me-naam-kaise-sudhare/)
+- [आधार में मोबाइल नंबर कैसे अपडेट करें: केंद्र, ऐप और जरूरी शर्तें](/aadhaar-mobile-number-kaise-update-kare/)
 <!-- interlink:end -->
 
