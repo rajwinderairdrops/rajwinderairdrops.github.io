@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Limit Guard</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body>
+    <h1>AI Limit Guard</h1>
+    <p class="sub">Counted from what you typed in this browser. Estimate only.</p>
+
+    <div id="today" class="card">
+      <div class="row"><span>Today</span><b id="total">–</b></div>
+      <div id="sites"></div>
+    </div>
+
+    <div class="card">
+      <div class="row"><span>Plan</span><span id="plan" class="badge">…</span></div>
+      <div id="license-block">
+        <label for="key">Gumroad licence key</label>
+        <input id="key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" autocomplete="off" />
+        <button id="activate" class="primary" type="button">Activate Pro</button>
+      </div>
+      <button id="csv" class="ghost" type="button">Export usage CSV (Pro)</button>
+      <p id="status" class="status"></p>
+    </div>
+
+    <button id="compact" class="primary" type="button">Copy compact-chat prompt</button>
+    <button id="options" class="ghost" type="button">Settings</button>
+    <p class="note">No account, no servers, no tracking. Your chats never leave the page.</p>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>AI Limit Guard — settings</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="wide">
+    <h1>AI Limit Guard — settings</h1>
+    <p class="sub">Set the plan you pay for on each site. The daily allowance comes from that plan's published limit.</p>
+
+    <div class="card">
+      <h2>Your plans</h2>
+      <label for="plan-chatgpt">ChatGPT</label>
+      <select id="plan-chatgpt">
+        <option value="free">Free — 25 messages/day</option>
+        <option value="plus">Plus — 160 messages/day</option>
+        <option value="pro">Pro — 1000 messages/day</option>
+      </select>
+      <label for="plan-claude">Claude</label>
+      <select id="plan-claude">
+        <option value="free">Free — 30 messages/day</option>
+        <option value="pro">Pro — 300 messages/day</option>
+      </select>
+      <label for="plan-gemini">Gemini</label>
+      <select id="plan-gemini">
+        <option value="free">Free — 50 messages/day</option>
+        <option value="ai_pro">AI Pro — 300 messages/day</option>
+      </select>
+    </div>
+
+    <div class="card">
+      <h2>Custom daily limits <span id="pro-hint" class="badge warn">Pro</span></h2>
+      <label for="limit-chatgpt">ChatGPT messages per day (blank = use the plan preset)</label>
+      <input id="limit-chatgpt" type="number" min="1" max="5000" placeholder="e.g. 80" />
+      <label for="limit-claude">Claude messages per day</label>
+      <input id="limit-claude" type="number" min="1" max="5000" placeholder="e.g. 120" />
+      <label for="limit-gemini">Gemini messages per day</label>
+      <input id="limit-gemini" type="number" min="1" max="5000" placeholder="e.g. 150" />
+    </div>
+
+    <div class="card">
+      <h2>Licence</h2>
+      <div class="row"><span>Status</span><b id="lic-status">…</b></div>
+      <label for="key">Gumroad licence key</label>
+      <input id="key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" autocomplete="off" />
+      <button id="activate" class="primary" type="button">Activate Pro</button>
+      <label for="product">Gumroad product id</label>
+      <input id="product" autocomplete="off" />
+    </div>
+
+    <button id="save" class="primary" type="button">Save settings</button>
+    <button id="reset" class="ghost" type="button">Reset usage history</button>
+    <p id="status" class="status"></p>
+    <p class="note">Everything is stored in this browser only. Removing the extension deletes the counters.</p>
+
+    <script type="module" src="options.js"></script>
+  </body>
+</html>
