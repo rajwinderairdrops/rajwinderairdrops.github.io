@@ -216,3 +216,39 @@ Full resume notes live in `docs/RESUME.md`.
   `config.json`. That preview lives in `media-studio-override` in the owner's own
   storage and is only read when `admin=1` is in the URL, so a stale preview can
   never confuse a visitor or a future session.
+
+## Checkpoint 2026-12-30 (free extensions + Media Studio + one-button switch)
+
+**Owner's standing instruction: everything ships free.** No paid tier, no licence key, no Gumroad
+product, for the five extensions or for Media Studio. Free builds are the only builds.
+
+Shipped and live:
+
+- **Media Studio** at `/media-studio/` — 11 browser-only tools (resize, convert, compress, watermark, scan,
+  enhance, image to PDF, PDF to image, video convert, Reel compressor, icon pack), plus `/media-studio/privacy/`
+  and `/media-studio/selftest/`. PRs #54 and #55. Free: `public/media-studio/config.json` has
+  `proEnabled: false`, and the switch to change that is `python3 scripts/studio-plan.py on|off --free <ids>`
+  or the **Studio plan** workflow. The owner panel lives at `?admin=1`: one button locks everything, one tick
+  opens a single tool.
+- **Five extensions, free builds** — ai-limit-guard, invoice-maker, text-expander, expiry-tracker,
+  compliance-calendar. PR #56. `FREE_BUILD = true` in `extensions/kit/license.js` makes `loadState` return Pro
+  for everyone: no trial, no key field, no `api.gumroad.com` call, so the zips make zero network requests.
+  Landing pages, bundle README and `docs/store/` are free-only copy.
+
+Where the work stopped (owner does this next, not the agent):
+
+1. Edge Add-ons, Opera and Firefox AMO uploads. Chrome is deliberately skipped. Same zip for all three.
+2. Five screenshots per extension at 1280x800; the shot list is in each `docs/store/<slug>.md`.
+3. Copy for every field is already written in `docs/store/<slug>.md` — name, 132-char short description,
+   full description, permission reasons, reviewer steps.
+
+Checks worth running after any change:
+
+```
+node extensions/kit/test/run.js            # 17
+node extensions/{ai-limit-guard,invoice-maker,text-expander,expiry-tracker,compliance-calendar}/test/run.js
+node extensions/ai-limit-guard/test/integration.js
+node tests/media-studio/run.js             # 26
+python3 scripts/build-extension-zips.py --check
+node site/build.mjs && python3 pipeline/check_links.py --internal && python3 tests/test_site.py
+```
