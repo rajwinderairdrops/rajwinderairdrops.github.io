@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="popup">
+    <h1 style="font-size: 17px">GST Invoice Maker</h1>
+    <p class="sub" id="plan">loading…</p>
+    <button id="open" class="primary" style="width: 100%" type="button">Open the maker</button>
+    <p class="note" id="count" style="margin-top: 10px"></p>
+    <details style="margin-top: 12px">
+      <summary class="note">Activate Pro</summary>
+      <input id="key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" style="margin-top: 8px; padding: 8px; border: 1px solid var(--line); border-radius: 8px; width: 100%" />
+      <button id="activate" class="ghost small" style="margin-top: 8px" type="button">Activate</button>
+      <p class="note" id="licence-msg" style="margin-top: 6px"></p>
+    </details>
+    <p class="note" style="margin-top: 12px">
+      Saved documents and your business details never leave this browser.
+    </p>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

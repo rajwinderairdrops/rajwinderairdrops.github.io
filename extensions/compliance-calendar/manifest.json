@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "India Compliance Calendar — GST, TDS and ITR dates",
+  "version": "1.0.0",
+  "description": "Every GST, TDS, PF, advance tax and ITR due date for the year, with weekend dates moved to Monday and a reminder before each one. Works offline, no login.",
+  "permissions": ["storage", "alarms", "notifications"],
+  "host_permissions": ["https://api.gumroad.com/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "action": { "default_title": "Compliance Calendar", "default_popup": "src/popup.html" },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

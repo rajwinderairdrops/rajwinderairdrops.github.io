@@ -46,6 +46,9 @@ jobs:
       - name: Monetization module tests
         run: node monetization/test/run.js
 
+      - name: Extension packages
+        run: python3 scripts/build-extension-zips.py --check
+
       - name: Extension tests
         run: |
           for dir in extensions/*/; do

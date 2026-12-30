@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="popup" style="width: 380px">
+    <div class="row between">
+      <h1 style="font-size: 16px">Text Expander</h1>
+      <span id="plan" class="badge warn">…</span>
+    </div>
+    <p class="sub" id="hint">Type <b>;trigger</b> then space in any text box.</p>
+
+    <input id="search" placeholder="Search snippets" />
+
+    <div class="card" style="margin-top: 10px">
+      <label for="trigger">Trigger</label>
+      <input id="trigger" placeholder=";addr" />
+      <label for="body" style="margin-top: 8px">Replaces with</label>
+      <textarea id="body" placeholder="Raju Studio, 12 Nehru Road, Ludhiana 141001"></textarea>
+      <div class="row" style="margin-top: 8px">
+        <button id="save" class="primary small" type="button">Save snippet</button>
+        <button id="cancel" class="ghost small" type="button" hidden>Cancel edit</button>
+        <span id="msg" class="status" style="margin: 0"></span>
+      </div>
+    </div>
+
+    <div id="list" style="max-height: 240px; overflow: auto; margin-top: 10px"></div>
+
+    <details style="margin-top: 10px">
+      <summary class="note">Import / export (Pro)</summary>
+      <textarea id="io" placeholder=";trigger<TAB>body" style="margin-top: 8px; min-height: 70px"></textarea>
+      <div class="row" style="margin-top: 6px">
+        <button id="import" class="ghost small" type="button">Import</button>
+        <button id="export" class="ghost small" type="button">Fill box with export</button>
+      </div>
+    </details>
+
+    <details style="margin-top: 10px">
+      <summary class="note">Activate Pro</summary>
+      <input id="key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" style="margin-top: 8px" />
+      <button id="activate" class="ghost small" style="margin-top: 6px" type="button">Activate</button>
+      <p class="note" id="licence-msg"></p>
+    </details>
+
+    <p class="note" style="margin-top: 10px">Snippets live in this browser only. Nothing is uploaded.</p>
+    <script src="lib/expand.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

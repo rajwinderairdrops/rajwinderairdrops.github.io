@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>GST Invoice and Quote Maker</title>
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="app">
+    <div class="no-print">
+      <div class="row between">
+        <div>
+          <h1>GST Invoice and Quote Maker</h1>
+          <p class="sub">Everything stays in this browser. Print to PDF with Ctrl+P.</p>
+        </div>
+        <div class="row">
+          <span id="plan" class="badge warn">trial</span>
+          <button id="new" class="ghost" type="button">New document</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Document</h2>
+        <div class="grid">
+          <div>
+            <label for="type">Type</label>
+            <select id="type">
+              <option value="invoice">Tax invoice</option>
+              <option value="quote">Quotation</option>
+            </select>
+          </div>
+          <div>
+            <label for="number">Number</label>
+            <input id="number" />
+          </div>
+          <div>
+            <label for="date">Date</label>
+            <input id="date" type="date" />
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Your business</h2>
+        <div class="grid">
+          <div><label for="biz-name">Name</label><input id="biz-name" /></div>
+          <div><label for="biz-gstin">GSTIN</label><input id="biz-gstin" placeholder="07ABCDE1234F1Z5" /></div>
+          <div><label for="biz-state">State</label><select id="biz-state"></select></div>
+          <div><label for="biz-phone">Phone</label><input id="biz-phone" /></div>
+          <div><label for="biz-email">Email</label><input id="biz-email" /></div>
+          <div><label for="biz-upi">UPI ID (printed on the invoice)</label><input id="biz-upi" placeholder="name@bank" /></div>
+        </div>
+        <label for="biz-address" style="margin-top: 10px">Address</label>
+        <textarea id="biz-address"></textarea>
+      </div>
+
+      <div class="card">
+        <h2>Bill to</h2>
+        <div class="grid">
+          <div><label for="cli-name">Client name</label><input id="cli-name" /></div>
+          <div><label for="cli-gstin">Client GSTIN (optional)</label><input id="cli-gstin" /></div>
+          <div><label for="cli-state">Client state</label><select id="cli-state"></select></div>
+        </div>
+        <label for="cli-address" style="margin-top: 10px">Client address</label>
+        <textarea id="cli-address"></textarea>
+      </div>
+
+      <div class="card">
+        <h2>Items</h2>
+        <table class="items">
+          <thead>
+            <tr><th style="width: 44%">Description</th><th>Qty</th><th>Rate</th><th>GST %</th><th class="num">Amount</th><th></th></tr>
+          </thead>
+          <tbody id="items"></tbody>
+        </table>
+        <div class="row" style="margin-top: 10px">
+          <button id="add-item" class="ghost small" type="button">Add item</button>
+          <span class="note">Tax is split into CGST/SGST inside the state and IGST across states.</span>
+        </div>
+        <label for="notes" style="margin-top: 12px">Notes / terms</label>
+        <textarea id="notes" placeholder="Payment due in 7 days. Bank: ..."></textarea>
+      </div>
+
+      <div class="row">
+        <button id="save" class="primary" type="button">Save</button>
+        <button id="print" class="ghost" type="button">Print / save as PDF</button>
+        <button id="csv" class="ghost" type="button">Export saved list (CSV)</button>
+        <span id="status" class="status"></span>
+      </div>
+      <div id="saved" class="card" style="margin-top: 14px">
+        <h2>Saved documents</h2>
+        <div id="saved-list"></div>
+      </div>
+    </div>
+
+    <div id="doc"></div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

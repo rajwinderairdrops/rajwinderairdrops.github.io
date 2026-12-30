@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="popup" style="width: 380px">
+    <div class="row between">
+      <h1 style="font-size: 16px">Expiry Tracker</h1>
+      <span id="plan" class="badge warn">…</span>
+    </div>
+    <p class="sub" id="summary">…</p>
+
+    <div class="card">
+      <label for="name">What expires</label>
+      <input id="name" placeholder="Shop insurance" />
+      <div class="grid" style="margin-top: 8px">
+        <div>
+          <label for="date">Date</label>
+          <input id="date" type="date" />
+        </div>
+        <div>
+          <label for="category">Category</label>
+          <select id="category"></select>
+        </div>
+        <div>
+          <label for="recurrence">Repeats</label>
+          <select id="recurrence"></select>
+        </div>
+      </div>
+      <label for="note" style="margin-top: 8px">Note</label>
+      <input id="note" placeholder="Policy 1234, agent Ramesh" />
+      <div class="row" style="margin-top: 8px">
+        <button id="add" class="primary small" type="button">Add</button>
+        <button id="cancel" class="ghost small" type="button" hidden>Cancel</button>
+        <span id="msg" class="status" style="margin: 0"></span>
+      </div>
+    </div>
+
+    <div id="list" style="max-height: 260px; overflow: auto"></div>
+
+    <div class="row" style="margin-top: 10px">
+      <button id="test" class="ghost small" type="button">Check reminders now</button>
+      <button id="csv" class="ghost small" type="button">Export CSV</button>
+    </div>
+
+    <details style="margin-top: 10px">
+      <summary class="note">Activate Pro</summary>
+      <input id="key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" style="margin-top: 8px" />
+      <button id="activate" class="ghost small" style="margin-top: 6px" type="button">Activate</button>
+      <p class="note" id="licence-msg"></p>
+    </details>
+    <p class="note" style="margin-top: 10px">Dates and notes stay in this browser.</p>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
