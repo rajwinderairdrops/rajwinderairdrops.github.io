@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-30T13:24:14.269Z",
+  "builtAt": "2026-12-30T13:42:29.440Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 193,
+  "publishedPosts": 196,
   "pages": 7,
   "categories": [
     {
@@ -57,10 +57,10 @@
     {
       "slug": "finance",
       "name": "पैसा",
-      "count": 5
+      "count": 8
     }
   ],
-  "tags": 211,
+  "tags": 217,
   "warnings": [],
   "posts": [
     {
@@ -84,12 +84,32 @@
       "hasSources": true
     },
     {
+      "slug": "neft-rtgs-imps-upi-mein-fark",
+      "title": "NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 2105,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "pmjjby-claim-kaise-kare",
       "title": "PMJJBY क्लेम कैसे करें: कागज, बैंक और नामांकन",
       "published": "2026-12-30",
       "updated": "2026-12-30",
       "words": 1409,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "upi-ki-seema-aur-shulk",
+      "title": "UPI की सीमा और शुल्क: कौन तय करता है, कहाँ छपा है",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1882,
+      "category": "finance",
       "hasImage": true,
       "hasSources": true
     },
@@ -140,6 +160,16 @@
       "updated": "2026-12-30",
       "words": 1447,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "credit-score-kaise-sudharta-hai",
+      "title": "क्रेडिट स्कोर कैसे सुधरता है: रिपोर्ट, सुधार और समय-सीमा",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1975,
+      "category": "finance",
       "hasImage": true,
       "hasSources": true
     },
@@ -308,7 +338,7 @@
       "title": "RD और FD में फर्क: मासिक किस्त या एकमुश्त, शर्तें किसकी कड़ी हैं",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1690,
+      "words": 1693,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -398,7 +428,7 @@
       "title": "बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1446,
+      "words": 1443,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -408,7 +438,7 @@
       "title": "बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 836,
+      "words": 838,
       "category": "finance",
       "hasImage": true,
       "hasSources": true

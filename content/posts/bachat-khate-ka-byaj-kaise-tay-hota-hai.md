@@ -121,7 +121,7 @@ sources:
 ## और पढ़ें
 
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
+- [क्रेडिट स्कोर कैसे सुधरता है: रिपोर्ट, सुधार और समय-सीमा](/credit-score-kaise-sudharta-hai/)
 - [RD और FD में फर्क: मासिक किस्त या एकमुश्त, शर्तें किसकी कड़ी हैं](/rd-aur-fd-mein-fark/)
-- [बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम](/bank-se-shikayat-kahan-kare/)
 <!-- interlink:end -->
 
