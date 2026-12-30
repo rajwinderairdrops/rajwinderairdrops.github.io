@@ -1,14 +1,14 @@
 # Tech desk: 40 articles
 
-Published so far: 1 (`digilocker-mein-dastavez-kaise-rakhe`). The 39 below are the
-queue. Each row names the primary source that has to be read on the day of
+Published so far: 4 (`digilocker-mein-dastavez-kaise-rakhe` plus the three listed
+under "Published" at the bottom). The rows below are the queue. Each row names the primary source that has to be read on the day of
 writing; if that source does not load, the row waits, it does not get written
 from a blog.
 
 | # | Topic | Primary source |
 |---|---|---|
 | 2 | आधार में मोबाइल नंबर कैसे अपडेट करें | uidai.gov.in |
-| 3 | आधार डाउनलोड: e-Aadhaar कैसे निकाले | myaadhaar.uidai.gov.in |
+| 3 | आधार डाउनलोड: e-Aadhaar कैसे निकाले | myaadhaar.uidai.gov.in — unreachable 2026-12-30, retry |
 | 4 | आधार में नाम या पता सुधार | uidai.gov.in (update request) |
 | 5 | आधार में बायोमेट्रिक लॉक | uidai.gov.in |
 | 6 | UMANG ऐप से कौन सी सेवाएं मिलती हैं | web.umang.gov.in |
@@ -54,3 +54,15 @@ from a blog.
 - No screen recording steps from memory. Every path is read on the live page.
 - No "best app" listicles. This desk explains a process or a risk, it does not
   rank products.
+
+## Published
+
+| Date | Row | Slug | Primary source read that day |
+|---|---|---|---|
+| 2026-12-30 | 2 | `aadhaar-mobile-number-kaise-update-kare` | uidai.gov.in/en/enrolment-and-update, /updating-data-on-aadhaar, /aadhaar-app-faq |
+| 2026-12-30 | 4 | `aadhaar-me-naam-kaise-sudhare` | uidai.gov.in/en/enrolment-and-update, /updating-data-on-aadhaar, /aadhaar-app-faq |
+| 2026-12-30 | 5 | `aadhaar-biometric-lock-kaise-kare` | uidai.gov.in/en/aadhaar-online-services, /aadhaar-app-faq |
+
+Row 3 was skipped on 2026-12-30: `myaadhaar.uidai.gov.in` and
+`myaadhaarbeta.uidai.gov.in` both timed out, so nothing could be read from the
+primary source. It stays at the top of the queue.
