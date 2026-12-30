@@ -117,7 +117,7 @@ faq:
 ## और पढ़ें
 
 - [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
+- [सुकन्या समृद्धि खाता कैसे खोलें: कागज, जमा और नियम](/sukanya-samriddhi-account-kaise-khole/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
-- [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
 <!-- interlink:end -->
 

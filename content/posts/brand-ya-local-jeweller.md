@@ -138,8 +138,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है](/gold-savings-scheme-ya-fd/)
 - [मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका](/making-charge-kam-kaise-kare/)
 - [पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब](/purane-sone-ke-badle-naya-gahna/)
-- [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
 <!-- interlink:end -->
 

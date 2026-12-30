@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-30T05:51:41.573Z",
+  "builtAt": "2026-12-30T05:55:46.150Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 186,
+  "publishedPosts": 191,
   "pages": 7,
   "categories": [
     {
@@ -47,7 +47,7 @@
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 22
+      "count": 27
     },
     {
       "slug": "tech",
@@ -60,9 +60,19 @@
       "count": 5
     }
   ],
-  "tags": 209,
+  "tags": 211,
   "warnings": [],
   "posts": [
+    {
+      "slug": "18-carat-sone-ke-gahne",
+      "title": "18 कैरेट सोने के गहने: किसे और क्यों",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1213,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "are-plastic-cutting-boards-safe",
       "title": "Are Plastic Cutting Boards Safe? What the Microplastics Studies Show",
@@ -108,7 +118,7 @@
       "title": "आधार में नाम कैसे सुधारें: दो बार की सीमा, कागज और गजट का रास्ता",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1468,
+      "words": 1467,
       "category": "tech",
       "hasImage": true,
       "hasSources": true
@@ -134,12 +144,42 @@
       "hasSources": true
     },
     {
+      "slug": "gold-savings-scheme-ya-fd",
+      "title": "गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1409,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "digital-gold-kharidne-ke-khatre",
+      "title": "डिजिटल गोल्ड के जोखिम: खरीदने से पहले का हिसाब",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1275,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "naya-voter-id-kaise-banaye",
       "title": "नया वोटर आईडी कैसे बनवाएं: Form 6 का पूरा तरीका",
       "published": "2026-12-30",
       "updated": "2026-12-30",
       "words": 1337,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "shehar-me-sone-ka-bhav",
+      "title": "शहर में सोने का भाव: एक ही दिन तीन रेट क्यों",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1268,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
@@ -154,11 +194,21 @@
       "hasSources": true
     },
     {
+      "slug": "sone-par-gst-ka-hisaab",
+      "title": "सोने पर GST: बिल में क्या अलग दिखना चाहिए",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1208,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "22k-sone-ka-bhav-update-2026-12-29",
       "title": "22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1628,
+      "words": 1627,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -218,7 +268,7 @@
       "title": "PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1444,
+      "words": 1443,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -238,7 +288,7 @@
       "title": "RD और FD में फर्क: मासिक किस्त या एकमुश्त, शर्तें किसकी कड़ी हैं",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1693,
+      "words": 1690,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -268,7 +318,7 @@
       "title": "ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1571,
+      "words": 1569,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -298,7 +348,7 @@
       "title": "गोल्ड ETF या सोना: किसे किस काम के लिए रखें",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1699,
+      "words": 1698,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -348,7 +398,7 @@
       "title": "ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1346,
+      "words": 1341,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -358,7 +408,7 @@
       "title": "राशन कार्ड की जानकारी कहाँ देखें: राज्य पोर्टल, मेरा राशन और शिकायत",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1067,
+      "words": 1068,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -368,7 +418,7 @@
       "title": "वोटर आईडी में पता बदलना: Form 8 का पूरा तरीका",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1624,
+      "words": 1625,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -388,7 +438,7 @@
       "title": "सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1128,
+      "words": 1124,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -598,7 +648,7 @@
       "title": "चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1361,
+      "words": 1359,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -608,7 +658,7 @@
       "title": "जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1192,
+      "words": 1191,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -628,7 +678,7 @@
       "title": "मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1358,
+      "words": 1355,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -638,7 +688,7 @@
       "title": "राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 977,
+      "words": 980,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -658,7 +708,7 @@
       "title": "सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 967,
+      "words": 966,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -668,7 +718,7 @@
       "title": "सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 792,
+      "words": 793,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true

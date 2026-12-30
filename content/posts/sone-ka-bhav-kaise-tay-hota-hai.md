@@ -111,8 +111,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [सोने पर GST: बिल में क्या अलग दिखना चाहिए](/sone-par-gst-ka-hisaab/)
 - [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
 - [सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव](/sone-chandi-bhav-update-2026-12-26/)
-- [मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका](/making-charge-kam-kaise-kare/)
 <!-- interlink:end -->
 

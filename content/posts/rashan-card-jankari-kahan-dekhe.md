@@ -114,8 +114,8 @@ Common Registration Facility यानी CRF उन परिवारों �
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [एक राष्ट्र एक राशन कार्ड: दूसरे राज्य में राशन कैसे लें](/ek-rashtra-ek-rashan-card-kaise-kaam-karta-hai/)
 - [राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया](/ration-card-me-naam-kaise-jode/)
 - [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
-- [फसल बीमा का क्लेम: सूचना से स्टेटस तक का रास्ता](/pm-fasal-bima-claim-kaise-kare/)
 <!-- interlink:end -->
 
