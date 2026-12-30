@@ -20,7 +20,7 @@
     </p>
     <ol id="out"></ol>
     <script type="module">
-      import { isOpen, unlockState } from "../lib/plan.js";
+      import { isOpen, resolvePlan, unlockState } from "../lib/plan.js";
       import { buildPdf } from "../lib/pdf.js";
       import { scanLook, sharpen, toGrayscale, autoLevels } from "../lib/pixels.js";
       import { fitSize, outputName } from "../lib/ops.js";
@@ -76,6 +76,16 @@
         "pro on locks all but two",
         !isOpen("enhance", { plan: { proEnabled: true } }) && isOpen("resize", { plan: { proEnabled: true } }),
       );
+
+      const locked = resolvePlan({ proEnabled: true, free: [] });
+      const lockedIds = ["resize", "scan", "enhance", "watermark"].filter((id) => !isOpen(id, { plan: locked }));
+      say("one switch locks every section", lockedIds.length === 4, `${lockedIds.length} of 4 locked`);
+
+      const oneFree = resolvePlan(locked, { free: ["scan"] });
+      say("one tick opens just that tool", isOpen("scan", { plan: oneFree }) && !isOpen("resize", { plan: oneFree }));
+
+      const config = await fetch("../config.json").then((r) => r.json());
+      say("the shipped config decides what visitors see", typeof config.proEnabled === "boolean", JSON.stringify(config.free));
 
       const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.85));
       const jpeg = new Uint8Array(await blob.arrayBuffer());

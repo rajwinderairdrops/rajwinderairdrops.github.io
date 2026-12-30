@@ -2,7 +2,16 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import path from "node:path";
 
-import { DEFAULT_PLAN, FEATURES, FREE_FEATURES, isOpen, unlockState } from "../../public/media-studio/lib/plan.js";
+import {
+  DEFAULT_PLAN,
+  FEATURES,
+  FEATURE_IDS,
+  FREE_FEATURES,
+  isOpen,
+  listTitles,
+  resolvePlan,
+  unlockState,
+} from "../../public/media-studio/lib/plan.js";
 import {
   PAGE_SIZES,
   PRESETS,
@@ -242,6 +251,52 @@ check("the PDF writer produces a readable, self-consistent file", () => {
 
 check("an empty PDF is refused instead of written broken", () => {
   assert.throws(() => buildPdf({ pages: [] }), /at least one page/);
+});
+
+check("config.json is the global switch and stays in step with the features", () => {
+  const config = JSON.parse(readFileSync(path.join(import.meta.dirname, "../../public/media-studio/config.json"), "utf8"));
+  assert.equal(typeof config.proEnabled, "boolean");
+  assert.ok(Array.isArray(config.free));
+  for (const id of config.free) assert.ok(FEATURE_IDS.includes(id), `${id} is not a tool`);
+
+  const shipped = resolvePlan(DEFAULT_PLAN, config);
+  assert.equal(shipped.proEnabled, config.proEnabled);
+  for (const id of FEATURE_IDS) {
+    const open = !config.proEnabled || config.free.includes(id);
+    assert.equal(isOpen(id, { plan: shipped }), open, `${id} should be ${open ? "open" : "locked"}`);
+  }
+});
+
+check("one lock closes everything, then single tools open again", () => {
+  const locked = resolvePlan(DEFAULT_PLAN, { proEnabled: true, free: [] });
+  for (const id of FEATURE_IDS) assert.equal(isOpen(id, { plan: locked }), false, id);
+  assert.equal(unlockState({ plan: locked }).freeFeatures.length, 0);
+
+  const onlyScan = resolvePlan(locked, { free: ["scan"] });
+  assert.equal(isOpen("scan", { plan: onlyScan }), true);
+  assert.equal(isOpen("resize", { plan: onlyScan }), false);
+  assert.equal(isOpen("enhance", { plan: onlyScan }), false);
+
+  const twoFree = resolvePlan(locked, { free: ["resize", "image-to-pdf"] });
+  assert.deepEqual(unlockState({ plan: twoFree }).freeFeatures, ["resize", "image-to-pdf"]);
+  assert.equal(isOpen("convert", { plan: twoFree }), false);
+});
+
+check("a broken config can never half-lock the studio", () => {
+  const typo = resolvePlan(DEFAULT_PLAN, { proEnabled: "yes", free: ["resize", "resise"] });
+  assert.equal(typo.proEnabled, false, "a non-boolean is ignored");
+  assert.deepEqual(typo.free, ["resize"], "unknown tool ids are dropped");
+  assert.equal(isOpen("enhance", { plan: typo }), true);
+
+  const nothing = resolvePlan(DEFAULT_PLAN, null, undefined, "junk", 42);
+  assert.deepEqual(nothing, DEFAULT_PLAN);
+});
+
+check("the banner names the free tools in plain English", () => {
+  assert.equal(listTitles(["resize"]), "Resize images");
+  assert.equal(listTitles(["resize", "image-to-pdf"]), "Resize images and Image to PDF");
+  assert.equal(listTitles(["resize", "scan", "enhance"]), "Resize images, Scan document and Enhance photo");
+  assert.equal(listTitles([]), "");
 });
 
 check("the studio page ships without remote scripts or eval", () => {

@@ -51,8 +51,20 @@ under 48 hours.
 5. Test the key end to end: buy with a 100% discount code, paste the key into the popup, confirm Pro unlocks, then
    refund the test purchase.
 
-## Before switching the studio to Pro
+## Switching Media Studio to Pro (when the traffic crosses 10k)
 
-- `public/media-studio/lib/plan.js` → `DEFAULT_PLAN.proEnabled = true`, `buyUrl` set, `productId` set.
-- Then `?admin=1` on the studio shows a toggle if you want to flip it back for a day.
-- Keep resize and image to PDF free; they are the two that bring the traffic.
+One switch, two ways to press it:
+
+1. **From the page:** open `https://rajwinderairdrops.github.io/media-studio/?admin=1`. Press
+   "Lock everything and turn Pro on" — every tool locks and the Pro plan goes live in this browser.
+   Tick any tool to keep it free; it opens instantly. The panel then prints the matching `config.json`
+   plus a copy button.
+2. **For every visitor:** run the **Studio plan** workflow once with the same values
+   (Actions → Studio plan → Run workflow, `pro = on`, `free = resize,image-to-pdf`), or ask me to flip it.
+   The workflow rewrites `public/media-studio/config.json`, commits it, and the Pages deploy follows.
+   Command line equivalent: `python3 scripts/studio-plan.py on --free resize,image-to-pdf`.
+
+Before locking, fill `buyUrl` (and `productId`) in `config.json`; until then the Pro dialog honestly says
+the buy link is not set up. Keep resize and image to PDF free — they are the two that bring the traffic —
+and remember that client-side gating is soft: a determined visitor can read the source. The licence check
+exists to make paying easy, not to stop piracy.

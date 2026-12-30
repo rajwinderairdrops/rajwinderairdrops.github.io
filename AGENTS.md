@@ -202,7 +202,13 @@ Full resume notes live in `docs/RESUME.md`.
   runs the same filters and the PDF writer in a real browser and prints PASS lines,
   which is the only place canvas behaviour is covered. Open it after touching
   `pixels.js` or `pdf.js`.
-* The studio's Pro switch lives in `DEFAULT_PLAN.proEnabled` and defaults to off,
-  so everything is free until the traffic arrives. `?admin=1` reveals a toggle that
-  stores the override in the visitor's own local storage; buyers cannot reach it
-  because it is not linked.
+* The studio's global switch is `public/media-studio/config.json`, fetched at
+  start-up; `DEFAULT_PLAN` in `plan.js` is only the fallback when that fetch fails.
+  Flip it with `python3 scripts/studio-plan.py on|off --free resize,image-to-pdf`,
+  or run the **Studio plan** workflow (`workflow_dispatch`, inputs `pro` and
+  `free`) which commits the file and lets Pages deploy. Ship state is Pro off.
+* `?admin=1` opens the owner panel: one button locks every tool and turns Pro on,
+  a tick per tool opens it again instantly, and the panel prints the matching
+  `config.json`. That preview lives in `media-studio-override` in the owner's own
+  storage and is only read when `admin=1` is in the URL, so a stale preview can
+  never confuse a visitor or a future session.

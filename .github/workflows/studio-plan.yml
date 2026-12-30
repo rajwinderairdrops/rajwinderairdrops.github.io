@@ -1,0 +1,44 @@
+name: Studio plan
+
+# One run locks the studio behind Pro, or opens it again, for every visitor.
+# Writes public/media-studio/config.json, commits it, and the Pages deploy follows.
+
+on:
+  workflow_dispatch:
+    inputs:
+      pro:
+        description: "on locks the paid tools behind Pro, off opens everything"
+        type: choice
+        options: ["on", "off"]
+        default: "on"
+      free:
+        description: "Tool ids that stay free, comma separated, or all for none locked"
+        default: "resize,image-to-pdf"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: studio-plan
+  cancel-in-progress: false
+
+jobs:
+  flip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Write config.json
+        run: python3 scripts/studio-plan.py "${{ inputs.pro }}" --free "${{ inputs.free }}"
+
+      - name: Commit the new plan
+        run: |
+          if git diff --quiet -- public/media-studio/config.json; then
+            echo "Plan already set to ${{ inputs.pro }} — nothing to do."
+            exit 0
+          fi
+          git config user.name "openhands"
+          git config user.email "openhands@all-hands.dev"
+          git add public/media-studio/config.json
+          git commit -m "Set Media Studio plan: pro=${{ inputs.pro }}, free=${{ inputs.free }}"
+          git push

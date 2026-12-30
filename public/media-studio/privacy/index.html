@@ -30,6 +30,7 @@
 
       <h2>The only three network touches</h2>
       <ul>
+        <li><code>config.json</code> is fetched once per visit. It says whether Pro is on and which tools stay free. It is a few hundred bytes and carries no personal data.</li>
         <li><code>pdf.js</code> is loaded from jsDelivr the first time you use PDF to image. That request fetches the library, not your PDF.</li>
         <li>The Gumroad licence check runs only if you paste a Pro key. It sends the key and the product id, never a file.</li>
         <li>The page loads the same fonts your browser already has. There is no analytics script, no pixel and no ad script on the studio itself.</li>
@@ -37,7 +38,7 @@
 
       <h2>What is saved in the browser</h2>
       <ul>
-        <li><code>media-studio-plan</code> remembers whether Pro is switched on for this browser.</li>
+        <li><code>media-studio-override</code> is written only when the owner opens the page with <code>?admin=1</code>, so a preview plan survives a reload. Visitors never have it.</li>
         <li><code>media-studio-licence</code> keeps the licence result after activation.</li>
         <li>Both live in local storage and never leave the device. Clearing site data removes them.</li>
       </ul>
