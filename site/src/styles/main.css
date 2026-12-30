@@ -738,3 +738,24 @@ html[lang="hi"] body { font-family: var(--font-hi); }
 html[lang="hi"] h1, html[lang="hi"] h2, html[lang="hi"] h3, html[lang="hi"] h4,
 html[lang="hi"] .article__title, html[lang="hi"] .card__title { font-family: var(--font-hi); line-height: 1.45; }
 html[lang="hi"] p, html[lang="hi"] li { line-height: 1.85; }
+
+/* template packs show a page of the product before the price */
+.card__sample {
+  display: block;
+  margin: -1px -1px 0;
+  border-bottom: 1px solid var(--line);
+  background: #f4f1ec;
+  overflow: hidden;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+
+.card__sample img {
+  display: block;
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform .4s ease;
+}
+
+.card__sample:hover img { transform: scale(1.03); }

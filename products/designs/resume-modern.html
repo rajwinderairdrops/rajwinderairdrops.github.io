@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  .sheet { display: grid; grid-template-columns: 64mm 1fr; padding: 0; }
+  aside { background: var(--accent-soft); padding: 18mm 9mm; border-right: 1px solid var(--line); }
+  .photo { width: 34mm; height: 34mm; border-radius: 50%; background: #cfc6c1; margin-bottom: 9mm;
+           display: flex; align-items: center; justify-content: center; color: #fff; font-size: 9pt; letter-spacing: .08em; }
+  .name { font-family: 'Playfair', serif; font-size: 21pt; line-height: 1.05; letter-spacing: -.01em; }
+  .role { font-size: 8.5pt; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); margin: 4mm 0 9mm; }
+  aside h3 { font-size: 7.5pt; letter-spacing: .16em; text-transform: uppercase; color: var(--accent);
+             border-bottom: 1px solid var(--line); padding-bottom: 2mm; margin: 8mm 0 3mm; }
+  aside p, aside li { font-size: 8.2pt; line-height: 1.55; color: #3c3a38; }
+  aside ul { list-style: none; }
+  aside li { margin-bottom: 1.6mm; }
+  main { padding: 18mm 14mm 14mm 12mm; }
+  main h2 { font-family: 'Playfair', serif; font-size: 13pt; margin-bottom: 3mm; }
+  .rule { height: 2px; width: 16mm; background: var(--accent); margin-bottom: 5mm; }
+  .lead { font-size: 9pt; line-height: 1.6; color: #3c3a38; margin-bottom: 9mm; }
+  .job { margin-bottom: 6mm; }
+  .job h4 { font-size: 9.5pt; }
+  .job .meta { font-size: 7.8pt; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 1mm 0 2mm; }
+  .job ul { margin-left: 4mm; }
+  .job li { font-size: 8.6pt; line-height: 1.55; color: #3c3a38; margin-bottom: 1.2mm; }
+  .tagrow { display: flex; flex-wrap: wrap; gap: 2mm; margin-top: 2mm; }
+  .tag { font-size: 7.6pt; border: 1px solid var(--line); border-radius: 10mm; padding: 1mm 3mm; color: #4a4846; }
+</style></head><body>
+<div class="sheet">
+  <aside>
+    <div class="photo">PHOTO</div>
+    <div class="name">Ananya<br>Sharma</div>
+    <div class="role">Accounts Executive</div>
+    <h3>Contact</h3>
+    <ul>
+      <li>+91 98765 43210</li>
+      <li>ananya@example.com</li>
+      <li>Jaipur, Rajasthan</li>
+      <li>linkedin.com/in/ananya</li>
+    </ul>
+    <h3>Skills</h3>
+    <ul>
+      <li>Tally ERP 9</li>
+      <li>GST and TDS filing</li>
+      <li>Advanced Excel</li>
+      <li>Bank reconciliation</li>
+      <li>Vendor follow-up</li>
+    </ul>
+    <h3>Languages</h3>
+    <ul><li>Hindi, English</li></ul>
+    <h3>Certifications</h3>
+    <ul><li>Tally with GST</li><li>Advanced Excel</li></ul>
+  </aside>
+  <main>
+    <h2>Profile</h2><div class="rule"></div>
+    <p class="lead">Accounts executive with four years of experience in day-to-day bookkeeping, GST returns and
+    monthly closing for a trading firm. Comfortable owning the full cycle from invoice entry to reconciliation,
+    and equally happy working with a CA on audit queries.</p>
+
+    <h2>Experience</h2><div class="rule"></div>
+    <div class="job">
+      <h4>Accounts Executive &middot; Sharma Traders, Jaipur</h4>
+      <div class="meta">Jun 2022 — Present</div>
+      <ul>
+        <li>Handle entry, purchase and sales registers for a monthly turnover of about 80 lakh.</li>
+        <li>File GSTR-1 and GSTR-3B on time; no late fee in 28 consecutive months.</li>
+        <li>Cut month-end closing from nine days to four by moving to a daily reconciliation sheet.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h4>Accounts Assistant &middot; Vaishnav Enterprises</h4>
+      <div class="meta">Aug 2020 — May 2022</div>
+      <ul>
+        <li>Managed the cash book and petty cash for three branches.</li>
+        <li>Prepared debtor ageing and followed up on overdue accounts every week.</li>
+      </ul>
+    </div>
+
+    <h2>Education</h2><div class="rule"></div>
+    <div class="job">
+      <h4>B.Com &middot; Rajasthan University</h4>
+      <div class="meta">2017 — 2020 &middot; 72%</div>
+    </div>
+    <div class="job">
+      <h4>Senior Secondary (Commerce) &middot; RBSE</h4>
+      <div class="meta">2017 &middot; 78%</div>
+    </div>
+
+    <h2>Tools</h2><div class="rule"></div>
+    <div class="tagrow"><span class="tag">Tally ERP 9</span><span class="tag">MS Excel</span><span class="tag">Word</span>
+    <span class="tag">Busy</span><span class="tag">Google Sheets</span></div>
+  </main>
+</div></body></html>

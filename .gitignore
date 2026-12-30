@@ -19,3 +19,6 @@ monetization/node_modules/
 data/humanizer_queue/
 .backup-*.tar.gz
 hone-and-season-site.zip
+
+# paid files and build output from products/
+products/out/
