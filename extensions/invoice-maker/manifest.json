@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "GST Invoice and Quote Maker — offline",
+  "version": "1.0.0",
+  "description": "Make a GST invoice or quotation in one screen, with CGST/SGST or IGST, amount in words and a UPI payment line. Saves on your device, prints to PDF. No account, no server.",
+  "permissions": ["storage", "clipboardWrite"],
+  "host_permissions": ["https://api.gumroad.com/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "action": { "default_title": "GST Invoice Maker", "default_popup": "src/popup.html" },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

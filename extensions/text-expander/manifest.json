@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Text Expander — snippets in any text box",
+  "version": "1.0.0",
+  "description": "Type a short trigger like ;addr and it becomes your full address, reply, invoice note or Hinglish message. Works in Gmail, WhatsApp Web, docs and every other text box. Stored on your device.",
+  "permissions": ["storage"],
+  "host_permissions": ["https://api.gumroad.com/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["src/lib/expand.js", "src/content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "action": { "default_title": "Text Expander", "default_popup": "src/popup.html" },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  }
+}

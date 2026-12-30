@@ -178,3 +178,18 @@ Full resume notes live in `docs/RESUME.md`.
   `POST /v2/licenses/verify` from the service worker: verify once a week, seven
   days of offline grace, `subscription_cancelled_at` or `subscription_ended_at`
   drops the user back to free at the next check.
+* Shared extension code lives in `extensions/kit/` (`license.js`, `dates.js`,
+  `sync.mjs`). `sync.mjs` copies it into every extension's `src/lib/kit/` and
+  `--check` fails when a copy drifts; run it after touching the kit. Extension
+  code imports its local copy, so a packaged zip never reaches outside its folder.
+* `python3 scripts/build-extension-zips.py` rebuilds every
+  `public/extensions/e/<slug>/<slug>-<version>.zip` plus the direct-sale bundle
+  in `public/extensions/bundle/`, and `--check` (run in CI) fails when a
+  committed zip no longer matches its source. The same zip serves the store
+  upload and a direct customer, so keep `test/` out of it.
+* Store copy for each extension is written down in `docs/store/<slug>.md`
+  (name, 132-character summary, full description, permission justifications,
+  reviewer test steps). Fill those in before submitting to a store.
+* Extensions that notify need `alarms` plus `notifications`, and the reminder
+  must be idempotent per day: store a `<id>:<yyyy-mm-dd>` key before creating the
+  notification, or every service-worker wake-up fires duplicates.

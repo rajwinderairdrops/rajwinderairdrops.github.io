@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="ui.css" />
+  </head>
+  <body class="popup" style="width: 390px">
+    <div class="row between">
+      <h1 style="font-size: 16px">Compliance Calendar</h1>
+      <span id="plan" class="badge warn">…</span>
+    </div>
+    <p class="sub" id="summary">…</p>
+    <div id="list" style="max-height: 320px; overflow: auto"></div>
+    <div class="row" style="margin-top: 10px">
+      <button id="test" class="ghost small" type="button">Check reminders now</button>
+      <button id="csv" class="ghost small" type="button">Export CSV</button>
+    </div>
+    <details style="margin-top: 10px">
+      <summary class="note">Activate Pro</summary>
+      <input id="key" placeholder="XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX" style="margin-top: 8px" />
+      <button id="activate" class="ghost small" style="margin-top: 6px" type="button">Activate</button>
+      <p class="note" id="licence-msg"></p>
+    </details>
+    <p class="note" style="margin-top: 10px">
+      Dates follow the published CBIC and CBDT calendars. A government extension is not applied
+      automatically, so confirm on the portal before filing.
+    </p>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
