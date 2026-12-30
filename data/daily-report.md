@@ -4,6 +4,51 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2026-12-30 — yojana and sone-chandi desk, one article each (`/yojana/`, `/sone-chandi/`)
+
+**Published:** 2 articles, one per desk
+**PR:** #46, squash-merged as `dad7883`, CI `verify` green on the pull-request run and on the push run, Pages deploy "Deploy to GitHub Pages" completed success
+**Live check:** both URLs return HTTP 200 with `build-id` `9d8e6f52d3ce`, the same value as the homepage, and both appear in `/sitemap.xml` with the right canonical and H1.
+
+| Slug | Words | Gate score | Primary sources |
+|---|---|---|---|
+| `apy-paytm-pop-cancel-update-2026-12-30` | 1653 | 100.0 | pfrda.org.in (notice PDF dated 29.12.2026, APY page, grievance page), financialservices.gov.in, pib.gov.in |
+| `sone-chandi-bhav-update-2026-12-30` | 1610 | 100.0 | ibjarates.com, bis.gov.in (consumer protection, mandatory FAQ) |
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 193 published posts, threshold 75. Both new posts PASS at 100.0.
+Tests: `node site/build.mjs` built 193 posts, 211 tags, 7 pages; `python3 tests/test_site.py` 32,009 checks, 0 failures. `check_links.py --internal`: 0 broken of 496.
+Interlink: `python3 pipeline/interlink.py` rewrote 7 blocks, so five existing posts now link into the two new pages and both new pages carry their own "और पढ़ें" block.
+
+## What each piece rests on
+
+- **yojana.** PFRDA public notice dated 29 December 2026, ref `PFRDA/16/05/114/0006/2017-REG-POP`: registration `POP85102018` of M/s Paytm Payments Bank Limited, issued 5 October 2018, cancelled with effect from 29 December 2026 under Regulation 30 of the PFRDA (Point of Presence) Regulations, 2018, because winding-up proceedings have started; the bank "shall not undertake or carry out any fresh business activities under the APY henceforth". The article prints that sentence's meaning and nothing beyond it. The PFRDA APY page supplied the delivery channels, the 18–40 age band, the 1 October 2022 income-tax-payer bar, the three benefits, the eAPY route and the toll-free number. The PFRDA grievance page supplied the four-step ladder (intermediary, NPS Trust after 30 days, Ombudsman after 21 days at level 2, then designated member and SAT). The PIB release of 29 December supplied 10 crore-plus enrolments till 16 December 2026, 1 crore in FY 2026-27 and the 55.35% women's share.
+- **sone-chandi.** ibjarates.com opened this morning: AM only, PM column empty, newest history row 29/12/2026. Today's AM: 999 gold 1,23,766; 995 1,23,270; 916 1,13,370; 750 92,825; 585 72,403; silver 1,45,860 per kg; platinum 52,278. Comparison rows 23, 24, 28 and 29 December come from the same page. BIS consumer-protection page supplied the assay-for-a-fee route, the compensation formula (shortfall value plus twice the testing fee) and HUID verification in the BIS CARE app; the mandatory-hallmarking FAQ supplied the line that old un-hallmarked jewellery can be sold to a jeweller.
+
+No date, instalment number, rupee amount or deadline was invented. The gold piece prints no PM value because the page had none when it was read, and gives no cause for the fall because the page states none.
+
+## Skipped topics and why
+
+| Topic considered | Reason |
+|---|---|
+| PM-KISAN next instalment | `pmkisan.gov.in` was reachable, but the 24th instalment was released 30 October 2026 and no next date was published today. An article would have had to guess a date or repeat the October release. Both are worse than a skipped day. |
+| APY 10-crore milestone as its own article | The PIB release of 29 December is real and was read, but on its own it is a number, not a change the reader acts on. It is used as context inside the PoP piece instead of being padded into a second article. |
+| PFRDA annual report 2025-26 | Published 29 December, but it is a 300-page document; quoting it without reading it end to end would mean claims without a checked page. Deferred. |
+| BIS hallmarking rule change | BIS pages read today show the existing consumer-protection and mandatory-marketing material, nothing dated in the last few days for buyers. The one live BIS deadline is an expression of interest for setting up assay and hallmarking centres closing 31 December, which is a business notice, not reader guidance. |
+| Customs or GST duty on gold | `cbic.gov.in` and `taxinformation.cbic.gov.in` returned a JavaScript shell with no readable content from this environment, so no duty rate is printed anywhere. Recorded as unconfirmed in the article's own table. |
+| Sovereign Gold Bond tranche | No official page read today carried a next-tranche date, so the piece says so rather than predicting one. |
+| A second gold piece on buyback or exchange | `purane-sone-ke-badle-naya-gahna` and `sone-ko-nakad-bechna-niyam` already own that intent; today's rate piece links to the first rather than repeating it. |
+
+## Pipeline notes for the next run
+
+- Token correction: the platform `GITHUB_TOKEN` **did** push this branch (`git push https://x-access-token:${GITHUB_TOKEN}@github.com/...`), and the `create_pr` tool opened PR #46. Earlier entries saying the platform token is read-only no longer hold in this environment; test before reaching for `GH_PAT`.
+- `create_pr` opens the pull request as a **draft**. The merge API answers "Pull Request is still a draft" until the GraphQL `markPullRequestReadyForReview` mutation runs. Do that, then squash-merge.
+- `npm ci` again replaced the tracked `node_modules` symlink with a real directory; restore with `rm -rf node_modules && git checkout -- node_modules` before staging.
+- `make_images.py` regenerated 193 images; after `git checkout -- public/images`, only the six files of the two new slugs stayed untracked.
+- `interlink.py` edits neighbouring posts. Those five files are in the same commit; without them the new pages would have no inbound links.
+- `data/seo_report.json` is regenerated by CI, so it was left out of the commit; `data/build.json` was included as the build stamp.
+
+---
+
 ## 2026-12-30 — gold and silver desk, five articles (`/sone-chandi/`)
 
 **Published:** 5 articles
