@@ -184,6 +184,7 @@ def main() -> int:
     if not no_write:
         run([sys.executable, "pipeline/publish.py"], "publish")
         run(["node", "site/build.mjs"], "build")
+        run([sys.executable, "pipeline/index_queue.py"], "index-queue")
 
     seo = json.loads((ROOT / "data/seo_report.json").read_text())
     today = datetime.now(timezone.utc).date().isoformat()

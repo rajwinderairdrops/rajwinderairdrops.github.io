@@ -38,9 +38,10 @@ def main() -> None:
         fm = yaml.safe_load(raw.split("---")[1])
         body = raw.split("---", 2)[2]
         slug = fm["slug"]
+        text = re.sub(r"<[^>]+>", " ", body)
         posts[slug] = {
             "title": fm["title"],
-            "words": len(re.findall(r"[A-Za-z0-9']+", body)),
+            "words": len(text.split()),
             "featured": bool(fm.get("featured")),
             "affiliate": bool(fm.get("affiliate")),
         }
