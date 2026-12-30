@@ -49,6 +49,7 @@ CATEGORY_LABEL = {
     "care-repair": "CARE & REPAIR",
     "techniques": "TECHNIQUES",
     "yojana": "SARKARI YOJANA",
+    "tech": "TECH & DIGITAL",
     "sone-chandi": "SONA CHANDI",
     "templates": "TEMPLATES",
 }
@@ -209,6 +210,11 @@ def motif(d: ImageDraw.ImageDraw, kind: str, cx: int, cy: int, s: float, col, wi
         d.arc([pt(-150, -190), pt(150, -30)], 180, 360, fill=col, width=width)
         d.line([pt(-190, -110), pt(-150, -110)], fill=col, width=width)
         d.line([pt(150, -110), pt(190, -110)], fill=col, width=width)
+    elif kind == "tech":
+        # phone outline with a tick: the shape this desk writes about
+        d.rounded_rectangle([*pt(-100, -165), *pt(100, 165)], radius=int(20 * s), outline=col, width=width)
+        d.line([*pt(-34, -138), *pt(34, -138)], fill=col, width=max(3, width // 2))
+        d.line([*pt(-46, 10), *pt(-12, 48), *pt(52, -40)], fill=col, width=width)
     else:  # techniques
         d.arc([pt(-120, -120), pt(120, 120)], 200, 340, fill=col, width=width)
         for i, y in enumerate((-150, -60, 30, 120)):

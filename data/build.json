@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-29T14:13:41.746Z",
+  "builtAt": "2026-12-30T00:49:28.829Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 177,
+  "publishedPosts": 180,
   "pages": 7,
   "categories": [
     {
@@ -52,7 +52,7 @@
     {
       "slug": "tech",
       "name": "टेक",
-      "count": 2
+      "count": 5
     },
     {
       "slug": "finance",
@@ -60,9 +60,39 @@
       "count": 5
     }
   ],
-  "tags": 201,
+  "tags": 203,
   "warnings": [],
   "posts": [
+    {
+      "slug": "aadhaar-biometric-lock-kaise-kare",
+      "title": "आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1332,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "aadhaar-me-naam-kaise-sudhare",
+      "title": "आधार में नाम कैसे सुधारें: दो बार की सीमा, कागज और गजट का रास्ता",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1506,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "aadhaar-mobile-number-kaise-update-kare",
+      "title": "आधार में मोबाइल नंबर कैसे अपडेट करें: केंद्र, ऐप और जरूरी शर्तें",
+      "published": "2026-12-30",
+      "updated": "2026-12-30",
+      "words": 1412,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "22k-sone-ka-bhav-update-2026-12-29",
       "title": "22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब",
@@ -78,7 +108,7 @@
       "title": "DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 961,
+      "words": 966,
       "category": "tech",
       "hasImage": true,
       "hasSources": true
@@ -98,7 +128,7 @@
       "title": "Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 881,
+      "words": 888,
       "category": "tech",
       "hasImage": true,
       "hasSources": true
