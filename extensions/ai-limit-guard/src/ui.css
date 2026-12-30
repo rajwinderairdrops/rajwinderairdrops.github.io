@@ -1,0 +1,55 @@
+:root {
+  --bg: #fbf8f3;
+  --ink: #1d1a16;
+  --muted: #6b6259;
+  --line: #e3dbd1;
+  --accent: #b4431f;
+  --ok: #2e7d32;
+  --warn: #d68910;
+  --over: #c0392b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14120f;
+    --ink: #f0ece6;
+    --muted: #a79d92;
+    --line: #2c2723;
+    --accent: #e0603a;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 14px;
+  width: 320px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+body.wide { width: auto; max-width: 640px; margin: 0 auto; padding: 24px; }
+h1 { font-size: 16px; margin: 0 0 2px; }
+h2 { font-size: 14px; margin: 18px 0 6px; }
+p.sub { margin: 0 0 12px; color: var(--muted); font-size: 12px; }
+.row { display: flex; justify-content: space-between; gap: 8px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+.row b { font-variant-numeric: tabular-nums; }
+.badge { font-size: 11px; padding: 1px 7px; border-radius: 999px; border: 1px solid var(--line); }
+.badge.ok { color: var(--ok); border-color: var(--ok); }
+.badge.warn { color: var(--warn); border-color: var(--warn); }
+.badge.over { color: var(--over); border-color: var(--over); }
+button.primary {
+  width: 100%; margin-top: 10px; padding: 9px; border: 0; border-radius: 8px;
+  background: var(--accent); color: #fff; font-weight: 600; cursor: pointer;
+}
+button.ghost {
+  width: 100%; margin-top: 8px; padding: 9px; border: 1px solid var(--line);
+  border-radius: 8px; background: transparent; color: var(--ink); cursor: pointer;
+}
+input, select {
+  width: 100%; padding: 8px; border: 1px solid var(--line); border-radius: 8px;
+  background: transparent; color: var(--ink); font: inherit;
+}
+label { display: block; margin: 10px 0 4px; font-size: 12px; color: var(--muted); }
+.note { color: var(--muted); font-size: 11px; margin-top: 10px; }
+.status { margin-top: 8px; font-size: 12px; min-height: 16px; }
+.card { border: 1px solid var(--line); border-radius: 12px; padding: 12px; margin-top: 10px; }
