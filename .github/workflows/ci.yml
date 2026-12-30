@@ -57,6 +57,9 @@ jobs:
             done
           done
 
+      - name: Media Studio tests
+        run: node tests/media-studio/run.js
+
       - name: Upload build
         uses: actions/upload-artifact@v4
         with:

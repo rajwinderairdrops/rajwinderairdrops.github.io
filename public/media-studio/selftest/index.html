@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Media Studio self test</title>
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="Internal self test for Media Studio: runs the canvas filters, the scan look and the PDF writer in this browser and lists what passed." />
+    <link rel="canonical" href="https://rajwinderairdrops.github.io/media-studio/selftest/" />
+    <style>
+      body { background: #0f1115; color: #eef1f6; font: 15px/1.6 ui-monospace, monospace; padding: 24px; }
+      .pass { color: #37c98a; } .fail { color: #ff6b6b; }
+    </style>
+  </head>
+  <body>
+    <h1 style="font-family: ui-sans-serif, system-ui; font-size: 22px">Media Studio self test</h1>
+    <p style="font-family: ui-sans-serif, system-ui; color: #9aa3b2">
+      Runs the real canvas pipeline, the filters and the PDF writer in this browser, so a broken engine shows up before a
+      customer finds it.
+    </p>
+    <ol id="out"></ol>
+    <script type="module">
+      import { isOpen, unlockState } from "../lib/plan.js";
+      import { buildPdf } from "../lib/pdf.js";
+      import { scanLook, sharpen, toGrayscale, autoLevels } from "../lib/pixels.js";
+      import { fitSize, outputName } from "../lib/ops.js";
+
+      const out = document.getElementById("out");
+      let failures = 0;
+      const say = (name, ok, detail = "") => {
+        const li = document.createElement("li");
+        li.className = ok ? "pass" : "fail";
+        li.textContent = `${ok ? "PASS" : "FAIL"} ${name}${detail ? ` — ${detail}` : ""}`;
+        out.append(li);
+        if (!ok) failures += 1;
+      };
+
+      const canvas = document.createElement("canvas");
+      canvas.width = 80;
+      canvas.height = 60;
+      const ctx = canvas.getContext("2d");
+      const gradient = ctx.createLinearGradient(0, 0, 80, 0);
+      gradient.addColorStop(0, "#202020");
+      gradient.addColorStop(1, "#f0f0f0");
+      ctx.fillStyle = gradient;
+      ctx.fillRect(0, 0, 80, 60);
+      ctx.fillStyle = "#000";
+      ctx.fillRect(10, 10, 20, 20);
+
+      const imageData = ctx.getImageData(0, 0, 80, 60);
+      const pixels = { width: imageData.width, height: imageData.height, data: imageData.data };
+
+      const grey = toGrayscale(pixels);
+      say("greyscale flattens the channels", grey.data[0] === grey.data[1] && grey.data[1] === grey.data[2]);
+
+      const levelled = autoLevels(pixels, 0.5);
+      say("auto levels pushes the dark end to black", levelled.data[0] < 40, `first pixel ${levelled.data[0]}`);
+
+      const sharpened = sharpen(pixels, 0.8);
+      let changed = 0;
+      for (let i = 0; i < sharpened.data.length; i += 4) {
+        if (Math.abs(sharpened.data[i] - pixels.data[i]) > 2) changed += 1;
+      }
+      say("sharpen lifts edges", changed > 50, `${changed} pixels moved`);
+
+      const scanned = scanLook(pixels, { level: 128 });
+      const binary = [...scanned.data].filter((_, i) => i % 4 !== 3).every((v) => v === 0 || v === 255);
+      say("scan look is pure black and white", binary);
+
+      const placed = fitSize(80, 60, 40, 40, "cover");
+      say("cover fills the box without gaps", placed.width >= 40 && placed.height >= 40, `${placed.width}x${placed.height}`);
+      say("output name is clean", outputName("Shop Photo (2).JPG", { ext: "pdf" }) === "Shop-Photo-2.pdf");
+
+      say("pro is off, everything opens", isOpen("enhance", {}) && unlockState({}).reason === "pro_disabled");
+      say(
+        "pro on locks all but two",
+        !isOpen("enhance", { plan: { proEnabled: true } }) && isOpen("resize", { plan: { proEnabled: true } }),
+      );
+
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.85));
+      const jpeg = new Uint8Array(await blob.arrayBuffer());
+      const pdf = buildPdf({ pages: [{ jpeg, width: 80, height: 60 }], pageSize: "a4", title: "Self test" });
+      const head = new TextDecoder("latin1").decode(pdf.slice(0, 8));
+      const tail = new TextDecoder("latin1").decode(pdf.slice(-6));
+      say("PDF header and trailer are correct", head === "%PDF-1.4" && tail.trimEnd() === "%%EOF", `${pdf.length} bytes`);
+      say("PDF embeds the JPEG untouched", new TextDecoder("latin1").decode(pdf.slice(0, 2000)).includes("/DCTDecode"));
+
+      const summary = document.createElement("p");
+      summary.textContent = failures === 0 ? "All checks passed." : `${failures} check(s) failed.`;
+      summary.className = failures === 0 ? "pass" : "fail";
+      summary.style.marginTop = "16px";
+      document.body.append(summary);
+    </script>
+  </body>
+</html>
