@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Media Studio — resize, convert, compress and scan without uploading</title>
+    <meta
+      name="description"
+      content="Free browser studio: resize photos for Instagram and YouTube, build a PDF, scan paper, sharpen a blurry photo and shrink a Reel. Nothing is uploaded."
+    />
+    <link rel="canonical" href="https://rajwinderairdrops.github.io/media-studio/" />
+    <style>
+      :root {
+        --bg: #0f1115;
+        --panel: #171a21;
+        --panel-2: #1f232c;
+        --ink: #eef1f6;
+        --muted: #9aa3b2;
+        --line: #2a2f3a;
+        --accent: #ff7a45;
+        --accent-ink: #1a1008;
+        --ok: #37c98a;
+        --warn: #f2c14e;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font: 16px/1.6 ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif;
+      }
+      a { color: var(--accent); }
+      header.site, footer.site {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 18px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header.site { border-bottom: 1px solid var(--line); }
+      footer.site { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+      .brand { font-weight: 700; text-decoration: none; color: var(--ink); letter-spacing: -0.01em; }
+      main { max-width: 1080px; margin: 0 auto; padding: 26px 20px 70px; }
+      h1 { font-size: clamp(26px, 4vw, 40px); line-height: 1.12; letter-spacing: -0.02em; margin: 0.2em 0 0.4em; }
+      .lede { color: var(--muted); font-size: 17px; max-width: 62ch; margin: 0 0 18px; }
+      .banner {
+        display: flex; gap: 10px; align-items: center; justify-content: space-between;
+        background: linear-gradient(120deg, #20242e, #171a21);
+        border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; font-size: 14px;
+        flex-wrap: wrap;
+      }
+      .banner b { color: var(--ok); }
+      #grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); margin: 20px 0 0; }
+      .tool {
+        text-align: left; background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+        border-radius: 14px; padding: 18px 16px; cursor: pointer; min-height: 132px;
+        display: flex; flex-direction: column; gap: 6px; transition: transform 0.12s ease, border-color 0.12s ease;
+      }
+      .tool:hover { transform: translateY(-2px); border-color: var(--accent); }
+      .tool h3 { margin: 0; font-size: 17px; }
+      .tool p { margin: 0; color: var(--muted); font-size: 13.5px; }
+      .tool .tag { margin-top: auto; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.08em; }
+      .tag.free { color: var(--ok); }
+      .tag.locked { color: var(--warn); }
+      .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-top: 18px; }
+      .panel h2 { margin: 0 0 6px; font-size: 22px; letter-spacing: -0.01em; }
+      .panel .hint { color: var(--muted); font-size: 14px; margin: 0 0 14px; }
+      .drop {
+        border: 2px dashed var(--line); border-radius: 14px; padding: 26px 18px; text-align: center;
+        color: var(--muted); cursor: pointer; background: var(--panel-2);
+      }
+      .drop.hot { border-color: var(--accent); color: var(--ink); }
+      .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-end; }
+      .field { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--muted); }
+      input, select, textarea, button { font: inherit; }
+      input, select, textarea {
+        background: #12151b; color: var(--ink); border: 1px solid var(--line); border-radius: 9px; padding: 9px 10px;
+      }
+      input[type="range"] { padding: 0; }
+      input[type="number"], input[type="text"] { width: 120px; }
+      button {
+        background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 10px;
+        padding: 11px 18px; font-weight: 700; cursor: pointer;
+      }
+      button.ghost { background: transparent; color: var(--ink); border: 1px solid var(--line); font-weight: 600; }
+      button:disabled { opacity: 0.5; cursor: not-allowed; }
+      .grid2 { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+      canvas.preview, img.preview {
+        max-width: 100%; border-radius: 10px; border: 1px solid var(--line); background: #0a0c10; display: block;
+      }
+      .files { display: grid; gap: 8px; margin: 12px 0 0; }
+      .file {
+        display: flex; justify-content: space-between; gap: 10px; align-items: center;
+        background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 13.5px;
+      }
+      .file span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+      .status { color: var(--muted); font-size: 13.5px; min-height: 20px; }
+      .status.ok { color: var(--ok); }
+      .status.bad { color: #ff6b6b; }
+      dialog {
+        border: 1px solid var(--line); border-radius: 16px; background: var(--panel); color: var(--ink);
+        max-width: 460px; padding: 22px;
+      }
+      dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
+      .pro-card { background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font-size: 14px; }
+      #adminBar { display: none; margin-top: 14px; }
+      details.faq { margin-top: 26px; }
+      details.faq summary { cursor: pointer; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <header class="site">
+      <a class="brand" href="/media-studio/">RAJU369 Media Studio</a>
+      <nav><a href="/extensions/">Extensions</a></nav>
+    </header>
+    <main>
+      <h1>Fix a photo, build a PDF, shrink a Reel — inside your own browser</h1>
+      <p class="lede">
+        Ten tools in one page. Files never leave your device: there is no upload, no account and no server, so a
+        client's invoice or a family photo stays on your laptop. Big buttons, one job each.
+      </p>
+
+      <div class="banner" id="planBanner">
+        <span id="planText">All tools are free right now.</span>
+        <button class="ghost" id="adminToggle" type="button" hidden>Toggle Pro</button>
+      </div>
+
+      <div id="grid"></div>
+      <section id="panel" hidden></section>
+
+      <details class="faq">
+        <summary>What this studio can and cannot do</summary>
+        <p>
+          Everything runs on the Canvas API and the browser's own media stack. Images, PDF pages and documents are
+          processed at full resolution. Video is re-encoded by the browser, so a one-minute clip takes about a minute
+          and comes out as WebM in Chrome and Firefox, MP4 in Safari. There is no AI upscaling: a hopeless photo gets
+          sharper, cleaner and better exposed, not invented from scratch. PDF to image uses pdf.js, loaded once from a
+          CDN the first time you open that tool.
+        </p>
+      </details>
+    </main>
+    <footer class="site">
+      <span>Built by Raju. No account, no tracking, no cloud.</span>
+      <span><a href="/extensions/">Browser extensions</a> · <a href="/media-studio/privacy/">Privacy</a></span>
+    </footer>
+
+    <dialog id="proDialog">
+      <h3 style="margin: 0 0 8px">This tool is part of Pro</h3>
+      <p class="status" id="proWhy"></p>
+      <div class="pro-card" id="proCard"></div>
+      <div class="row" style="margin-top: 14px">
+        <button id="proBuy" type="button">Get Pro</button>
+        <button class="ghost" id="proClose" type="button">Not now</button>
+      </div>
+    </dialog>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

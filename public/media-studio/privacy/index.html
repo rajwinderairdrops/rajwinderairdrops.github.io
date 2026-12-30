@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Media Studio privacy — your files never leave the browser</title>
+    <meta name="description" content="What Media Studio stores, what it sends, and the three moments it touches the network: the pdf.js library, an optional Gumroad licence check, and nothing else." />
+    <link rel="canonical" href="https://rajwinderairdrops.github.io/media-studio/privacy/" />
+    <style>
+      body { margin: 0; background: #0f1115; color: #eef1f6; font: 16px/1.7 ui-sans-serif, system-ui, sans-serif; }
+      main { max-width: 720px; margin: 0 auto; padding: 40px 20px 80px; }
+      h1 { font-size: 32px; letter-spacing: -0.02em; }
+      h2 { font-size: 20px; margin-top: 32px; }
+      p, li { color: #c3cad6; }
+      a { color: #ff7a45; }
+      code { background: #1f232c; padding: 1px 5px; border-radius: 5px; font-size: 14px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Media Studio privacy</h1>
+      <p>Short version: your photos, PDFs and videos are processed on your own device. Nothing is uploaded, because there is no server to upload to.</p>
+
+      <h2>What stays on your device</h2>
+      <ul>
+        <li>Every file you open is read into memory with the browser's file picker and drawn on a canvas.</li>
+        <li>Results are written straight to your Downloads folder.</li>
+        <li>No file content is stored after you close the tab.</li>
+      </ul>
+
+      <h2>The only three network touches</h2>
+      <ul>
+        <li><code>pdf.js</code> is loaded from jsDelivr the first time you use PDF to image. That request fetches the library, not your PDF.</li>
+        <li>The Gumroad licence check runs only if you paste a Pro key. It sends the key and the product id, never a file.</li>
+        <li>The page loads the same fonts your browser already has. There is no analytics script, no pixel and no ad script on the studio itself.</li>
+      </ul>
+
+      <h2>What is saved in the browser</h2>
+      <ul>
+        <li><code>media-studio-plan</code> remembers whether Pro is switched on for this browser.</li>
+        <li><code>media-studio-licence</code> keeps the licence result after activation.</li>
+        <li>Both live in local storage and never leave the device. Clearing site data removes them.</li>
+      </ul>
+
+      <h2>Limits worth knowing</h2>
+      <p>Video is re-encoded by the browser's own recorder, so long clips are slow and the output format depends on the browser. Photo enhancement is real signal processing, not AI generation: it sharpens, cleans and corrects light, and cannot recover detail that was never captured.</p>
+
+      <p><a href="/media-studio/">Back to the studio</a></p>
+    </main>
+  </body>
+</html>

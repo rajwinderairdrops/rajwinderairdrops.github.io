@@ -124,5 +124,17 @@
     "lastmod": "2026-12-24",
     "priority": "0.3",
     "changefreq": "yearly"
+  },
+  {
+    "loc": "/media-studio/",
+    "lastmod": "2026-12-30",
+    "priority": "0.8",
+    "changefreq": "weekly"
+  },
+  {
+    "loc": "/media-studio/privacy/",
+    "lastmod": "2026-12-30",
+    "priority": "0.3",
+    "changefreq": "yearly"
   }
 ]

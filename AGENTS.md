@@ -193,3 +193,16 @@ Full resume notes live in `docs/RESUME.md`.
 * Extensions that notify need `alarms` plus `notifications`, and the reminder
   must be idempotent per day: store a `<id>:<yyyy-mm-dd>` key before creating the
   notification, or every service-worker wake-up fires duplicates.
+* `/media-studio/` is a static browser tool, not an extension: `public/media-studio/`
+  holds `index.html`, `app.js` and `lib/` (`ops.js` maths, `pixels.js` filters on
+  plain `{data,width,height}`, `pdf.js` a dependency-free JPEG-to-PDF writer,
+  `plan.js` free/Pro gating). All of it runs on the visitor's device; the only
+  network calls are pdf.js from jsDelivr and the optional Gumroad licence check.
+* `tests/media-studio/run.js` tests the pure modules in CI; `/media-studio/selftest/`
+  runs the same filters and the PDF writer in a real browser and prints PASS lines,
+  which is the only place canvas behaviour is covered. Open it after touching
+  `pixels.js` or `pdf.js`.
+* The studio's Pro switch lives in `DEFAULT_PLAN.proEnabled` and defaults to off,
+  so everything is free until the traffic arrives. `?admin=1` reveals a toggle that
+  stores the override in the visitor's own local storage; buyers cannot reach it
+  because it is not linked.
