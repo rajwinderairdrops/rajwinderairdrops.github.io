@@ -106,7 +106,20 @@
       }
       dialog::backdrop { background: rgba(0, 0, 0, 0.6); }
       .pro-card { background: var(--panel-2); border: 1px solid var(--line); border-radius: 12px; padding: 14px; font-size: 14px; }
-      #adminBar { display: none; margin-top: 14px; }
+      #adminBar { margin-top: 14px; padding: 16px; border: 1px dashed var(--line); border-radius: 14px; }
+      #adminBar[hidden] { display: none; }
+      .admin-head { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+      .admin-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+      .admin-chips .chip {
+        display: inline-flex; gap: 6px; align-items: center; cursor: pointer; font-size: 13.5px;
+        border: 1px solid var(--line); border-radius: 999px; padding: 5px 11px; color: var(--muted);
+      }
+      .admin-chips .chip.on { border-color: var(--ok); color: var(--ok); }
+      .admin-chips .chip input { margin: 0; accent-color: var(--ok); }
+      .admin-publish { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 12px; }
+      .admin-publish pre { background: var(--panel-2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; overflow-x: auto; font-size: 13px; }
+      .admin-publish code { display: block; margin-top: 8px; font-size: 12.5px; color: var(--muted); overflow-x: auto; }
+      .ghost-link { color: var(--accent); font-size: 14px; align-self: center; }
       details.faq { margin-top: 26px; }
       details.faq summary { cursor: pointer; font-weight: 600; }
     </style>
@@ -125,8 +138,9 @@
 
       <div class="banner" id="planBanner">
         <span id="planText">All tools are free right now.</span>
-        <button class="ghost" id="adminToggle" type="button" hidden>Toggle Pro</button>
       </div>
+
+      <div id="adminBar" hidden></div>
 
       <div id="grid"></div>
       <section id="panel" hidden></section>

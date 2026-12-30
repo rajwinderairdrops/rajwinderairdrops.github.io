@@ -1,4 +1,4 @@
-import { DEFAULT_PLAN, FEATURES, isOpen, unlockState } from "./lib/plan.js";
+import { DEFAULT_PLAN, FEATURES, FEATURE_IDS, isOpen, listTitles, resolvePlan, unlockState } from "./lib/plan.js";
 import {
   PAGE_SIZES,
   PRESETS,
@@ -23,13 +23,44 @@ import {
   whiteBalance,
 } from "./lib/pixels.js";
 
-const STORAGE_KEY = "media-studio-plan";
+const STORAGE_KEY = "media-studio-override";
+const LEGACY_KEY = "media-studio-plan";
 const LICENCE_KEY = "media-studio-licence";
+const CONFIG_URL = "config.json";
+
+const isAdmin = new URLSearchParams(location.search).get("admin") === "1";
 
 const state = {
-  plan: { ...DEFAULT_PLAN, ...readJson(STORAGE_KEY) },
+  plan: resolvePlan(DEFAULT_PLAN),
+  global: {},
   licence: readJson(LICENCE_KEY),
 };
+
+/**
+ * config.json ships with the site, so it decides what every visitor sees. If the
+ * file is missing or the network blocks it, the built-in defaults take over and
+ * the studio simply stays free.
+ */
+async function loadGlobalPlan() {
+  try {
+    const response = await fetch(`${CONFIG_URL}?v=${Date.now()}`, { cache: "no-store" });
+    if (!response.ok) return {};
+    return await response.json();
+  } catch {
+    return {};
+  }
+}
+
+/** The owner previews a plan with ?admin=1; visitors never read an override. */
+function planOverride() {
+  if (!isAdmin) return {};
+  try {
+    localStorage.removeItem(LEGACY_KEY);
+  } catch {
+    /* nothing to clean */
+  }
+  return readJson(STORAGE_KEY);
+}
 
 const $ = (selector, root = document) => root.querySelector(selector);
 
@@ -184,12 +215,15 @@ function renderGrid() {
     grid.append(button);
   }
   const banner = $("#planText");
-  if (!planState().plan.proEnabled) {
-    banner.innerHTML = "<b>All tools are free right now.</b> Pro will lock the advanced ones later.";
+  const plan = planState().plan;
+  if (!plan.proEnabled) {
+    banner.innerHTML = "<b>All tools are free right now.</b> Pro will lock the paid ones once the traffic arrives.";
   } else if (unlocked) {
-    banner.innerHTML = "<b>Pro is active</b> on this browser. Every tool is open.";
+    banner.innerHTML = "<b>Pro is active</b>. Every tool is open.";
+  } else if (freeFeatures.length === 0) {
+    banner.innerHTML = "<b>Pro plan</b> — every tool needs a key.";
   } else {
-    banner.innerHTML = "<b>Free plan</b> — resize and image to PDF are open, the rest need Pro.";
+    banner.innerHTML = `<b>Free plan</b> — ${listTitles(freeFeatures)} ${freeFeatures.length === 1 ? "is" : "are"} open, the rest need Pro.`;
   }
 }
 
@@ -339,17 +373,128 @@ async function activateKey(key) {
 
 $("#proClose").addEventListener("click", () => $("#proDialog").close());
 
-/* Admin toggle: only reachable with ?admin=1, so a buyer cannot flip Pro off. */
-if (new URLSearchParams(location.search).get("admin") === "1") {
-  const toggle = $("#adminToggle");
-  toggle.hidden = false;
-  toggle.textContent = state.plan.proEnabled ? "Switch Pro off" : "Switch Pro on";
-  toggle.addEventListener("click", () => {
-    state.plan = { ...state.plan, proEnabled: !state.plan.proEnabled };
-    writeJson(STORAGE_KEY, state.plan);
-    toggle.textContent = state.plan.proEnabled ? "Switch Pro off" : "Switch Pro on";
-    renderGrid();
-  });
+/* ------------------------------------------------------------ owner panel */
+
+const WORKFLOW_URL =
+  "https://github.com/rajwinderairdrops/rajwinderairdrops.github.io/actions/workflows/studio-plan.yml";
+
+function saveOverride() {
+  writeJson(STORAGE_KEY, { proEnabled: state.plan.proEnabled, free: state.plan.free });
+  renderGrid();
+  renderAdmin();
+}
+
+/** One button: lock every section and switch the paid plan on. */
+function lockEverything() {
+  state.plan = resolvePlan(state.plan, { proEnabled: true, free: [] });
+  saveOverride();
+}
+
+function openEverything() {
+  state.plan = resolvePlan(state.plan, { proEnabled: false, free: [...FEATURE_IDS] });
+  saveOverride();
+}
+
+function resetPreview() {
+  try {
+    localStorage.removeItem(STORAGE_KEY);
+  } catch {
+    /* private mode */
+  }
+  state.plan = resolvePlan(DEFAULT_PLAN, state.global);
+  renderGrid();
+  renderAdmin();
+}
+
+function renderAdmin() {
+  const bar = $("#adminBar");
+  if (!bar) return;
+  if (!isAdmin) {
+    bar.hidden = true;
+    return;
+  }
+  bar.hidden = false;
+  bar.replaceChildren();
+
+  const head = document.createElement("div");
+  head.className = "admin-head";
+  head.innerHTML = '<strong>Owner switch</strong> <span class="status">preview only, changes what this browser shows</span>';
+  bar.append(head);
+
+  const actions = document.createElement("div");
+  actions.className = "row";
+  actions.style.margin = "10px 0 0";
+  actions.append(
+    button(state.plan.proEnabled ? "Pro is on — lock everything again" : "Lock everything and turn Pro on", lockEverything),
+    button("Open everything (Pro off)", openEverything, "ghost"),
+    button("Reset preview", resetPreview, "ghost"),
+  );
+  bar.append(actions);
+
+  const chipsLabel = document.createElement("p");
+  chipsLabel.className = "status";
+  chipsLabel.style.margin = "14px 0 6px";
+  chipsLabel.textContent = state.plan.proEnabled
+    ? "Tick the tools that stay free. They unlock instantly for this preview; visitors see what config.json says."
+    : "Pro is off, so every tool is already open. Tick the ones to keep free once you lock the rest.";
+  bar.append(chipsLabel);
+
+  const chips = document.createElement("div");
+  chips.className = "admin-chips";
+  for (const id of FEATURE_IDS) {
+    const label = document.createElement("label");
+    label.className = state.plan.free.includes(id) ? "chip on" : "chip";
+    const box = document.createElement("input");
+    box.type = "checkbox";
+    box.checked = state.plan.free.includes(id);
+    box.addEventListener("change", () => {
+      const keeping = new Set(state.plan.free);
+      if (box.checked) keeping.add(id);
+      else keeping.delete(id);
+      state.plan = resolvePlan(state.plan, { free: FEATURE_IDS.filter((feature) => keeping.has(feature)) });
+      saveOverride();
+    });
+    label.append(box, document.createTextNode(FEATURES[id].title));
+    chips.append(label);
+  }
+  bar.append(chips);
+
+  const target = `{
+  "proEnabled": ${state.plan.proEnabled},
+  "free": ${JSON.stringify(state.plan.free)}
+}`;
+  const publish = document.createElement("div");
+  publish.className = "admin-publish";
+  const text = document.createElement("p");
+  text.className = "status";
+  text.innerHTML =
+    "To make this live for everyone, run the <b>Studio plan</b> workflow once with the same values, or ask me to flip it. " +
+    "The workflow rewrites <code>config.json</code> and the site deploys itself.";
+  const pre = document.createElement("pre");
+  pre.textContent = target;
+  const row = document.createElement("div");
+  row.className = "row";
+  const copied = document.createElement("span");
+  copied.className = "status";
+  const copy = button("Copy config.json", async () => {
+    try {
+      await navigator.clipboard.writeText(target);
+      setStatus(copied, "Copied", "ok");
+    } catch {
+      setStatus(copied, "Select the block and copy it by hand", "bad");
+    }
+  }, "ghost");
+  const link = document.createElement("a");
+  link.className = "ghost-link";
+  link.href = WORKFLOW_URL;
+  link.target = "_blank";
+  link.rel = "noopener";
+  link.textContent = "Open the one-click workflow";
+  const command = document.createElement("code");
+  command.textContent = `gh workflow run studio-plan.yml -f pro=${state.plan.proEnabled ? "on" : "off"} -f free="${state.plan.free.join(",")}"`;
+  row.append(copy, link, copied);
+  publish.append(text, pre, row, command);
+  bar.append(publish);
 }
 
 /* ------------------------------------------------------------------ tools */
@@ -1275,6 +1420,13 @@ TOOLS["reel-compress"] = (panel) => {
 
 /* -------------------------------------------------------------- bootstrap */
 
-renderGrid();
-const deepLink = new URLSearchParams(location.search).get("tool") || location.hash.replace("#", "");
-if (deepLink && FEATURES[deepLink]) openTool(deepLink);
+async function boot() {
+  state.global = await loadGlobalPlan();
+  state.plan = resolvePlan(DEFAULT_PLAN, state.global, planOverride());
+  renderGrid();
+  renderAdmin();
+  const deepLink = new URLSearchParams(location.search).get("tool") || location.hash.replace("#", "");
+  if (deepLink && FEATURES[deepLink]) openTool(deepLink);
+}
+
+boot();
