@@ -112,8 +112,8 @@ Google के मुताबिक, 2-स्टेप सत्यापन म
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [Google खाता वापस कैसे पाएँ: रिकवरी के कदम और 7 दिन की शर्त](/google-khata-vapas-kaise-paye/)
 - [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
-- [आधार में मोबाइल नंबर कैसे अपडेट करें: केंद्र, ऐप और जरूरी शर्तें](/aadhaar-mobile-number-kaise-update-kare/)
-- [DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क](/digilocker-mein-dastavez-kaise-rakhe/)
+- [खोया फोन ब्लॉक कैसे करें: CEIR फॉर्म, कागज और OTP की शर्त](/khoya-phone-ceir-se-block-kaise-kare/)
 <!-- interlink:end -->
 

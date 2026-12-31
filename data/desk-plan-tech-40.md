@@ -1,6 +1,6 @@
 # Tech desk: 40 articles
 
-Published so far: 4 (`digilocker-mein-dastavez-kaise-rakhe` plus the three listed
+Published so far: 7 (`digilocker-mein-dastavez-kaise-rakhe` plus the six listed
 under "Published" at the bottom). The rows below are the queue. Each row names the primary source that has to be read on the day of
 writing; if that source does not load, the row waits, it does not get written
 from a blog.
@@ -62,7 +62,28 @@ from a blog.
 | 2026-12-30 | 2 | `aadhaar-mobile-number-kaise-update-kare` | uidai.gov.in/en/enrolment-and-update, /updating-data-on-aadhaar, /aadhaar-app-faq |
 | 2026-12-30 | 4 | `aadhaar-me-naam-kaise-sudhare` | uidai.gov.in/en/enrolment-and-update, /updating-data-on-aadhaar, /aadhaar-app-faq |
 | 2026-12-30 | 5 | `aadhaar-biometric-lock-kaise-kare` | uidai.gov.in/en/aadhaar-online-services, /aadhaar-app-faq |
+| 2026-12-31 | 7 | `digilocker-mein-driving-licence-kaise-nikale` | digilocker.gov.in/web/about/faq (MoRTH / Digital DL & RC section) |
+| 2026-12-31 | 8 | `khoya-phone-ceir-se-block-kaise-kare` | ceir.gov.in/Request/CeirUserBlockRequestDirect.jsp, /CeirRequestStatus.jsp, /CeirUserUnblockRequestDirect.jsp, /Home/index.jsp |
+| 2026-12-31 | 15 | `google-khata-vapas-kaise-paye` | support.google.com/accounts/answer/7682439, /7299973, /7684753, /41078 |
 
 Row 3 was skipped on 2026-12-30: `myaadhaar.uidai.gov.in` and
 `myaadhaarbeta.uidai.gov.in` both timed out, so nothing could be read from the
 primary source. It stays at the top of the queue.
+
+Row 3 was tried again on 2026-12-31 and both hosts still timed out, so it stays
+at the top of the queue. Rows 6 and 9-14 were also skipped on 2026-12-31, each
+for a reason seen in this run, not assumed:
+
+| Row | Why it was skipped on 2026-12-31 |
+|---|---|
+| 3 | `myaadhaar.uidai.gov.in` and `myaadhaarbeta.uidai.gov.in` timed out (25s, no response) |
+| 6 | `web.umang.gov.in` serves a JavaScript shell; the HTML carries only a meta description, no service text |
+| 9 | no IMEI-check page reachable on ceir.gov.in; `/General/index.jsp` is an officials' login form; sancharsaathi.gov.in returns 403 |
+| 10 | cybercrime.gov.in returns a JavaScript shell with no readable text |
+| 11 | npci.org.in returns 403; no RBI citizen page with UPI-fraud steps found in this run |
+| 12, 13 | rbi.org.in financial education page carries Financial Literacy Week 2026 KYC material, not OTP or loan-app steps |
+| 14 | cert-in.org.in serves a frameset and the inner servlet timed out |
+
+Row 15 was taken next because its source loaded and carried usable text. Rows 9
+to 14 stay in the queue in order.
+

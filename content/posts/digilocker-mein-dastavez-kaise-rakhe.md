@@ -124,8 +124,8 @@ DigiLocker कोई निजी ऐप नहीं है। यह भार
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [DigiLocker में ड्राइविंग लाइसेंस कैसे निकाले: नेशनल रजिस्टर वाला रास्ता](/digilocker-mein-driving-licence-kaise-nikale/)
 - [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
 - [आधार में नाम कैसे सुधारें: दो बार की सीमा, कागज और गजट का रास्ता](/aadhaar-me-naam-kaise-sudhare/)
-- [आधार में मोबाइल नंबर कैसे अपडेट करें: केंद्र, ऐप और जरूरी शर्तें](/aadhaar-mobile-number-kaise-update-kare/)
 <!-- interlink:end -->
 
