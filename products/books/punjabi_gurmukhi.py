@@ -121,7 +121,82 @@ def chart_page(c, entries, heading: str, sub: str) -> None:
         c.drawCentredString(x + cell_w / 2, y - 0.78 * inch, entry[1])
 
 
-def build_interior(path: Path) -> int:
+SHAPES_PB = [
+    ("circle", "Circle", "ਗੋਲ"),
+    ("star", "Star", "ਤਾਰਾ"),
+    ("heart", "Heart", "ਦਿਲ"),
+    ("sun", "Sun", "ਸੂਰਜ"),
+    ("house", "House", "ਘਰ"),
+    ("tree", "Tree", "ਰੁੱਖ"),
+    ("fish", "Fish", "ਮੱਛੀ"),
+    ("flower", "Flower", "ਫੁੱਲ"),
+    ("cloud", "Cloud", "ਬੱਦਲ"),
+    ("balloon", "Balloon", "ਗੁਬਾਰਾ"),
+    ("star", "Star", "ਤਾਰਾ"),
+    ("circle", "Circle", "ਗੋਲ"),
+]
+
+
+def shape_page_pb(c, kind: str, name_en: str, name_pb: str, idx: int) -> None:
+    base.page_header(c, "SHAPES", f"Shape {idx}")
+    c.setFillColor(base.INK)
+    c.setFont("Head", 22)
+    c.drawString(base.LEFT, base.H - base.TOP - 0.75 * inch, name_en)
+    c.setFillColor(base.SOFT)
+    c.setFont("Gur", 16)
+    c.drawString(base.LEFT, base.H - base.TOP - 1.05 * inch, name_pb)
+    base.shape(c, kind, base.W / 2, base.H - base.TOP - 3.3 * inch, 1.25 * inch)
+    c.setFillColor(base.SOFT)
+    c.setFont("Body", 10)
+    c.drawString(base.LEFT, base.BOTTOM + 1.75 * inch, "Trace the word, then colour the shape")
+    y = base.BOTTOM + 1.2 * inch
+    for _ in range(2):
+        base.guides(c, base.LEFT, base.W - base.RIGHT, y)
+        c.setFont("Head", 30)
+        c.setFillColor(base.TRACE)
+        for i in range(3):
+            c.drawString(base.LEFT + i * 2.2 * inch, y + 0.02 * inch, name_en)
+        y -= 0.9 * inch
+
+
+def revision_page_pb(c, entries, idx: int, total: int) -> None:
+    base.page_header(c, "REVISION", f"Practice {idx} of {total}")
+    c.setFillColor(base.INK)
+    c.setFont("Head", 16)
+    c.drawString(base.LEFT, base.H - base.TOP - 0.7 * inch, "Read the letter, then write it in the empty rows")
+    c.setFillColor(base.SOFT)
+    c.setFont("Gur", 13)
+    c.drawString(base.LEFT, base.H - base.TOP - 1.0 * inch, "ਅੱਖਰ ਪੜ੍ਹੋ ਅਤੇ ਖਾਲੀ ਲਾਈਨਾਂ ਵਿੱਚ ਲਿਖੋ")
+    y = base.H - base.TOP - 1.9 * inch
+    for entry in entries:
+        c.setFillColor(base.INK)
+        c.setFont("Gur", 40)
+        c.drawString(base.LEFT, y, entry[0])
+        c.setFillColor(base.SOFT)
+        c.setFont("Body", 11)
+        c.drawString(base.LEFT + 0.95 * inch, y + 0.1 * inch, entry[1])
+        base.guides(c, base.LEFT + 1.5 * inch, base.W - base.RIGHT, y + 0.05 * inch)
+        y -= 1.05 * inch
+
+
+def words_page_pb(c, idx: int) -> None:
+    base.page_header(c, "MY OWN WORDS", f"Page {idx}")
+    c.setFillColor(base.INK)
+    c.setFont("Head", 18)
+    c.drawString(base.LEFT, base.H - base.TOP - 0.7 * inch, "Write words you have learned")
+    c.setFillColor(base.SOFT)
+    c.setFont("Gur", 13)
+    c.drawString(base.LEFT, base.H - base.TOP - 1.0 * inch, "ਜੋ ਸ਼ਬਦ ਸਿੱਖੇ ਹਨ, ਉਹ ਇੱਥੇ ਲਿਖੋ")
+    y = base.H - base.TOP - 1.9 * inch
+    for i in range(12):
+        base.guides(c, base.LEFT, base.W - base.RIGHT, y)
+        c.setFillColor(base.HexColor("#b9c0c7"))
+        c.setFont("Body", 9)
+        c.drawString(base.LEFT, y - 0.2 * inch, str(i + 1))
+        y -= 0.68 * inch
+
+
+def build_interior(path: Path, extended: bool = False) -> int:
     c = canvas.Canvas(str(path), pagesize=(base.W, base.H))
     c.setTitle("Punjabi Painti Tracing Practice")
     title_page(c)
@@ -137,6 +212,21 @@ def build_interior(path: Path) -> int:
                          header="PUNJABI PAINTI", caption="·  ਆਕ੍ਰਿਤੀ ਰੰਗੋ",
                          caption_font="Gur")
         c.showPage()
+
+    if extended:
+        for n in range(1, 21):
+            base.number_page(c, n, n)
+            c.showPage()
+        for i, (kind, en, pb) in enumerate(SHAPES_PB, start=1):
+            shape_page_pb(c, kind, en, pb, i)
+            c.showPage()
+        for i in range(10):
+            revision_page_pb(c, LETTERS[i * 4:(i + 1) * 4], i + 1, 10)
+            c.showPage()
+        for i in range(4):
+            words_page_pb(c, i + 1)
+            c.showPage()
+
     base.certificate_page(c)
     c.showPage()
     c.save()
@@ -146,8 +236,10 @@ def build_interior(path: Path) -> int:
 def main() -> None:
     register_fonts()
     OUT.mkdir(parents=True, exist_ok=True)
-    pages = build_interior(OUT / "punjabi-painti-interior.pdf")
-    print(f"interior: {pages - 1} pages -> {OUT / 'punjabi-painti-interior.pdf'}")
+    extended = "--extended" in sys.argv
+    name = "punjabi-painti-extended-interior.pdf" if extended else "punjabi-painti-interior.pdf"
+    pages = build_interior(OUT / name, extended=extended)
+    print(f"interior: {pages - 1} pages -> {OUT / name}")
 
 
 if __name__ == "__main__":
