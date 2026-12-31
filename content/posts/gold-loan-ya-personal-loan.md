@@ -131,6 +131,6 @@ faq:
 
 - [सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट](/sone-girvi-rakhne-se-pehle-kya-janche/)
 - [सॉवरेन गोल्ड बॉन्ड क्या है: खरीदने से पहले की जाँच](/sovereign-gold-bond-kya-hai/)
-- [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
+- [हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के](/hallmark-kin-gahnon-par-nahin-lagta/)
 <!-- interlink:end -->
 

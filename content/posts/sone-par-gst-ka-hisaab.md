@@ -124,6 +124,6 @@ GST की दर बदलती रहती है। इसलिए इस 
 
 - [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
 - [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
-- [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
+- [गहने का वजन: नग-पत्थर, तोला और बिल का हिसाब](/gahne-ka-wajan-ng-aur-tola-ka-hisaab/)
 <!-- interlink:end -->
 

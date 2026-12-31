@@ -157,7 +157,7 @@ faq:
 ## और पढ़ें
 
 - [18 कैरेट सोने के गहने: किसे और क्यों](/18-carat-sone-ke-gahne/)
+- [चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क](/chandi-ke-bartan-hallmark-925-999/)
 - [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
-- [शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में](/shadi-ke-budget-mein-sona/)
 <!-- interlink:end -->
 
