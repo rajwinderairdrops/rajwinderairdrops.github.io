@@ -122,8 +122,8 @@ sources:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क](/chandi-ke-bartan-hallmark-925-999/)
 - [सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव](/sone-chandi-bhav-update-2026-12-26/)
 - [शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में](/shadi-ke-budget-mein-sona/)
-- [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
 <!-- interlink:end -->
 

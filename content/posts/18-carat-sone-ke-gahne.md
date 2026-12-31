@@ -120,6 +120,6 @@ faq:
 
 - [सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं](/sone-par-hallmark-teen-nishan/)
 - [ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच](/gahne-online-kharidna/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
+- [चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क](/chandi-ke-bartan-hallmark-925-999/)
 <!-- interlink:end -->
 

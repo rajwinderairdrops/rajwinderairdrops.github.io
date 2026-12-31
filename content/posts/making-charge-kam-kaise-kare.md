@@ -136,6 +136,6 @@ faq:
 
 - [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
 - [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
-- [गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है](/gold-savings-scheme-ya-fd/)
+- [गहने का वजन: नग-पत्थर, तोला और बिल का हिसाब](/gahne-ka-wajan-ng-aur-tola-ka-hisaab/)
 <!-- interlink:end -->
 

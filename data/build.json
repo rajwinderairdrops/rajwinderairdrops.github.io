@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-31T05:59:32.734Z",
+  "builtAt": "2026-12-31T06:04:03.599Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 205,
+  "publishedPosts": 210,
   "pages": 7,
   "categories": [
     {
@@ -47,7 +47,7 @@
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 28
+      "count": 33
     },
     {
       "slug": "tech",
@@ -60,7 +60,7 @@
       "count": 8
     }
   ],
-  "tags": 227,
+  "tags": 228,
   "warnings": [],
   "posts": [
     {
@@ -144,6 +144,36 @@
       "hasSources": true
     },
     {
+      "slug": "gahne-ka-wajan-ng-aur-tola-ka-hisaab",
+      "title": "गहने का वजन: नग-पत्थर, तोला और बिल का हिसाब",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1357,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "chandi-ke-bartan-hallmark-925-999",
+      "title": "चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1350,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "jeweller-bis-registration-jaanch",
+      "title": "जौहरी का बीआईएस पंजीकरण: दुकान जाँचने का तरीका",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1573,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "driving-licence-kaise-banaye",
       "title": "ड्राइविंग लाइसेंस कैसे बनवाएं: लर्नर से स्थायी तक",
       "published": "2026-12-31",
@@ -154,11 +184,31 @@
       "hasSources": true
     },
     {
+      "slug": "safed-sona-aur-22k-18k-rang-ka-mishran",
+      "title": "सफेद सोना और 22K-18K: रंग के पीछे का मिश्रण",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1262,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "hallmark-kin-gahnon-par-nahin-lagta",
+      "title": "हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1563,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "18-carat-sone-ke-gahne",
       "title": "18 कैरेट सोने के गहने: किसे और क्यों",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1213,
+      "words": 1210,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -268,7 +318,7 @@
       "title": "गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1409,
+      "words": 1407,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -458,7 +508,7 @@
       "title": "ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1569,
+      "words": 1567,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -468,7 +518,7 @@
       "title": "गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 934,
+      "words": 933,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -538,7 +588,7 @@
       "title": "ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1341,
+      "words": 1339,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -578,7 +628,7 @@
       "title": "सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1124,
+      "words": 1125,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -598,7 +648,7 @@
       "title": "गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1422,
+      "words": 1421,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -638,7 +688,7 @@
       "title": "शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1322,
+      "words": 1320,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -788,7 +838,7 @@
       "title": "चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1359,
+      "words": 1355,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -868,7 +918,7 @@
       "title": "हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1262,
+      "words": 1261,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true

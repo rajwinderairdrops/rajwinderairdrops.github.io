@@ -135,6 +135,6 @@ faq:
 
 - [ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच](/gahne-online-kharidna/)
 - [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
-- [सोना बेचने के नियम: नकद में बेचने से पहले की जाँच](/sone-ko-nakad-bechna-niyam/)
+- [हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के](/hallmark-kin-gahnon-par-nahin-lagta/)
 <!-- interlink:end -->
 
