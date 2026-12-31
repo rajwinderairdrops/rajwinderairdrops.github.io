@@ -133,7 +133,7 @@ HUID छह अक्षरों और अंकों का कोड है
 ## और पढ़ें
 
 - [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
+- [सोने की शुद्धता जांचने वाली मशीन: BIS ने क्या साफ किया](/sona-shuddhata-janch-machine-bis-update-2026-12-31/)
 - [18 कैरेट सोने के गहने: किसे और क्यों](/18-carat-sone-ke-gahne/)
-- [हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के](/hallmark-kin-gahnon-par-nahin-lagta/)
 <!-- interlink:end -->
 

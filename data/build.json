@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-31T06:04:03.599Z",
+  "builtAt": "2026-12-31T07:28:41.060Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 210,
+  "publishedPosts": 212,
   "pages": 7,
   "categories": [
     {
@@ -42,12 +42,12 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 30
+      "count": 31
     },
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 33
+      "count": 34
     },
     {
       "slug": "tech",
@@ -88,7 +88,7 @@
       "title": "NCS रोजगार पंजीकरण: मुफ्त नौकरी की तैयारी",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1195,
+      "words": 1196,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -184,11 +184,31 @@
       "hasSources": true
     },
     {
+      "slug": "pm-vbry-rozgar-yojana-update-2026-12-31",
+      "title": "पीएम विकसित भारत रोजगार योजना: 2 जनवरी को करीब 3,900 करोड़",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1560,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "safed-sona-aur-22k-18k-rang-ka-mishran",
       "title": "सफेद सोना और 22K-18K: रंग के पीछे का मिश्रण",
       "published": "2026-12-31",
       "updated": "2026-12-31",
       "words": 1262,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sona-shuddhata-janch-machine-bis-update-2026-12-31",
+      "title": "सोने की शुद्धता जांचने वाली मशीन: BIS ने क्या साफ किया",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1597,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -388,7 +408,7 @@
       "title": "सोने-चांदी का भाव 30 दिसंबर: एक दिन में बड़ी गिरावट",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1583,
+      "words": 1580,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -398,7 +418,7 @@
       "title": "22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1626,
+      "words": 1623,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -758,7 +778,7 @@
       "title": "EPFO पासबुक कैसे देखें: UAN और बैलेंस की गलती",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1271,
+      "words": 1274,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
