@@ -20,7 +20,7 @@ OUT = ROOT / "products/out/kdp"
 FONT_DIR = ROOT / "products/fonts"
 
 W, H = 8.5 * inch, 11 * inch
-LEFT, RIGHT, TOP, BOTTOM = 0.75 * inch, 0.6 * inch, 0.6 * inch, 0.6 * inch
+LEFT, RIGHT, TOP, BOTTOM = 0.9 * inch, 0.75 * inch, 0.75 * inch, 0.75 * inch
 
 INK = HexColor("#1c2b3a")
 SOFT = HexColor("#7b8794")
@@ -174,41 +174,41 @@ def guides(c, x0: float, x1: float, y: float) -> None:
     c.line(x0, y - 0.26 * inch, x1, y - 0.26 * inch)
 
 
-def trace_row(c, x0: float, y: float, letter: str, count: int = 7, size: int = 42) -> None:
-    c.setFont("Deva", size)
+def trace_row(c, x0: float, y: float, letter: str, count: int = 7, size: int = 42,
+              font: str = "Deva") -> None:
+    c.setFont(font, size)
     c.setFillColor(TRACE)
     for i in range(count):
         c.drawString(x0 + i * 0.78 * inch, y + 0.02 * inch, letter)
 
 
-def letter_page(c, entry, idx: int, total: int, kind: str) -> None:
+def letter_page(c, entry, idx: int, total: int, kind: str, *, font: str = "Deva",
+                header: str = "HINDI VARNAMALA", caption: str = "·  आकृति रंगिए",
+                caption_font: str = "Deva") -> None:
     letter, translit, word, word_tr, meaning = entry
-
-    c.setFillColor(PAPER)
-    c.rect(0, 0, W, H, stroke=0, fill=1)
 
     c.setFillColor(INK)
     c.setFont("Head", 11)
-    c.drawString(LEFT, H - TOP - 0.1 * inch, "HINDI VARNAMALA")
+    c.drawString(LEFT, H - TOP - 0.1 * inch, header)
     c.setFillColor(SOFT)
     c.setFont("Body", 9.5)
     c.drawRightString(W - RIGHT, H - TOP - 0.1 * inch, f"{kind} {idx} of {total}")
 
     c.setFillColor(INK)
-    c.setFont("Deva", 132)
-    c.drawString(LEFT, H - TOP - 1.85 * inch, letter)
+    c.setFont(font, 112)
+    c.drawString(LEFT, H - TOP - 1.9 * inch, letter)
     c.setFillColor(SOFT)
     c.setFont("Body", 13)
-    c.drawString(LEFT + 0.06 * inch, H - TOP - 2.2 * inch, translit)
+    c.drawString(LEFT + 0.06 * inch, H - TOP - 2.25 * inch, translit)
 
-    card_x, card_w = W - RIGHT - 3.05 * inch, 3.05 * inch
+    card_x, card_w = W - RIGHT - 3.0 * inch, 3.0 * inch
     card_y, card_h = H - TOP - 2.15 * inch, 1.5 * inch
     c.setFillColor(HexColor("#ffffff"))
     c.setStrokeColor(HexColor("#e6e1d8"))
     c.setLineWidth(1)
     c.roundRect(card_x, card_y, card_w, card_h, 10, stroke=1, fill=1)
     c.setFillColor(INK)
-    c.setFont("Deva", 30)
+    c.setFont(font, 30)
     c.drawCentredString(card_x + card_w / 2, card_y + card_h - 0.62 * inch, word)
     c.setFillColor(ACCENT)
     c.setFont("Body", 12)
@@ -217,29 +217,27 @@ def letter_page(c, entry, idx: int, total: int, kind: str) -> None:
     c.setFont("Body", 10.5)
     c.drawCentredString(card_x + card_w / 2, card_y + card_h - 1.24 * inch, meaning)
 
-    top_row = H - TOP - 3.35 * inch
+    top_row = H - TOP - 3.45 * inch
     for r in range(5):
         y = top_row - r * 0.95 * inch
         guides(c, LEFT, W - RIGHT, y)
-        trace_row(c, LEFT, y, letter)
+        trace_row(c, LEFT, y, letter, font=font)
 
     c.setFillColor(SOFT)
     c.setFont("Body", 10)
     label = "Colour the shape"
-    c.drawString(LEFT, BOTTOM + 1.62 * inch, label)
-    c.setFont("Deva", 11)
+    c.drawString(LEFT, BOTTOM + 1.75 * inch, label)
+    c.setFont(caption_font, 11)
     c.drawString(LEFT + pdfmetrics.stringWidth(label, "Body", 10) + 0.18 * inch,
-                 BOTTOM + 1.62 * inch, "·  आकृति रंगिए")
-    shape(c, SHAPES[idx % len(SHAPES)], W / 2, BOTTOM + 0.82 * inch, 0.58 * inch)
+                 BOTTOM + 1.75 * inch, caption)
+    shape(c, SHAPES[idx % len(SHAPES)], W / 2, BOTTOM + 0.95 * inch, 0.55 * inch)
 
     c.setFont("Body", 8)
     c.setFillColor(HexColor("#a9b1b8"))
-    c.drawRightString(W - RIGHT, BOTTOM - 0.15 * inch, str(c.getPageNumber()))
+    c.drawRightString(W - RIGHT, BOTTOM - 0.02 * inch, str(c.getPageNumber()))
 
 
 def title_page(c) -> None:
-    c.setFillColor(HexColor("#fdfaf5"))
-    c.rect(0, 0, W, H, stroke=0, fill=1)
     c.setFillColor(ACCENT)
     c.setFont("Head", 11)
     c.drawCentredString(W / 2, H - 2.1 * inch, "MY FIRST HINDI WORKBOOK")
@@ -265,8 +263,6 @@ def title_page(c) -> None:
 
 
 def how_to_page(c) -> None:
-    c.setFillColor(PAPER)
-    c.rect(0, 0, W, H, stroke=0, fill=1)
     c.setFillColor(INK)
     c.setFont("Head", 20)
     c.drawString(LEFT, H - TOP - 0.5 * inch, "How to use this book")
@@ -308,8 +304,6 @@ def how_to_page(c) -> None:
 
 
 def chart_page(c, entries, heading: str, sub: str) -> None:
-    c.setFillColor(PAPER)
-    c.rect(0, 0, W, H, stroke=0, fill=1)
     c.setFillColor(INK)
     c.setFont("Head", 18)
     c.drawString(LEFT, H - TOP - 0.4 * inch, heading)
@@ -337,8 +331,6 @@ def chart_page(c, entries, heading: str, sub: str) -> None:
 
 
 def certificate_page(c) -> None:
-    c.setFillColor(HexColor("#fdfaf5"))
-    c.rect(0, 0, W, H, stroke=0, fill=1)
     c.setStrokeColor(ACCENT)
     c.setLineWidth(2)
     c.rect(0.8 * inch, 1.2 * inch, W - 1.6 * inch, H - 2.4 * inch)
@@ -364,7 +356,123 @@ def certificate_page(c) -> None:
     c.drawRightString(W - 0.9 * inch, 2.0 * inch, "Signed  ______________")
 
 
-def build_interior(path: Path) -> int:
+def page_header(c, left_text: str, right_text: str) -> None:
+    c.setFillColor(INK)
+    c.setFont("Head", 11)
+    c.drawString(LEFT, H - TOP - 0.1 * inch, left_text)
+    c.setFillColor(SOFT)
+    c.setFont("Body", 9.5)
+    c.drawRightString(W - RIGHT, H - TOP - 0.1 * inch, right_text)
+
+
+def number_page(c, n: int, idx: int) -> None:
+    page_header(c, "NUMBERS 1-20", f"Number {n}")
+    c.setFillColor(INK)
+    c.setFont("Head", 140)
+    c.drawString(LEFT, H - TOP - 2.1 * inch, str(n))
+    c.setFillColor(SOFT)
+    c.setFont("Body", 13)
+    c.drawString(LEFT + 0.05 * inch, H - TOP - 2.45 * inch, WORDS_EN[n - 1])
+
+    y = H - TOP - 3.5 * inch
+    for _ in range(4):
+        guides(c, LEFT, W - RIGHT, y)
+        c.setFont("Head", 42)
+        c.setFillColor(TRACE)
+        for i in range(7):
+            c.drawString(LEFT + i * 0.78 * inch, y + 0.02 * inch, str(n))
+        y -= 0.95 * inch
+
+    c.setFillColor(SOFT)
+    c.setFont("Body", 10)
+    c.drawString(LEFT, BOTTOM + 1.75 * inch, "Count and colour")
+    cx, cy = LEFT + 0.4 * inch, BOTTOM + 1.05 * inch
+    for i in range(n):
+        col, row = i % 10, i // 10
+        c.circle(cx + col * 0.62 * inch, cy - row * 0.62 * inch, 0.2 * inch)
+
+
+def shape_page(c, kind: str, name_en: str, name_hi: str, idx: int) -> None:
+    page_header(c, "SHAPES", f"Shape {idx}")
+    c.setFillColor(INK)
+    c.setFont("Head", 22)
+    c.drawString(LEFT, H - TOP - 0.75 * inch, name_en)
+    c.setFillColor(SOFT)
+    c.setFont("Deva", 16)
+    c.drawString(LEFT, H - TOP - 1.05 * inch, name_hi)
+    shape(c, kind, W / 2, H - TOP - 3.3 * inch, 1.25 * inch)
+    c.setFillColor(SOFT)
+    c.setFont("Body", 10)
+    c.drawString(LEFT, BOTTOM + 1.75 * inch, "Trace the word, then colour the shape")
+    y = BOTTOM + 1.2 * inch
+    for _ in range(2):
+        guides(c, LEFT, W - RIGHT, y)
+        c.setFont("Head", 30)
+        c.setFillColor(TRACE)
+        for i in range(3):
+            c.drawString(LEFT + i * 2.2 * inch, y + 0.02 * inch, name_en)
+        y -= 0.9 * inch
+    shape(c, kind, W / 2 + 2.4 * inch, BOTTOM + 2.4 * inch, 0.55 * inch)
+
+
+def revision_page(c, entries, idx: int, total: int) -> None:
+    page_header(c, "REVISION", f"Practice {idx} of {total}")
+    c.setFillColor(INK)
+    c.setFont("Head", 16)
+    c.drawString(LEFT, H - TOP - 0.7 * inch, "Read the letter, then write it in the empty rows")
+    c.setFillColor(SOFT)
+    c.setFont("Deva", 13)
+    c.drawString(LEFT, H - TOP - 1.0 * inch, "अक्षर पढ़िए और खाली पंक्तियों में लिखिए")
+    y = H - TOP - 1.9 * inch
+    for letter, translit, *_ in entries:
+        c.setFillColor(INK)
+        c.setFont("Deva", 40)
+        c.drawString(LEFT, y, letter)
+        c.setFillColor(SOFT)
+        c.setFont("Body", 11)
+        c.drawString(LEFT + 0.95 * inch, y + 0.1 * inch, translit)
+        guides(c, LEFT + 1.5 * inch, W - RIGHT, y + 0.05 * inch)
+        y -= 1.05 * inch
+
+
+def words_page(c, idx: int) -> None:
+    page_header(c, "MY OWN WORDS", f"Page {idx}")
+    c.setFillColor(INK)
+    c.setFont("Head", 18)
+    c.drawString(LEFT, H - TOP - 0.7 * inch, "Write words you have learned")
+    c.setFillColor(SOFT)
+    c.setFont("Deva", 13)
+    c.drawString(LEFT, H - TOP - 1.0 * inch, "जो शब्द सीखे हैं, उन्हें यहाँ लिखिए")
+    y = H - TOP - 1.9 * inch
+    for i in range(12):
+        guides(c, LEFT, W - RIGHT, y)
+        c.setFillColor(HexColor("#b9c0c7"))
+        c.setFont("Body", 9)
+        c.drawString(LEFT, y - 0.2 * inch, str(i + 1))
+        y -= 0.68 * inch
+
+
+WORDS_EN = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+            "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen",
+            "eighteen", "nineteen", "twenty"]
+
+SHAPE_SET = [
+    ("circle", "Circle", "वृत्त"),
+    ("star", "Star", "तारा"),
+    ("heart", "Heart", "दिल"),
+    ("sun", "Sun", "सूरज"),
+    ("house", "House", "घर"),
+    ("tree", "Tree", "पेड़"),
+    ("fish", "Fish", "मछली"),
+    ("flower", "Flower", "फूल"),
+    ("cloud", "Cloud", "बादल"),
+    ("balloon", "Balloon", "गुब्बारा"),
+    ("star", "Star", "तारा"),
+    ("circle", "Circle", "वृत्त"),
+]
+
+
+def build_interior(path: Path, extended: bool = False) -> int:
     c = canvas.Canvas(str(path), pagesize=(W, H))
     c.setTitle("Hindi Varnamala Tracing Practice")
     title_page(c)
@@ -387,6 +495,22 @@ def build_interior(path: Path) -> int:
     for i, entry in enumerate(JOINED, start=1):
         letter_page(c, entry, i, len(JOINED), "Joined letter")
         c.showPage()
+
+    if extended:
+        for n in range(1, 21):
+            number_page(c, n, n)
+            c.showPage()
+        for i, (kind, en, hi) in enumerate(SHAPE_SET, start=1):
+            shape_page(c, kind, en, hi, i)
+            c.showPage()
+        for i in range(10):
+            chunk = (VOWELS + CONSONANTS)[i * 5:(i + 1) * 5]
+            revision_page(c, chunk, i + 1, 10)
+            c.showPage()
+        for i in range(4):
+            words_page(c, i + 1)
+            c.showPage()
+
     certificate_page(c)
     c.showPage()
     c.save()
@@ -396,8 +520,12 @@ def build_interior(path: Path) -> int:
 def main() -> None:
     register_fonts()
     OUT.mkdir(parents=True, exist_ok=True)
-    pages = build_interior(OUT / "hindi-varnamala-interior.pdf")
-    print(f"interior: {pages} pages -> {OUT / 'hindi-varnamala-interior.pdf'}")
+    import sys
+
+    extended = "--extended" in sys.argv
+    name = "hindi-varnamala-extended-interior.pdf" if extended else "hindi-varnamala-interior.pdf"
+    pages = build_interior(OUT / name, extended=extended)
+    print(f"interior: {pages - 1} pages -> {OUT / name}")
 
 
 if __name__ == "__main__":

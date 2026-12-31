@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Interior for the Punjabi Gurmukhi tracing workbook, same layout as Hindi.
+
+Painti has 35 letters. ਙ and ਞ only appear with a bindi (ਂ) in ordinary
+words, so they are left for a later book; the six extra letters (navin) are
+included, which gives 39 tracing pages.
+"""
+from __future__ import annotations
+
+import sys
+from pathlib import Path
+
+from reportlab.lib.pagesizes import inch
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+from reportlab.pdfgen import canvas
+
+import hindi_varnamala as base
+
+ROOT = Path(__file__).resolve().parents[2]
+OUT = ROOT / "products/out/kdp"
+FONT_DIR = ROOT / "products/fonts"
+
+LETTERS = [
+    ("ੳ", "ūṛa", "ਉੱਲੂ", "ullū", "owl"),
+    ("ਅ", "aiṛa", "ਅਨਾਰ", "anār", "pomegranate"),
+    ("ੲ", "īṛi", "ਇਮਲੀ", "imlī", "tamarind"),
+    ("ਸ", "sassa", "ਸੇਬ", "seb", "apple"),
+    ("ਹ", "haha", "ਹਾਥੀ", "hāthī", "elephant"),
+    ("ਕ", "kakka", "ਕਮਲ", "kamal", "lotus"),
+    ("ਖ", "khakha", "ਖਰਗੋਸ਼", "khargosh", "rabbit"),
+    ("ਗ", "gagga", "ਗਮਲਾ", "gamlā", "flower pot"),
+    ("ਘ", "ghagga", "ਘਰ", "ghar", "house"),
+    ("ਚ", "chachcha", "ਚੰਨ", "chann", "moon"),
+    ("ਛ", "chhachha", "ਛੱਤਰੀ", "chhatrī", "umbrella"),
+    ("ਜ", "jajja", "ਜਹਾਜ਼", "jahāz", "ship"),
+    ("ਝ", "jhajja", "ਝੰਡਾ", "jhandā", "flag"),
+    ("ਟ", "tainka", "ਟਮਾਟਰ", "tamāṭar", "tomato"),
+    ("ਠ", "thatha", "ਠੇਲਾ", "ṭhelā", "handcart"),
+    ("ਡ", "dadda", "ਡੱਬਾ", "ḍabbā", "box"),
+    ("ਢ", "dhadha", "ਢੋਲ", "ḍhol", "drum"),
+    ("ਣ", "nana", "ਹਿਰਨ", "hiran", "deer"),
+    ("ਤ", "tatta", "ਤਾਰਾ", "tārā", "star"),
+    ("ਥ", "thatha", "ਥਾਲੀ", "thālī", "plate"),
+    ("ਦ", "dadda", "ਦਰਵਾਜ਼ਾ", "darvāzā", "door"),
+    ("ਧ", "dhadda", "ਧਨੁਸ਼", "dhanush", "bow"),
+    ("ਨ", "nanna", "ਨੱਕ", "nakk", "nose"),
+    ("ਪ", "pappa", "ਪੰਛੀ", "panchhī", "bird"),
+    ("ਫ", "phappha", "ਫੁੱਲ", "phull", "flower"),
+    ("ਬ", "babba", "ਬੱਕਰੀ", "bakrī", "goat"),
+    ("ਭ", "bhabba", "ਭਾਲੂ", "bhālū", "bear"),
+    ("ਮ", "mamma", "ਮੱਛੀ", "machhī", "fish"),
+    ("ਯ", "yayya", "ਯਾਤਰਾ", "yātrā", "journey"),
+    ("ਰ", "rara", "ਰੋਟੀ", "roṭī", "bread"),
+    ("ਲ", "lalla", "ਲੱਡੂ", "laḍḍū", "sweet"),
+    ("ਵ", "vavva", "ਵਣ", "van", "forest"),
+    ("ੜ", "ṛaṛa", "ਪਹਾੜ", "pahāṛ", "mountain"),
+    ("ਸ਼", "shasha", "ਸ਼ੇਰ", "sher", "lion"),
+    ("ਖ਼", "khakha pair", "ਖ਼ਰਬੂਜ਼ਾ", "kharbūzā", "melon"),
+    ("ਗ਼", "gagga pair", "ਗ਼ਲਤ", "ghalat", "wrong"),
+    ("ਜ਼", "jajja pair", "ਜ਼ੇਬਰਾ", "zebrā", "zebra"),
+    ("ਫ਼", "phappha pair", "ਫ਼ਲ", "phal", "fruit"),
+    ("ਲ਼", "lalla pair", "ਲ਼ਾਹੌਰ", "Lāhaur", "Lahore"),
+]
+
+
+def register_fonts() -> None:
+    base.register_fonts()
+    pdfmetrics.registerFont(TTFont("Gur", str(FONT_DIR / "NotoSansGurmukhi.ttf")))
+
+
+def title_page(c) -> None:
+    c.setFillColor(base.ACCENT)
+    c.setFont("Head", 11)
+    c.drawCentredString(base.W / 2, base.H - 2.1 * inch, "MY FIRST PUNJABI WORKBOOK")
+    c.setFillColor(base.INK)
+    c.setFont("Head", 34)
+    c.drawCentredString(base.W / 2, base.H - 3.1 * inch, "Punjabi Painti")
+    c.setFont("Head", 26)
+    c.drawCentredString(base.W / 2, base.H - 3.7 * inch, "Tracing Practice")
+    c.setFillColor(base.SOFT)
+    c.setFont("Gur", 22)
+    c.drawCentredString(base.W / 2, base.H - 4.5 * inch, "ਪੈਂਤੀ ਅੱਖਰ ਲਿਖਣਾ ਸਿੱਖੋ")
+    c.setFont("Body", 12)
+    c.drawCentredString(base.W / 2, base.H - 5.0 * inch,
+                        "39 letters  ·  big trace lines  ·  Punjabi words with English meanings")
+    for i, s in enumerate(["star", "sun", "flower"]):
+        base.shape(c, s, base.W / 2 + (i - 1) * 1.5 * inch, base.H - 6.2 * inch, 0.45 * inch)
+    c.setFillColor(base.INK)
+    c.setFont("Head", 12)
+    c.drawCentredString(base.W / 2, 2.3 * inch, "Ages 3 to 6")
+    c.setFont("Body", 10)
+    c.setFillColor(base.SOFT)
+    c.drawCentredString(base.W / 2, 1.9 * inch, "Name  ______________________________")
+
+
+def chart_page(c, entries, heading: str, sub: str) -> None:
+    c.setFillColor(base.INK)
+    c.setFont("Head", 18)
+    c.drawString(base.LEFT, base.H - base.TOP - 0.4 * inch, heading)
+    c.setFillColor(base.SOFT)
+    c.setFont("Gur", 14)
+    c.drawString(base.LEFT, base.H - base.TOP - 0.75 * inch, sub)
+    cols = 5
+    cell_w = (base.W - base.LEFT - base.RIGHT) / cols
+    cell_h = 1.0 * inch
+    y0 = base.H - base.TOP - 1.35 * inch
+    for i, entry in enumerate(entries):
+        r, col = divmod(i, cols)
+        x = base.LEFT + col * cell_w
+        y = y0 - r * cell_h
+        c.setFillColor(base.HexColor("#ffffff"))
+        c.setStrokeColor(base.HexColor("#e6e1d8"))
+        c.roundRect(x + 0.03 * inch, y - cell_h + 0.1 * inch,
+                    cell_w - 0.06 * inch, cell_h - 0.12 * inch, 6, stroke=1, fill=1)
+        c.setFillColor(base.INK)
+        c.setFont("Gur", 26)
+        c.drawCentredString(x + cell_w / 2, y - 0.52 * inch, entry[0])
+        c.setFillColor(base.SOFT)
+        c.setFont("Body", 8.5)
+        c.drawCentredString(x + cell_w / 2, y - 0.78 * inch, entry[1])
+
+
+def build_interior(path: Path) -> int:
+    c = canvas.Canvas(str(path), pagesize=(base.W, base.H))
+    c.setTitle("Punjabi Painti Tracing Practice")
+    title_page(c)
+    c.showPage()
+    base.how_to_page(c)
+    c.showPage()
+    chart_page(c, LETTERS[:20], "Painti  ·  Letters (1 of 2)", "ੳ ਤੋਂ ਨ ਤੱਕ")
+    c.showPage()
+    chart_page(c, LETTERS[20:], "Painti  ·  Letters (2 of 2)", "ਪ ਤੋਂ ਲ਼ ਤੱਕ")
+    c.showPage()
+    for i, entry in enumerate(LETTERS, start=1):
+        base.letter_page(c, entry, i, len(LETTERS), "Letter", font="Gur",
+                         header="PUNJABI PAINTI", caption="·  ਆਕ੍ਰਿਤੀ ਰੰਗੋ",
+                         caption_font="Gur")
+        c.showPage()
+    base.certificate_page(c)
+    c.showPage()
+    c.save()
+    return c.getPageNumber()
+
+
+def main() -> None:
+    register_fonts()
+    OUT.mkdir(parents=True, exist_ok=True)
+    pages = build_interior(OUT / "punjabi-painti-interior.pdf")
+    print(f"interior: {pages - 1} pages -> {OUT / 'punjabi-painti-interior.pdf'}")
+
+
+if __name__ == "__main__":
+    main()
