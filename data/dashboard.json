@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-31T06:04:08+00:00",
+  "generated": "2026-12-31T07:28:50+00:00",
   "site": {
     "name": "Hone & Season",
     "url": "https://honeandseason.pages.dev"
   },
   "content": {
-    "total": 210,
-    "published": 210,
+    "total": 212,
+    "published": 212,
     "scheduled": 0,
     "draft": 0,
-    "total_words": 268096,
-    "avg_words": 1277
+    "total_words": 271251,
+    "avg_words": 1279
   },
   "calendar": {
     "total": 40,
@@ -322,13 +322,13 @@
   },
   "humanizer": {
     "counts": {
-      "not_run": 209,
+      "not_run": 211,
       "completed_local": 1
     }
   },
   "build": {
-    "built_at": "2026-12-31T06:04:03.599Z",
-    "posts": 210,
+    "built_at": "2026-12-31T07:28:41.060Z",
+    "posts": 212,
     "tags": 228
   },
   "search_console": {
@@ -592,7 +592,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-25",
-      "words": 1271,
+      "words": 1274,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -904,7 +904,7 @@
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-30",
-      "words": 1583,
+      "words": 1580,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -1000,7 +1000,7 @@
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-29",
-      "words": 1626,
+      "words": 1623,
       "score": 98.8,
       "grade": "A",
       "issues": [],
@@ -3189,7 +3189,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-31",
-      "words": 1195,
+      "words": 1196,
       "score": null,
       "grade": "?",
       "issues": [],
@@ -3202,6 +3202,18 @@
       "category": "finance",
       "published": "2026-12-30",
       "words": 2105,
+      "score": null,
+      "grade": "?",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "pm-vbry-rozgar-yojana-update-2026-12-31",
+      "title": "\u092a\u0940\u090f\u092e \u0935\u093f\u0915\u0938\u093f\u0924 \u092d\u093e\u0930\u0924 \u0930\u094b\u091c\u0917\u093e\u0930 \u092f\u094b\u091c\u0928\u093e: 2 \u091c\u0928\u0935\u0930\u0940 \u0915\u094b \u0915\u0930\u0940\u092c 3,900 \u0915\u0930\u094b\u0921\u093c",
+      "status": "published",
+      "category": "yojana",
+      "published": "2026-12-31",
+      "words": 1560,
       "score": null,
       "grade": "?",
       "issues": [],
@@ -3226,6 +3238,18 @@
       "category": "sone-chandi",
       "published": "2026-12-31",
       "words": 1262,
+      "score": null,
+      "grade": "?",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "sona-shuddhata-janch-machine-bis-update-2026-12-31",
+      "title": "\u0938\u094b\u0928\u0947 \u0915\u0940 \u0936\u0941\u0926\u094d\u0927\u0924\u093e \u091c\u093e\u0902\u091a\u0928\u0947 \u0935\u093e\u0932\u0940 \u092e\u0936\u0940\u0928: BIS \u0928\u0947 \u0915\u094d\u092f\u093e \u0938\u093e\u092b \u0915\u093f\u092f\u093e",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2026-12-31",
+      "words": 1597,
       "score": null,
       "grade": "?",
       "issues": [],

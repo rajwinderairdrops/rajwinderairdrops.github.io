@@ -127,8 +127,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [पीएम विकसित भारत रोजगार योजना: 2 जनवरी को करीब 3,900 करोड़](/pm-vbry-rozgar-yojana-update-2026-12-31/)
 - [उद्यम पंजीकरण कैसे करें: मुफ्त, बिना एजेंट](/udyam-registration-kaise-kare/)
 - [आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा](/aadhaar-me-janmtithi-kaise-sudhare/)
-- [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
 <!-- interlink:end -->
 
