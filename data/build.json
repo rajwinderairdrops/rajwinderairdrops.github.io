@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-30T13:42:29.440Z",
+  "builtAt": "2026-12-31T00:43:13.311Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 196,
+  "publishedPosts": 199,
   "pages": 7,
   "categories": [
     {
@@ -52,7 +52,7 @@
     {
       "slug": "tech",
       "name": "टेक",
-      "count": 5
+      "count": 8
     },
     {
       "slug": "finance",
@@ -60,9 +60,39 @@
       "count": 8
     }
   ],
-  "tags": 217,
+  "tags": 218,
   "warnings": [],
   "posts": [
+    {
+      "slug": "digilocker-mein-driving-licence-kaise-nikale",
+      "title": "DigiLocker में ड्राइविंग लाइसेंस कैसे निकाले: नेशनल रजिस्टर वाला रास्ता",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1389,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "google-khata-vapas-kaise-paye",
+      "title": "Google खाता वापस कैसे पाएँ: रिकवरी के कदम और 7 दिन की शर्त",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1624,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "khoya-phone-ceir-se-block-kaise-kare",
+      "title": "खोया फोन ब्लॉक कैसे करें: CEIR फॉर्म, कागज और OTP की शर्त",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1635,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "18-carat-sone-ke-gahne",
       "title": "18 कैरेट सोने के गहने: किसे और क्यों",
@@ -268,7 +298,7 @@
       "title": "DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 966,
+      "words": 964,
       "category": "tech",
       "hasImage": true,
       "hasSources": true
@@ -288,7 +318,7 @@
       "title": "Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 888,
+      "words": 891,
       "category": "tech",
       "hasImage": true,
       "hasSources": true
