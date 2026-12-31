@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-31T03:36:26.134Z",
+  "builtAt": "2026-12-31T05:59:32.734Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 200,
+  "publishedPosts": 205,
   "pages": 7,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 25
+      "count": 30
     },
     {
       "slug": "sone-chandi",
@@ -60,7 +60,7 @@
       "count": 8
     }
   ],
-  "tags": 219,
+  "tags": 227,
   "warnings": [],
   "posts": [
     {
@@ -84,6 +84,36 @@
       "hasSources": true
     },
     {
+      "slug": "ncs-par-rojgar-registration-kaise-kare",
+      "title": "NCS रोजगार पंजीकरण: मुफ्त नौकरी की तैयारी",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1195,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "rc-me-pata-kaise-badle",
+      "title": "RC में पता कैसे बदलें: Form 33 और RTO के कागज",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1153,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "udid-divyang-card-kaise-banaye",
+      "title": "UDID कार्ड कैसे बनवाएं: आवेदन से स्पीड पोस्ट तक",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1648,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "stainless-steel-pan-rust",
       "title": "Why Is My Stainless Steel Pan Rusting? Spots and Pits Explained",
       "published": "2026-12-31",
@@ -94,12 +124,32 @@
       "hasSources": true
     },
     {
+      "slug": "udyam-registration-kaise-kare",
+      "title": "उद्यम पंजीकरण कैसे करें: मुफ्त, बिना एजेंट",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1191,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "khoya-phone-ceir-se-block-kaise-kare",
       "title": "खोया फोन ब्लॉक कैसे करें: CEIR फॉर्म, कागज और OTP की शर्त",
       "published": "2026-12-31",
       "updated": "2026-12-31",
       "words": 1635,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "driving-licence-kaise-banaye",
+      "title": "ड्राइविंग लाइसेंस कैसे बनवाएं: लर्नर से स्थायी तक",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1285,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
