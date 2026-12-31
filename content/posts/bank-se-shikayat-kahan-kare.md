@@ -123,7 +123,7 @@ RBI के पन्ने पर साफ लिखा है कि कोई
 ## और पढ़ें
 
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
-- [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
-- [NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है](/neft-rtgs-imps-upi-mein-fark/)
+- [क्रेडिट कार्ड का ब्याज कैसे जुड़ता है: तारीख, APR और ग्रेस पीरियड](/credit-card-ka-byaj-kaise-judta-hai/)
+- [मुफ्त क्रेडिट रिपोर्ट कहाँ से लें: साल में एक बार का अधिकार](/muft-credit-report-kahan-se-le/)
 <!-- interlink:end -->
 

@@ -148,6 +148,6 @@ HDFC का पन्ना FD से पैसा निकालने के 
 
 - [RD और FD में फर्क: मासिक किस्त या एकमुश्त, शर्तें किसकी कड़ी हैं](/rd-aur-fd-mein-fark/)
 - [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
-- [बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम](/bank-se-shikayat-kahan-kare/)
+- [क्रेडिट कार्ड का ब्याज कैसे जुड़ता है: तारीख, APR और ग्रेस पीरियड](/credit-card-ka-byaj-kaise-judta-hai/)
 <!-- interlink:end -->
 

@@ -1,8 +1,9 @@
 # Finance desk: 40 articles
 
-Published so far: 7 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
+Published so far: 10 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
 `fd-samay-se-pehle-todne-par-kya-katta-hai`, `rd-aur-fd-mein-fark`, `neft-rtgs-imps-upi-mein-fark`,
-`upi-ki-seema-aur-shulk`, `credit-score-kaise-sudharta-hai`). Rows 8-40 are the queue.
+`upi-ki-seema-aur-shulk`, `credit-score-kaise-sudharta-hai`, `muft-credit-report-kahan-se-le`,
+`credit-card-bill-na-bharne-par-kya-hota-hai`, `credit-card-ka-byaj-kaise-judta-hai`). Rows 11-40 are the queue.
 Rates, fees and slabs move, so no row may quote a number unless an official page
 printed that number on the day of writing.
 
@@ -14,9 +15,9 @@ printed that number on the day of writing.
 | 5 | NEFT, RTGS, IMPS और UPI में फर्क | rbi.org.in, npci.org.in | published 2026-12-30 as `neft-rtgs-imps-upi-mein-fark` |
 | 6 | UPI की सीमा और शुल्क | npci.org.in | published 2026-12-30 as `upi-ki-seema-aur-shulk` |
 | 7 | क्रेडिट स्कोर कैसे सुधरता है | rbi.org.in, cibil.com | published 2026-12-30 as `credit-score-kaise-sudharta-hai` (cibil.com Cloudflare-blocked, RBI directions only) |
-| 8 | मुफ्त क्रेडिट रिपोर्ट कहाँ से लें | rbi.org.in, cibil.com | queued |
-| 9 | क्रेडिट कार्ड बिल न भरने पर क्या होता है | rbi.org.in (credit card directions) | queued |
-| 10 | क्रेडिट कार्ड का ब्याज कैसे जुड़ता है | rbi.org.in, बैंक के पेज | queued |
+| 8 | मुफ्त क्रेडिट रिपोर्ट कहाँ से लें | rbi.org.in, cibil.com | published 2026-12-31 as `muft-credit-report-kahan-se-le` (cibil.com 403, RBI directions only) |
+| 9 | क्रेडिट कार्ड बिल न भरने पर क्या होता है | rbi.org.in (credit card directions) | published 2026-12-31 as `credit-card-bill-na-bharne-par-kya-hota-hai` |
+| 10 | क्रेडिट कार्ड का ब्याज कैसे जुड़ता है | rbi.org.in, बैंक के पेज | published 2026-12-31 as `credit-card-ka-byaj-kaise-judta-hai` (bank pages 403/404, RBI directions only) |
 | 11 | पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता | rbi.org.in | queued |
 | 12 | होम लोन पहले चुकाएँ या निवेश करें | rbi.org.in, sebi.gov.in | queued |
 | 13 | EMI का गणित: ब्याज कहाँ जाता है | rbi.org.in | queued |
