@@ -34,6 +34,14 @@ PRODUCTS = [
         "layout": "grid",
     },
     {
+        "slug": "new-year-pack",
+        "title": "New Year 2027 Greeting Pack",
+        "subtitle": "A5 card + social post",
+        "price": "49",
+        "cards": ["new-year-card", "new-year-post"],
+        "layout": "row",
+    },
+    {
         "slug": "resume-pack",
         "title": "Resume and Cover Letter",
         "subtitle": "2 CV layouts + 1 letter",

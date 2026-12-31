@@ -1,0 +1,55 @@
+<!doctype html><html lang="hi" data-size="a5"><head><meta charset="utf-8">
+<link rel="stylesheet" href="base.css">
+<style>
+  body { background: #0f1d2a; }
+  .card { width: 148mm; height: 210mm; position: relative; overflow: hidden;
+          background: radial-gradient(circle at 78% 12%, #1d3b52 0%, #12283a 45%, #0f1d2a 100%);
+          color: #f6efe3; padding: 18mm 16mm; }
+  .frame { position: absolute; inset: 7mm; border: 0.5mm solid rgba(230,190,120,.45); }
+  .frame::after { content: ""; position: absolute; inset: 1.6mm; border: 0.2mm solid rgba(230,190,120,.28); }
+  .star { position: absolute; color: rgba(230,190,120,.75); font-size: 9pt; }
+  .s1 { top: 13mm; right: 16mm; }
+  .s2 { top: 26mm; right: 28mm; font-size: 6pt; }
+  .s3 { bottom: 30mm; left: 14mm; font-size: 7pt; }
+  .kicker { font-family: 'Poppins', sans-serif; font-size: 7.4pt; letter-spacing: .34em;
+            text-transform: uppercase; color: #e6be78; }
+  .year { font-family: 'Playfair', serif; font-size: 62pt; line-height: 1; margin-top: 10mm; color: #f6efe3; }
+  .rule { width: 22mm; height: 0.4mm; background: #e6be78; margin: 7mm 0; }
+  .hi { font-family: 'Deva', serif; font-size: 24pt; line-height: 1.5; }
+  .en { font-family: 'Playfair', serif; font-style: italic; font-size: 14pt; color: #dfd5c3; margin-top: 3mm; }
+  .wish { font-family: 'Deva', serif; font-size: 9.4pt; color: #c3cfd6; line-height: 1.9; margin-top: 7mm; max-width: 100mm; }
+  .from { position: absolute; left: 16mm; right: 16mm; bottom: 16mm; border-top: 0.3mm solid rgba(246,239,227,.22);
+          padding-top: 5mm; font-size: 8.4pt; color: #b9c6cd; }
+  .from b { color: #e6be78; font-weight: 600; }
+  .firework { position: absolute; left: 50%; bottom: 40mm; transform: translateX(-50%); }
+  .line { display: inline-block; min-width: 62mm; border-bottom: 0.3mm solid rgba(246,239,227,.35); }
+</style></head><body>
+<div class="card">
+  <div class="frame"></div>
+  <div class="star s1">✦</div><div class="star s2">✦</div><div class="star s3">✦</div>
+  <div class="kicker">New Year Greeting Card</div>
+  <div class="year">2027</div>
+  <div class="rule"></div>
+  <div class="hi">नया साल मुबारक</div>
+  <div class="en">Happy New Year</div>
+  <div class="wish deva">नया साल आपके घर में खुशियाँ, सेहत और बरकत लेकर आए। आपका हर दिन मुस्कुराता रहे।</div>
+  <svg class="firework" viewBox="0 0 100 100" width="46mm" height="46mm" aria-hidden="true">
+    <g stroke="#e6be78" stroke-width="0.7" opacity="0.5" stroke-linecap="round">
+      <line x1="50" y1="50" x2="50" y2="10"/><line x1="50" y1="50" x2="50" y2="90"/>
+      <line x1="50" y1="50" x2="10" y2="50"/><line x1="50" y1="50" x2="90" y2="50"/>
+      <line x1="50" y1="50" x2="22" y2="22"/><line x1="50" y1="50" x2="78" y2="22"/>
+      <line x1="50" y1="50" x2="22" y2="78"/><line x1="50" y1="50" x2="78" y2="78"/>
+      <line x1="50" y1="50" x2="33" y2="14"/><line x1="50" y1="50" x2="67" y2="14"/>
+      <line x1="50" y1="50" x2="86" y2="33"/><line x1="50" y1="50" x2="86" y2="67"/>
+    </g>
+    <g fill="#e6be78" opacity="0.75">
+      <circle cx="50" cy="10" r="1.6"/><circle cx="90" cy="50" r="1.6"/>
+      <circle cx="50" cy="90" r="1.6"/><circle cx="10" cy="50" r="1.6"/>
+      <circle cx="22" cy="22" r="1.4"/><circle cx="78" cy="22" r="1.4"/>
+      <circle cx="22" cy="78" r="1.4"/><circle cx="78" cy="78" r="1.4"/>
+    </g>
+    <circle cx="50" cy="50" r="3.4" fill="none" stroke="#e6be78" stroke-width="0.7" opacity="0.85"/>
+  </svg>
+  <div class="from deva">तरफ़ से <b><span class="line"></span></b></div>
+</div>
+</body></html>
