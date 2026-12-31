@@ -4,6 +4,53 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2026-12-31 — gold and silver desk, five articles (`/sone-chandi/`)
+
+**Published:** 5 articles
+**PR:** #61, squash-merged as `c09dc49`, CI `verify` green on the pull-request runs (52913039320, 52913045000) and on the push run (52913152121), Pages "Deploy to GitHub Pages" completed success (52913152328)
+**Live check:** all five URLs return HTTP 200 with `build-id` `3dc0c50d7922`, the same value as the homepage; each carries its own canonical, an H1, four JSON-LD blocks, and all five appear in `/sitemap.xml`.
+
+| Slug | Words | Gate score | Primary sources |
+|---|---|---|---|
+| `jeweller-bis-registration-jaanch` | 1511 | 100.0 | bis.gov.in (mandatory FAQ, hallmarking brief PDF), ibjarates.com |
+| `hallmark-kin-gahnon-par-nahin-lagta` | 1493 | 100.0 | bis.gov.in (mandatory FAQ, brief PDF), ibjarates.com |
+| `gahne-ka-wajan-ng-aur-tola-ka-hisaab` | 1282 | 100.0 | bis.gov.in (brief PDF, mandatory FAQ), ibjarates.com |
+| `safed-sona-aur-22k-18k-rang-ka-mishran` | 1182 | 100.0 | bis.gov.in (brief PDF, mandatory FAQ), ibjarates.com |
+| `chandi-ke-bartan-hallmark-925-999` | 1275 | 100.0 | bis.gov.in (brief PDF, consumer protection), ibjarates.com |
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 210 published posts, threshold 75, all five new posts 100.0.
+Tests: `node site/build.mjs` built 210 posts, 228 tags, 7 pages; `python3 tests/test_site.py` 34,780 checks, 0 failures; `check_links.py --internal` 552 internal links, 0 broken; `dashboard_data.py` seo_avg 93.6, gate True; `monetization/test/run.js` 36 passed; `build-extension-zips.py --check` all five zips current; `tests/media-studio/run.js` 26 checks passed.
+Interlink: the first `interlink.py` run rewrote 18 blocks, 12 of them in existing posts, which is why those 12 files appear in the diff with a one-line change each. After the rebase the same command reported 0 rewrites, meaning the blocks still held.
+
+## What the five pieces rest on
+
+Everything factual comes from three BIS pages read today, plus the rate reference.
+
+- **Brief on Hallmarking (PDF).** Seven gold caratages with fineness (9K/375, 14K/585, 18K/750, 20K/833, 22K/916, 23K/958, 24K/995); the exemption list (under 2 g, kundan/polki/jadau, bullion and coins, gold thread, unfinished articles, export and exhibition goods); one-time free lifetime jeweller registration through NSWS; what a registered counter must display; invoice requirements (description, net precious-metal weight, purity and fineness, hallmarking charges, the line that the buyer may get the article assayed at any BIS-recognised centre); the ₹40 lakh annual-turnover exemption and the artisan exemption; hallmarking once, at the first point of sale; silver standard IS 2112:2025 with eight grades (800, 835, 900, 925, 958, 970, 990, 999) and the October 2026 amendment; voluntary HUID-based silver hallmarking from 1 September 2025 with the rule that any silver article submitted must bear HUID; marking charges (gold ₹75 per article, silver ₹35, minimum ₹150 per consignment); the note that 24-carat plating of low-caratage articles has been common; integrated weighing-balance capture with manual weight entry disabled, and photographs plus automatic weight capture on the BIS Care app from 8 June 2026.
+- **Mandatory hallmarking FAQ.** Who must register, the ₹40 lakh and artisan exemptions, the exemption list again, and the rule that a jeweller without registration cannot sell hallmarked gold.
+- **Consumer protection page.** Assay at any BIS-recognised centre for a fee with an identification mark on the report, the compensation formula (shortfall value plus twice the testing fee), and HUID verification in the BIS Care app.
+- **ibjarates.com.** Cited as the rate reference only. The articles print no rate. The one claim taken from the page is its own line that published rates exclude 3% GST and making charges.
+
+No date, instalment number, rupee amount, deadline or count was invented. Where a number appears — 11.66 g to a tola, 31.1 g to a troy ounce, 750 of 1000 — it is arithmetic from the fineness table, not a market figure.
+
+## Skipped topics and why
+
+| Topic from the pool | Reason |
+|---|---|
+| Gold rate today, silver per kg, hallmark HUID check, buyback, making charges, gold vs ETF, SGB, gold loan vs personal loan, silver investment, old gold exchange, home purity test, jewellery insurance, wedding budget, digital gold, coin vs jewellery, 18 carat, GST on gold, why rates rise and fall, silver coin buying, savings scheme vs FD, patta making charges, brand vs local, melting loss, broken jewellery, city rates | Every one of these already has a published article on the desk. Writing them again would cannibalise an existing page, which the repo rules forbid. The five published pieces were chosen as the nearest unwritten intents in the same class. |
+| Cash purchase limit and PAN, customs duty on gold | `incometaxindia.gov.in` returned Access Denied and `cbic.gov.in` did not respond from this environment. Without the primary page the piece would rest on secondary claims. |
+| Gold monetisation scheme | The scheme page could not be reached today. Deferred rather than written from memory. |
+| Government schemes overview | `india.gov.in` was in maintenance and the topic needs several departmental pages at once. Deferred. |
+
+## Pipeline notes for the next run
+
+- The `ghu_...` token in the task text is rejected by GitHub: `git push` returns "Invalid username or token. Password authentication is not supported". `GH_PAT` pushed the branch, watched checks and drove the merge; the platform `GITHUB_TOKEN` also authenticates but `GH_PAT` carries the repo admin permission that made `gh api` work.
+- `npm ci` must run before `node site/build.mjs` here, and it replaces the tracked `node_modules` symlink with a real directory. That shows up as `D node_modules`; `git update-index --skip-worktree node_modules` hides it while the real directory is needed, and `rm -rf node_modules && git checkout -- node_modules` restores the committed state at the end.
+- `pipeline/make_images.py` rewrites all 205 existing images, not just the new ones. Copy the new posts' featured, 640 and og files out, `git checkout -- public/images`, then copy them back. Fifteen files, nothing else.
+- `create_pr` opened the pull request as a draft, and the async merge API refuses a draft: mark it ready first.
+- The first merge attempt failed with "Pull Request has merge conflicts" because PR #60 landed on main while this branch was open. The fix is a rebase, taking main's `data/build.json` during the conflict, then re-running build, gate, tests and `dashboard_data.py` so the regenerated files match the rebased tree.
+- `git rebase --continue` fails with `code --wait: not found`; run it as `GIT_EDITOR=true git rebase --continue`.
+
 ## 2026-12-30 — yojana and sone-chandi desk, one article each (`/yojana/`, `/sone-chandi/`)
 
 **Published:** 2 articles, one per desk
