@@ -121,7 +121,7 @@ sources:
 ## और पढ़ें
 
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
-- [क्रेडिट स्कोर कैसे सुधरता है: रिपोर्ट, सुधार और समय-सीमा](/credit-score-kaise-sudharta-hai/)
-- [RD और FD में फर्क: मासिक किस्त या एकमुश्त, शर्तें किसकी कड़ी हैं](/rd-aur-fd-mein-fark/)
+- [क्रेडिट कार्ड का ब्याज कैसे जुड़ता है: तारीख, APR और ग्रेस पीरियड](/credit-card-ka-byaj-kaise-judta-hai/)
+- [क्रेडिट कार्ड बिल न भरने पर क्या होता है: तीन दिन, ब्याज और रिपोर्ट](/credit-card-bill-na-bharne-par-kya-hota-hai/)
 <!-- interlink:end -->
 

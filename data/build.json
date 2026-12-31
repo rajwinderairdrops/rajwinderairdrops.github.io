@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-31T13:39:52.933Z",
+  "builtAt": "2026-12-31T13:41:08.064Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 212,
+  "publishedPosts": 215,
   "pages": 7,
   "categories": [
     {
@@ -57,10 +57,10 @@
     {
       "slug": "finance",
       "name": "पैसा",
-      "count": 8
+      "count": 11
     }
   ],
-  "tags": 228,
+  "tags": 229,
   "warnings": [],
   "posts": [
     {
@@ -134,6 +134,26 @@
       "hasSources": true
     },
     {
+      "slug": "credit-card-ka-byaj-kaise-judta-hai",
+      "title": "क्रेडिट कार्ड का ब्याज कैसे जुड़ता है: तारीख, APR और ग्रेस पीरियड",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1949,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "credit-card-bill-na-bharne-par-kya-hota-hai",
+      "title": "क्रेडिट कार्ड बिल न भरने पर क्या होता है: तीन दिन, ब्याज और रिपोर्ट",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 2056,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "khoya-phone-ceir-se-block-kaise-kare",
       "title": "खोया फोन ब्लॉक कैसे करें: CEIR फॉर्म, कागज और OTP की शर्त",
       "published": "2026-12-31",
@@ -190,6 +210,16 @@
       "updated": "2026-12-31",
       "words": 1560,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "muft-credit-report-kahan-se-le",
+      "title": "मुफ्त क्रेडिट रिपोर्ट कहाँ से लें: साल में एक बार का अधिकार",
+      "published": "2026-12-31",
+      "updated": "2026-12-31",
+      "words": 1698,
+      "category": "finance",
       "hasImage": true,
       "hasSources": true
     },
@@ -328,7 +358,7 @@
       "title": "क्रेडिट स्कोर कैसे सुधरता है: रिपोर्ट, सुधार और समय-सीमा",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1975,
+      "words": 1976,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -588,7 +618,7 @@
       "title": "बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1443,
+      "words": 1447,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -598,7 +628,7 @@
       "title": "बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 838,
+      "words": 835,
       "category": "finance",
       "hasImage": true,
       "hasSources": true

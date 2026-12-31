@@ -170,8 +170,8 @@ RBI के (Commercial Banks – Credit Information Reporting) Directions, 2025 
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [मुफ्त क्रेडिट रिपोर्ट कहाँ से लें: साल में एक बार का अधिकार](/muft-credit-report-kahan-se-le/)
+- [क्रेडिट कार्ड बिल न भरने पर क्या होता है: तीन दिन, ब्याज और रिपोर्ट](/credit-card-bill-na-bharne-par-kya-hota-hai/)
 - [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
-- [NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है](/neft-rtgs-imps-upi-mein-fark/)
-- [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
 <!-- interlink:end -->
 
