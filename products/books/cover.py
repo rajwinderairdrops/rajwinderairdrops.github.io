@@ -97,6 +97,39 @@ BOOKS = {
         ],
         "back_script": "घर पर, क्लास में, और विदेश में रहने वाले बच्चों के लिए।",
     },
+    "hindi-100-words": {
+        "file": "my-first-100-hindi-words-cover.pdf",
+        "pages": 105,
+        "script_font": "Deva",
+        "series": "MY FIRST HINDI WORKBOOK",
+        "title": ["My First 100", "Hindi Words"],
+        "title_script": "मेरे पहले १०० शब्द",
+        "subtitle": "Read, say and trace, one word a page",
+        "tiles": [("माँ", "maa"), ("घर", "ghar"), ("आम", "aam")],
+        "bullets": ["100 everyday words, one page each",
+                    "Sound in English letters under every word",
+                    "Four trace rows and a free row to write",
+                    "Devanagari, meaning and tracing in one book"],
+        "badge": ("100", "WORDS"),
+        "back_head": "One hundred words a child really uses",
+        "back_lines": [
+            "Every page teaches one word: the Devanagari spelling, the sound",
+            "written in English letters, and the meaning. Then four dotted rows",
+            "to trace the word, and one empty row to write it alone.",
+            "",
+            "What is inside:",
+            "  - 100 words in nine groups: family, body, food, animals, nature,",
+            "    home, school, numbers and colours, doing words",
+            "  - The sound written under every word, for parents who read slowly",
+            "  - Four trace rows and one free row on every page",
+            "  - A short guide to the vowel sounds at the front",
+            "  - 8.5 x 11 inch pages that sit flat and leave room for a pencil",
+            "",
+            "Made for ages 3 to 6, for home practice and for families abroad who",
+            "want their children to read and write Hindi before school.",
+        ],
+        "back_script": "घर पर, क्लास में, और विदेश में रहने वाले बच्चों के लिए।",
+    },
     "punjabi-extended": {
         "file": "punjabi-painti-extended-cover.pdf",
         "pages": 90,
@@ -224,7 +257,10 @@ def front(c, x0: float, book: dict, cover_h: float) -> None:
         c.setStrokeColor(HexColor("#e6dccb"))
         c.setLineWidth(1.5)
         c.roundRect(tx - 0.66 * inch, TRIM_H - 6.0 * inch, 1.32 * inch, 1.5 * inch, 12, stroke=1, fill=1)
-        c.setFont(script, 62)
+        size = 62
+        while size > 26 and pdfmetrics.stringWidth(letter, script, size) > 1.12 * inch:
+            size -= 2
+        c.setFont(script, size)
         c.setFillColor(INK)
         c.drawCentredString(tx, TRIM_H - 5.72 * inch, letter)
         c.setFont("Body", 11)
@@ -238,17 +274,17 @@ def front(c, x0: float, book: dict, cover_h: float) -> None:
         c.drawCentredString(cx, TRIM_H - top * inch - i * 0.28 * inch, line)
 
     c.setFillColor(ACCENT)
-    c.circle(cx, 1.85 * inch, 0.7 * inch, stroke=0, fill=1)
+    c.circle(cx, 1.72 * inch, 0.7 * inch, stroke=0, fill=1)
     c.setFont("Head", 15)
     c.setFillColor(HexColor("#ffffff"))
-    c.drawCentredString(cx, 2.0 * inch, book["badge"][0])
+    c.drawCentredString(cx, 1.88 * inch, book["badge"][0])
     c.setFont("Body", 8.5)
-    c.drawCentredString(cx, 1.8 * inch, book["badge"][1])
-    c.drawCentredString(cx, 1.64 * inch, "AGES 3-6")
+    c.drawCentredString(cx, 1.68 * inch, book["badge"][1])
+    c.drawCentredString(cx, 1.52 * inch, "AGES 3-6")
 
     c.setFont("Body", 10)
     c.setFillColor(SOFT)
-    c.drawCentredString(cx, 0.8 * inch, "Rajwinder")
+    c.drawCentredString(cx, 0.62 * inch, "Rajwinder")
 
     for dx, dy in [(-2.9, 4.2), (-2.4, 6.4), (2.9, 4.4), (2.5, 6.6)]:
         star(c, cx + dx * inch, dy * inch + 0.4 * inch, 0.18 * inch, HexColor("#dcc9ae"))
