@@ -4,6 +4,53 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2026-12-31 — two desks, one article each (`/yojana/`, `/sone-chandi/`)
+
+**Published:** 2 articles, one per desk. Both topics were confirmed on an official page opened today; neither desk was skipped.
+**PR:** #63, squash-merged as `6557ff4`, both `verify` runs green on the pull request (52923739811, 52923754358) and on the push run (52923866098); Pages "Deploy to GitHub Pages" completed success (52923866134).
+**Live check:** both URLs return HTTP 200 with `build-id` `5cefe1f5c9b3`, the same value as the homepage.
+
+| Slug | Desk | Words | Gate score | Official sources opened today |
+|---|---|---|---|---|
+| `pm-vbry-rozgar-yojana-update-2026-12-31` | yojana | 1501 | 100.0 | pib.gov.in release 2357564 (31 Dec 2026), ncs.gov.in |
+| `sona-shuddhata-janch-machine-bis-update-2026-12-31` | sone-chandi | 1497 | 100.0 | bis.gov.in press note 22 Dec 2026 (PDF), ibjarates.com, IBJA holiday list 2027 (PDF), bis.gov.in hallmarking regulations index |
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 212 published posts, threshold 75, both new posts 100.0.
+Tests: `node site/build.mjs` built 212 posts, 228 tags, 7 pages; `python3 tests/test_site.py` 34,984 checks, 0 failures; `check_links.py --internal` 0 broken; `dashboard_data.py` seo_avg 93.6, gate True.
+Interlink: `pipeline/interlink.py` rewrote 7 blocks, 5 of them in existing posts; those one-line edits shipped in the same commit.
+
+### What each piece rests on
+
+- **yojana.** PIB release 2357564 (31 December 2026, PIB Bengaluru): the Prime Minister will disburse around ₹3,900 crore under PM-VBRY on 2 January 2027 to nearly 16.6 lakh first-time employees and over one lakh employers, alongside the 21st Rozgar Mela (71,000+ appointment letters, around 250 locations including 46 Rozgar Mela venues). Scheme facts from the same release: outlay ₹99,446 crore, implemented by the Ministry of Labour and Employment through EPFO, aimed at over 3.5 crore jobs in two years. The regional detail used for the arithmetic caution is the release's own: in the Bengaluru (Electronic City) region, October and November 2026 disbursements totalled over ₹31.45 crore, of which ₹2.22 crore went to employees and ₹29.23 crore to employers. `ncs.gov.in` is cited only for the job-fair and events section it displays.
+- **sone-chandi.** BIS press note dated New Delhi, 22 December 2026 (page published 28 December): the GoldSense Karatometer rumour is answered with CRS registration R-71052124 held by M/s Aivot AI Private Limited, Mumbai, valid 16.11.2026 to 15.11.2031, for an Automatic Data Processing Machine conforming to IS 13252 (Part 1):2010, brand GOLDSENSE, model GoldSense v1.0. The note states the registration is not a purity-testing approval, that BIS has not tested the device's accuracy, and that it is not a recognised method under the BIS Hallmarking Scheme. The rate table is the IBJA board read this morning: 999 gold ₹1,23,791, 995 ₹1,23,295, 916 ₹1,13,393, 750 ₹92,843, 585 ₹72,418, silver ₹1,47,008 per kg, platinum ₹50,883, PM column blank. The week comparison uses the same page's 24 December AM row. Under-2.5% keyword density, 5 H2 and 5 FAQ on both.
+
+No date, instalment, rupee amount, deadline or count is stated that the official page did not state today. Where a number appears it is either quoted from the page or arithmetic shown as arithmetic (for example, why dividing ₹3,900 crore by 16.6 lakh is the wrong sum, because employers are paid from the same pot).
+
+### Skipped topics and why
+
+| Topic | Desk | Reason |
+|---|---|---|
+| MeitY consultation paper on online safety and the grievance appellate mechanism (PIB, 31 Dec) | yojana | Three releases were read in full today, but the subject is platform regulation, not a scheme a reader can claim. It belongs to the tech desk, and publishing it under yojana would misfile it. |
+| Health Ministry direction reiterating the ban on online sale of NDPS-listed drugs (PIB, 31 Dec) | yojana | A genuine rule reminder, but there is no yojana-side entitlement or deadline in it; the reader action is a complaint route the desk has not verified on a ministry page today. Deferred. |
+| North Western Railway timetable effective 1 January 2027 (PIB, 31 Dec) | yojana | A real change, but it is a travel notice, not a scheme update, and the desk has no travel category. |
+| A further gold-and-silver rate article | sone-chandi | The desk had already published five pieces earlier today. A seventh, rate-only post would repeat the same intent; today's board is inside the karatometer piece as context instead. |
+| Customs duty and GST on gold | sone-chandi | `cbic.gov.in` still fails TLS from this environment and timeouts on a second attempt, so a duty piece would have run without its primary notification. |
+| Gold monetisation scheme | sone-chandi | The BIS scheme page timed out today. Deferred rather than written from memory. |
+
+### Reached and not reached
+
+- Reached: `pib.gov.in` (release list plus individual releases), `ibjarates.com`, `bis.gov.in` (site, WordPress page index, press-note PDF), `ncs.gov.in`, `india.gov.in`.
+- Not reached: `epfindia.gov.in` / `epfo.gov.in` (CloudFront 403 for this address, in curl and in a real browser), `labour.gov.in` (the host answered with another ministry's sitemap, so it was not trusted for citations), `cbic.gov.in` (TLS failure), `pmkisan.gov.in` (TLS failure), `pmindia.gov.in` news index (timeout). Had the EPFO page been reachable, the yojana piece would have carried the member-level status route; as it stands the piece says plainly that the release gives no individual-level status and sends the reader to their employer's record and to the 2 January release.
+
+### Pipeline notes for the next run
+
+- The `ghu_...` token in the task text was not used: `GH_PAT` pushed the branch, drove `gh pr checks`, and the async merge API accepted the squash with `sha` pinned to the head commit.
+- `npm ci` had to run before the first build; it replaces the tracked `node_modules` symlink with a real directory. Restore before committing with `rm -rf node_modules && git checkout -- node_modules`.
+- `pipeline/make_images.py` rewrote 212 images. Kept only the six belonging to the new posts (featured, 640, og each), then `git checkout -- public/images` and copied those six back.
+- `create_pr` opened the pull request as ready, not draft; the async merge accepted it without a second status change.
+
+---
+
 ## 2026-12-31 — gold and silver desk, five articles (`/sone-chandi/`)
 
 **Published:** 5 articles
