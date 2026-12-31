@@ -130,6 +130,6 @@ For the everyday care routine that prevents this, see [how to clean stainless st
 
 - [Why Stainless Steel Pans Turn Rainbow Coloured (and How to Remove It)](/why-stainless-steel-pans-turn-rainbow/)
 - [How to Clean Stainless Steel Pans (Without Scratching Them)](/how-to-clean-stainless-steel-pans/)
-- [Why Does Stainless Steel Warp, and Can It Be Fixed?](/why-does-stainless-steel-warp/)
+- [Why Is My Stainless Steel Pan Rusting? Spots and Pits Explained](/stainless-steel-pan-rust/)
 <!-- interlink:end -->
 

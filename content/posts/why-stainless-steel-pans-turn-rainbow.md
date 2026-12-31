@@ -115,7 +115,7 @@ For everyday cleaning that keeps the surface in shape, see [how to clean stainle
 ## Keep reading
 
 - [How to Clean a Burnt Stainless Steel Pan Without Scratching It](/how-to-clean-a-burnt-stainless-steel-pan/)
+- [Why Is My Stainless Steel Pan Rusting? Spots and Pits Explained](/stainless-steel-pan-rust/)
 - [How to Clean Stainless Steel Pans (Without Scratching Them)](/how-to-clean-stainless-steel-pans/)
-- [Why Does Stainless Steel Warp, and Can It Be Fixed?](/why-does-stainless-steel-warp/)
 <!-- interlink:end -->
 

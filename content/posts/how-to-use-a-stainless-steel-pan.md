@@ -163,6 +163,6 @@ Buy one 28cm skillet, learn the water test, and the pan will outlast three coate
 
 - [Why Food Sticks to Stainless Steel Pans: The Test](/why-food-sticks-to-stainless-steel/)
 - [How to Clean a Burnt Stainless Steel Pan Without Scratching It](/how-to-clean-a-burnt-stainless-steel-pan/)
-- [3-Ply vs 5-Ply Stainless: Does More Ply Actually Cook Better?](/three-ply-vs-five-ply/)
+- [Why Is My Stainless Steel Pan Rusting? Spots and Pits Explained](/stainless-steel-pan-rust/)
 <!-- interlink:end -->
 
