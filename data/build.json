@@ -1,13 +1,13 @@
 {
-  "builtAt": "2027-01-01T00:43:54.054Z",
+  "builtAt": "2027-01-01T03:35:41.473Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 218,
+  "publishedPosts": 219,
   "pages": 7,
   "categories": [
     {
       "slug": "knives",
       "name": "Knives & Sharpening",
-      "count": 28
+      "count": 29
     },
     {
       "slug": "carbon-steel",
@@ -60,7 +60,7 @@
       "count": 11
     }
   ],
-  "tags": 232,
+  "tags": 233,
   "warnings": [],
   "posts": [
     {
@@ -70,6 +70,16 @@
       "updated": "2027-01-01",
       "words": 1483,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "how-to-flatten-a-whetstone",
+      "title": "How to Flatten a Whetstone (and How Often to Do It)",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1387,
+      "category": "knives",
       "hasImage": true,
       "hasSources": true
     },
@@ -1508,7 +1518,7 @@
       "title": "Honing vs Sharpening: Which One Does Your Knife Need?",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1220,
+      "words": 1219,
       "category": "knives",
       "hasImage": true,
       "hasSources": true
@@ -1798,7 +1808,7 @@
       "title": "How to Sharpen a Knife on a Whetstone, Step by Step",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 1531,
+      "words": 1530,
       "category": "knives",
       "hasImage": true,
       "hasSources": true
