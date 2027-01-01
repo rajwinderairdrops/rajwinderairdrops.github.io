@@ -273,3 +273,23 @@ node site/build.mjs && python3 pipeline/check_links.py --internal && python3 tes
 * Another desk merging mid-run is normal. When the async merge answers "merge conflicts",
   reset onto `origin/main`, re-copy only your own posts and images, re-run interlink + build +
   gate + tests, and force-push the same branch so the PR updates in place.
+
+## Checkpoint 2027-01-01 (second run: one dated update per desk)
+
+* `rbi.org.in` press-release *pages* do render as plain text over curl even though the site is an
+  Angular shell elsewhere. `https://www.rbi.org.in/press-releases/<slug>` gave the full SGB
+  redemption release including the rupee figure in words. Try the page URL before deciding RBI is
+  unusable; the FAQ pages (`Scripts/FAQDisplay.aspx`) are still blocked by the F5 "Request Rejected"
+  filter.
+* PIB Hindi releases have their own PRID from the English one (`2357812` vs `2357751` for the same
+  UIDAI order). `PressReleasePage.aspx?PRID=<hindi id>` renders the Hindi text.
+* IBJA's daily page prints **two** values per metal — AM and PM. The PM column is the closing price,
+  and the SGB redemption formula uses closing prices only. Averaging the AM column gives a different
+  (wrong) number: for 29-31 Dec 2026 it is 1,24,301 instead of 1,23,541 per 10 g.
+* `interlink.py --check` strips the interlink block before counting links, so a post whose only
+  internal links sit inside the block reads as an orphan. Three `tech` Aadhaar posts are in that
+  state on `main` and CI does not run `--check`, so it does not block a merge; report it, do not
+  bundle a fix into an unrelated PR.
+* Both PRs of this run merged with the async API, but a `create_pr` PR arrives as a **draft** and
+  `merge-async` answers `Pull request is in draft`. Run `gh pr ready <n>` first.
+
