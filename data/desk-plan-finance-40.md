@@ -1,9 +1,11 @@
 # Finance desk: 40 articles
 
-Published so far: 10 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
+Published so far: 13 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
 `fd-samay-se-pehle-todne-par-kya-katta-hai`, `rd-aur-fd-mein-fark`, `neft-rtgs-imps-upi-mein-fark`,
 `upi-ki-seema-aur-shulk`, `credit-score-kaise-sudharta-hai`, `muft-credit-report-kahan-se-le`,
-`credit-card-bill-na-bharne-par-kya-hota-hai`, `credit-card-ka-byaj-kaise-judta-hai`). Rows 11-40 are the queue.
+`credit-card-bill-na-bharne-par-kya-hota-hai`, `credit-card-ka-byaj-kaise-judta-hai`,
+`personal-loan-ya-credit-card-kaun-sasta`, `home-loan-pehle-chukaye-ya-nivesh-kare`,
+`emi-ka-ganit-byaj-kahan-jata-hai`). Rows 14-40 are the queue.
 Rates, fees and slabs move, so no row may quote a number unless an official page
 printed that number on the day of writing.
 
@@ -18,9 +20,9 @@ printed that number on the day of writing.
 | 8 | मुफ्त क्रेडिट रिपोर्ट कहाँ से लें | rbi.org.in, cibil.com | published 2026-12-31 as `muft-credit-report-kahan-se-le` (cibil.com 403, RBI directions only) |
 | 9 | क्रेडिट कार्ड बिल न भरने पर क्या होता है | rbi.org.in (credit card directions) | published 2026-12-31 as `credit-card-bill-na-bharne-par-kya-hota-hai` |
 | 10 | क्रेडिट कार्ड का ब्याज कैसे जुड़ता है | rbi.org.in, बैंक के पेज | published 2026-12-31 as `credit-card-ka-byaj-kaise-judta-hai` (bank pages 403/404, RBI directions only) |
-| 11 | पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता | rbi.org.in | queued |
-| 12 | होम लोन पहले चुकाएँ या निवेश करें | rbi.org.in, sebi.gov.in | queued |
-| 13 | EMI का गणित: ब्याज कहाँ जाता है | rbi.org.in | queued |
+| 11 | पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता | rbi.org.in | published 2027-01-01 as `personal-loan-ya-credit-card-kaun-sasta` (card directions + advances directions + penal charges + foreclosure circular) |
+| 12 | होम लोन पहले चुकाएँ या निवेश करें | rbi.org.in, sebi.gov.in | published 2027-01-01 as `home-loan-pehle-chukaye-ya-nivesh-kare` (foreclosure + EMI reset circular + SEBI MF FAQs PDF) |
+| 13 | EMI का गणित: ब्याज कहाँ जाता है | rbi.org.in | published 2027-01-01 as `emi-ka-ganit-byaj-kahan-jata-hai` (advances directions + reset circular + fair practices charging of interest) |
 | 14 | लोन ट्रांसफर करने से पहले की जाँच | rbi.org.in | queued |
 | 15 | टर्म बीमा और एंडोमेंट में फर्क | irdai.gov.in | queued |
 | 16 | हेल्थ इंश्योरेंस का क्लेम कैसे करें | irdai.gov.in, policyholder.gov.in | queued |
