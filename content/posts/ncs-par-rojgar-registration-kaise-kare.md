@@ -129,6 +129,6 @@ faq:
 
 - [पीएम विकसित भारत रोजगार योजना: 2 जनवरी को करीब 3,900 करोड़](/pm-vbry-rozgar-yojana-update-2026-12-31/)
 - [उद्यम पंजीकरण कैसे करें: मुफ्त, बिना एजेंट](/udyam-registration-kaise-kare/)
-- [आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा](/aadhaar-me-janmtithi-kaise-sudhare/)
+- [आधार में ईमेल अपडेट: 75 रुपये की छूट 31 दिसंबर 2027 तक](/aadhaar-email-fee-waiver-update-2027-01-01/)
 <!-- interlink:end -->
 

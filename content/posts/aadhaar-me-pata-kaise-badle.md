@@ -144,6 +144,6 @@ OTP सिर्फ उसी नंबर पर जाता है जो आ
 
 - [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
 - [आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा](/aadhaar-me-janmtithi-kaise-sudhare/)
-- [वोटर आईडी में पता बदलना: Form 8 का पूरा तरीका](/voter-id-me-pata-kaise-badle/)
+- [आधार में ईमेल अपडेट: 75 रुपये की छूट 31 दिसंबर 2027 तक](/aadhaar-email-fee-waiver-update-2027-01-01/)
 <!-- interlink:end -->
 

@@ -130,8 +130,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [सॉवरेन गोल्ड बॉन्ड रिडेम्पशन: 12,354 रुपये प्रति ग्राम](/sgb-series-4-redemption-price-update-2027-01-01/)
 - [डिजिटल गोल्ड के जोखिम: खरीदने से पहले का हिसाब](/digital-gold-kharidne-ke-khatre/)
 - [गोल्ड ETF या सोना: किसे किस काम के लिए रखें](/gold-etf-ya-sona/)
-- [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
 <!-- interlink:end -->
 
