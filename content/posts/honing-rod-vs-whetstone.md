@@ -190,6 +190,6 @@ That is the honest dividing line between the two tools, and it is why most kitch
 
 - [Whetstone vs Honing Rod vs Pull-Through: What Each Does](/whetstone-vs-honing-rod-vs-pull-through/)
 - [How to Sharpen a Knife on a Whetstone, Step by Step](/how-to-sharpen-a-knife-on-a-whetstone/)
-- [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
+- [How to Flatten a Whetstone (and How Often to Do It)](/how-to-flatten-a-whetstone/)
 <!-- interlink:end -->
 

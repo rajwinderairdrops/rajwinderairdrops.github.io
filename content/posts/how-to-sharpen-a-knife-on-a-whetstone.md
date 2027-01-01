@@ -188,6 +188,6 @@ For the wider context — angles, grits and how often to do this — the [comple
 
 - [Knife Sharpening: The Complete Guide](/knife-sharpening-complete-guide/)
 - [Honing vs Sharpening: Which One Does Your Knife Need?](/honing-rod-vs-whetstone/)
-- [How to Use a Honing Rod (And When It Will Not Help)](/how-to-use-a-honing-rod/)
+- [How to Flatten a Whetstone (and How Often to Do It)](/how-to-flatten-a-whetstone/)
 <!-- interlink:end -->
 
