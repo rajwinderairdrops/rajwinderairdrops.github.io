@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-01T06:02:24.974Z",
+  "builtAt": "2027-01-01T07:28:10.354Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 229,
+  "publishedPosts": 231,
   "pages": 7,
   "categories": [
     {
@@ -42,12 +42,12 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 36
+      "count": 37
     },
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 39
+      "count": 40
     },
     {
       "slug": "tech",
@@ -89,6 +89,16 @@
       "published": "2027-01-01",
       "updated": "2027-01-01",
       "words": 1589,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "aadhaar-email-fee-waiver-update-2027-01-01",
+      "title": "आधार में ईमेल अपडेट: 75 रुपये की छूट 31 दिसंबर 2027 तक",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1477,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -194,6 +204,16 @@
       "hasSources": true
     },
     {
+      "slug": "sgb-series-4-redemption-price-update-2027-01-01",
+      "title": "सॉवरेन गोल्ड बॉन्ड रिडेम्पशन: 12,354 रुपये प्रति ग्राम",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1456,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "sona-chandi-anupat-hisaab",
       "title": "सोने और चांदी का अनुपात: एक ग्राम सोने में कितनी चांदी",
       "published": "2027-01-01",
@@ -228,7 +248,7 @@
       "title": "NCS रोजगार पंजीकरण: मुफ्त नौकरी की तैयारी",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1196,
+      "words": 1199,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -268,7 +288,7 @@
       "title": "उद्यम पंजीकरण कैसे करें: मुफ्त, बिना एजेंट",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1191,
+      "words": 1193,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -348,7 +368,7 @@
       "title": "पीएम विकसित भारत रोजगार योजना: 2 जनवरी को करीब 3,900 करोड़",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1560,
+      "words": 1562,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -678,7 +698,7 @@
       "title": "आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1510,
+      "words": 1512,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -1078,7 +1098,7 @@
       "title": "सॉवरेन गोल्ड बॉन्ड क्या है: खरीदने से पहले की जाँच",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1313,
+      "words": 1311,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true

@@ -126,6 +126,6 @@ faq:
 
 - [आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा](/aadhaar-me-janmtithi-kaise-sudhare/)
 - [NCS रोजगार पंजीकरण: मुफ्त नौकरी की तैयारी](/ncs-par-rojgar-registration-kaise-kare/)
-- [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
+- [आधार में ईमेल अपडेट: 75 रुपये की छूट 31 दिसंबर 2027 तक](/aadhaar-email-fee-waiver-update-2027-01-01/)
 <!-- interlink:end -->
 
