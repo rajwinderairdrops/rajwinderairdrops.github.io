@@ -252,3 +252,24 @@ node tests/media-studio/run.js             # 26
 python3 scripts/build-extension-zips.py --check
 node site/build.mjs && python3 pipeline/check_links.py --internal && python3 tests/test_site.py
 ```
+
+## Checkpoint 2027-01-01 (sone-chandi desk saturated, five new angles)
+
+* The desk now has 39 articles. The obvious pool topics were all taken before this run, so a
+  new gold/silver article has to answer a *different* question, not restate the counter story.
+  What shipped: silver coins, solder and plating inside a hallmarked piece, jadau stone weight,
+  selling silver, and the gold-silver ratio as arithmetic.
+* `bis.gov.in` page bodies are not in the HTML any more. The WordPress REST API is:
+  `https://www.bis.gov.in/wp-json/wp/v2/pages?slug=<slug>` returns `content.rendered`.
+  The FAQ page is a `[faq cat_id="3"]` shortcode, so its text is not in the API either —
+  use the hallmarking brief PDF instead (`/wp-content/uploads/2020/12/brief-on-Hallmarking.pdf`).
+* `rbi.org.in` is an Angular app now: curl gets a shell with no article text, and its search
+  needs JavaScript. Do not write an RBI-dependent piece without the circular text in hand.
+* `india.gov.in` answers 200 but says "currently under technical maintenance"; `nsiindia.gov.in`
+  does not answer at all. Both are unusable as citations on those days.
+* `node_modules` is a symlink to `/workspace/project/node_modules`, which does not exist in the
+  sandbox. `npm ci` before every `node site/build.mjs`, then `rm -rf node_modules &&
+  git checkout -- node_modules` before committing.
+* Another desk merging mid-run is normal. When the async merge answers "merge conflicts",
+  reset onto `origin/main`, re-copy only your own posts and images, re-run interlink + build +
+  gate + tests, and force-push the same branch so the PR updates in place.

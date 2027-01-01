@@ -4,6 +4,70 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2027-01-01 — gold and silver desk, five articles (`/sone-chandi/`)
+
+**Published:** 5 articles. Every topic was checked against the 34 posts already on the desk first; the pool's obvious candidates were taken, so the five below are the questions the desk had not answered.
+**PR:** #70, squash-merged as `4cd0eab`. CI `verify` green on both pull-request runs (53098011367, 53098014984) and on the push run (53098096335); Pages "Deploy to GitHub Pages" completed success (53098096293).
+**Live check:** all five URLs return HTTP 200 with `build-id` `15355a4b7600`, the same value as the homepage, one `<h1>` each, and all five appear in `/sitemap.xml` and on `/category/sone-chandi/`.
+
+| Slug | Words | Gate score | The question it answers |
+|---|---|---|---|
+| `chandi-ke-sikke-kharidna` | 1584 | 100.0 | What a silver coin's price is made of, and what the seal must show |
+| `gahne-me-solder-kalai-polish` | 1450 | 100.0 | Why a hallmarked piece assays lower than its own stamp |
+| `jadau-gahne-me-patthar-ka-vajan` | 1274 | 100.0 | Gross weight, stone weight, net metal weight |
+| `chandi-bechna-niyam` | 1597 | 100.0 | Selling silver: fine content, kalai, deduction names |
+| `sona-chandi-anupat-hisaab` | 1617 | 100.0 | The gold-silver ratio as arithmetic anyone can reproduce |
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 229 published posts, threshold 75, all five new posts 100.0.
+Tests: `node site/build.mjs` built 229 posts, 238 tags, 7 pages; `python3 tests/test_site.py` 37,423 checks, 0 failures; `check_links.py --internal` 0 broken; `dashboard_data.py` seo_avg 94.2, gate True.
+Interlink: `pipeline/interlink.py` rewrote 26 blocks. Those diffs were checked line by line and every one sits inside an `interlink` block, so they ship in the same commit; the new pages would otherwise be orphans and `--check` would fail.
+
+### What each piece rests on
+
+- **Rates.** No article states a current rate. The IBJA page was read today and is used for its structure only: it quotes gold per 10 g at 999/995/916/750/585, silver 999 per 1 kg, and states on the page that the rates are "without 3% GST and Making Charges". Every article sends the reader there for the number.
+- **Purity and marks.** The BIS "Brief on Hallmarking Scheme" PDF (3 pages, revised 2026) is the backbone: hallmarks are "the accurate determination and official recording of the proportionate content of precious metal"; Indian jewellery carries "numerous soldered joints of lower caratage" and "24 carat plating of articles of low caratage is also common"; silver moved to HUID-based hallmarks under IS 2112:2025 from 01 September 2025 on a voluntary basis, and any silver article submitted for hallmarking must bear the HUID mark; sale invoices must carry separate article description, net precious-metal weight, purity/caratage and fineness, and hallmarking charges, for retail and B2B alike.
+- **Assay route and compensation.** The BIS consumer-protection page: a consumer may get an article assayed at any BIS-recognised AHC on payment, and the AHC must issue a report identifying the article; where a hallmarked article assays below its stamped purity the buyer is entitled to twice the purity-shortfall amount plus the testing fee. `consumerhelpline.gov.in` is cited for the complaint route.
+
+### The arithmetic, stated as arithmetic
+
+- Silver coin: metal value = (per-kg rate ÷ 1000) × weight; the rest of the bill is premium and making charge.
+- Soldered joint: average fineness = (w₁f₁ + w₂f₂) ÷ (w₁+w₂). The worked example is 10 g at 916 plus 0.4 g at 750, which lands near 909 — the reason the shop's "it is not 916" and the buyer's "the stamp says 916" can both be true.
+- Jadau: net metal = gross − stones, and 1 carat = 0.2 g.
+- Silver selling: fine silver = weight × fineness ÷ 1000, then priced per gram.
+- Ratio: `ratio = 100 × (rate per 10 g gold) ÷ (rate per 1 kg silver)`, derived from the two unit conversions and nothing else.
+
+No date, instalment number, rupee amount, deadline or count is stated as current fact. Where the number matters (hallmarking fee, deduction percentage, AHC fee) the article says it is shop or centre specific and sends the reader to confirm.
+
+### Skipped topics and why
+
+| Topic from the pool | Reason |
+|---|---|
+| Gold rate today explained, silver rate per kg, city rates | Already answered by `sone-ka-bhav-kaise-tay-hota-hai`, `chandi-ka-bhav-per-kg-kaise-tay-hota-hai`, `shehar-me-sone-ka-bhav` and the dated bhav updates. A sixth rate piece would be cannibalisation. |
+| Hallmark HUID check | `hallmark-huid-kaise-janche` already covers the six-character code and the BIS CARE route. |
+| Gold buyback rules, old gold exchange | `sone-ko-nakad-bechna-niyam` and `purane-sone-ke-badle-naya-gahna` cover the counter transaction; the silver version was the gap, so that is what shipped. |
+| Making charges negotiation, GST on gold, bill contents | `making-charge-kam-kaise-kare` and `sone-par-gst-ka-hisaab` (which already has a "बिल में क्या छपा होना चाहिए" section) hold these intents. |
+| Gold vs ETF, sovereign gold bond, digital gold, savings scheme vs FD, silver investment options, gold loan vs personal loan | All five already exist as full articles. |
+| Gold purity test at home, purity machine | `ghar-par-sone-ki-shuddhata-kaise-janche` and `sona-shuddhata-janch-machine-bis-update-2026-12-31` cover the home methods and the GoldSense claim. |
+| Jewellery insurance, wedding budget, coin vs jewellery, 18 carat, brand vs local, online buying, repair, weight units | All already published on the desk. |
+| Bank locker rules, gold-loan auction on default | RBI's site is now an Angular app: `www.rbi.org.in` serves a shell with no article text over curl, and its search page needs JavaScript. Without the circular text in hand, both pieces would have run on memory. Deferred rather than guessed. |
+| Customs duty on gold brought from abroad | `cbic.gov.in` still fails TLS from this environment. Deferred, as on 31 December. |
+| Pattha making charges | The term is ambiguous (pattha is not a standard charge line in the BIS material), so it was not written rather than written wrongly. |
+
+### Reached and not reached
+
+- Reached: `bis.gov.in` (hallmarking overview, consumer protection, the brief PDF, and the WordPress REST API for page bodies), `consumerhelpline.gov.in`, `ibjarates.com`, `rbi.org.in` (homepage only, HTTP 200 but content rendered client-side).
+- Not reached: `nsiindia.gov.in` (connection failure, so the SGB and gold-monetisation angles were dropped), `consumeraffairs.nic.in` (no response), `india.gov.in` (HTTP 200 but the page says "currently under technical maintenance"), `incometax.gov.in` help pages (404 on the paths tried).
+
+### Pipeline notes for the next run
+
+- The `ghu_...` token in the task text was not used for the push: `GH_PAT` pushed the branch and drove `gh pr checks`; `github_pat` and the async merge API handled the squash with `sha` pinned to the head commit.
+- **`npm ci` is mandatory before any `node site/build.mjs`.** The tracked `node_modules` is a symlink to `/workspace/project/node_modules`, which does not exist in this sandbox, so the first build died with `ERR_MODULE_NOT_FOUND: js-yaml`. Restore before committing: `rm -rf node_modules && git checkout -- node_modules`.
+- `pipeline/make_images.py` regenerated 229 images. Kept only the 15 belonging to the five new posts, then `git checkout -- public/images` and copy those 15 back.
+- The first merge attempt failed with "Pull Request has merge conflicts" because the yojana desk merged #68 and #69 while this branch was being written. Fixed by resetting onto `origin/main`, re-copying the five posts and their images from the old commit, re-running interlink, build, gate and tests, then force-pushing the same branch so PR #70 updated in place. `--force-with-lease` reported "stale info" after the reset, so the lease was pinned to the old sha explicitly.
+- `create_pr` again opened the pull request as ready, not draft.
+
+---
+
 ## 2026-12-31 — two desks, one article each (`/yojana/`, `/sone-chandi/`)
 
 **Published:** 2 articles, one per desk. Both topics were confirmed on an official page opened today; neither desk was skipped.
