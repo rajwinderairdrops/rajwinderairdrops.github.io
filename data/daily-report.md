@@ -4,6 +4,62 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2027-01-01 (second run) — one dated update per desk: yojana + sone-chandi
+
+**Published:** 2 articles, one per desk. Both are events that happened in the last few days and both were confirmed on an official page opened today, not on a news report.
+
+| Slug | Desk | Words | Gate score | What actually changed |
+|---|---|---|---|---|
+| `aadhaar-email-fee-waiver-update-2027-01-01` | yojana | 1385 | 100.0 | PIB Hindi release 2357812, 31 Dec 2026: the ₹75 fee for updating email through the Aadhaar mobile app is waived for 1 Jan 2027 – 31 Dec 2027 |
+| `sgb-series-4-redemption-price-update-2027-01-01` | sone-chandi | 1398 | 100.0 | RBI press release 2026-2027/1827, 31 Dec 2026: final redemption of SGB 2018-19 Series-IV fixed at ₹12,354 per unit, due 1 Jan 2027 |
+
+**PR:** #72, squash-merged as `90f1d8a`. CI `verify` green on both pull-request runs (53106986659, 53107003750) and on the push run (53107096073); Pages "Deploy to GitHub Pages" completed success (53107096076).
+**Live check:** both URLs return HTTP 200 with `build-id` `6ff19e703ddf`, the same value as the homepage, each with its own `<h1>` and canonical, both present in `/sitemap.xml`, featured and OG images 200, `/category/yojana/` and `/category/sone-chandi/` 200.
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 231 published posts, threshold 75, both new posts 100.0.
+Tests: `node site/build.mjs` built 231 posts, 238 tags, 7 pages; `python3 tests/test_site.py` 37,674 checks, 0 failures; `check_links.py --internal` 600 internal / 298 external, 0 broken.
+Interlink: `pipeline/interlink.py` rewrote 7 blocks. Five neighbouring posts changed (`aadhaar-me-pata-kaise-badle`, `ncs-par-rojgar-registration-kaise-kare`, `pm-vbry-rozgar-yojana-update-2026-12-31`, `sovereign-gold-bond-kya-hai`, `udyam-registration-kaise-kare`); every diff was read and sits inside the marked block.
+
+### What each piece rests on
+
+- **yojana — the Aadhaar email fee waiver.** The release is quoted for what it says: waiver extended one more year, 1 Jan 2027 to 31 Dec 2027, app channel, ₹75 being the existing fee, competent authority approval already communicated to regional offices, UTC Bengaluru and HQ divisions. The limits come from UIDAI's own update FAQ: mobile update is "not permitted through online mode"; a mobile or email update sends no Aadhaar letter, only a notification; the online address update carries a separate charge. The article says plainly that the waiver is the app route only and that the counter fee for an email update is not stated in today's release.
+- **sone-chandi — the SGB redemption price.** The RBI release gives ₹12,354 per unit for 1 Jan 2027, computed from the simple average of IBJA 999 closing prices on 29, 30 and 31 December 2026. The IBJA page was read today: 1,24,505 / 1,22,846 / 1,23,272 per 10 g in the PM column, mean 1,23,541, i.e. ₹12,354.10 per gram, which reproduces the RBI figure. The AM column gives a different mean (1,24,301) and is named in the article as the wrong column to use. Scheme terms come from PIB's 8 October 2018 release (unit of 1 gram, 8-year tenor, 2.50% semi-annual interest on nominal value, redemption on the last three working days' average) and the issue price ₹3,119 per gram (₹3,069 online) from PIB's 21 December 2018 release.
+- **The arithmetic, stated as arithmetic.** ₹12,354 − ₹3,119 = ₹9,235 per gram, ~296%, about four times in eight years, ~18.8% a year on price alone; interest 2.50% × ₹3,119 ≈ ₹78 per gram a year, ≈ ₹624 over eight years, ≈ ₹12,978 per gram in total. Labelled as arithmetic on two official numbers, not a forecast, and only for someone who subscribed in the December 2018 window.
+
+### What was deliberately left unconfirmed
+
+| Question | Why it stayed unanswered |
+|---|---|
+| Aadhaar: counter fee for an email update in 2027 | Today's release speaks only of the app channel |
+| Aadhaar: processing time, duplicate-email case | Not stated in the release; no guessing |
+| Aadhaar: any other update made free | Release names email only; UIDAI lists separate charges for address |
+| SGB: date the money reaches the account, final interest credit | Not in the RBI release |
+| SGB: tax treatment at redemption | Not in the release; article sends the reader to their own tax record |
+| SGB: whether any form is needed | The release mentions no form, so the article does not claim the process is automatic |
+
+### Skipped topics and why
+
+| Topic considered | Reason |
+|---|---|
+| Aadhaar address / mobile / name update guides | `aadhaar-me-pata-kaise-badle`, `aadhaar-mobile-number-kaise-update-kare`, `aadhaar-me-naam-kaise-sudhare`, `aadhaar-me-janmtithi-kaise-sudhare`, `aadhaar-biometric-lock-kaise-kare` already hold those intents |
+| SGB basics, SGB vs gold ETF, digital gold | `sovereign-gold-bond-kya-hai`, `gold-etf-ya-sona`, `digital-gold-kharidne-ke-khatre`, `gold-savings-scheme-ya-fd` already exist; the redemption price is the new question |
+| Gold and silver rate-today piece | Rate movements alone are already covered by the dated `bhav` updates; the desk needs an explanation, not a sixth rate page |
+| PM-VBRY 2 January event follow-up | Announcement is on 2 January; nothing new to verify today |
+| GHG emission intensity targets for iron and steel (PIB 2358019, 1 Jan 2027) | Real and official, but it is a compliance notice for 745 obligated entities, not a citizen scheme; it belongs to a different desk |
+| Railways (Amendment) Act 2026 backgrounder (PIB 2358034) | A law explainer, not a dated scheme change, and the desk has no railway intent |
+| Customs duty on gold, hallmarking notice dated 1 January 2027 | `cbic.gov.in` still fails TLS here; `bis.gov.in` answered 200 but no notice dated today could be confirmed, so nothing was written |
+
+### Reached and not reached
+
+- Reached: `pib.gov.in` (Hindi release 2357812 read in full; also the 2018 SGB releases `prid=1548994` and `relid=186746`), `uidai.gov.in` (update/enrolment FAQ, press-release listing), `ibjarates.com` (daily page with the AM/PM tables and previous dates), `rbi.org.in` (press-release page for 645739 read as text over curl, which is an improvement on the 31 December run where only the shell loaded), `bis.gov.in` (homepage, HTTP 200).
+- Not reached: `cbic.gov.in` (TLS failure), `india.gov.in` (HTTP 200 but the page says "currently under technical maintenance", so it cannot be cited), `myscheme.gov.in` (403), `nsiindia.gov.in` (no answer). None of these carried today's story, so nothing was lost.
+
+### One pre-existing finding, left alone
+
+`python3 pipeline/interlink.py --check` reports three `tech` posts as orphans (`aadhaar-biometric-lock-kaise-kare`, `aadhaar-me-naam-kaise-sudhare`, `aadhaar-mobile-number-kaise-update-kare`) because their only internal links sit inside the interlink block, which `--check` strips before counting. That state is on `main` and predates this run; CI does not run `--check`. Fixing it means adding a body link to three posts that are not part of this change, so it was reported rather than bundled in.
+
+---
+
 ## 2027-01-01 — gold and silver desk, five articles (`/sone-chandi/`)
 
 **Published:** 5 articles. Every topic was checked against the 34 posts already on the desk first; the pool's obvious candidates were taken, so the five below are the questions the desk had not answered.
