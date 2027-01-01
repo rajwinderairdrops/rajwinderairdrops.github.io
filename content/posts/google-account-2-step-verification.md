@@ -113,7 +113,7 @@ Google के मुताबिक, 2-स्टेप सत्यापन म
 ## और पढ़ें
 
 - [Google खाता वापस कैसे पाएँ: रिकवरी के कदम और 7 दिन की शर्त](/google-khata-vapas-kaise-paye/)
+- [Google खाते से डिवाइस हटाना: सत्र, समय और साइन आउट](/google-khate-se-purane-device-kaise-hatae/)
 - [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
-- [खोया फोन ब्लॉक कैसे करें: CEIR फॉर्म, कागज और OTP की शर्त](/khoya-phone-ceir-se-block-kaise-kare/)
 <!-- interlink:end -->
 
