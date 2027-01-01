@@ -293,3 +293,22 @@ node site/build.mjs && python3 pipeline/check_links.py --internal && python3 tes
 * Both PRs of this run merged with the async API, but a `create_pr` PR arrives as a **draft** and
   `merge-async` answers `Pull request is in draft`. Run `gh pr ready <n>` first.
 
+
+## Checkpoint 2027-01-01 (finance desk rows 11-13)
+
+* `services.rbi.org.in/content/api/v1/<slug>?lang=en` returns the JSON body of any
+  notification; the legacy `/Scripts/BS_ViewMasDirections.aspx?id=` URLs are still behind the
+  F5 filter, so fetch by slug instead of scraping the ASPX page.
+* `sebi.gov.in` *page* HTML is thin ("what you will learn" intros). The citable SEBI text for
+  mutual funds is the PDF at `sebi.gov.in/sebi_data/faqfiles/sep-2024/1727242783639.pdf`
+  (FAQs for Mutual Fund Investors, updated 31 Aug 2024). `pip install pypdf` and extract; it
+  states plainly that no guaranteed/indicated return and no capital guarantee is offered, plus
+  expense ratio, entry/exit load and the six-level risk-o-meter.
+* `pipeline/make_images.py` rebuilds all 234 posts and needs a few minutes; redirect it to a log
+  and wait, otherwise it looks like a no-op because nothing is written until the end.
+* `npm ci` replaces the tracked `node_modules` symlink with a real directory, so `git status`
+  shows `D node_modules`. `rm -rf node_modules && git checkout -- node_modules` before committing.
+* `interlink.py` rewrote seven existing posts when three finance articles were added, so a
+  content PR always carries those diffs; they are the "और पढ़ें" blocks, not edits to the prose.
+* Desk plan bookkeeping (marking rows published) landed in a second docs-only PR, because the
+  date can only be written once the pages are verified live.
