@@ -1,7 +1,7 @@
 {
-  "builtAt": "2026-12-31T13:41:08.064Z",
+  "builtAt": "2027-01-01T00:43:54.054Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 215,
+  "publishedPosts": 218,
   "pages": 7,
   "categories": [
     {
@@ -52,7 +52,7 @@
     {
       "slug": "tech",
       "name": "टेक",
-      "count": 8
+      "count": 11
     },
     {
       "slug": "finance",
@@ -60,9 +60,39 @@
       "count": 11
     }
   ],
-  "tags": 229,
+  "tags": 232,
   "warnings": [],
   "posts": [
+    {
+      "slug": "google-khate-se-purane-device-kaise-hatae",
+      "title": "Google खाते से डिवाइस हटाना: सत्र, समय और साइन आउट",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1483,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "phone-ki-storage-kaise-khali-kare",
+      "title": "फोन की स्टोरेज कैसे खाली करें: स्मार्ट स्टोरेज, कैश और फाइलें",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1465,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "phone-mein-malware-lakshan-aur-safai",
+      "title": "फोन में मैलवेयर: लक्षण, फर्जी ऐप की पहचान और सफाई की सीमा",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1573,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "digilocker-mein-driving-licence-kaise-nikale",
       "title": "DigiLocker में ड्राइविंग लाइसेंस कैसे निकाले: नेशनल रजिस्टर वाला रास्ता",
@@ -478,7 +508,7 @@
       "title": "Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 891,
+      "words": 889,
       "category": "tech",
       "hasImage": true,
       "hasSources": true

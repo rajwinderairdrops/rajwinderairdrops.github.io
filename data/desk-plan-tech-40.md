@@ -1,6 +1,6 @@
 # Tech desk: 40 articles
 
-Published so far: 7 (`digilocker-mein-dastavez-kaise-rakhe` plus the six listed
+Published so far: 10 (`digilocker-mein-dastavez-kaise-rakhe` plus the six listed
 under "Published" at the bottom). The rows below are the queue. Each row names the primary source that has to be read on the day of
 writing; if that source does not load, the row waits, it does not get written
 from a blog.
@@ -87,3 +87,35 @@ for a reason seen in this run, not assumed:
 Row 15 was taken next because its source loaded and carried usable text. Rows 9
 to 14 stay in the queue in order.
 
+
+## 2027-01-01 run
+
+Three rows published today. Rows 3, 6, 9-13 and 16-23 were tried first, in
+order, and each was skipped for a reason seen in this run:
+
+| Row | Why it was skipped on 2027-01-01 |
+|---|---|
+| 3 | `myaadhaar.uidai.gov.in` timed out again (25s, no response) |
+| 6 | `web.umang.gov.in` is still a JavaScript shell; only the meta description is readable |
+| 9 | no IMEI-check page on ceir.gov.in (`/Request/KnowYourMobile.jsp` 404, `/Home/index.jsp` lists only block/unblock/status); sancharsaathi.gov.in returns 403 |
+| 10 | cybercrime.gov.in returns a JavaScript shell (16.8 KB) on `/` and on `/Webform/*.aspx` |
+| 11 | npci.org.in returns 403; no RBI citizen page with UPI-fraud steps could be read |
+| 12, 13 | rbi.org.in script pages answer with a 246-byte "Request Rejected" firewall page, so no OTP or loan-app text could be read |
+| 16 | already published as `google-account-2-step-verification` |
+| 18 | faq.whatsapp.com serves a JavaScript shell; no article text in the HTML |
+| 19 | the CERT-In email guideline (CISG-2011-01) page carries only a PDF link, no readable text |
+| 20 | the CERT-In guidelines list carries PDF documents only; no HTML page about password managers |
+| 21 | nic.in returns a 302 with an empty body |
+| 22 | consumerhelpline.gov.in loads, but it carries grievance-registration routes, not online-shopping fraud prevention steps, so it answers a different intent |
+| 23 | fake-app identification would repeat the row 14 malware article's intent |
+
+Rows 14, 17 and 24 were taken because their sources loaded and carried usable
+text.
+
+## Published (2027-01-01)
+
+| Date | Row | Slug | Primary source read that day |
+|---|---|---|---|
+| 2027-01-01 | 14 | `phone-mein-malware-lakshan-aur-safai` | cert-in.org.in/s2cMainServlet?pageid=PUBVA01&VACODE=CIVA-2025-2216 (SpyMax Android malware advisory), /s2cMainServlet?pageid=PUBWEL02 |
+| 2027-01-01 | 17 | `google-khate-se-purane-device-kaise-hatae` | support.google.com/accounts/answer/3067630 |
+| 2027-01-01 | 24 | `phone-ki-storage-kaise-khali-kare` | support.google.com/android/answer/7431795 |

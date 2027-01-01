@@ -145,7 +145,7 @@ sources:
 ## और पढ़ें
 
 - [Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें](/google-account-2-step-verification/)
+- [Google खाते से डिवाइस हटाना: सत्र, समय और साइन आउट](/google-khate-se-purane-device-kaise-hatae/)
 - [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
-- [DigiLocker में दस्तावेज कैसे रखें: वेरिफाइड और नॉन-वेरिफाइड का फर्क](/digilocker-mein-dastavez-kaise-rakhe/)
 <!-- interlink:end -->
 
