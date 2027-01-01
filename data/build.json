@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-01T03:35:41.473Z",
+  "builtAt": "2027-01-01T05:47:02.294Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 219,
+  "publishedPosts": 224,
   "pages": 7,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 31
+      "count": 36
     },
     {
       "slug": "sone-chandi",
@@ -60,7 +60,7 @@
       "count": 11
     }
   ],
-  "tags": 233,
+  "tags": 237,
   "warnings": [],
   "posts": [
     {
@@ -84,6 +84,16 @@
       "hasSources": true
     },
     {
+      "slug": "pmsby-claim-kaise-kare",
+      "title": "PMSBY क्लेम कैसे करें: कागज, बैंक और 30 दिन",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1588,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "phone-ki-storage-kaise-khali-kare",
       "title": "फोन की स्टोरेज कैसे खाली करें: स्मार्ट स्टोरेज, कैश और फाइलें",
       "published": "2027-01-01",
@@ -100,6 +110,46 @@
       "updated": "2027-01-01",
       "words": 1573,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "mgnrega-job-card-kaise-banaye",
+      "title": "मनरेगा जॉब कार्ड कैसे बनवाएं: कागज और समय-सीमा",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1603,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "mudra-loan-kaise-le",
+      "title": "मुद्रा लोन कैसे लें: श्रेणी, कागज और बैंक की शर्त",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1420,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "vidhwa-pension-kaise-le",
+      "title": "विधवा पेंशन कैसे लें: उम्र, कागज और आवेदन की जगह",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1548,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "vridhavastha-pension-kaise-le",
+      "title": "वृद्धावस्था पेंशन कैसे लें: कागज, कार्यालय और स्टेटस",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1708,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
