@@ -129,6 +129,6 @@ FD में तस्वीर दूसरी है। RBI के डाय�
 
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
 - [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
-- [NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है](/neft-rtgs-imps-upi-mein-fark/)
+- [EMI का गणित: किस्त का कितना हिस्सा ब्याज है और क्यों](/emi-ka-ganit-byaj-kahan-jata-hai/)
 <!-- interlink:end -->
 

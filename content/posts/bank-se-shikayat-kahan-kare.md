@@ -123,7 +123,7 @@ RBI के पन्ने पर साफ लिखा है कि कोई
 ## और पढ़ें
 
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
-- [क्रेडिट कार्ड का ब्याज कैसे जुड़ता है: तारीख, APR और ग्रेस पीरियड](/credit-card-ka-byaj-kaise-judta-hai/)
-- [मुफ्त क्रेडिट रिपोर्ट कहाँ से लें: साल में एक बार का अधिकार](/muft-credit-report-kahan-se-le/)
+- [होम लोन पहले चुकाएँ या निवेश करें: नियम क्या कहते हैं](/home-loan-pehle-chukaye-ya-nivesh-kare/)
+- [पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता पड़ता है और क्यों](/personal-loan-ya-credit-card-kaun-sasta/)
 <!-- interlink:end -->
 

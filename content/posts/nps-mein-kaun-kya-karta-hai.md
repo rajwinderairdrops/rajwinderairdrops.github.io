@@ -128,6 +128,6 @@ PFRDA के पन्ने पर लिखा है कि NPS से नि
 
 - [पेटीएम अटल पेंशन योजना: PoP रद्द, 29 दिसंबर से क्या बदला](/apy-paytm-pop-cancel-update-2026-12-30/)
 - [बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम](/bank-se-shikayat-kahan-kare/)
-- [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
+- [EMI का गणित: किस्त का कितना हिस्सा ब्याज है और क्यों](/emi-ka-ganit-byaj-kahan-jata-hai/)
 <!-- interlink:end -->
 
