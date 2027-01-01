@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-01T07:28:10.354Z",
+  "builtAt": "2027-01-01T13:44:35.982Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 231,
+  "publishedPosts": 234,
   "pages": 7,
   "categories": [
     {
@@ -57,12 +57,22 @@
     {
       "slug": "finance",
       "name": "पैसा",
-      "count": 11
+      "count": 14
     }
   ],
-  "tags": 238,
+  "tags": 240,
   "warnings": [],
   "posts": [
+    {
+      "slug": "emi-ka-ganit-byaj-kahan-jata-hai",
+      "title": "EMI का गणित: किस्त का कितना हिस्सा ब्याज है और क्यों",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1551,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "google-khate-se-purane-device-kaise-hatae",
       "title": "Google खाते से डिवाइस हटाना: सत्र, समय और साइन आउट",
@@ -140,6 +150,16 @@
       "updated": "2027-01-01",
       "words": 1336,
       "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "personal-loan-ya-credit-card-kaun-sasta",
+      "title": "पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता पड़ता है और क्यों",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1859,
+      "category": "finance",
       "hasImage": true,
       "hasSources": true
     },
@@ -224,6 +244,16 @@
       "hasSources": true
     },
     {
+      "slug": "home-loan-pehle-chukaye-ya-nivesh-kare",
+      "title": "होम लोन पहले चुकाएँ या निवेश करें: नियम क्या कहते हैं",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1648,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "digilocker-mein-driving-licence-kaise-nikale",
       "title": "DigiLocker में ड्राइविंग लाइसेंस कैसे निकाले: नेशनल रजिस्टर वाला रास्ता",
       "published": "2026-12-31",
@@ -298,7 +328,7 @@
       "title": "क्रेडिट कार्ड का ब्याज कैसे जुड़ता है: तारीख, APR और ग्रेस पीरियड",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1949,
+      "words": 1943,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -308,7 +338,7 @@
       "title": "क्रेडिट कार्ड बिल न भरने पर क्या होता है: तीन दिन, ब्याज और रिपोर्ट",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 2056,
+      "words": 2055,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -438,7 +468,7 @@
       "title": "NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 2105,
+      "words": 2101,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -458,7 +488,7 @@
       "title": "UPI की सीमा और शुल्क: कौन तय करता है, कहाँ छपा है",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1882,
+      "words": 1881,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -658,7 +688,7 @@
       "title": "NPS में कौन क्या करता है: POP, CRA, ट्रस्ट और एन्युइटी की भूमिका",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1003,
+      "words": 999,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -688,7 +718,7 @@
       "title": "RD और FD में फर्क: मासिक किस्त या एकमुश्त, शर्तें किसकी कड़ी हैं",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1693,
+      "words": 1692,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -788,7 +818,7 @@
       "title": "बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 835,
+      "words": 833,
       "category": "finance",
       "hasImage": true,
       "hasSources": true

@@ -159,6 +159,6 @@ RBI के अपने हेल्प डेस्क भी हैं। NEFT
 
 - [UPI की सीमा और शुल्क: कौन तय करता है, कहाँ छपा है](/upi-ki-seema-aur-shulk/)
 - [क्रेडिट स्कोर कैसे सुधरता है: रिपोर्ट, सुधार और समय-सीमा](/credit-score-kaise-sudharta-hai/)
-- [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
+- [पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता पड़ता है और क्यों](/personal-loan-ya-credit-card-kaun-sasta/)
 <!-- interlink:end -->
 

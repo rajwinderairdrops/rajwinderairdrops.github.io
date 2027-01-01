@@ -163,8 +163,8 @@ MITC की सूची, जो पैरा 91 में है, इस बा
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता पड़ता है और क्यों](/personal-loan-ya-credit-card-kaun-sasta/)
 - [क्रेडिट कार्ड बिल न भरने पर क्या होता है: तीन दिन, ब्याज और रिपोर्ट](/credit-card-bill-na-bharne-par-kya-hota-hai/)
-- [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
-- [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
+- [EMI का गणित: किस्त का कितना हिस्सा ब्याज है और क्यों](/emi-ka-ganit-byaj-kahan-jata-hai/)
 <!-- interlink:end -->
 
