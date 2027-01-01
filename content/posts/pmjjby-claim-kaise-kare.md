@@ -127,8 +127,8 @@ PMJJBY क्लेम में सबसे बड़ी अड़चन य�
 <!-- interlink:start -->
 ## और पढ़ें
 
-- [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
-- [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
-- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
+- [PMSBY क्लेम कैसे करें: कागज, बैंक और 30 दिन](/pmsby-claim-kaise-kare/)
+- [मुद्रा लोन कैसे लें: श्रेणी, कागज और बैंक की शर्त](/mudra-loan-kaise-le/)
+- [विधवा पेंशन कैसे लें: उम्र, कागज और आवेदन की जगह](/vidhwa-pension-kaise-le/)
 <!-- interlink:end -->
 

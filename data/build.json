@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-01T05:47:02.294Z",
+  "builtAt": "2027-01-01T06:02:24.974Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 224,
+  "publishedPosts": 229,
   "pages": 7,
   "categories": [
     {
@@ -47,7 +47,7 @@
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 34
+      "count": 39
     },
     {
       "slug": "tech",
@@ -60,7 +60,7 @@
       "count": 11
     }
   ],
-  "tags": 237,
+  "tags": 238,
   "warnings": [],
   "posts": [
     {
@@ -88,8 +88,48 @@
       "title": "PMSBY क्लेम कैसे करें: कागज, बैंक और 30 दिन",
       "published": "2027-01-01",
       "updated": "2027-01-01",
-      "words": 1588,
+      "words": 1589,
       "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gahne-me-solder-kalai-polish",
+      "title": "गहने में सोल्डर, कलई और 24 कैरेट पॉलिश का सच",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1511,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "chandi-ke-sikke-kharidna",
+      "title": "चांदी के सिक्के खरीदना: सील, 999 और वापसी का हिसाब",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1677,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "chandi-bechna-niyam",
+      "title": "चांदी बेचने के नियम: बर्तन, सिक्का और पुराने गहने",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1678,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "jadau-gahne-me-patthar-ka-vajan",
+      "title": "जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1336,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
@@ -154,6 +194,16 @@
       "hasSources": true
     },
     {
+      "slug": "sona-chandi-anupat-hisaab",
+      "title": "सोने और चांदी का अनुपात: एक ग्राम सोने में कितनी चांदी",
+      "published": "2027-01-01",
+      "updated": "2027-01-01",
+      "words": 1676,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "digilocker-mein-driving-licence-kaise-nikale",
       "title": "DigiLocker में ड्राइविंग लाइसेंस कैसे निकाले: नेशनल रजिस्टर वाला रास्ता",
       "published": "2026-12-31",
@@ -198,7 +248,7 @@
       "title": "UDID कार्ड कैसे बनवाएं: आवेदन से स्पीड पोस्ट तक",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1648,
+      "words": 1646,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -258,7 +308,7 @@
       "title": "गहने का वजन: नग-पत्थर, तोला और बिल का हिसाब",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1357,
+      "words": 1358,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -338,7 +388,7 @@
       "title": "हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1563,
+      "words": 1565,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -348,7 +398,7 @@
       "title": "18 कैरेट सोने के गहने: किसे और क्यों",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1210,
+      "words": 1214,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -378,7 +428,7 @@
       "title": "PMJJBY क्लेम कैसे करें: कागज, बैंक और नामांकन",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1409,
+      "words": 1412,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -488,7 +538,7 @@
       "title": "पेटीएम अटल पेंशन योजना: PoP रद्द, 29 दिसंबर से क्या बदला",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1664,
+      "words": 1663,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -508,7 +558,7 @@
       "title": "सुकन्या समृद्धि खाता कैसे खोलें: कागज, जमा और नियम",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1626,
+      "words": 1628,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -638,7 +688,7 @@
       "title": "एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1562,
+      "words": 1563,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -688,7 +738,7 @@
       "title": "जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1510,
+      "words": 1509,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -698,7 +748,7 @@
       "title": "फसल बीमा का क्लेम: सूचना से स्टेटस तक का रास्ता",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1587,
+      "words": 1588,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -798,7 +848,7 @@
       "title": "घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1321,
+      "words": 1320,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -808,7 +858,7 @@
       "title": "चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1236,
+      "words": 1234,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -858,7 +908,7 @@
       "title": "22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 854,
+      "words": 853,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -888,7 +938,7 @@
       "title": "e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 813,
+      "words": 812,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -918,7 +968,7 @@
       "title": "NSP स्कॉलरशिप कैसे अप्लाई करें: OTR से स्टेटस तक",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 857,
+      "words": 858,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -938,7 +988,7 @@
       "title": "PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1244,
+      "words": 1243,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -948,7 +998,7 @@
       "title": "अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1239,
+      "words": 1237,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -968,7 +1018,7 @@
       "title": "उज्ज्वला गैस कनेक्शन कैसे लें: कागज और तरीका",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1342,
+      "words": 1341,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -988,7 +1038,7 @@
       "title": "जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1191,
+      "words": 1193,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -1048,7 +1098,7 @@
       "title": "सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 793,
+      "words": 791,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -1058,7 +1108,7 @@
       "title": "हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1261,
+      "words": 1260,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true

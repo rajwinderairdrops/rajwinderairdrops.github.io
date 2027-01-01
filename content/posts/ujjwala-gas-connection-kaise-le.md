@@ -123,6 +123,6 @@ e-KYC का मकसद है डुप्लीकेट कनेक्श�
 
 - [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
 - [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
-- [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
+- [वृद्धावस्था पेंशन कैसे लें: कागज, कार्यालय और स्टेटस](/vridhavastha-pension-kaise-le/)
 <!-- interlink:end -->
 

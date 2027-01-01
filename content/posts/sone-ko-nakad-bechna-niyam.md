@@ -152,8 +152,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [चांदी बेचने के नियम: बर्तन, सिक्का और पुराने गहने](/chandi-bechna-niyam/)
 - [पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब](/purane-sone-ke-badle-naya-gahna/)
 - [सोने का सिक्का या गहना: किसमें पैसा कम डूबता है](/sone-ka-sikka-ya-gahna/)
-- [चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब](/chandi-mein-nivesh-ke-vikalp/)
 <!-- interlink:end -->
 

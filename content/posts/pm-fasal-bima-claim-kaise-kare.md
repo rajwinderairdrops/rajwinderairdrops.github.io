@@ -150,8 +150,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [PMSBY क्लेम कैसे करें: कागज, बैंक और 30 दिन](/pmsby-claim-kaise-kare/)
 - [PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान](/pm-awas-yojana-status-kaise-dekhe/)
 - [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
-- [PMJJBY क्लेम कैसे करें: कागज, बैंक और नामांकन](/pmjjby-claim-kaise-kare/)
 <!-- interlink:end -->
 

@@ -102,7 +102,7 @@ faq:
 ## और पढ़ें
 
 - [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
+- [जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब](/jadau-gahne-me-patthar-ka-vajan/)
 - [सोने पर GST: बिल में क्या अलग दिखना चाहिए](/sone-par-gst-ka-hisaab/)
-- [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
 <!-- interlink:end -->
 

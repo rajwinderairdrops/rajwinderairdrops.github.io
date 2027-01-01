@@ -118,6 +118,6 @@ faq:
 
 - [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
 - [सुकन्या समृद्धि खाता कैसे खोलें: कागज, जमा और नियम](/sukanya-samriddhi-account-kaise-khole/)
-- [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
+- [विधवा पेंशन कैसे लें: उम्र, कागज और आवेदन की जगह](/vidhwa-pension-kaise-le/)
 <!-- interlink:end -->
 

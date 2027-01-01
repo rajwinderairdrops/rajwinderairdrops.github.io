@@ -128,8 +128,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [चांदी बेचने के नियम: बर्तन, सिक्का और पुराने गहने](/chandi-bechna-niyam/)
 - [सोने का सिक्का या गहना: किसमें पैसा कम डूबता है](/sone-ka-sikka-ya-gahna/)
-- [सोना बेचने के नियम: नकद में बेचने से पहले की जाँच](/sone-ko-nakad-bechna-niyam/)
-- [गोल्ड ETF या सोना: किसे किस काम के लिए रखें](/gold-etf-ya-sona/)
+- [जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब](/jadau-gahne-me-patthar-ka-vajan/)
 <!-- interlink:end -->
 

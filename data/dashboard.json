@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-31T07:28:50+00:00",
+  "generated": "2027-01-01T06:02:35+00:00",
   "site": {
     "name": "Hone & Season",
     "url": "https://honeandseason.pages.dev"
   },
   "content": {
-    "total": 212,
-    "published": 212,
+    "total": 229,
+    "published": 229,
     "scheduled": 0,
     "draft": 0,
-    "total_words": 271251,
-    "avg_words": 1279
+    "total_words": 298607,
+    "avg_words": 1304
   },
   "calendar": {
     "total": 40,
@@ -18,13 +18,13 @@
     "queued": 3
   },
   "quality": {
-    "seo_average": 93.6,
+    "seo_average": 94.2,
     "threshold": 75,
     "gate_passed": true,
     "below_threshold": [],
     "structural_problems": [],
     "grades": {
-      "A": 178,
+      "A": 200,
       "B": 15
     }
   },
@@ -322,14 +322,14 @@
   },
   "humanizer": {
     "counts": {
-      "not_run": 211,
+      "not_run": 228,
       "completed_local": 1
     }
   },
   "build": {
-    "built_at": "2026-12-31T07:28:41.060Z",
-    "posts": 212,
-    "tags": 228
+    "built_at": "2027-01-01T06:02:24.974Z",
+    "posts": 229,
+    "tags": 238
   },
   "search_console": {
     "status": "not_connected",
@@ -364,7 +364,7 @@
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-30",
-      "words": 1210,
+      "words": 1214,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -436,7 +436,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-30",
-      "words": 1664,
+      "words": 1663,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -460,7 +460,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-25",
-      "words": 1239,
+      "words": 1237,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -539,12 +539,36 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "chandi-ke-bartan-hallmark-925-999",
+      "title": "\u091a\u093e\u0902\u0926\u0940 \u0915\u0947 \u092c\u0930\u094d\u0924\u0928 \u0916\u0930\u0940\u0926\u0928\u093e: 925, 999 \u0914\u0930 \u0939\u0949\u0932\u092e\u093e\u0930\u094d\u0915",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2026-12-31",
+      "words": 1350,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "chandi-mein-nivesh-ke-vikalp",
       "title": "\u091a\u093e\u0902\u0926\u0940 \u092e\u0947\u0902 \u0928\u093f\u0935\u0947\u0936 \u0915\u0947 \u0935\u093f\u0915\u0932\u094d\u092a: \u091a\u093e\u0930 \u0930\u093e\u0938\u094d\u0924\u0947, \u090f\u0915 \u0939\u093f\u0938\u093e\u092c",
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-26",
-      "words": 1236,
+      "words": 1234,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "digilocker-mein-driving-licence-kaise-nikale",
+      "title": "DigiLocker \u092e\u0947\u0902 \u0921\u094d\u0930\u093e\u0907\u0935\u093f\u0902\u0917 \u0932\u093e\u0907\u0938\u0947\u0902\u0938 \u0915\u0948\u0938\u0947 \u0928\u093f\u0915\u093e\u0932\u0947: \u0928\u0947\u0936\u0928\u0932 \u0930\u091c\u093f\u0938\u094d\u091f\u0930 \u0935\u093e\u0932\u093e \u0930\u093e\u0938\u094d\u0924\u093e",
+      "status": "published",
+      "category": "tech",
+      "published": "2026-12-31",
+      "words": 1389,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -557,6 +581,18 @@
       "category": "sone-chandi",
       "published": "2026-12-30",
       "words": 1275,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "driving-licence-kaise-banaye",
+      "title": "\u0921\u094d\u0930\u093e\u0907\u0935\u093f\u0902\u0917 \u0932\u093e\u0907\u0938\u0947\u0902\u0938 \u0915\u0948\u0938\u0947 \u092c\u0928\u0935\u093e\u090f\u0902: \u0932\u0930\u094d\u0928\u0930 \u0938\u0947 \u0938\u094d\u0925\u093e\u092f\u0940 \u0924\u0915",
+      "status": "published",
+      "category": "yojana",
+      "published": "2026-12-31",
+      "words": 1285,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -611,6 +647,18 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "gahne-ka-wajan-ng-aur-tola-ka-hisaab",
+      "title": "\u0917\u0939\u0928\u0947 \u0915\u093e \u0935\u091c\u0928: \u0928\u0917-\u092a\u0924\u094d\u0925\u0930, \u0924\u094b\u0932\u093e \u0914\u0930 \u092c\u093f\u0932 \u0915\u093e \u0939\u093f\u0938\u093e\u092c",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2026-12-31",
+      "words": 1358,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "gahne-online-kharidna",
       "title": "\u0911\u0928\u0932\u093e\u0907\u0928 \u0917\u0939\u0928\u0947 \u0916\u0930\u0940\u0926\u0928\u093e: \u0930\u093f\u091f\u0930\u094d\u0928 \u0914\u0930 \u0939\u0949\u0932\u092e\u093e\u0930\u094d\u0915 \u0915\u0940 \u091c\u093e\u0901\u091a",
       "status": "published",
@@ -628,7 +676,7 @@
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-26",
-      "words": 1321,
+      "words": 1320,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -671,12 +719,36 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "google-khata-vapas-kaise-paye",
+      "title": "Google \u0916\u093e\u0924\u093e \u0935\u093e\u092a\u0938 \u0915\u0948\u0938\u0947 \u092a\u093e\u090f\u0901: \u0930\u093f\u0915\u0935\u0930\u0940 \u0915\u0947 \u0915\u0926\u092e \u0914\u0930 7 \u0926\u093f\u0928 \u0915\u0940 \u0936\u0930\u094d\u0924",
+      "status": "published",
+      "category": "tech",
+      "published": "2026-12-31",
+      "words": 1624,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "hallmark-huid-kaise-janche",
       "title": "\u0939\u0949\u0932\u092e\u093e\u0930\u094d\u0915 \u0915\u093e HUID \u0915\u0948\u0938\u0947 \u091c\u093e\u0902\u091a\u0947\u0902: \u091b\u0939 \u0905\u0902\u0915\u094b\u0902 \u0935\u093e\u0932\u093e \u0915\u094b\u0921 \u0914\u0930 \u0910\u092a",
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-25",
-      "words": 1261,
+      "words": 1260,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "hallmark-kin-gahnon-par-nahin-lagta",
+      "title": "\u0939\u0949\u0932\u092e\u093e\u0930\u094d\u0915 \u0915\u093f\u0928 \u0917\u0939\u0928\u094b\u0902 \u092a\u0930 \u0928\u0939\u0940\u0902 \u0932\u0917\u0924\u093e: \u0926\u094b \u0917\u094d\u0930\u093e\u092e, \u0915\u0941\u0902\u0926\u0928 \u0914\u0930 \u0938\u093f\u0915\u094d\u0915\u0947",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2026-12-31",
+      "words": 1565,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -724,7 +796,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-25",
-      "words": 1191,
+      "words": 1193,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -736,7 +808,31 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-29",
-      "words": 1510,
+      "words": 1509,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "jeweller-bis-registration-jaanch",
+      "title": "\u091c\u094c\u0939\u0930\u0940 \u0915\u093e \u092c\u0940\u0906\u0908\u090f\u0938 \u092a\u0902\u091c\u0940\u0915\u0930\u0923: \u0926\u0941\u0915\u093e\u0928 \u091c\u093e\u0901\u091a\u0928\u0947 \u0915\u093e \u0924\u0930\u0940\u0915\u093e",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2026-12-31",
+      "words": 1573,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "khoya-phone-ceir-se-block-kaise-kare",
+      "title": "\u0916\u094b\u092f\u093e \u092b\u094b\u0928 \u092c\u094d\u0932\u0949\u0915 \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902: CEIR \u092b\u0949\u0930\u094d\u092e, \u0915\u093e\u0917\u091c \u0914\u0930 OTP \u0915\u0940 \u0936\u0930\u094d\u0924",
+      "status": "published",
+      "category": "tech",
+      "published": "2026-12-31",
+      "words": 1635,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -779,6 +875,18 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "ncs-par-rojgar-registration-kaise-kare",
+      "title": "NCS \u0930\u094b\u091c\u0917\u093e\u0930 \u092a\u0902\u091c\u0940\u0915\u0930\u0923: \u092e\u0941\u092b\u094d\u0924 \u0928\u094c\u0915\u0930\u0940 \u0915\u0940 \u0924\u0948\u092f\u093e\u0930\u0940",
+      "status": "published",
+      "category": "yojana",
+      "published": "2026-12-31",
+      "words": 1196,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "pan-me-naam-ya-pata-kaise-sudhare",
       "title": "PAN \u092e\u0947\u0902 \u0938\u0941\u0927\u093e\u0930: \u0928\u093e\u092e, \u092a\u0924\u093e \u0914\u0930 \u091c\u0928\u094d\u092e\u0924\u093f\u0925\u093f \u0920\u0940\u0915 \u0915\u0930\u093e\u0928\u093e",
       "status": "published",
@@ -796,7 +904,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-25",
-      "words": 1244,
+      "words": 1243,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -808,7 +916,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-29",
-      "words": 1587,
+      "words": 1588,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -827,12 +935,24 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "pm-vbry-rozgar-yojana-update-2026-12-31",
+      "title": "\u092a\u0940\u090f\u092e \u0935\u093f\u0915\u0938\u093f\u0924 \u092d\u093e\u0930\u0924 \u0930\u094b\u091c\u0917\u093e\u0930 \u092f\u094b\u091c\u0928\u093e: 2 \u091c\u0928\u0935\u0930\u0940 \u0915\u094b \u0915\u0930\u0940\u092c 3,900 \u0915\u0930\u094b\u0921\u093c",
+      "status": "published",
+      "category": "yojana",
+      "published": "2026-12-31",
+      "words": 1560,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "pmjjby-claim-kaise-kare",
       "title": "PMJJBY \u0915\u094d\u0932\u0947\u092e \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902: \u0915\u093e\u0917\u091c, \u092c\u0948\u0902\u0915 \u0914\u0930 \u0928\u093e\u092e\u093e\u0902\u0915\u0928",
       "status": "published",
       "category": "yojana",
       "published": "2026-12-30",
-      "words": 1409,
+      "words": 1412,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -851,12 +971,36 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "rc-me-pata-kaise-badle",
+      "title": "RC \u092e\u0947\u0902 \u092a\u0924\u093e \u0915\u0948\u0938\u0947 \u092c\u0926\u0932\u0947\u0902: Form 33 \u0914\u0930 RTO \u0915\u0947 \u0915\u093e\u0917\u091c",
+      "status": "published",
+      "category": "yojana",
+      "published": "2026-12-31",
+      "words": 1153,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "restoring-a-vintage-cast-iron-skillet",
       "title": "How to Restore Vintage Cast Iron: Check the Pan First",
       "status": "published",
       "category": "care-repair",
       "published": "2026-12-24",
       "words": 1659,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "safed-sona-aur-22k-18k-rang-ka-mishran",
+      "title": "\u0938\u092b\u0947\u0926 \u0938\u094b\u0928\u093e \u0914\u0930 22K-18K: \u0930\u0902\u0917 \u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u093e \u092e\u093f\u0936\u094d\u0930\u0923",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2026-12-31",
+      "words": 1262,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -881,6 +1025,18 @@
       "category": "sone-chandi",
       "published": "2026-12-30",
       "words": 1268,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "sona-shuddhata-janch-machine-bis-update-2026-12-31",
+      "title": "\u0938\u094b\u0928\u0947 \u0915\u0940 \u0936\u0941\u0926\u094d\u0927\u0924\u093e \u091c\u093e\u0902\u091a\u0928\u0947 \u0935\u093e\u0932\u0940 \u092e\u0936\u0940\u0928: BIS \u0928\u0947 \u0915\u094d\u092f\u093e \u0938\u093e\u092b \u0915\u093f\u092f\u093e",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2026-12-31",
+      "words": 1597,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -959,12 +1115,48 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "stainless-steel-pan-rust",
+      "title": "Why Is My Stainless Steel Pan Rusting? Spots and Pits Explained",
+      "status": "published",
+      "category": "stainless-steel",
+      "published": "2026-12-31",
+      "words": 1372,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "sukanya-samriddhi-account-kaise-khole",
       "title": "\u0938\u0941\u0915\u0928\u094d\u092f\u093e \u0938\u092e\u0943\u0926\u094d\u0927\u093f \u0916\u093e\u0924\u093e \u0915\u0948\u0938\u0947 \u0916\u094b\u0932\u0947\u0902: \u0915\u093e\u0917\u091c, \u091c\u092e\u093e \u0914\u0930 \u0928\u093f\u092f\u092e",
       "status": "published",
       "category": "yojana",
       "published": "2026-12-30",
-      "words": 1626,
+      "words": 1628,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "udid-divyang-card-kaise-banaye",
+      "title": "UDID \u0915\u093e\u0930\u094d\u0921 \u0915\u0948\u0938\u0947 \u092c\u0928\u0935\u093e\u090f\u0902: \u0906\u0935\u0947\u0926\u0928 \u0938\u0947 \u0938\u094d\u092a\u0940\u0921 \u092a\u094b\u0938\u094d\u091f \u0924\u0915",
+      "status": "published",
+      "category": "yojana",
+      "published": "2026-12-31",
+      "words": 1646,
+      "score": 100.0,
+      "grade": "A",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "udyam-registration-kaise-kare",
+      "title": "\u0909\u0926\u094d\u092f\u092e \u092a\u0902\u091c\u0940\u0915\u0930\u0923 \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902: \u092e\u0941\u092b\u094d\u0924, \u092c\u093f\u0928\u093e \u090f\u091c\u0947\u0902\u091f",
+      "status": "published",
+      "category": "yojana",
+      "published": "2026-12-31",
+      "words": 1191,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -976,7 +1168,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-25",
-      "words": 1342,
+      "words": 1341,
       "score": 100.0,
       "grade": "A",
       "issues": [],
@@ -1012,7 +1204,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-29",
-      "words": 1562,
+      "words": 1563,
       "score": 98.8,
       "grade": "A",
       "issues": [],
@@ -1136,7 +1328,7 @@
       "status": "published",
       "category": "finance",
       "published": "2026-12-29",
-      "words": 1443,
+      "words": 1447,
       "score": 96.0,
       "grade": "A",
       "issues": [
@@ -1215,6 +1407,48 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "credit-card-bill-na-bharne-par-kya-hota-hai",
+      "title": "\u0915\u094d\u0930\u0947\u0921\u093f\u091f \u0915\u093e\u0930\u094d\u0921 \u092c\u093f\u0932 \u0928 \u092d\u0930\u0928\u0947 \u092a\u0930 \u0915\u094d\u092f\u093e \u0939\u094b\u0924\u093e \u0939\u0948: \u0924\u0940\u0928 \u0926\u093f\u0928, \u092c\u094d\u092f\u093e\u091c \u0914\u0930 \u0930\u093f\u092a\u094b\u0930\u094d\u091f",
+      "status": "published",
+      "category": "finance",
+      "published": "2026-12-31",
+      "words": 2056,
+      "score": 96.0,
+      "grade": "A",
+      "issues": [
+        "0 FAQ entr(y/ies) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "credit-card-ka-byaj-kaise-judta-hai",
+      "title": "\u0915\u094d\u0930\u0947\u0921\u093f\u091f \u0915\u093e\u0930\u094d\u0921 \u0915\u093e \u092c\u094d\u092f\u093e\u091c \u0915\u0948\u0938\u0947 \u091c\u0941\u0921\u093c\u0924\u093e \u0939\u0948: \u0924\u093e\u0930\u0940\u0916, APR \u0914\u0930 \u0917\u094d\u0930\u0947\u0938 \u092a\u0940\u0930\u093f\u092f\u0921",
+      "status": "published",
+      "category": "finance",
+      "published": "2026-12-31",
+      "words": 1949,
+      "score": 96.0,
+      "grade": "A",
+      "issues": [
+        "0 FAQ entr(y/ies) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "credit-score-kaise-sudharta-hai",
+      "title": "\u0915\u094d\u0930\u0947\u0921\u093f\u091f \u0938\u094d\u0915\u094b\u0930 \u0915\u0948\u0938\u0947 \u0938\u0941\u0927\u0930\u0924\u093e \u0939\u0948: \u0930\u093f\u092a\u094b\u0930\u094d\u091f, \u0938\u0941\u0927\u093e\u0930 \u0914\u0930 \u0938\u092e\u092f-\u0938\u0940\u092e\u093e",
+      "status": "published",
+      "category": "finance",
+      "published": "2026-12-30",
+      "words": 1976,
+      "score": 96.0,
+      "grade": "A",
+      "issues": [
+        "0 FAQ entr(y/ies) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "cutting-board-care-kit",
       "title": "Cutting Board Care Kit: Sand, Oil and Wax",
       "status": "published",
@@ -1271,12 +1505,40 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "muft-credit-report-kahan-se-le",
+      "title": "\u092e\u0941\u092b\u094d\u0924 \u0915\u094d\u0930\u0947\u0921\u093f\u091f \u0930\u093f\u092a\u094b\u0930\u094d\u091f \u0915\u0939\u093e\u0901 \u0938\u0947 \u0932\u0947\u0902: \u0938\u093e\u0932 \u092e\u0947\u0902 \u090f\u0915 \u092c\u093e\u0930 \u0915\u093e \u0905\u0927\u093f\u0915\u093e\u0930",
+      "status": "published",
+      "category": "finance",
+      "published": "2026-12-31",
+      "words": 1698,
+      "score": 96.0,
+      "grade": "A",
+      "issues": [
+        "0 FAQ entr(y/ies) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "rd-aur-fd-mein-fark",
       "title": "RD \u0914\u0930 FD \u092e\u0947\u0902 \u092b\u0930\u094d\u0915: \u092e\u093e\u0938\u093f\u0915 \u0915\u093f\u0938\u094d\u0924 \u092f\u093e \u090f\u0915\u092e\u0941\u0936\u094d\u0924, \u0936\u0930\u094d\u0924\u0947\u0902 \u0915\u093f\u0938\u0915\u0940 \u0915\u0921\u093c\u0940 \u0939\u0948\u0902",
       "status": "published",
       "category": "finance",
       "published": "2026-12-29",
       "words": 1693,
+      "score": 96.0,
+      "grade": "A",
+      "issues": [
+        "0 FAQ entr(y/ies) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "upi-ki-seema-aur-shulk",
+      "title": "UPI \u0915\u0940 \u0938\u0940\u092e\u093e \u0914\u0930 \u0936\u0941\u0932\u094d\u0915: \u0915\u094c\u0928 \u0924\u092f \u0915\u0930\u0924\u093e \u0939\u0948, \u0915\u0939\u093e\u0901 \u091b\u092a\u093e \u0939\u0948",
+      "status": "published",
+      "category": "finance",
+      "published": "2026-12-30",
+      "words": 1882,
       "score": 96.0,
       "grade": "A",
       "issues": [
@@ -1481,6 +1743,20 @@
       "humanizer": "not_run"
     },
     {
+      "slug": "neft-rtgs-imps-upi-mein-fark",
+      "title": "NEFT, RTGS, IMPS \u0914\u0930 UPI \u092e\u0947\u0902 \u092b\u0930\u094d\u0915: \u0915\u094c\u0928 \u0915\u093f\u0938 \u0915\u093e\u092e \u0915\u093e \u0939\u0948",
+      "status": "published",
+      "category": "finance",
+      "published": "2026-12-30",
+      "words": 2105,
+      "score": 94.8,
+      "grade": "A",
+      "issues": [
+        "0 FAQ entr(y/ies) (target 2+)"
+      ],
+      "humanizer": "not_run"
+    },
+    {
       "slug": "why-does-stainless-steel-warp",
       "title": "Why Does Stainless Steel Warp, and Can It Be Fixed?",
       "status": "published",
@@ -1557,7 +1833,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-25",
-      "words": 857,
+      "words": 858,
       "score": 93.0,
       "grade": "A",
       "issues": [
@@ -1822,7 +2098,7 @@
       "status": "published",
       "category": "knives",
       "published": "2026-12-21",
-      "words": 1220,
+      "words": 1219,
       "score": 92.0,
       "grade": "A",
       "issues": [
@@ -2270,7 +2546,7 @@
       "status": "published",
       "category": "knives",
       "published": "2026-12-21",
-      "words": 1531,
+      "words": 1530,
       "score": 90.8,
       "grade": "A",
       "issues": [
@@ -2300,7 +2576,7 @@
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-25",
-      "words": 854,
+      "words": 853,
       "score": 90.6,
       "grade": "A",
       "issues": [
@@ -2509,7 +2785,7 @@
       "status": "published",
       "category": "yojana",
       "published": "2026-12-25",
-      "words": 813,
+      "words": 812,
       "score": 89.0,
       "grade": "A",
       "issues": [
@@ -2830,7 +3106,7 @@
       "score": 87.6,
       "grade": "B",
       "issues": [
-        "short: 917 words (fine for a focused answer, thin for a cornerstone)",
+        "short: 915 words (fine for a focused answer, thin for a cornerstone)",
         "primary keyword not used in any H2",
         "0 FAQ entr(y/ies) (target 2+)"
       ],
@@ -2858,7 +3134,7 @@
       "status": "published",
       "category": "sone-chandi",
       "published": "2026-12-25",
-      "words": 793,
+      "words": 791,
       "score": 87.0,
       "grade": "B",
       "issues": [
@@ -2873,11 +3149,11 @@
       "status": "published",
       "category": "finance",
       "published": "2026-12-29",
-      "words": 838,
+      "words": 835,
       "score": 86.6,
       "grade": "B",
       "issues": [
-        "too thin: 804 words",
+        "too thin: 803 words",
         "0 FAQ entr(y/ies) (target 2+)"
       ],
       "humanizer": "not_run"
@@ -2908,7 +3184,7 @@
       "score": 82.0,
       "grade": "B",
       "issues": [
-        "short: 897 words (fine for a focused answer, thin for a cornerstone)",
+        "short: 896 words (fine for a focused answer, thin for a cornerstone)",
         "primary keyword not in description",
         "primary keyword missing from the opening 150 words",
         "primary keyword not used in any H2",
@@ -3008,11 +3284,11 @@
       "status": "published",
       "category": "tech",
       "published": "2026-12-29",
-      "words": 891,
+      "words": 889,
       "score": 76.0,
       "grade": "B",
       "issues": [
-        "short: 868 words (fine for a focused answer, thin for a cornerstone)",
+        "short: 871 words (fine for a focused answer, thin for a cornerstone)",
         "primary keyword not in title: '2-step verification'",
         "primary keyword not in description",
         "primary keyword missing from the opening 150 words",
@@ -3067,7 +3343,7 @@
       "score": 75.0,
       "grade": "B",
       "issues": [
-        "too thin: 760 words",
+        "too thin: 761 words",
         "primary keyword not in title: 'rainbow stain stainless steel pan'",
         "primary keyword not in description",
         "primary keyword missing from the opening 150 words",
@@ -3076,95 +3352,119 @@
       "humanizer": "not_run"
     },
     {
-      "slug": "chandi-ke-bartan-hallmark-925-999",
-      "title": "\u091a\u093e\u0902\u0926\u0940 \u0915\u0947 \u092c\u0930\u094d\u0924\u0928 \u0916\u0930\u0940\u0926\u0928\u093e: 925, 999 \u0914\u0930 \u0939\u0949\u0932\u092e\u093e\u0930\u094d\u0915",
+      "slug": "chandi-bechna-niyam",
+      "title": "\u091a\u093e\u0902\u0926\u0940 \u092c\u0947\u091a\u0928\u0947 \u0915\u0947 \u0928\u093f\u092f\u092e: \u092c\u0930\u094d\u0924\u0928, \u0938\u093f\u0915\u094d\u0915\u093e \u0914\u0930 \u092a\u0941\u0930\u093e\u0928\u0947 \u0917\u0939\u0928\u0947",
       "status": "published",
       "category": "sone-chandi",
-      "published": "2026-12-31",
-      "words": 1350,
+      "published": "2027-01-01",
+      "words": 1678,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "credit-score-kaise-sudharta-hai",
-      "title": "\u0915\u094d\u0930\u0947\u0921\u093f\u091f \u0938\u094d\u0915\u094b\u0930 \u0915\u0948\u0938\u0947 \u0938\u0941\u0927\u0930\u0924\u093e \u0939\u0948: \u0930\u093f\u092a\u094b\u0930\u094d\u091f, \u0938\u0941\u0927\u093e\u0930 \u0914\u0930 \u0938\u092e\u092f-\u0938\u0940\u092e\u093e",
+      "slug": "chandi-ke-sikke-kharidna",
+      "title": "\u091a\u093e\u0902\u0926\u0940 \u0915\u0947 \u0938\u093f\u0915\u094d\u0915\u0947 \u0916\u0930\u0940\u0926\u0928\u093e: \u0938\u0940\u0932, 999 \u0914\u0930 \u0935\u093e\u092a\u0938\u0940 \u0915\u093e \u0939\u093f\u0938\u093e\u092c",
       "status": "published",
-      "category": "finance",
-      "published": "2026-12-30",
-      "words": 1975,
+      "category": "sone-chandi",
+      "published": "2027-01-01",
+      "words": 1677,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "digilocker-mein-driving-licence-kaise-nikale",
-      "title": "DigiLocker \u092e\u0947\u0902 \u0921\u094d\u0930\u093e\u0907\u0935\u093f\u0902\u0917 \u0932\u093e\u0907\u0938\u0947\u0902\u0938 \u0915\u0948\u0938\u0947 \u0928\u093f\u0915\u093e\u0932\u0947: \u0928\u0947\u0936\u0928\u0932 \u0930\u091c\u093f\u0938\u094d\u091f\u0930 \u0935\u093e\u0932\u093e \u0930\u093e\u0938\u094d\u0924\u093e",
+      "slug": "gahne-me-solder-kalai-polish",
+      "title": "\u0917\u0939\u0928\u0947 \u092e\u0947\u0902 \u0938\u094b\u0932\u094d\u0921\u0930, \u0915\u0932\u0908 \u0914\u0930 24 \u0915\u0948\u0930\u0947\u091f \u092a\u0949\u0932\u093f\u0936 \u0915\u093e \u0938\u091a",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2027-01-01",
+      "words": 1511,
+      "score": null,
+      "grade": "?",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "google-khate-se-purane-device-kaise-hatae",
+      "title": "Google \u0916\u093e\u0924\u0947 \u0938\u0947 \u0921\u093f\u0935\u093e\u0907\u0938 \u0939\u091f\u093e\u0928\u093e: \u0938\u0924\u094d\u0930, \u0938\u092e\u092f \u0914\u0930 \u0938\u093e\u0907\u0928 \u0906\u0909\u091f",
       "status": "published",
       "category": "tech",
-      "published": "2026-12-31",
-      "words": 1389,
+      "published": "2027-01-01",
+      "words": 1483,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "driving-licence-kaise-banaye",
-      "title": "\u0921\u094d\u0930\u093e\u0907\u0935\u093f\u0902\u0917 \u0932\u093e\u0907\u0938\u0947\u0902\u0938 \u0915\u0948\u0938\u0947 \u092c\u0928\u0935\u093e\u090f\u0902: \u0932\u0930\u094d\u0928\u0930 \u0938\u0947 \u0938\u094d\u0925\u093e\u092f\u0940 \u0924\u0915",
+      "slug": "how-to-flatten-a-whetstone",
+      "title": "How to Flatten a Whetstone (and How Often to Do It)",
+      "status": "published",
+      "category": "knives",
+      "published": "2027-01-01",
+      "words": 1387,
+      "score": null,
+      "grade": "?",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "jadau-gahne-me-patthar-ka-vajan",
+      "title": "\u091c\u0921\u093c\u093e\u090a \u0917\u0939\u0928\u0947 \u0915\u093e \u0935\u091c\u0928: \u092a\u0924\u094d\u0925\u0930, \u092e\u0940\u0928\u093e\u0915\u093e\u0930\u0940 \u0914\u0930 \u0938\u094b\u0928\u0947 \u0915\u093e \u0939\u093f\u0938\u093e\u092c",
+      "status": "published",
+      "category": "sone-chandi",
+      "published": "2027-01-01",
+      "words": 1336,
+      "score": null,
+      "grade": "?",
+      "issues": [],
+      "humanizer": "not_run"
+    },
+    {
+      "slug": "mgnrega-job-card-kaise-banaye",
+      "title": "\u092e\u0928\u0930\u0947\u0917\u093e \u091c\u0949\u092c \u0915\u093e\u0930\u094d\u0921 \u0915\u0948\u0938\u0947 \u092c\u0928\u0935\u093e\u090f\u0902: \u0915\u093e\u0917\u091c \u0914\u0930 \u0938\u092e\u092f-\u0938\u0940\u092e\u093e",
       "status": "published",
       "category": "yojana",
-      "published": "2026-12-31",
-      "words": 1285,
+      "published": "2027-01-01",
+      "words": 1603,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "gahne-ka-wajan-ng-aur-tola-ka-hisaab",
-      "title": "\u0917\u0939\u0928\u0947 \u0915\u093e \u0935\u091c\u0928: \u0928\u0917-\u092a\u0924\u094d\u0925\u0930, \u0924\u094b\u0932\u093e \u0914\u0930 \u092c\u093f\u0932 \u0915\u093e \u0939\u093f\u0938\u093e\u092c",
+      "slug": "mudra-loan-kaise-le",
+      "title": "\u092e\u0941\u0926\u094d\u0930\u093e \u0932\u094b\u0928 \u0915\u0948\u0938\u0947 \u0932\u0947\u0902: \u0936\u094d\u0930\u0947\u0923\u0940, \u0915\u093e\u0917\u091c \u0914\u0930 \u092c\u0948\u0902\u0915 \u0915\u0940 \u0936\u0930\u094d\u0924",
       "status": "published",
-      "category": "sone-chandi",
-      "published": "2026-12-31",
-      "words": 1357,
+      "category": "yojana",
+      "published": "2027-01-01",
+      "words": 1420,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "google-khata-vapas-kaise-paye",
-      "title": "Google \u0916\u093e\u0924\u093e \u0935\u093e\u092a\u0938 \u0915\u0948\u0938\u0947 \u092a\u093e\u090f\u0901: \u0930\u093f\u0915\u0935\u0930\u0940 \u0915\u0947 \u0915\u0926\u092e \u0914\u0930 7 \u0926\u093f\u0928 \u0915\u0940 \u0936\u0930\u094d\u0924",
+      "slug": "phone-ki-storage-kaise-khali-kare",
+      "title": "\u092b\u094b\u0928 \u0915\u0940 \u0938\u094d\u091f\u094b\u0930\u0947\u091c \u0915\u0948\u0938\u0947 \u0916\u093e\u0932\u0940 \u0915\u0930\u0947\u0902: \u0938\u094d\u092e\u093e\u0930\u094d\u091f \u0938\u094d\u091f\u094b\u0930\u0947\u091c, \u0915\u0948\u0936 \u0914\u0930 \u092b\u093e\u0907\u0932\u0947\u0902",
       "status": "published",
       "category": "tech",
-      "published": "2026-12-31",
-      "words": 1624,
+      "published": "2027-01-01",
+      "words": 1465,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "hallmark-kin-gahnon-par-nahin-lagta",
-      "title": "\u0939\u0949\u0932\u092e\u093e\u0930\u094d\u0915 \u0915\u093f\u0928 \u0917\u0939\u0928\u094b\u0902 \u092a\u0930 \u0928\u0939\u0940\u0902 \u0932\u0917\u0924\u093e: \u0926\u094b \u0917\u094d\u0930\u093e\u092e, \u0915\u0941\u0902\u0926\u0928 \u0914\u0930 \u0938\u093f\u0915\u094d\u0915\u0947",
+      "slug": "phone-mein-malware-lakshan-aur-safai",
+      "title": "\u092b\u094b\u0928 \u092e\u0947\u0902 \u092e\u0948\u0932\u0935\u0947\u092f\u0930: \u0932\u0915\u094d\u0937\u0923, \u092b\u0930\u094d\u091c\u0940 \u0910\u092a \u0915\u0940 \u092a\u0939\u091a\u093e\u0928 \u0914\u0930 \u0938\u092b\u093e\u0908 \u0915\u0940 \u0938\u0940\u092e\u093e",
       "status": "published",
-      "category": "sone-chandi",
-      "published": "2026-12-31",
-      "words": 1563,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "jeweller-bis-registration-jaanch",
-      "title": "\u091c\u094c\u0939\u0930\u0940 \u0915\u093e \u092c\u0940\u0906\u0908\u090f\u0938 \u092a\u0902\u091c\u0940\u0915\u0930\u0923: \u0926\u0941\u0915\u093e\u0928 \u091c\u093e\u0901\u091a\u0928\u0947 \u0915\u093e \u0924\u0930\u0940\u0915\u093e",
-      "status": "published",
-      "category": "sone-chandi",
-      "published": "2026-12-31",
+      "category": "tech",
+      "published": "2027-01-01",
       "words": 1573,
       "score": null,
       "grade": "?",
@@ -3172,132 +3472,48 @@
       "humanizer": "not_run"
     },
     {
-      "slug": "khoya-phone-ceir-se-block-kaise-kare",
-      "title": "\u0916\u094b\u092f\u093e \u092b\u094b\u0928 \u092c\u094d\u0932\u0949\u0915 \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902: CEIR \u092b\u0949\u0930\u094d\u092e, \u0915\u093e\u0917\u091c \u0914\u0930 OTP \u0915\u0940 \u0936\u0930\u094d\u0924",
-      "status": "published",
-      "category": "tech",
-      "published": "2026-12-31",
-      "words": 1635,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "ncs-par-rojgar-registration-kaise-kare",
-      "title": "NCS \u0930\u094b\u091c\u0917\u093e\u0930 \u092a\u0902\u091c\u0940\u0915\u0930\u0923: \u092e\u0941\u092b\u094d\u0924 \u0928\u094c\u0915\u0930\u0940 \u0915\u0940 \u0924\u0948\u092f\u093e\u0930\u0940",
+      "slug": "pmsby-claim-kaise-kare",
+      "title": "PMSBY \u0915\u094d\u0932\u0947\u092e \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902: \u0915\u093e\u0917\u091c, \u092c\u0948\u0902\u0915 \u0914\u0930 30 \u0926\u093f\u0928",
       "status": "published",
       "category": "yojana",
-      "published": "2026-12-31",
-      "words": 1196,
+      "published": "2027-01-01",
+      "words": 1589,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "neft-rtgs-imps-upi-mein-fark",
-      "title": "NEFT, RTGS, IMPS \u0914\u0930 UPI \u092e\u0947\u0902 \u092b\u0930\u094d\u0915: \u0915\u094c\u0928 \u0915\u093f\u0938 \u0915\u093e\u092e \u0915\u093e \u0939\u0948",
-      "status": "published",
-      "category": "finance",
-      "published": "2026-12-30",
-      "words": 2105,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "pm-vbry-rozgar-yojana-update-2026-12-31",
-      "title": "\u092a\u0940\u090f\u092e \u0935\u093f\u0915\u0938\u093f\u0924 \u092d\u093e\u0930\u0924 \u0930\u094b\u091c\u0917\u093e\u0930 \u092f\u094b\u091c\u0928\u093e: 2 \u091c\u0928\u0935\u0930\u0940 \u0915\u094b \u0915\u0930\u0940\u092c 3,900 \u0915\u0930\u094b\u0921\u093c",
-      "status": "published",
-      "category": "yojana",
-      "published": "2026-12-31",
-      "words": 1560,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "rc-me-pata-kaise-badle",
-      "title": "RC \u092e\u0947\u0902 \u092a\u0924\u093e \u0915\u0948\u0938\u0947 \u092c\u0926\u0932\u0947\u0902: Form 33 \u0914\u0930 RTO \u0915\u0947 \u0915\u093e\u0917\u091c",
-      "status": "published",
-      "category": "yojana",
-      "published": "2026-12-31",
-      "words": 1153,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "safed-sona-aur-22k-18k-rang-ka-mishran",
-      "title": "\u0938\u092b\u0947\u0926 \u0938\u094b\u0928\u093e \u0914\u0930 22K-18K: \u0930\u0902\u0917 \u0915\u0947 \u092a\u0940\u091b\u0947 \u0915\u093e \u092e\u093f\u0936\u094d\u0930\u0923",
+      "slug": "sona-chandi-anupat-hisaab",
+      "title": "\u0938\u094b\u0928\u0947 \u0914\u0930 \u091a\u093e\u0902\u0926\u0940 \u0915\u093e \u0905\u0928\u0941\u092a\u093e\u0924: \u090f\u0915 \u0917\u094d\u0930\u093e\u092e \u0938\u094b\u0928\u0947 \u092e\u0947\u0902 \u0915\u093f\u0924\u0928\u0940 \u091a\u093e\u0902\u0926\u0940",
       "status": "published",
       "category": "sone-chandi",
-      "published": "2026-12-31",
-      "words": 1262,
+      "published": "2027-01-01",
+      "words": 1676,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "sona-shuddhata-janch-machine-bis-update-2026-12-31",
-      "title": "\u0938\u094b\u0928\u0947 \u0915\u0940 \u0936\u0941\u0926\u094d\u0927\u0924\u093e \u091c\u093e\u0902\u091a\u0928\u0947 \u0935\u093e\u0932\u0940 \u092e\u0936\u0940\u0928: BIS \u0928\u0947 \u0915\u094d\u092f\u093e \u0938\u093e\u092b \u0915\u093f\u092f\u093e",
-      "status": "published",
-      "category": "sone-chandi",
-      "published": "2026-12-31",
-      "words": 1597,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "stainless-steel-pan-rust",
-      "title": "Why Is My Stainless Steel Pan Rusting? Spots and Pits Explained",
-      "status": "published",
-      "category": "stainless-steel",
-      "published": "2026-12-31",
-      "words": 1372,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "udid-divyang-card-kaise-banaye",
-      "title": "UDID \u0915\u093e\u0930\u094d\u0921 \u0915\u0948\u0938\u0947 \u092c\u0928\u0935\u093e\u090f\u0902: \u0906\u0935\u0947\u0926\u0928 \u0938\u0947 \u0938\u094d\u092a\u0940\u0921 \u092a\u094b\u0938\u094d\u091f \u0924\u0915",
+      "slug": "vidhwa-pension-kaise-le",
+      "title": "\u0935\u093f\u0927\u0935\u093e \u092a\u0947\u0902\u0936\u0928 \u0915\u0948\u0938\u0947 \u0932\u0947\u0902: \u0909\u092e\u094d\u0930, \u0915\u093e\u0917\u091c \u0914\u0930 \u0906\u0935\u0947\u0926\u0928 \u0915\u0940 \u091c\u0917\u0939",
       "status": "published",
       "category": "yojana",
-      "published": "2026-12-31",
-      "words": 1648,
+      "published": "2027-01-01",
+      "words": 1548,
       "score": null,
       "grade": "?",
       "issues": [],
       "humanizer": "not_run"
     },
     {
-      "slug": "udyam-registration-kaise-kare",
-      "title": "\u0909\u0926\u094d\u092f\u092e \u092a\u0902\u091c\u0940\u0915\u0930\u0923 \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902: \u092e\u0941\u092b\u094d\u0924, \u092c\u093f\u0928\u093e \u090f\u091c\u0947\u0902\u091f",
+      "slug": "vridhavastha-pension-kaise-le",
+      "title": "\u0935\u0943\u0926\u094d\u0927\u093e\u0935\u0938\u094d\u0925\u093e \u092a\u0947\u0902\u0936\u0928 \u0915\u0948\u0938\u0947 \u0932\u0947\u0902: \u0915\u093e\u0917\u091c, \u0915\u093e\u0930\u094d\u092f\u093e\u0932\u092f \u0914\u0930 \u0938\u094d\u091f\u0947\u091f\u0938",
       "status": "published",
       "category": "yojana",
-      "published": "2026-12-31",
-      "words": 1191,
-      "score": null,
-      "grade": "?",
-      "issues": [],
-      "humanizer": "not_run"
-    },
-    {
-      "slug": "upi-ki-seema-aur-shulk",
-      "title": "UPI \u0915\u0940 \u0938\u0940\u092e\u093e \u0914\u0930 \u0936\u0941\u0932\u094d\u0915: \u0915\u094c\u0928 \u0924\u092f \u0915\u0930\u0924\u093e \u0939\u0948, \u0915\u0939\u093e\u0901 \u091b\u092a\u093e \u0939\u0948",
-      "status": "published",
-      "category": "finance",
-      "published": "2026-12-30",
-      "words": 1882,
+      "published": "2027-01-01",
+      "words": 1708,
       "score": null,
       "grade": "?",
       "issues": [],

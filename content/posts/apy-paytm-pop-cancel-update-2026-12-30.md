@@ -119,6 +119,6 @@ faq:
 
 - [एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा](/nps-voting-niyam-update-2026-12-29/)
 - [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
-- [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
+- [वृद्धावस्था पेंशन कैसे लें: कागज, कार्यालय और स्टेटस](/vridhavastha-pension-kaise-le/)
 <!-- interlink:end -->
 

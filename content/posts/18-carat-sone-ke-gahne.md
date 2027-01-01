@@ -118,8 +118,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [गहने में सोल्डर, कलई और 24 कैरेट पॉलिश का सच](/gahne-me-solder-kalai-polish/)
 - [सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं](/sone-par-hallmark-teen-nishan/)
-- [ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच](/gahne-online-kharidna/)
-- [चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क](/chandi-ke-bartan-hallmark-925-999/)
+- [चांदी के सिक्के खरीदना: सील, 999 और वापसी का हिसाब](/chandi-ke-sikke-kharidna/)
 <!-- interlink:end -->
 

@@ -133,7 +133,7 @@ faq:
 ## और पढ़ें
 
 - [सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं](/sone-par-hallmark-teen-nishan/)
+- [गहने में सोल्डर, कलई और 24 कैरेट पॉलिश का सच](/gahne-me-solder-kalai-polish/)
 - [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
-- [हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के](/hallmark-kin-gahnon-par-nahin-lagta/)
 <!-- interlink:end -->
 

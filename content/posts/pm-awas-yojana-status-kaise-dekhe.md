@@ -120,8 +120,8 @@ PMAY आवास स्टेटस देखने की जरूरत त�
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [वृद्धावस्था पेंशन कैसे लें: कागज, कार्यालय और स्टेटस](/vridhavastha-pension-kaise-le/)
 - [फसल बीमा का क्लेम: सूचना से स्टेटस तक का रास्ता](/pm-fasal-bima-claim-kaise-kare/)
 - [PM किसान स्टेटस कैसे चेक करें: किस्त और बैंक स्टेटस](/pm-kisan-status-check/)
-- [PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना](/pan-me-naam-ya-pata-kaise-sudhare/)
 <!-- interlink:end -->
 
