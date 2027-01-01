@@ -136,8 +136,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [विधवा पेंशन कैसे लें: उम्र, कागज और आवेदन की जगह](/vidhwa-pension-kaise-le/)
 - [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
 - [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
-- [PMJJBY क्लेम कैसे करें: कागज, बैंक और नामांकन](/pmjjby-claim-kaise-kare/)
 <!-- interlink:end -->
 

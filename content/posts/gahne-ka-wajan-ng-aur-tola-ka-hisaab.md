@@ -139,8 +139,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब](/jadau-gahne-me-patthar-ka-vajan/)
 - [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
 - [सोने पर GST: बिल में क्या अलग दिखना चाहिए](/sone-par-gst-ka-hisaab/)
-- [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
 <!-- interlink:end -->
 

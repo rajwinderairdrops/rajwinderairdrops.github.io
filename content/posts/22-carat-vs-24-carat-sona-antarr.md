@@ -108,7 +108,7 @@ faq:
 ## और पढ़ें
 
 - [घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच](/ghar-par-sone-ki-shuddhata-kaise-janche/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
-- [पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब](/purane-sone-ke-badle-naya-gahna/)
+- [जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब](/jadau-gahne-me-patthar-ka-vajan/)
+- [गहने में सोल्डर, कलई और 24 कैरेट पॉलिश का सच](/gahne-me-solder-kalai-polish/)
 <!-- interlink:end -->
 

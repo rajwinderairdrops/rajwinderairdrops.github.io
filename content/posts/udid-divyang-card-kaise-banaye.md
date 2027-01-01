@@ -142,6 +142,6 @@ faq:
 
 - [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
 - [e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार](/eshram-card-kaise-banaye/)
-- [राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया](/ration-card-me-naam-kaise-jode/)
+- [मनरेगा जॉब कार्ड कैसे बनवाएं: कागज और समय-सीमा](/mgnrega-job-card-kaise-banaye/)
 <!-- interlink:end -->
 

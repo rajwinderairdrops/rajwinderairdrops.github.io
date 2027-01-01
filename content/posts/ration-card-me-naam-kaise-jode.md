@@ -108,6 +108,6 @@ faq:
 
 - [एक राष्ट्र एक राशन कार्ड: दूसरे राज्य में राशन कैसे लें](/ek-rashtra-ek-rashan-card-kaise-kaam-karta-hai/)
 - [राशन कार्ड की जानकारी कहाँ देखें: राज्य पोर्टल, मेरा राशन और शिकायत](/rashan-card-jankari-kahan-dekhe/)
-- [आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार](/ayushman-card-kaise-banaye/)
+- [मनरेगा जॉब कार्ड कैसे बनवाएं: कागज और समय-सीमा](/mgnrega-job-card-kaise-banaye/)
 <!-- interlink:end -->
 

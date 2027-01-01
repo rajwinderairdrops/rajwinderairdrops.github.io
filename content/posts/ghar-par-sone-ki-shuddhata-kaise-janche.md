@@ -120,6 +120,6 @@ faq:
 
 - [सोने का सिक्का या गहना: किसमें पैसा कम डूबता है](/sone-ka-sikka-ya-gahna/)
 - [22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है](/22-carat-vs-24-carat-sona-antarr/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
+- [गहने में सोल्डर, कलई और 24 कैरेट पॉलिश का सच](/gahne-me-solder-kalai-polish/)
 <!-- interlink:end -->
 

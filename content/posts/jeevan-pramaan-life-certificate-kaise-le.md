@@ -143,7 +143,7 @@ faq:
 ## और पढ़ें
 
 - [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
+- [वृद्धावस्था पेंशन कैसे लें: कागज, कार्यालय और स्टेटस](/vridhavastha-pension-kaise-le/)
 - [अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज](/atal-pension-yojana-kaise-jude/)
-- [एनपीएस वोटिंग नीति में बदलाव: अब वोट कैसे पड़ेगा](/nps-voting-niyam-update-2026-12-29/)
 <!-- interlink:end -->
 

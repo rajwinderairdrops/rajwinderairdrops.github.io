@@ -124,8 +124,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [विधवा पेंशन कैसे लें: उम्र, कागज और आवेदन की जगह](/vidhwa-pension-kaise-le/)
 - [जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका](/jeevan-pramaan-life-certificate-kaise-le/)
-- [पेटीएम अटल पेंशन योजना: PoP रद्द, 29 दिसंबर से क्या बदला](/apy-paytm-pop-cancel-update-2026-12-30/)
-- [जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ](/jan-dhan-account-kaise-khole/)
+- [वृद्धावस्था पेंशन कैसे लें: कागज, कार्यालय और स्टेटस](/vridhavastha-pension-kaise-le/)
 <!-- interlink:end -->
 
