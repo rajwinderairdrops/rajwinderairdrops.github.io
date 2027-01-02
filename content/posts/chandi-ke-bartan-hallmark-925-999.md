@@ -143,8 +143,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [चांदी के गहने: 925 का मतलब और मेकिंग चार्ज](/chandi-ke-gahne-925-kharidna/)
 - [चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ](/chandi-ka-bhav-per-kg-kaise-tay-hota-hai/)
 - [ब्रांड शोरूम या लोकल जौहरी: किस पर भरोसा करें](/brand-ya-local-jeweller/)
-- [गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त](/gahna-banwana-ya-thik-karana/)
 <!-- interlink:end -->
 

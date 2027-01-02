@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-02T03:35:30.423Z",
+  "builtAt": "2027-01-02T05:56:41.688Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 238,
+  "publishedPosts": 243,
   "pages": 7,
   "categories": [
     {
@@ -47,7 +47,7 @@
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 40
+      "count": 45
     },
     {
       "slug": "tech",
@@ -60,7 +60,7 @@
       "count": 14
     }
   ],
-  "tags": 246,
+  "tags": 247,
   "warnings": [],
   "posts": [
     {
@@ -68,8 +68,38 @@
       "title": "Chipped Enamel Dutch Oven: When It Is Still Safe",
       "published": "2027-01-02",
       "updated": "2027-01-02",
-      "words": 1334,
+      "words": 1382,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gahne-ka-bill-kho-jaye-to",
+      "title": "गहने का बिल खो जाए तो: शुद्धता, बिक्री और शिकायत",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1345,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "gold-monetisation-scheme-kya-hai",
+      "title": "गोल्ड मॉनेटाइजेशन स्कीम: बैंक में सोना जमा करने का हिसाब",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1593,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "chandi-ke-gahne-925-kharidna",
+      "title": "चांदी के गहने: 925 का मतलब और मेकिंग चार्ज",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1537,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
@@ -84,12 +114,32 @@
       "hasSources": true
     },
     {
+      "slug": "purane-gahne-kharidna",
+      "title": "पुराने गहने खरीदना: बिल, HUID और जाँच का तरीका",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1481,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "phone-ka-backup-kaise-le",
       "title": "फोन का बैकअप कैसे लें: क्या सेव होता है और क्या नहीं",
       "published": "2027-01-02",
       "updated": "2027-01-02",
       "words": 1676,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "bank-locker-mein-gahne-rakhna",
+      "title": "बैंक लॉकर में गहने: किराया, नॉमिनी और जवाबदेही",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1601,
+      "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
     },
@@ -168,7 +218,7 @@
       "title": "चांदी के सिक्के खरीदना: सील, 999 और वापसी का हिसाब",
       "published": "2027-01-01",
       "updated": "2027-01-01",
-      "words": 1677,
+      "words": 1675,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -408,7 +458,7 @@
       "title": "चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1350,
+      "words": 1349,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -418,7 +468,7 @@
       "title": "जौहरी का बीआईएस पंजीकरण: दुकान जाँचने का तरीका",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1573,
+      "words": 1574,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -488,7 +538,7 @@
       "title": "18 कैरेट सोने के गहने: किसे और क्यों",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1214,
+      "words": 1210,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -598,7 +648,7 @@
       "title": "गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1407,
+      "words": 1408,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -798,7 +848,7 @@
       "title": "गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 933,
+      "words": 932,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -808,7 +858,7 @@
       "title": "गहनों का बीमा: पॉलिसी लेने से क्लेम तक की जाँच",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1513,
+      "words": 1511,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -968,7 +1018,7 @@
       "title": "शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1320,
+      "words": 1321,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -1188,7 +1238,7 @@
       "title": "सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 791,
+      "words": 790,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -1198,7 +1248,7 @@
       "title": "हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप",
       "published": "2026-12-25",
       "updated": "2026-12-25",
-      "words": 1260,
+      "words": 1258,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -1908,7 +1958,7 @@
       "title": "How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 831,
+      "words": 830,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true

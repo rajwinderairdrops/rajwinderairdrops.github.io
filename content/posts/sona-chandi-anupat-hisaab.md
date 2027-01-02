@@ -162,6 +162,6 @@ faq:
 
 - [चांदी के सिक्के खरीदना: सील, 999 और वापसी का हिसाब](/chandi-ke-sikke-kharidna/)
 - [चांदी बेचने के नियम: बर्तन, सिक्का और पुराने गहने](/chandi-bechna-niyam/)
-- [चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब](/chandi-mein-nivesh-ke-vikalp/)
+- [चांदी के गहने: 925 का मतलब और मेकिंग चार्ज](/chandi-ke-gahne-925-kharidna/)
 <!-- interlink:end -->
 

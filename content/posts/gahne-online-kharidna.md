@@ -156,8 +156,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [गहने का बिल खो जाए तो: शुद्धता, बिक्री और शिकायत](/gahne-ka-bill-kho-jaye-to/)
+- [पुराने गहने खरीदना: बिल, HUID और जाँच का तरीका](/purane-gahne-kharidna/)
 - [18 कैरेट सोने के गहने: किसे और क्यों](/18-carat-sone-ke-gahne/)
-- [चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क](/chandi-ke-bartan-hallmark-925-999/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
 <!-- interlink:end -->
 

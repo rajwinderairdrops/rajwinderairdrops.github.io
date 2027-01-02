@@ -140,7 +140,7 @@ faq:
 ## और पढ़ें
 
 - [जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब](/jadau-gahne-me-patthar-ka-vajan/)
+- [चांदी के गहने: 925 का मतलब और मेकिंग चार्ज](/chandi-ke-gahne-925-kharidna/)
 - [सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब](/sone-ka-bhav-kaise-tay-hota-hai/)
-- [सोने पर GST: बिल में क्या अलग दिखना चाहिए](/sone-par-gst-ka-hisaab/)
 <!-- interlink:end -->
 
