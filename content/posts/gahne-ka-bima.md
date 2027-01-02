@@ -133,8 +133,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [गहने का बिल खो जाए तो: शुद्धता, बिक्री और शिकायत](/gahne-ka-bill-kho-jaye-to/)
+- [पुराने गहने खरीदना: बिल, HUID और जाँच का तरीका](/purane-gahne-kharidna/)
 - [ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच](/gahne-online-kharidna/)
-- [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
-- [हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के](/hallmark-kin-gahnon-par-nahin-lagta/)
 <!-- interlink:end -->
 

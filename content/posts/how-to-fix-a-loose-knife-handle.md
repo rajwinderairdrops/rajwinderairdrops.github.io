@@ -117,8 +117,8 @@ For general upkeep that prevents this, see [knife care instructions](/knife-care
 <!-- interlink:start -->
 ## Keep reading
 
+- [Chipped Enamel Dutch Oven: When It Is Still Safe](/chipped-enamel-dutch-oven/)
 - [How to Store Kitchen Knives So the Edges Stay Sharp](/how-to-store-kitchen-knives/)
 - [How to Tell If Cast Iron Is Ruined (And What Can Be Saved)](/how-to-tell-if-cast-iron-is-ruined/)
-- [Broken Knife Tip Repair: Fix a Chipped or Snapped Tip](/knife-tip-repair/)
 <!-- interlink:end -->
 

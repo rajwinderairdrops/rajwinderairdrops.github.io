@@ -118,8 +118,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [चांदी के गहने: 925 का मतलब और मेकिंग चार्ज](/chandi-ke-gahne-925-kharidna/)
 - [गहने में सोल्डर, कलई और 24 कैरेट पॉलिश का सच](/gahne-me-solder-kalai-polish/)
-- [सोने पर हॉलमार्क: किन गहनों पर जरूरी, तीन निशान क्या बताते हैं](/sone-par-hallmark-teen-nishan/)
-- [चांदी के सिक्के खरीदना: सील, 999 और वापसी का हिसाब](/chandi-ke-sikke-kharidna/)
+- [पुराने गहने खरीदना: बिल, HUID और जाँच का तरीका](/purane-gahne-kharidna/)
 <!-- interlink:end -->
 

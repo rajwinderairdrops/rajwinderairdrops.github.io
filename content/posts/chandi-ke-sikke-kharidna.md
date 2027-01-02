@@ -167,8 +167,8 @@ faq:
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [चांदी के गहने: 925 का मतलब और मेकिंग चार्ज](/chandi-ke-gahne-925-kharidna/)
 - [18 कैरेट सोने के गहने: किसे और क्यों](/18-carat-sone-ke-gahne/)
 - [चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क](/chandi-ke-bartan-hallmark-925-999/)
-- [हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप](/hallmark-huid-kaise-janche/)
 <!-- interlink:end -->
 

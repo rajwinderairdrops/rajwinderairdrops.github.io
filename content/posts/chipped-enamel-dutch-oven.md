@@ -134,3 +134,12 @@ A second-hand pot is worth buying only if the interior is intact. Ask for a dayl
 ## If the pot is out of service
 
 Retire it from food and keep it for something else: a planter with drainage holes drilled, an ice bucket, a utensil crock. It is still a heavy, handsome object. It is not a pot you can season back to health. That trick belongs to bare iron.
+
+<!-- interlink:start -->
+## Keep reading
+
+- [How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop)](/how-to-fix-a-loose-knife-handle/)
+- [Cast Iron Seasoning Flaking Off: Why It Happens and How to Fix It](/cast-iron-seasoning-flaking/)
+- [How to Fix a Warped Cutting Board Without Making It Worse](/how-to-fix-a-warped-cutting-board/)
+<!-- interlink:end -->
+

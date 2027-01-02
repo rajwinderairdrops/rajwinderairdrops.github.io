@@ -102,7 +102,7 @@ faq:
 ## और पढ़ें
 
 - [गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं](/gold-loan-ya-personal-loan/)
+- [बैंक लॉकर में गहने: किराया, नॉमिनी और जवाबदेही](/bank-locker-mein-gahne-rakhna/)
 - [जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब](/jadau-gahne-me-patthar-ka-vajan/)
-- [सोने पर GST: बिल में क्या अलग दिखना चाहिए](/sone-par-gst-ka-hisaab/)
 <!-- interlink:end -->
 
