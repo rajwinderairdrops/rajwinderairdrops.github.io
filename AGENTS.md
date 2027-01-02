@@ -333,3 +333,27 @@ node site/build.mjs && python3 pipeline/check_links.py --internal && python3 tes
 * `rbi.org.in` itself loads (Drupal), but `/financialeducation` carries only the Financial
   Literacy Week 2026 KYC material and `/financialeducation/fame` describes the booklet; there
   is no OTP-scam or loan-app page to quote. `/search/node?keys=` is a 404.
+
+## Checkpoint 2027-01-02 (finance rows 14-16: loan transfer, term vs endowment, health claim)
+
+* `rbi.org.in` legacy `/Scripts/BS_ViewMasDirections.aspx?id=` and `/Scripts/NotificationUser.aspx?Id=`
+  302 to the homepage now. Use `/notifications/<slug>` instead; the page body is only a PDF link,
+  and the text lives at `https://media.rbi.org.in/notifications/<yyyy-mm>/<name>.pdf`. `pip install pypdf`
+  then extract. The master-directions index is 38 pages of 12 items, so page it and grep the
+  slugs rather than guessing ids.
+* (Commercial Banks – Responsible Business Conduct) Directions, 2025 is the one file that carries
+  fair lending practice, KFS and penal charges together. Para 344 = 21 days to answer a transfer
+  request; para 348 + Annex XIII = the KFS form (proposal number, 3-working-day validity, APR
+  computation sheet, "any charge not in the KFS cannot be levied"); Annex XIII Part 2 asks whether
+  the loan may be transferred or securitised.
+* `policyholder.gov.in` (IRDAI's consumer site) renders full article text over curl, unlike
+  `irdai.gov.in`. Strip the shared navigation by cutting at `<main>`; the product pages
+  (`what-life-insurance-to-buy`, `free-look-period`) and the claim pages are short but quotable.
+* IRDAI PDFs sit under `irdai.gov.in/documents/<id>/<id>/<name>.pdf/<uuid>?version=1.0&download=true`
+  and answer 200 with `application/pdf`. The Master Circular on Health Insurance Business
+  (29-05-2024) has the claim numbers: cashless authorisation ≤1 hour (15b), discharge authorisation
+  ≤3 hours (16a, delay cost on the insurer), no repudiation without PMC/CRC (17a), documents pulled
+  from the hospital by insurer/TPA (17c), 60-month moratorium (13), Ombudsman award in 30 days with
+  ₹5,000/day penalty (20).
+* Fixed in this run: the engine gives 92 without `faq:` and 100 with it, and 225 of 245 posts carry
+  FAQ entries, so write three FAQ answers from the same source rather than shipping the template-only shape.
