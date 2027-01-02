@@ -1252,6 +1252,23 @@
       ]
     },
     {
+      "file": "chipped-enamel-dutch-oven.md",
+      "slug": "chipped-enamel-dutch-oven",
+      "status": "published",
+      "title": "Chipped Enamel Dutch Oven: Safe or Finished?",
+      "words": 1843,
+      "h2": 10,
+      "h3": 0,
+      "internal_links": 4,
+      "sources": 7,
+      "faq": 5,
+      "score": 92.0,
+      "grade": "A",
+      "issues": [
+        "description length 169 (target 110-165)"
+      ]
+    },
+    {
       "file": "cutting-board-designs.md",
       "slug": "cutting-board-designs",
       "status": "published",
@@ -3185,7 +3202,7 @@
       "slug": "google-khate-se-purane-device-kaise-hatae",
       "status": "published",
       "title": "Google \u0916\u093e\u0924\u0947 \u0938\u0947 \u0921\u093f\u0935\u093e\u0907\u0938 \u0939\u091f\u093e\u0928\u093e: \u0938\u093e\u0907\u0928 \u0906\u0909\u091f \u0915\u093e \u0924\u0930\u0940\u0915\u093e",
-      "words": 1422,
+      "words": 1421,
       "h2": 12,
       "h3": 0,
       "internal_links": 6,
@@ -3406,6 +3423,21 @@
       "issues": []
     },
     {
+      "file": "mobile-number-port-kaise-kare.md",
+      "slug": "mobile-number-port-kaise-kare",
+      "status": "published",
+      "title": "\u092e\u094b\u092c\u093e\u0907\u0932 \u0928\u0902\u092c\u0930 \u092a\u094b\u0930\u094d\u091f \u0915\u0948\u0938\u0947 \u0915\u0930\u0947\u0902: UPC \u0938\u0947 \u0938\u093f\u092e \u0924\u0915",
+      "words": 1511,
+      "h2": 13,
+      "h3": 0,
+      "internal_links": 6,
+      "sources": 2,
+      "faq": 4,
+      "score": 100.0,
+      "grade": "A",
+      "issues": []
+    },
+    {
       "file": "mudra-loan-kaise-le.md",
       "slug": "mudra-loan-kaise-le",
       "status": "published",
@@ -3436,6 +3468,21 @@
       "issues": []
     },
     {
+      "file": "naye-phone-mein-purana-data-kaise-le.md",
+      "slug": "naye-phone-mein-purana-data-kaise-le",
+      "status": "published",
+      "title": "\u0928\u090f \u092b\u094b\u0928 \u092e\u0947\u0902 \u092a\u0941\u0930\u093e\u0928\u093e \u0921\u0947\u091f\u093e \u0915\u0948\u0938\u0947 \u0932\u0947\u0902: \u0915\u094d\u0930\u092e \u0914\u0930 \u0936\u0930\u094d\u0924\u0947\u0902",
+      "words": 1484,
+      "h2": 11,
+      "h3": 0,
+      "internal_links": 6,
+      "sources": 2,
+      "faq": 4,
+      "score": 100.0,
+      "grade": "A",
+      "issues": []
+    },
+    {
       "file": "ncs-par-rojgar-registration-kaise-kare.md",
       "slug": "ncs-par-rojgar-registration-kaise-kare",
       "status": "published",
@@ -3461,6 +3508,21 @@
       "internal_links": 6,
       "sources": 2,
       "faq": 5,
+      "score": 100.0,
+      "grade": "A",
+      "issues": []
+    },
+    {
+      "file": "phone-ka-backup-kaise-le.md",
+      "slug": "phone-ka-backup-kaise-le",
+      "status": "published",
+      "title": "\u092b\u094b\u0928 \u0915\u093e \u092c\u0948\u0915\u0905\u092a \u0915\u0948\u0938\u0947 \u0932\u0947\u0902: \u0938\u0947\u091f\u093f\u0902\u0917, \u0938\u0940\u092e\u093e \u0914\u0930 \u0938\u0941\u0930\u0915\u094d\u0937\u093e",
+      "words": 1620,
+      "h2": 12,
+      "h3": 0,
+      "internal_links": 6,
+      "sources": 2,
+      "faq": 4,
       "score": 100.0,
       "grade": "A",
       "issues": []
@@ -3931,7 +3993,7 @@
       "issues": []
     }
   ],
-  "published": 234,
+  "published": 238,
   "threshold": 75,
   "failing": []
 }
