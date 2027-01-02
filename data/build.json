@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-02T03:35:30.423Z",
+  "builtAt": "2027-01-02T06:02:19.177Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 238,
+  "publishedPosts": 243,
   "pages": 7,
   "categories": [
     {
@@ -42,7 +42,7 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 37
+      "count": 42
     },
     {
       "slug": "sone-chandi",
@@ -68,8 +68,28 @@
       "title": "Chipped Enamel Dutch Oven: When It Is Still Safe",
       "published": "2027-01-02",
       "updated": "2027-01-02",
-      "words": 1334,
+      "words": 1382,
       "category": "care-repair",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "anganwadi-se-kya-milta-hai",
+      "title": "आंगनवाड़ी से क्या मिलता है: राशन, पका खाना और जाँच",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1861,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "janani-suraksha-yojana-paisa-kaise-mile",
+      "title": "जननी सुरक्षा योजना: डिलीवरी का पैसा कब और कहाँ मिलता है",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1905,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
@@ -80,6 +100,16 @@
       "updated": "2027-01-02",
       "words": 1548,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "pmsma-nau-tarikh-muft-janch",
+      "title": "प्रधानमंत्री सुरक्षित मातृत्व अभियान: 9 तारीख को मुफ्त जांच",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1749,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
@@ -100,6 +130,26 @@
       "updated": "2027-01-02",
       "words": 1582,
       "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "rbsk-bachche-ki-muft-janch",
+      "title": "राष्ट्रीय बाल स्वास्थ्य कार्यक्रम: बच्चे की मुफ्त जाँच कब",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1827,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "sarkari-shikayat-online-kaise-darj-kare",
+      "title": "सरकारी शिकायत ऑनलाइन कैसे दर्ज करें: जनसुनवाई और CPGRAMS",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1921,
+      "category": "yojana",
       "hasImage": true,
       "hasSources": true
     },
@@ -318,7 +368,7 @@
       "title": "NCS रोजगार पंजीकरण: मुफ्त नौकरी की तैयारी",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1199,
+      "words": 1196,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -578,7 +628,7 @@
       "title": "एक राष्ट्र एक राशन कार्ड: दूसरे राज्य में राशन कैसे लें",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1447,
+      "words": 1449,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -1908,7 +1958,7 @@
       "title": "How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop)",
       "published": "2026-12-21",
       "updated": "2026-12-21",
-      "words": 831,
+      "words": 830,
       "category": "care-repair",
       "hasImage": true,
       "hasSources": true
