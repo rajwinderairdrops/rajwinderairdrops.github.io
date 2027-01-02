@@ -312,3 +312,24 @@ node site/build.mjs && python3 pipeline/check_links.py --internal && python3 tes
   content PR always carries those diffs; they are the "और पढ़ें" blocks, not edits to the prose.
 * Desk plan bookkeeping (marking rows published) landed in a second docs-only PR, because the
   date can only be written once the pages are verified live.
+
+## Checkpoint 2027-01-02 (tech desk rows 25, 26, 28)
+
+* Published `phone-ka-backup-kaise-le`, `naye-phone-mein-purana-data-kaise-le` and
+  `mobile-number-port-kaise-kare`. All three verified live: HTTP 200, three ad units
+  (`ad--articleTop/Mid/End`), in the sitemap, IndexNow 200 for 341 URLs.
+* `support.google.com/android/answer/<id>?hl=en` renders the whole article body over curl,
+  including the "Important" boxes and the step lists. The help-centre landing pages
+  (`/android/`, `/android/search?q=`) do not: they are JS apps and return no article links,
+  so find the answer id another way and curl it directly.
+* `trai.gov.in/faqcategory/mobile-number-portability` is the citable MNP page: full FAQ text
+  with UPC rules, 3/5/15 working days, the 4-hour outage window, 4/30-day UPC validity and
+  the ₹6.46 charge. `trai.gov.in/telecom/mobile-number-portability` is only a document listing.
+* Blocked again on this date, each checked rather than assumed: `myaadhaar.uidai.gov.in` and
+  `myaadhaarbeta.uidai.gov.in` time out (4th run), `web.umang.gov.in` / `faq.whatsapp.com` /
+  `cybercrime.gov.in` are JS shells, `sancharsaathi.gov.in` and `npci.org.in` return 403,
+  `cert-in.org.in` serves a frameset and both `s2cMainServlet?pageid=PUBADV01` and
+  `/SecurityofPC/SPC_colored_English/large/index.html` time out.
+* `rbi.org.in` itself loads (Drupal), but `/financialeducation` carries only the Financial
+  Literacy Week 2026 KYC material and `/financialeducation/fame` describes the booklet; there
+  is no OTP-scam or loan-app page to quote. `/search/node?keys=` is a 404.
