@@ -1,11 +1,12 @@
 # Finance desk: 40 articles
 
-Published so far: 13 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
+Published so far: 16 (`bank-se-shikayat-kahan-kare`, `bachat-khate-ka-byaj-kaise-tay-hota-hai`,
 `fd-samay-se-pehle-todne-par-kya-katta-hai`, `rd-aur-fd-mein-fark`, `neft-rtgs-imps-upi-mein-fark`,
 `upi-ki-seema-aur-shulk`, `credit-score-kaise-sudharta-hai`, `muft-credit-report-kahan-se-le`,
 `credit-card-bill-na-bharne-par-kya-hota-hai`, `credit-card-ka-byaj-kaise-judta-hai`,
 `personal-loan-ya-credit-card-kaun-sasta`, `home-loan-pehle-chukaye-ya-nivesh-kare`,
-`emi-ka-ganit-byaj-kahan-jata-hai`). Rows 14-40 are the queue.
+`emi-ka-ganit-byaj-kahan-jata-hai`, `loan-transfer-se-pehle-ki-janch`,
+`term-bima-aur-endowment-mein-fark`, `health-insurance-claim-kaise-kare`). Rows 17-40 are the queue.
 Rates, fees and slabs move, so no row may quote a number unless an official page
 printed that number on the day of writing.
 
@@ -23,9 +24,9 @@ printed that number on the day of writing.
 | 11 | पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता | rbi.org.in | published 2027-01-01 as `personal-loan-ya-credit-card-kaun-sasta` (card directions + advances directions + penal charges + foreclosure circular) |
 | 12 | होम लोन पहले चुकाएँ या निवेश करें | rbi.org.in, sebi.gov.in | published 2027-01-01 as `home-loan-pehle-chukaye-ya-nivesh-kare` (foreclosure + EMI reset circular + SEBI MF FAQs PDF) |
 | 13 | EMI का गणित: ब्याज कहाँ जाता है | rbi.org.in | published 2027-01-01 as `emi-ka-ganit-byaj-kahan-jata-hai` (advances directions + reset circular + fair practices charging of interest) |
-| 14 | लोन ट्रांसफर करने से पहले की जाँच | rbi.org.in | queued |
-| 15 | टर्म बीमा और एंडोमेंट में फर्क | irdai.gov.in | queued |
-| 16 | हेल्थ इंश्योरेंस का क्लेम कैसे करें | irdai.gov.in, policyholder.gov.in | queued |
+| 14 | लोन ट्रांसफर करने से पहले की जाँच | rbi.org.in | published 2027-01-02 as `loan-transfer-se-pehle-ki-janch` (Commercial Banks – Responsible Business Conduct Directions 2025, text as on 1 Jan 2027: para 344 for the 21-day reply, para 348 + Annex XIII for KFS) |
+| 15 | टर्म बीमा और एंडोमेंट में फर्क | irdai.gov.in | published 2027-01-02 as `term-bima-aur-endowment-mein-fark` (policyholder.gov.in: What Life Insurance to Buy, Free Look Period) |
+| 16 | हेल्थ इंश्योरेंस का क्लेम कैसे करें | irdai.gov.in, policyholder.gov.in | published 2027-01-02 as `health-insurance-claim-kaise-kare` (How To Make a Claim - Health + Master Circular on Health Insurance Business 29-05-2024, paras 5, 6, 13, 15-20) |
 | 17 | मोटर बीमा का क्लेम | irdai.gov.in | queued |
 | 18 | ITR किसे भरना है और कौन सा फॉर्म | incometax.gov.in | queued |
 | 19 | ITR-1 भरने का क्रम | incometax.gov.in | queued |
