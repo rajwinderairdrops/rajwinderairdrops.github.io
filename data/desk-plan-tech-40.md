@@ -119,3 +119,34 @@ text.
 | 2027-01-01 | 14 | `phone-mein-malware-lakshan-aur-safai` | cert-in.org.in/s2cMainServlet?pageid=PUBVA01&VACODE=CIVA-2025-2216 (SpyMax Android malware advisory), /s2cMainServlet?pageid=PUBWEL02 |
 | 2027-01-01 | 17 | `google-khate-se-purane-device-kaise-hatae` | support.google.com/accounts/answer/3067630 |
 | 2027-01-01 | 24 | `phone-ki-storage-kaise-khali-kare` | support.google.com/android/answer/7431795 |
+
+## 2027-01-02 run
+
+Three rows published today. Rows 3, 6, 9-13, 18-23 and 27 were tried first, in
+order, and each was skipped for a reason seen in this run:
+
+| Row | Why it was skipped on 2027-01-02 |
+|---|---|
+| 3 | `myaadhaar.uidai.gov.in` and `myaadhaarbeta.uidai.gov.in` timed out again (20-25s, no response), fourth run in a row; uidai.gov.in/en loads but its download links all point at those two hosts |
+| 6 | `web.umang.gov.in` is still a JavaScript shell; the 29 KB HTML holds only "You need to enable JavaScript to run this app" |
+| 9 | no IMEI-check page on ceir.gov.in; the homepage lists only block, unblock, status and recover, and sancharsaathi.gov.in returns 403 |
+| 10 | cybercrime.gov.in returns a 16.8 KB JavaScript shell whose whole readable text is "Cybercrime Portal" |
+| 11 | npci.org.in returns 403; no RBI citizen page with UPI-fraud first steps could be read |
+| 12, 13 | rbi.org.in loads now, but `/financialeducation` carries the Financial Literacy Week 2026 KYC material and `/financialeducation/fame` only describes the FAME booklet, so there are no OTP or loan-app steps to quote |
+| 18 | faq.whatsapp.com serves a JavaScript app; the HTML carries no article text and no article links |
+| 19, 20 | cert-in.org.in is a 447-byte frameset; `/SecurityofPC/SPC_colored_English/large/index.html` and `s2cMainServlet?pageid=PUBADV01` both timed out |
+| 21 | nic.in loads now but carries NIC's own mandate and offerings; no page on spotting a fake government site |
+| 22 | consumerhelpline.gov.in loads but is a grievance-registration portal, not online-shopping fraud prevention steps, so it answers a different intent |
+| 23 | fake-app identification would repeat the intent of the published row-14 malware article |
+| 27 | sancharsaathi.gov.in returns 403, so the eSIM page could not be read |
+
+Rows 25, 26 and 28 were taken because their sources loaded and carried usable
+text.
+
+## Published (2027-01-02)
+
+| Date | Row | Slug | Primary source read that day |
+|---|---|---|---|
+| 2027-01-02 | 25 | `phone-ka-backup-kaise-le` | support.google.com/android/answer/2819582 |
+| 2027-01-02 | 26 | `naye-phone-mein-purana-data-kaise-le` | support.google.com/android/answer/6193424 |
+| 2027-01-02 | 28 | `mobile-number-port-kaise-kare` | trai.gov.in/faqcategory/mobile-number-portability (page last updated 1 January 2027) |
