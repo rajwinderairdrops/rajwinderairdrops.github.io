@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-01T14:10:43.980Z",
+  "builtAt": "2027-01-02T00:42:10.978Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 234,
+  "publishedPosts": 237,
   "pages": 7,
   "categories": [
     {
@@ -52,7 +52,7 @@
     {
       "slug": "tech",
       "name": "टेक",
-      "count": 11
+      "count": 14
     },
     {
       "slug": "finance",
@@ -60,9 +60,39 @@
       "count": 14
     }
   ],
-  "tags": 240,
+  "tags": 245,
   "warnings": [],
   "posts": [
+    {
+      "slug": "naye-phone-mein-purana-data-kaise-le",
+      "title": "नए फोन में पुराना डेटा कैसे लें: ट्रांसफर का पूरा क्रम",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1548,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "phone-ka-backup-kaise-le",
+      "title": "फोन का बैकअप कैसे लें: क्या सेव होता है और क्या नहीं",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1676,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "mobile-number-port-kaise-kare",
+      "title": "मोबाइल नंबर पोर्ट कैसे करें: UPC, कागज और समय-सीमा",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1582,
+      "category": "tech",
+      "hasImage": true,
+      "hasSources": true
+    },
     {
       "slug": "emi-ka-ganit-byaj-kahan-jata-hai",
       "title": "EMI का गणित: किस्त का कितना हिस्सा ब्याज है और क्यों",
@@ -78,7 +108,7 @@
       "title": "Google खाते से डिवाइस हटाना: सत्र, समय और साइन आउट",
       "published": "2027-01-01",
       "updated": "2027-01-01",
-      "words": 1483,
+      "words": 1482,
       "category": "tech",
       "hasImage": true,
       "hasSources": true

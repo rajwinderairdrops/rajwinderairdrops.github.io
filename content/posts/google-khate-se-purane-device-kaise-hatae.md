@@ -153,6 +153,6 @@ Google खाते से डिवाइस हटाने के लिए �
 
 - [Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें](/google-account-2-step-verification/)
 - [Google खाता वापस कैसे पाएँ: रिकवरी के कदम और 7 दिन की शर्त](/google-khata-vapas-kaise-paye/)
-- [आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें](/aadhaar-biometric-lock-kaise-kare/)
+- [फोन का बैकअप कैसे लें: क्या सेव होता है और क्या नहीं](/phone-ka-backup-kaise-le/)
 <!-- interlink:end -->
 
