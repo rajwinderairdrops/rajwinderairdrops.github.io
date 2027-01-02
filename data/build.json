@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-02T05:56:41.688Z",
+  "builtAt": "2027-01-02T07:29:05.074Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 243,
+  "publishedPosts": 245,
   "pages": 7,
   "categories": [
     {
@@ -42,12 +42,12 @@
     {
       "slug": "yojana",
       "name": "सरकारी योजना",
-      "count": 37
+      "count": 38
     },
     {
       "slug": "sone-chandi",
       "name": "सोना-चांदी",
-      "count": 45
+      "count": 46
     },
     {
       "slug": "tech",
@@ -104,6 +104,16 @@
       "hasSources": true
     },
     {
+      "slug": "third-party-motor-bima-update-2027-01-02",
+      "title": "थर्ड पार्टी मोटर बीमा: चालान से घटेगा या बढ़ेगा प्रीमियम",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1514,
+      "category": "yojana",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "naye-phone-mein-purana-data-kaise-le",
       "title": "नए फोन में पुराना डेटा कैसे लें: ट्रांसफर का पूरा क्रम",
       "published": "2027-01-02",
@@ -154,6 +164,16 @@
       "hasSources": true
     },
     {
+      "slug": "ibja-bhav-calendar-update-2027-01-02",
+      "title": "सोने-चांदी का भाव: 2027 में किन दिन दर नहीं छपेगी",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1730,
+      "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "emi-ka-ganit-byaj-kahan-jata-hai",
       "title": "EMI का गणित: किस्त का कितना हिस्सा ब्याज है और क्यों",
       "published": "2027-01-01",
@@ -198,7 +218,7 @@
       "title": "आधार में ईमेल अपडेट: 75 रुपये की छूट 31 दिसंबर 2027 तक",
       "published": "2027-01-01",
       "updated": "2027-01-01",
-      "words": 1477,
+      "words": 1475,
       "category": "yojana",
       "hasImage": true,
       "hasSources": true
@@ -518,7 +538,7 @@
       "title": "सोने की शुद्धता जांचने वाली मशीन: BIS ने क्या साफ किया",
       "published": "2026-12-31",
       "updated": "2026-12-31",
-      "words": 1597,
+      "words": 1595,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -718,7 +738,7 @@
       "title": "सोने-चांदी का भाव 30 दिसंबर: एक दिन में बड़ी गिरावट",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 1580,
+      "words": 1579,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -728,7 +748,7 @@
       "title": "22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब",
       "published": "2026-12-29",
       "updated": "2026-12-29",
-      "words": 1623,
+      "words": 1622,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
@@ -1038,7 +1058,7 @@
       "title": "सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव",
       "published": "2026-12-26",
       "updated": "2026-12-26",
-      "words": 1506,
+      "words": 1504,
       "category": "sone-chandi",
       "hasImage": true,
       "hasSources": true
