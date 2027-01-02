@@ -4,6 +4,56 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2027-01-02 (second run) — one dated update per desk: yojana + sone-chandi
+
+Two articles, both pinned to a page opened today. The yojana piece is a rule change dated 1 January 2027; the sone-chandi piece is a dated update on which day a rate exists at all, because no hallmarking or duty notice appeared.
+
+| Slug | Desk | Words | Gate | Question it answers |
+|---|---|---|---|---|
+| `third-party-motor-bima-update-2027-01-02` | yojana | 1436 | 100.0 | What did MoRTH propose on 1 January for third-party motor premium, and what is still undefined? |
+| `ibja-bhav-calendar-update-2027-01-02` | sone-chandi | 1667 | 100.0 | Which days in 2027 does IBJA publish a rate, and which column applies on the days it does not? |
+
+**PR:** #85, squash-merged as `b18f826`. PR runs `53267303309` and `53267320916` both `verify` green before the merge.
+**Deploy:** Pages run `53267413858` `success`.
+**Live check (after deploy):** both URLs return HTTP 200 and carry the same `<meta name="build-id">` as the homepage (`c2664afcacdd`). Each has its own `<h1>`, its own canonical, `BlogPosting` + `FAQPage` + `BreadcrumbList` JSON-LD with five `Answer` nodes, and all three of `ad--articleTop`, `ad--articleMid`, `ad--articleEnd`. Both are in `/sitemap.xml` (350 URLs) with `lastmod` 2027-01-02.
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 245 published posts, threshold 75, both new posts 100.0.
+Tests: `node site/build.mjs` built 245 posts, 247 tags, 7 pages; `python3 tests/test_site.py` 39,698 checks, 0 failures.
+Links: `python3 pipeline/check_links.py` 0 broken internal of 631; 59 external warnings, all pre-existing (old RBI `BS_ViewMasDirections` paths, `nsiindia`, `vahan.parivahan`), none from this run.
+Interlink: `python3 pipeline/interlink.py` rewrote 7 blocks across 5 posts; every diff sits inside the marked block.
+
+### What each piece rests on
+
+- **Yojana.** Hindi PIB release 2358341 (Ministry of Road Transport & Highways, 1 January 2027, 6:15 pm) was opened and read in full; the English release is 2358288. The four provisions are reproduced in a table in the release's own words: discount in the applicable base premium where no offence or contravention is recorded in the prescribed preceding period; additional premium scaled by the number of violations in that period; the three-year category for new private cars becoming four years and the five-year category for new two-wheelers becoming six; base premium rates revised, with goods-vehicle base rates and per-licensed-passenger rates retained. The release names the Supreme Court order of 4 August 2026 in W.P (C) No. 295 of 2012 and prior IRDAI consultations, and states that stakeholder comments will be considered before finalisation.
+- **Yojana, the other half.** MoRTH's What's New page was opened today: its newest entries are dated 28 December 2026 and the page's footer reads "Last Updated On: Jan 2, 2027". No draft of this proposal is posted, so the article says so instead of linking a document that does not exist. The "still unconfirmed" table lists what the release does not state: percentages, amounts, the length of the preceding period, the offence list, the comment deadline, the notification date, and whether the discount/loading applies at renewal for existing vehicles as well as new ones.
+- **Sone-chandi.** `ibjarates.com` was opened today; it shows `NA` for 2 January (Saturday) and its newest published row is 1 January 2027. Opening and closing values quoted: 999 gold 1,23,675 → 1,23,841 per 10 g; silver 999 1,47,850 → 1,47,825 per kg; 31 December 1,23,791 → 1,23,272. That AM and PM are the opening and closing columns was confirmed from the page's own `#tab-am` / `#tab-pm` tabs and its About text ("opening (AM) and closing (PM) Rates"), not assumed from the column order.
+- **Sone-chandi, the new document.** The 2027 holiday list PDF linked from the same page: 24 dates, a "whether rates will be published" column that says yes for only four (7 April, 17 August, 25 August, 14 September), the 29 October Laxmi Pujan row saying no, and note 4 saying only AM rates on 30 October 2027. Every date, weekday and Yes/No in the article's table is copied from that PDF.
+- **BIS.** `hallmarking-overview/consumer-protection/` (assay at any BIS-recognised centre on payment, report with identification, compensation = purity-shortfall value on weight plus twice the testing fee, HUID check in the BIS CARE app) and `hallmarking-faqs/mandatory/` were both opened today.
+
+No rate, premium, date, instalment number or amount is invented. Where the release is silent, the article says it is silent.
+
+### Skipped topics and why
+
+| Desk | Topic | Why it was not published |
+|---|---|---|
+| yojana | Pariksha Pe Charcha 2027 registration (Education, PIB 1 Jan, 2358094) | Seen in the listing, not opened. A registration-window story, not a scheme change; the window would have to come from the programme page itself. Deferred. |
+| yojana | 21st Rozgar Mela, 71,000 appointment letters (PIB 1 Jan, 2358103) | An event on 2 January; nothing for a reader to act on after it ends. |
+| yojana | Cotton import customs-duty exemption extended to 30 June 2027 (Textiles, PIB 1 Jan, 2358166) | A real rule change, but it lands on importers and textile trade, not the household reader this desk writes for. |
+| yojana | IEPFA clears dividend backlog, ₹188 crore disbursed (MCA, PIB 1 Jan, 2358314) | Attractive money-recovery story, but the claim route lives on IEPFA's own pages and none of them was opened today. Writing it from the release alone would have meant a procedure without a source. |
+| yojana | SAJAG dashboard for consumer grievances (Consumer Affairs, PIB 1 Jan, 2358155) | An internal monitoring tool. No change in what a consumer does. |
+| yojana | Any scheme instalment or deadline | Checked the whole 1-2 January PIB listing and the December listing: no new instalment, deadline or eligibility change for a major scheme. That is why the piece is a rule change, not an instalment. |
+| sone-chandi | A third "today's rate" table piece | The desk already published `sone-chandi-bhav-update-2026-12-26` and `-12-30` inside a week. A third table on the same intent is padding and cannibalisation, so the piece answers a different question instead: which day has a rate, and which column applies. |
+| sone-chandi | Hallmarking or duty rule change | None found. BIS's posts feed ends at 18 December 2026 and is procurement only; the BIS homepage carries no hallmarking circular for the last week; the November and December PIB listings hold no gold or silver policy release (only DRI seizure notes). `cbic.gov.in` would not answer from this environment, so customs duty is not discussed at all. |
+| sone-chandi | Platinum's jump in the same table (51,860 → 53,907) | One week of a thin series is not a rule or a trend; the desk does not sell platinum and the article names it only where the table forces it. |
+
+### Pipeline notes for the next run
+
+- `git push` worked from the credential helper on the first attempt; `gh` needed `GH_TOKEN="$GH_PAT"` for `pr ready`, `pr checks` and the async merge. The PR arrived as a draft again, so `gh pr ready 85` came before `merge-async`.
+- `node site/build.mjs` needs `npm ci` first: the tracked `node_modules` is a symlink to `/workspace/project/node_modules`, which is absent in a fresh sandbox. Restore with `rm -rf node_modules && git checkout -- node_modules` before committing.
+- `pipeline/check_links.py` wrote a transient `status: error` for `morth.nic.in` into `data/link_cache.json` while the site was answering 200 to curl and to urllib moments later. The entry was deleted and the re-check came back 200; six of these `error` entries were already at the top of the cache, so a cached error is not proof of a dead page.
+- `data/build.json` changed with the build and is part of the content commit; `data/link_report.json` was restored, not committed.
+- `public/images/og/chipped-enamel-dutch-oven.png` is still generated-but-untracked from an earlier PR. Untouched again.
+
 ## 2027-01-02 — gold and silver desk (`/sone-chandi/`)
 
 **Published:** 5 articles. None of them restates a question the desk already answers; each one was picked after reading the 40 existing `sone-chandi` posts, not from the topic pool alone.
