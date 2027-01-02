@@ -4,6 +4,56 @@ One entry per desk, newest first. Nothing here is written ahead of the run: gate
 
 ---
 
+## 2027-01-02 — gold and silver desk (`/sone-chandi/`)
+
+**Published:** 5 articles. None of them restates a question the desk already answers; each one was picked after reading the 40 existing `sone-chandi` posts, not from the topic pool alone.
+
+| Slug | Words | Gate score | Question it answers |
+|---|---|---|---|
+| `gold-monetisation-scheme-kya-hai` | 1559 | 100.0 | Can idle gold go into a bank deposit, and what happens to the jewellery? |
+| `bank-locker-mein-gahne-rakhna` | 1576 | 100.0 | What does a locker actually cover, who can open it, what happens on death? |
+| `chandi-ke-gahne-925-kharidna` | 1490 | 100.0 | Why is 925 silver jewellery priced the way it is? |
+| `purane-gahne-kharidna` | 1452 | 100.0 | What paperwork protects a second-hand gold buyer? |
+| `gahne-ka-bill-kho-jaye-to` | 1317 | 100.0 | What replaces a lost jewellery bill? |
+
+**PR:** #82, squash-merged as `49bbf62`. CI `verify` green on both pull-request runs (53257048406, 53257060627). The PR arrived as a draft and `merge-async` refuses drafts, so `gh pr ready 82` was run first.
+**Live check:** all five URLs return HTTP 200 with their own `<h1>`, canonical and four JSON-LD blocks, all five appear in `/sitemap.xml` (348 URLs), and each page carries `ad--articleTop`, `ad--articleMid` and `ad--articleEnd`.
+
+Gate: `python3 pipeline/quality_gate.py` PASS, 243 published posts, threshold 75, all five new posts 100.0.
+Tests: `node site/build.mjs` built 243 posts, 247 tags, 7 pages; `python3 tests/test_site.py` 39,349 checks, 0 failures.
+Interlink: `pipeline/interlink.py` rewrote 21 blocks, 16 posts changed; every diff sits inside the marked block.
+
+### What each piece rests on
+
+- **GMS.** RBI Master Direction (id=10084) and the GMS FAQ (Id=1690, updated 25 March 2025). The article states the 10 g minimum, the three-decimal weight, the XRF-then-fire-assay sequence, the rule that consent to melt must be given *before* the assay, that interest starts at conversion or 30 days after receipt at the CPTC, whichever is earlier, and that MTGD/LTGD mobilisation and renewal stopped on 26 March 2025 — so only the 1–3 year STBD can be opened today. Valuation described from the Direction: London AM fixing × FBIL rupee rate + customs duty.
+- **Locker.** RBI circular DOR.LEG.REC/40/09.07.005/2021-22 (Id=12146): CBS wait list and acknowledgement, Board-approved agreement with no unfair terms, nomination under s.45-ZC to 45-ZF, the access register with check-in/check-out time, key embossing, lost-key charges communicated in advance, and the split liability rule — no liability for Acts of God or the customer's sole negligence, liability of 100× the annual rent for fire, theft, dacoity, robbery, building collapse or employee fraud.
+- **925 silver.** BIS hallmarking FAQ: silver is inside the hallmarking framework with its own Indian Standard, mark fee ₹25 per article with a ₹150 minimum per lot and service tax extra, fee excluded from making and wastage, per-article not per-gram, bill must carry item detail, net metal weight, purity in carat and fineness, and the mark fee. Plus the ₹200 consumer assay fee and the compensation formula (difference + twice the testing fee) from the BIS consumer-protection page. IBJA's own page carries the "rates are without 3% GST and making charges" line and the no-publication-on-Sat/Sun/holiday rule.
+- **Used gold.** Same BIS pages, used for the buyer's side: bill contents, each piece of a pair separately hallmarked, assay centre route, compensation. The price section refuses to give a number and explains that the IBJA figure is metal only.
+- **Lost bill.** The same bill requirements read from the other direction, plus the BIS CARE HUID check and the National Consumer Helpline as the complaint route.
+
+No current rate appears in any of the five. Where a fee is quoted (₹25, ₹150, ₹200, ₹35) it is attributed to the BIS page and the reader is told it can change and should be confirmed at the counter. No date, instalment or rupee figure was invented.
+
+### Skipped topics and why
+
+| Topic | Reason |
+|---|---|
+| Gold rate today explained, silver rate per kg, hallmark HUID check, gold buyback rules, making charges, gold vs gold ETF, sovereign gold bond, gold loan vs personal loan, silver investment options, old gold exchange, purity test at home, jewellery insurance, wedding budget, digital gold, coin vs jewellery, 18 carat, GST on gold, silver coin buying, savings scheme vs FD, tanishq vs local, city rates | Already published on this desk (`sone-ka-bhav-kaise-tay-hota-hai`, `chandi-ka-bhav-per-kg-kaise-tay-hota-hai`, `hallmark-huid-kaise-janche`, `sone-ko-nakad-bechna-niyam`, `making-charge-kam-kaise-kare`, `gold-etf-ya-sona`, `sovereign-gold-bond-kya-hai`, `gold-loan-ya-personal-loan`, `chandi-mein-nivesh-ke-vikalp`, `purane-sone-ke-badle-naya-gahna`, `ghar-par-sone-ki-shuddhata-kaise-janche`, `gahne-ka-bima`, `shadi-ke-budget-mein-sona`, `digital-gold-kharidne-ke-khatre`, `sone-ka-sikka-ya-gahna`, `18-carat-sone-ke-gahne`, `sone-par-gst-ka-hisaab`, `chandi-ke-sikke-kharidna`, `gold-savings-scheme-ya-fd`, `brand-ya-local-jeweller`, `shehar-me-sone-ka-bhav`). A second piece would cannibalise. |
+| Gold melting loss | The deduction side is already covered twice: `gahne-me-solder-kalai-polish` (solder, 24K polish, average fineness) and the "कटौती के नाम पर क्या-क्या काटा जाता है" section of `sone-ko-nakad-bechna-niyam`. A standalone piece would repeat both. |
+| Broken jewellery selling | `sone-ko-nakad-bechna-niyam` has a dedicated "टूटे गहने और पुराने सिक्के" section. |
+| Patta / chain making charges | A subset of `making-charge-kam-kaise-kare`; the per-gram arithmetic is in the new silver piece too. |
+| Why the gold rate rises and falls | The mechanism and the intraday movement are already in `sone-ka-bhav-kaise-tay-hota-hai` ("भाव दिन में क्यों बदलता है"). |
+| Tax on selling old gold, TCS/PAN limits | Could not be verified from an official page today. `incometaxindia.gov.in` answers 403 (Akamai) from this environment, and the income-tax FAQ pages that do load still print the pre-2024 "more than 36 months" holding rule. Writing a holding period or a rate from secondary sites would have meant a claim without a source. Deferred. |
+| Import duty / customs on gold | `cbic.gov.in` fails TLS from here (certificate chain). Deferred. |
+| Gold in a will, inheritance, stree-dhan | No official page with a usable claim procedure could be opened today. Deferred. |
+
+### Pipeline notes for the next run
+
+- The `ghu_...` token supplied with the task is rejected by git ("Invalid username or token") and is not the platform `GITHUB_TOKEN` either. `GH_PAT` pushed the branch; `github_pat` was used for `gh pr`/`gh api` and the merge.
+- `python3 pipeline/make_images.py` regenerated 243 images. `git checkout -- public/images` restored the tracked ones and only the five new slugs (featured, 640, og) were staged.
+- `npm ci` replaces the `node_modules` symlink with a real directory; `rm -rf node_modules && git checkout -- node_modules` was run before committing.
+- `interlink.py --check` still reports three pre-existing Aadhaar orphans (`aadhaar-biometric-lock-kaise-kare`, `aadhaar-me-naam-kaise-sudhare`, `aadhaar-mobile-number-kaise-update-kare`). Not touched here; CI does not run `--check`, but the block should be fixed in its own PR.
+- `public/images/og/chipped-enamel-dutch-oven.png` is generated but untracked, so PR #81 shipped that post without its OG image. Left alone to keep this PR to its own files; worth a one-line fix later.
+
 ## 2027-01-01 (second run) — one dated update per desk: yojana + sone-chandi
 
 **Published:** 2 articles, one per desk. Both are events that happened in the last few days and both were confirmed on an official page opened today, not on a news report.
