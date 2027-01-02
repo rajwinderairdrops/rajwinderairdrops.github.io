@@ -116,6 +116,6 @@ faq:
 
 - [आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका](/aadhaar-me-pata-kaise-badle/)
 - [आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा](/aadhaar-me-janmtithi-kaise-sudhare/)
-- [PM किसान eKYC कैसे करें: तीन तरीके और 24 घंटे का नियम](/pm-kisan-ekyc-kaise-kare/)
+- [थर्ड पार्टी मोटर बीमा: चालान से घटेगा या बढ़ेगा प्रीमियम](/third-party-motor-bima-update-2027-01-02/)
 <!-- interlink:end -->
 
