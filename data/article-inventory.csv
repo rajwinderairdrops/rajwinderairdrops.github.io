@@ -1,9 +1,9 @@
 slug,title,category,intent,keyword,words,h2,faq,sources,internal,external,gear,images,images_no_alt,sources_non_wiki,faq_count,fabrication,filler,has_F,has_C,desc_len,seo_len
-18-carat-sone-ke-gahne,18 कैरेट सोने के गहने: किसे और क्यों,sone-chandi,,18 कैरेट सोने के गहने,1208,11,True,4,8,0,0,0,0,4,5,,,False,False,140,36
+18-carat-sone-ke-gahne,18 कैरेट सोने के गहने: किसे और क्यों,sone-chandi,,18 कैरेट सोने के गहने,1204,11,True,4,8,0,0,0,0,4,5,,,False,False,140,36
 22-carat-vs-24-carat-sona-antarr,22 और 24 कैरेट सोने में अंतर: कौन सा खरीदना ठीक है,sone-chandi,,22 और 24 कैरेट सोने में अंतर,847,10,True,3,6,0,0,0,0,3,5,,,False,False,133,50
-22k-sone-ka-bhav-update-2026-12-29,22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब,sone-chandi,,22 कैरेट सोने का भाव,1617,8,True,3,7,0,0,0,0,3,5,,,False,False,134,53
+22k-sone-ka-bhav-update-2026-12-29,22 कैरेट सोने का भाव 29 दिसंबर: सुबह की तेजी का हिसाब,sone-chandi,,22 कैरेट सोने का भाव,1616,8,True,3,7,0,0,0,0,3,5,,,False,False,134,53
 aadhaar-biometric-lock-kaise-kare,"आधार बायोमेट्रिक लॉक: क्या बंद होता है, कैसे खोलें और क्या ध्यान रखें",tech,,आधार बायोमेट्रिक लॉक,1282,10,True,3,3,0,0,0,0,3,3,,,False,False,145,69
-aadhaar-email-fee-waiver-update-2027-01-01,आधार में ईमेल अपडेट: 75 रुपये की छूट 31 दिसंबर 2027 तक,yojana,,आधार में ईमेल अपडेट,1471,7,True,2,5,0,0,0,0,2,5,,,False,False,159,54
+aadhaar-email-fee-waiver-update-2027-01-01,आधार में ईमेल अपडेट: 75 रुपये की छूट 31 दिसंबर 2027 तक,yojana,,आधार में ईमेल अपडेट,1469,7,True,2,5,0,0,0,0,2,5,,,False,False,159,54
 aadhaar-me-janmtithi-kaise-sudhare,"आधार में जन्मतिथि कैसे सुधारें: केंद्र, कागज और सीमा",yojana,,आधार में जन्मतिथि,1387,12,True,3,6,0,0,0,0,3,5,,,False,False,141,52
 aadhaar-me-naam-kaise-sudhare,"आधार में नाम कैसे सुधारें: दो बार की सीमा, कागज और गजट का रास्ता",tech,,आधार में नाम सुधार,1461,10,True,4,3,0,0,0,0,4,3,,,False,False,149,64
 aadhaar-me-pata-kaise-badle,आधार में पता बदलना: ऑनलाइन और केंद्र दोनों का तरीका,yojana,,आधार में पता बदलना,1506,10,True,3,6,0,0,0,0,3,5,,,False,False,150,51
@@ -15,6 +15,7 @@ are-plastic-cutting-boards-safe,Are Plastic Cutting Boards Safe? What the Microp
 atal-pension-yojana-kaise-jude,अटल पेंशन योजना में कैसे जुड़ें: उम्र और कागज,yojana,,अटल पेंशन योजना,1231,11,True,3,6,0,0,0,0,3,5,,,False,False,129,45
 ayushman-card-kaise-banaye,"आयुष्मान कार्ड कैसे बनवाएं: पात्रता, डाउनलोड और सुधार",yojana,,आयुष्मान कार्ड कैसे बनवाएं,1021,10,True,3,5,0,0,0,0,3,5,,,False,False,126,53
 bachat-khate-ka-byaj-kaise-tay-hota-hai,बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर,finance,,बचत खाते का ब्याज,1441,12,False,2,6,0,0,0,0,2,0,,,False,False,127,60
+bank-locker-mein-gahne-rakhna,"बैंक लॉकर में गहने: किराया, नॉमिनी और जवाबदेही",sone-chandi,,बैंक लॉकर में गहने,1595,13,True,4,6,0,0,0,0,4,4,,,False,False,132,46
 bank-se-shikayat-kahan-kare,"बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम",finance,,बैंक से शिकायत,827,11,False,3,6,0,0,0,0,3,0,,,False,False,135,62
 best-carbon-steel-pan,How to Choose a Carbon Steel Pan: A Buying Framework,buying-guides,,best carbon steel pan,1444,12,True,5,6,0,0,0,0,2,3,,,True,True,154,52
 best-carbon-steel-wok,"Best Carbon Steel Wok: Shape, Gauge and the Handle That Matters",buying-guides,,best carbon steel wok,1325,13,True,5,9,0,8,0,0,2,3,,,True,True,144,63
@@ -57,11 +58,13 @@ cast-iron-vs-non-stick-pan,Cast Iron vs Non-Stick: Which Pan Should You Actually
 cast-iron-wok-vs-carbon-steel-wok,Cast Iron Wok vs Carbon Steel Wok: Which to Buy,carbon-steel,,cast iron wok vs carbon steel wok,1207,13,True,3,7,0,1,0,0,0,4,,,False,False,142,47
 chandi-bechna-niyam,"चांदी बेचने के नियम: बर्तन, सिक्का और पुराने गहने",sone-chandi,,चांदी बेचने के नियम,1672,15,True,4,6,0,0,0,0,4,5,,,False,False,136,49
 chandi-ka-bhav-per-kg-kaise-tay-hota-hai,चांदी का भाव प्रति किलो कैसे तय होता है: गणित और कटौतियाँ,sone-chandi,,चांदी का भाव प्रति किलो,1349,12,True,3,6,0,0,0,0,3,5,,,False,False,141,57
-chandi-ke-bartan-hallmark-925-999,"चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क",sone-chandi,,चांदी के बर्तन,1344,11,True,3,6,0,0,0,0,3,5,,,False,False,140,43
-chandi-ke-sikke-kharidna,"चांदी के सिक्के खरीदना: सील, 999 और वापसी का हिसाब",sone-chandi,,चांदी के सिक्के खरीदना,1671,12,True,4,6,0,0,0,0,4,5,,,False,False,144,50
+chandi-ke-bartan-hallmark-925-999,"चांदी के बर्तन खरीदना: 925, 999 और हॉलमार्क",sone-chandi,,चांदी के बर्तन,1343,11,True,3,6,0,0,0,0,3,5,,,False,False,140,43
+chandi-ke-gahne-925-kharidna,चांदी के गहने: 925 का मतलब और मेकिंग चार्ज,sone-chandi,,चांदी के गहने,1531,10,True,4,6,0,0,0,0,4,5,,,False,False,148,42
+chandi-ke-sikke-kharidna,"चांदी के सिक्के खरीदना: सील, 999 और वापसी का हिसाब",sone-chandi,,चांदी के सिक्के खरीदना,1669,12,True,4,6,0,0,0,0,4,5,,,False,False,144,50
 chandi-mein-nivesh-ke-vikalp,"चांदी में निवेश के विकल्प: चार रास्ते, एक हिसाब",sone-chandi,,चांदी में निवेश के विकल्प,1228,11,True,4,6,0,0,0,0,4,4,,,False,False,142,47
 chef-knife-bag,Chef Knife Bag: What to Look For and When You Need One,buying-guides,,chef knife bag,1199,13,True,5,7,0,6,0,0,2,3,,,False,False,159,54
 chef-knife-length-guide,"Chef Knife Length Guide: 15cm, 20cm or 25cm?",knives,,chef knife length,1122,14,True,3,8,0,0,0,0,0,4,,,False,False,156,44
+chipped-enamel-dutch-oven,Chipped Enamel Dutch Oven: When It Is Still Safe,care-repair,,chipped enamel dutch oven,1376,11,True,7,7,0,0,0,0,6,5,,,True,True,169,48
 credit-card-bill-na-bharne-par-kya-hota-hai,"क्रेडिट कार्ड बिल न भरने पर क्या होता है: तीन दिन, ब्याज और रिपोर्ट",finance,,क्रेडिट कार्ड बिल न भरने पर,2049,14,False,2,6,0,0,0,0,2,0,,,False,False,142,67
 credit-card-ka-byaj-kaise-judta-hai,"क्रेडिट कार्ड का ब्याज कैसे जुड़ता है: तारीख, APR और ग्रेस पीरियड",finance,,क्रेडिट कार्ड का ब्याज,1937,14,False,2,6,0,0,0,0,2,0,,,False,False,141,65
 credit-score-kaise-sudharta-hai,"क्रेडिट स्कोर कैसे सुधरता है: रिपोर्ट, सुधार और समय-सीमा",finance,,क्रेडिट स्कोर कैसे सुधरता है,1970,16,False,3,6,0,0,0,0,3,0,,,False,False,135,56
@@ -83,19 +86,21 @@ enameled-vs-bare-cast-iron,Enameled vs Bare Cast Iron: Which Pan Should You Buy?
 epfo-passbook-kaise-dekhe,EPFO पासबुक कैसे देखें: UAN और बैलेंस की गलती,yojana,,epfo पासबुक,1268,12,True,3,5,0,0,0,0,3,5,,,False,False,130,45
 eshram-card-kaise-banaye,"e-Shram कार्ड कैसे बनवाएं: रजिस्ट्रेशन, डाउनलोड और सुधार",yojana,,e-shram कार्ड कैसे बनवाएं,806,9,True,3,6,0,0,0,0,3,5,,,False,False,129,56
 fd-samay-se-pehle-todne-par-kya-katta-hai,"FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम",finance,,FD समय से पहले तोड़ने,1582,15,False,3,6,0,0,0,0,3,0,,,False,False,133,62
-gahna-banwana-ya-thik-karana,"गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त",sone-chandi,,गहना बनवाना,927,10,False,4,6,0,0,0,0,4,0,,,False,False,146,51
-gahne-ka-bima,गहनों का बीमा: पॉलिसी लेने से क्लेम तक की जाँच,sone-chandi,,गहनों का बीमा,1507,10,True,4,5,1,0,0,0,4,5,,,False,False,134,46
+gahna-banwana-ya-thik-karana,"गहना बनवाना या ठीक कराना: वजन, मजदूरी और लिखित शर्त",sone-chandi,,गहना बनवाना,926,10,False,4,6,0,0,0,0,4,0,,,False,False,146,51
+gahne-ka-bill-kho-jaye-to,"गहने का बिल खो जाए तो: शुद्धता, बिक्री और शिकायत",sone-chandi,,गहने का बिल,1339,10,True,4,6,0,0,0,0,4,4,,,False,False,138,48
+gahne-ka-bima,गहनों का बीमा: पॉलिसी लेने से क्लेम तक की जाँच,sone-chandi,,गहनों का बीमा,1505,10,True,4,5,1,0,0,0,4,5,,,False,False,134,46
 gahne-ka-wajan-ng-aur-tola-ka-hisaab,"गहने का वजन: नग-पत्थर, तोला और बिल का हिसाब",sone-chandi,,गहने का वजन,1352,11,True,3,6,0,0,0,0,3,5,,,False,False,133,43
 gahne-me-solder-kalai-polish,"गहने में सोल्डर, कलई और 24 कैरेट पॉलिश का सच",sone-chandi,,गहने में सोल्डर,1505,12,True,4,6,0,0,0,0,4,5,,,False,False,142,44
 gahne-online-kharidna,ऑनलाइन गहने खरीदना: रिटर्न और हॉलमार्क की जाँच,sone-chandi,,ऑनलाइन गहने खरीदना,1561,12,True,4,5,1,0,0,0,4,5,,,False,False,138,46
 ghar-par-sone-ki-shuddhata-kaise-janche,"घर पर सोने की शुद्धता कैसे जाँचें: पाँच तरीके, एक सच",sone-chandi,,घर पर सोने की शुद्धता कैसे जाँचें,1314,11,True,3,6,0,0,0,0,3,4,,,False,False,148,52
 gold-etf-ya-sona,गोल्ड ETF या सोना: किसे किस काम के लिए रखें,sone-chandi,,गोल्ड ETF या सोना,1692,13,True,4,5,3,0,0,0,4,5,,,False,False,136,43
 gold-loan-ya-personal-loan,गोल्ड लोन या पर्सनल लोन: गहना गिरवी रखें या नहीं,sone-chandi,,गोल्ड लोन या पर्सनल लोन,1415,10,True,4,6,0,0,0,0,4,4,,,False,False,138,48
-gold-savings-scheme-ya-fd,गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है,sone-chandi,,गोल्ड सेविंग स्कीम या FD,1401,12,True,4,6,0,0,0,0,4,5,,,False,False,136,47
+gold-monetisation-scheme-kya-hai,गोल्ड मॉनेटाइजेशन स्कीम: बैंक में सोना जमा करने का हिसाब,sone-chandi,,गोल्ड मॉनेटाइजेशन स्कीम,1587,11,True,4,6,0,0,0,0,4,5,,,False,False,143,56
+gold-savings-scheme-ya-fd,गोल्ड सेविंग स्कीम या FD: पैसा कहाँ सुरक्षित है,sone-chandi,,गोल्ड सेविंग स्कीम या FD,1402,12,True,4,6,0,0,0,0,4,5,,,False,False,136,47
 google-account-2-step-verification,Google खाते में 2-स्टेप सत्यापन: चालू कैसे करें और क्या ध्यान रखें,tech,,2-Step Verification,883,10,False,2,6,0,0,0,0,2,0,,,False,False,154,66
 google-khata-vapas-kaise-paye,Google खाता वापस कैसे पाएँ: रिकवरी के कदम और 7 दिन की शर्त,tech,,Google खाता वापस कैसे पाएँ,1618,13,True,3,6,0,0,0,0,3,3,,,False,False,139,58
-google-khate-se-purane-device-kaise-hatae,"Google खाते से डिवाइस हटाना: सत्र, समय और साइन आउट",tech,,Google खाते से डिवाइस हटाना,1477,12,True,2,6,0,0,0,0,2,3,,,False,False,143,50
-hallmark-huid-kaise-janche,हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप,sone-chandi,,हॉलमार्क HUID कैसे जांचें,1254,11,True,3,6,0,0,0,0,3,5,,,False,False,138,53
+google-khate-se-purane-device-kaise-hatae,"Google खाते से डिवाइस हटाना: सत्र, समय और साइन आउट",tech,,Google खाते से डिवाइस हटाना,1476,12,True,2,6,0,0,0,0,2,3,,,False,False,143,50
+hallmark-huid-kaise-janche,हॉलमार्क का HUID कैसे जांचें: छह अंकों वाला कोड और ऐप,sone-chandi,,हॉलमार्क HUID कैसे जांचें,1252,11,True,3,6,0,0,0,0,3,5,,,False,False,138,53
 hallmark-kin-gahnon-par-nahin-lagta,"हॉलमार्क किन गहनों पर नहीं लगता: दो ग्राम, कुंदन और सिक्के",sone-chandi,,हॉलमार्क किन गहनों पर नहीं लगता,1559,12,True,3,6,0,0,0,0,3,5,,,False,False,148,58
 home-loan-pehle-chukaye-ya-nivesh-kare,होम लोन पहले चुकाएँ या निवेश करें: नियम क्या कहते हैं,finance,,होम लोन पहले चुकाएँ या निवेश करें,1642,10,False,4,6,0,0,0,0,4,0,,,False,False,150,53
 honing-rod-vs-strop,"Honing Rod vs Strop: Two Tools, Two Different Jobs",knives,,honing rod vs strop,1250,14,True,5,7,0,4,0,0,2,3,,,False,False,151,50
@@ -117,7 +122,7 @@ how-to-cook-pancakes-in-cast-iron,How to Cook Pancakes in Cast Iron Without Stic
 how-to-cook-steak-in-cast-iron,How to Cook Steak in Cast Iron (The Only Method You Need),cast-iron,,how to cook steak in cast iron,1132,14,True,5,8,0,2,0,0,2,3,,,True,True,151,57
 how-to-cut-an-onion,How to Cut an Onion Without Crying (And Cut It Right),knives,,how to cut an onion,1202,13,True,5,8,0,1,0,0,2,3,,,False,False,148,53
 how-to-deglaze-a-pan,How to Deglaze a Pan (And Turn the Stuck Bits Into Sauce),carbon-steel,,how to deglaze a pan,1089,12,True,5,6,0,0,0,0,2,3,,,False,False,159,57
-how-to-fix-a-loose-knife-handle,How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop),care-repair,,loose knife handle,825,8,True,3,6,0,0,0,0,1,5,,,False,False,140,62
+how-to-fix-a-loose-knife-handle,How to Fix a Loose Knife Handle (Before It Comes Off Mid-Chop),care-repair,,loose knife handle,824,8,True,3,6,0,0,0,0,1,5,,,False,False,140,62
 how-to-fix-a-rusty-cast-iron-pan,How to Fix a Rusty Cast Iron Pan Without Ruining It,cast-iron,,rusty cast iron pan,1131,10,True,5,7,0,1,0,0,2,3,,,True,True,141,51
 how-to-fix-a-warped-carbon-steel-pan,How to Fix a Warped Carbon Steel Pan (And When You Cannot),carbon-steel,,warped carbon steel pan,1599,8,True,5,6,0,0,0,0,3,5,,,False,True,133,58
 how-to-fix-a-warped-cutting-board,How to Fix a Warped Cutting Board Without Making It Worse,care-repair,,how to fix a warped cutting board,1301,8,True,5,7,2,0,0,0,1,5,,,False,True,144,57
@@ -146,13 +151,14 @@ how-to-tell-if-cast-iron-is-ruined,How to Tell If Cast Iron Is Ruined (And What 
 how-to-use-a-cast-iron-grill-pan,How to Use a Cast Iron Grill Pan Without Burning Food,cast-iron,,how to use a cast iron grill pan,1185,13,True,3,5,0,7,0,0,0,4,,,True,True,143,53
 how-to-use-a-honing-rod,How to Use a Honing Rod (And When It Will Not Help),knives,,how to use a honing rod,1214,12,True,5,6,0,1,0,0,2,3,,,False,False,144,51
 how-to-use-a-stainless-steel-pan,How to Use a Stainless Steel Pan So Food Stops Sticking,stainless-steel,,how to use a stainless steel pan,1120,13,True,3,5,0,3,0,0,0,4,,,True,True,155,55
+ibja-bhav-calendar-update-2027-01-02,सोने-चांदी का भाव: 2027 में किन दिन दर नहीं छपेगी,sone-chandi,,सोने-चांदी का भाव,1724,8,True,4,7,0,0,0,0,4,5,,,False,False,142,49
 induction-compatible-cookware,Induction Compatible Cookware: How to Check Any Pan,buying-guides,,induction compatible cookware,1397,14,True,5,5,0,0,0,0,2,3,,,False,False,136,51
 is-cast-iron-safe,"Is Cast Iron Safe? Iron, Rust, and Non-Stick Coatings",cast-iron,,is cast iron safe,1373,12,True,5,5,0,0,0,0,1,3,,,False,False,143,53
 jadau-gahne-me-patthar-ka-vajan,"जड़ाऊ गहने का वजन: पत्थर, मीनाकारी और सोने का हिसाब",sone-chandi,,जड़ाऊ गहने का वजन,1330,11,True,4,6,0,0,0,0,4,5,,,False,False,147,51
 jan-dhan-account-kaise-khole,"जन धन खाता कैसे खोलें: कागज, शर्त और गलतियाँ",yojana,,जन धन खाता,1187,12,True,3,7,0,0,0,0,3,5,,,False,False,146,44
 japanese-vs-western-knives,Japanese vs Western Knives: Which Suits Your Cooking?,knives,,japanese vs western knives,1253,12,True,5,5,0,0,0,0,2,3,,,False,False,141,53
 jeevan-pramaan-life-certificate-kaise-le,जीवन प्रमाण पत्र ऑनलाइन: पेंशन चालू रखने का तरीका,yojana,,जीवन प्रमाण पत्र,1503,12,True,3,6,0,0,0,0,3,5,,,False,False,151,49
-jeweller-bis-registration-jaanch,जौहरी का बीआईएस पंजीकरण: दुकान जाँचने का तरीका,sone-chandi,,जौहरी का बीआईएस पंजीकरण,1567,10,True,3,6,0,0,0,0,3,5,,,False,False,145,46
+jeweller-bis-registration-jaanch,जौहरी का बीआईएस पंजीकरण: दुकान जाँचने का तरीका,sone-chandi,,जौहरी का बीआईएस पंजीकरण,1568,10,True,3,6,0,0,0,0,3,5,,,False,False,145,46
 khoya-phone-ceir-se-block-kaise-kare,"खोया फोन ब्लॉक कैसे करें: CEIR फॉर्म, कागज और OTP की शर्त",tech,,खोया फोन ब्लॉक,1629,13,True,3,6,0,0,0,0,3,3,,,False,False,144,57
 kitchen-knife-set,Kitchen Knife Sets: What a Good One Contains and What It Does Not,buying-guides,,kitchen knife set,1280,13,True,5,7,0,7,0,0,2,3,,,False,False,159,65
 kitchen-knife-sharpener,Kitchen Knife Sharpener: Which Type Actually Works,buying-guides,,kitchen knife sharpener,1281,14,True,5,7,0,6,0,0,2,3,,,False,False,138,50
@@ -167,9 +173,11 @@ knife-skills-for-beginners,Knife Skills for Beginners: The Five Cuts That Matter
 knife-tip-repair,Broken Knife Tip Repair: Fix a Chipped or Snapped Tip,care-repair,,knife tip repair,1334,9,True,4,9,5,0,0,0,0,5,,,False,False,132,53
 making-charge-kam-kaise-kare,मेकिंग चार्ज कम कैसे करें: दुकान पर पूछने का तरीका,sone-chandi,,मेकिंग चार्ज कम कैसे करें,1349,12,True,3,6,0,0,0,0,3,5,,,False,False,134,50
 mgnrega-job-card-kaise-banaye,मनरेगा जॉब कार्ड कैसे बनवाएं: कागज और समय-सीमा,yojana,,मनरेगा जॉब कार्ड,1597,12,True,3,5,0,0,0,0,3,5,,,False,False,125,46
+mobile-number-port-kaise-kare,"मोबाइल नंबर पोर्ट कैसे करें: UPC, कागज और समय-सीमा",tech,,मोबाइल नंबर पोर्ट कैसे करें,1576,13,True,2,6,0,0,0,0,2,4,,,False,False,137,50
 mudra-loan-kaise-le,"मुद्रा लोन कैसे लें: श्रेणी, कागज और बैंक की शर्त",yojana,,मुद्रा लोन,1414,10,True,3,6,0,0,0,0,3,5,,,False,False,117,49
 muft-credit-report-kahan-se-le,मुफ्त क्रेडिट रिपोर्ट कहाँ से लें: साल में एक बार का अधिकार,finance,,मुफ्त क्रेडिट रिपोर्ट,1692,12,False,2,6,0,0,0,0,2,0,,,False,False,163,59
 naya-voter-id-kaise-banaye,नया वोटर आईडी कैसे बनवाएं: Form 6 का पूरा तरीका,yojana,,नया वोटर आईडी,1331,11,True,3,6,0,0,0,0,3,5,,,False,False,138,47
+naye-phone-mein-purana-data-kaise-le,नए फोन में पुराना डेटा कैसे लें: ट्रांसफर का पूरा क्रम,tech,,नए फोन में पुराना डेटा कैसे लें,1542,11,True,2,6,0,0,0,0,2,4,,,False,False,134,54
 ncs-par-rojgar-registration-kaise-kare,NCS रोजगार पंजीकरण: मुफ्त नौकरी की तैयारी,yojana,,ncs रोजगार पंजीकरण,1193,9,True,2,6,0,0,0,0,2,5,,,False,False,132,41
 neft-rtgs-imps-upi-mein-fark,"NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है",finance,,"NEFT, RTGS, IMPS और UPI में फर्क",2095,14,False,5,6,0,0,0,0,5,0,,,False,False,125,51
 nps-mein-kaun-kya-karta-hai,"NPS में कौन क्या करता है: POP, CRA, ट्रस्ट और एन्युइटी की भूमिका",finance,,NPS,993,12,False,2,6,0,0,0,0,2,0,,,False,False,165,64
@@ -177,6 +185,7 @@ nps-voting-niyam-update-2026-12-29,एनपीएस वोटिंग नी�
 nsp-scholarship-apply-kaise-kare,NSP स्कॉलरशिप कैसे अप्लाई करें: OTR से स्टेटस तक,yojana,,nsp स्कॉलरशिप कैसे अप्लाई करें,852,9,True,3,6,0,0,0,0,3,5,,,False,False,133,48
 pan-me-naam-ya-pata-kaise-sudhare,"PAN में सुधार: नाम, पता और जन्मतिथि ठीक कराना",yojana,,PAN में सुधार,1437,11,True,2,6,0,0,0,0,2,5,,,False,False,139,45
 personal-loan-ya-credit-card-kaun-sasta,पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता पड़ता है और क्यों,finance,,पर्सनल लोन या क्रेडिट कार्ड,1853,11,False,4,6,0,0,0,0,4,0,,,False,False,157,56
+phone-ka-backup-kaise-le,फोन का बैकअप कैसे लें: क्या सेव होता है और क्या नहीं,tech,,फोन का बैकअप कैसे लें,1670,12,True,2,6,0,0,0,0,2,4,,,False,False,127,52
 phone-ki-storage-kaise-khali-kare,"फोन की स्टोरेज कैसे खाली करें: स्मार्ट स्टोरेज, कैश और फाइलें",tech,,फोन की स्टोरेज कैसे खाली करें,1459,13,True,2,6,0,0,0,0,2,3,,,False,False,147,61
 phone-mein-malware-lakshan-aur-safai,"फोन में मैलवेयर: लक्षण, फर्जी ऐप की पहचान और सफाई की सीमा",tech,,फोन में मैलवेयर,1567,11,True,2,6,0,0,0,0,2,3,,,False,False,159,57
 pm-awas-yojana-status-kaise-dekhe,PMAY आवास स्टेटस कैसे देखें: आवेदन से भुगतान,yojana,,pmay आवास स्टेटस,1237,12,True,3,6,0,0,0,0,3,5,,,False,False,143,44
@@ -186,6 +195,7 @@ pm-kisan-status-check,PM किसान स्टेटस कैसे चे�
 pm-vbry-rozgar-yojana-update-2026-12-31,"पीएम विकसित भारत रोजगार योजना: 2 जनवरी को करीब 3,900 करोड़",yojana,,पीएम विकसित भारत रोजगार योजना,1556,6,True,2,6,0,0,0,0,2,5,,,False,False,163,58
 pmjjby-claim-kaise-kare,"PMJJBY क्लेम कैसे करें: कागज, बैंक और नामांकन",yojana,,PMJJBY क्लेम,1406,10,True,3,6,0,0,0,0,3,5,,,False,False,150,45
 pmsby-claim-kaise-kare,"PMSBY क्लेम कैसे करें: कागज, बैंक और 30 दिन",yojana,,pmsby क्लेम,1583,11,True,3,6,0,0,0,0,3,5,,,False,False,128,43
+purane-gahne-kharidna,"पुराने गहने खरीदना: बिल, HUID और जाँच का तरीका",sone-chandi,,पुराने गहने खरीदना,1475,11,True,4,6,0,0,0,0,4,4,,,False,False,134,46
 purane-sone-ke-badle-naya-gahna,पुराने सोने के बदले नया गहना: एक्सचेंज का पूरा हिसाब,sone-chandi,,पुराने सोने के बदले नया गहना,1332,12,True,3,6,0,0,0,0,3,5,,,False,False,143,52
 rashan-card-jankari-kahan-dekhe,"राशन कार्ड की जानकारी कहाँ देखें: राज्य पोर्टल, मेरा राशन और शिकायत",yojana,,राशन कार्ड की जानकारी,1062,10,False,3,6,0,0,0,0,3,0,,,False,False,146,67
 ration-card-me-naam-kaise-jode,राशन कार्ड में नया नाम कैसे जोड़ें: दस्तावेज और प्रक्रिया,yojana,,राशन कार्ड में नया नाम कैसे जोड़ें,974,9,True,3,5,0,0,0,0,3,5,,,False,False,126,57
@@ -198,13 +208,13 @@ santoku-vs-chef-knife,Santoku vs Chef's Knife: Which One Belongs in Your Kitchen
 santoku-vs-gyuto,Santoku vs Gyuto: Which Japanese Knife Belongs in a Home Kitchen,knives,,santoku vs gyuto,1383,14,True,5,6,0,5,0,0,2,3,,,False,False,165,64
 santoku-vs-nakiri,Santoku vs Nakiri: The Vegetable Knife Question,knives,,santoku vs nakiri,1259,14,True,5,6,0,4,0,0,2,3,,,False,False,155,47
 sgb-series-4-redemption-price-update-2027-01-01,"सॉवरेन गोल्ड बॉन्ड रिडेम्पशन: 12,354 रुपये प्रति ग्राम",sone-chandi,,सॉवरेन गोल्ड बॉन्ड रिडेम्पशन,1450,7,True,4,6,0,0,0,0,4,5,,,False,False,140,54
-shadi-ke-budget-mein-sona,"शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में",sone-chandi,,शादी के बजट में सोना,1314,10,True,4,6,0,0,0,0,4,4,,,False,False,138,47
+shadi-ke-budget-mein-sona,"शादी के बजट में सोना: वजन पहले, डिज़ाइन बाद में",sone-chandi,,शादी के बजट में सोना,1315,10,True,4,6,0,0,0,0,4,4,,,False,False,138,47
 shehar-me-sone-ka-bhav,शहर में सोने का भाव: एक ही दिन तीन रेट क्यों,sone-chandi,,शहर में सोने का भाव,1262,11,True,4,6,0,0,0,0,4,5,,,False,False,146,44
 sona-chandi-anupat-hisaab,सोने और चांदी का अनुपात: एक ग्राम सोने में कितनी चांदी,sone-chandi,,सोने और चांदी का अनुपात,1670,13,True,4,8,0,0,0,0,4,5,,,False,False,130,54
-sona-shuddhata-janch-machine-bis-update-2026-12-31,सोने की शुद्धता जांचने वाली मशीन: BIS ने क्या साफ किया,sone-chandi,,सोने की शुद्धता जांचने वाली मशीन,1591,6,True,4,6,0,0,0,0,4,5,,,False,False,151,54
-sone-chandi-bhav-update-2026-12-26,सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव,sone-chandi,,सोने-चांदी के भाव,1500,8,True,3,6,0,0,0,0,3,4,,,False,False,144,54
-sone-chandi-bhav-update-2026-12-30,सोने-चांदी का भाव 30 दिसंबर: एक दिन में बड़ी गिरावट,sone-chandi,,सोने-चांदी का भाव,1574,7,True,3,7,0,0,0,0,3,5,,,False,False,157,51
-sone-girvi-rakhne-se-pehle-kya-janche,सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट,sone-chandi,,सोने के गहने गिरवी रखने से पहले क्या जाँचें,785,9,True,3,6,0,0,0,0,3,5,,,False,False,134,58
+sona-shuddhata-janch-machine-bis-update-2026-12-31,सोने की शुद्धता जांचने वाली मशीन: BIS ने क्या साफ किया,sone-chandi,,सोने की शुद्धता जांचने वाली मशीन,1589,6,True,4,6,0,0,0,0,4,5,,,False,False,151,54
+sone-chandi-bhav-update-2026-12-26,सोने-चांदी के भाव में दो दिन की उछाल: 24 दिसंबर का भाव,sone-chandi,,सोने-चांदी के भाव,1498,8,True,3,6,0,0,0,0,3,4,,,False,False,144,54
+sone-chandi-bhav-update-2026-12-30,सोने-चांदी का भाव 30 दिसंबर: एक दिन में बड़ी गिरावट,sone-chandi,,सोने-चांदी का भाव,1573,7,True,3,7,0,0,0,0,3,5,,,False,False,157,51
+sone-girvi-rakhne-se-pehle-kya-janche,सोने के गहने गिरवी रखने से पहले क्या जाँचें: पूरा चेकलिस्ट,sone-chandi,,सोने के गहने गिरवी रखने से पहले क्या जाँचें,784,9,True,3,6,0,0,0,0,3,5,,,False,False,134,58
 sone-ka-bhav-kaise-tay-hota-hai,सोने का भाव कैसे तय होता है: 10 ग्राम की कीमत का पूरा हिसाब,sone-chandi,,सोने का भाव कैसे तय होता है,960,11,True,3,6,0,0,0,0,3,5,,,False,False,132,59
 sone-ka-sikka-ya-gahna,सोने का सिक्का या गहना: किसमें पैसा कम डूबता है,sone-chandi,,सोने का सिक्का या गहना,1258,10,True,3,6,0,0,0,0,3,4,,,False,False,123,47
 sone-ko-nakad-bechna-niyam,सोना बेचने के नियम: नकद में बेचने से पहले की जाँच,sone-chandi,,सोना बेचने के नियम,1796,13,True,4,5,4,0,0,0,4,5,,,False,False,141,49
@@ -215,6 +225,7 @@ stainless-steel-pan-rust,Why Is My Stainless Steel Pan Rusting? Spots and Pits E
 stainless-steel-vs-carbon-steel-pan,Stainless Steel vs Carbon Steel Pans: Which Should You Buy?,buying-guides,,stainless steel vs carbon steel pan,1279,11,True,5,5,0,0,0,0,2,3,,,False,False,158,59
 sticky-cast-iron-residue,Sticky Cast Iron: Why It Happens and How to Fix It,cast-iron,,sticky cast iron residue,1266,12,True,4,6,0,0,0,0,1,3,,,True,True,155,50
 sukanya-samriddhi-account-kaise-khole,"सुकन्या समृद्धि खाता कैसे खोलें: कागज, जमा और नियम",yojana,,सुकन्या समृद्धि खाता,1622,10,True,3,6,0,0,0,0,3,5,,,False,True,149,50
+third-party-motor-bima-update-2027-01-02,थर्ड पार्टी मोटर बीमा: चालान से घटेगा या बढ़ेगा प्रीमियम,yojana,,थर्ड पार्टी मोटर बीमा,1508,7,True,3,6,0,0,0,0,3,5,,,False,False,136,56
 three-ply-vs-five-ply,3-Ply vs 5-Ply Stainless: Does More Ply Actually Cook Better?,stainless-steel,,3 ply vs 5 ply stainless steel,1223,10,True,7,8,7,0,0,0,4,5,,,True,True,163,61
 udid-divyang-card-kaise-banaye,UDID कार्ड कैसे बनवाएं: आवेदन से स्पीड पोस्ट तक,yojana,,udid कार्ड,1640,11,True,3,6,0,0,0,0,3,5,,,False,False,138,47
 udyam-registration-kaise-kare,"उद्यम पंजीकरण कैसे करें: मुफ्त, बिना एजेंट",yojana,,उद्यम पंजीकरण,1187,9,True,3,6,0,0,0,0,3,5,,,False,False,137,42
