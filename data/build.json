@@ -1,7 +1,7 @@
 {
-  "builtAt": "2027-01-02T12:47:45.062Z",
+  "builtAt": "2027-01-02T13:44:45.457Z",
   "siteUrl": "https://rajwinderairdrops.github.io",
-  "publishedPosts": 245,
+  "publishedPosts": 248,
   "pages": 7,
   "categories": [
     {
@@ -57,10 +57,10 @@
     {
       "slug": "finance",
       "name": "पैसा",
-      "count": 14
+      "count": 17
     }
   ],
-  "tags": 247,
+  "tags": 250,
   "warnings": [],
   "posts": [
     {
@@ -100,6 +100,16 @@
       "updated": "2027-01-02",
       "words": 1537,
       "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "term-bima-aur-endowment-mein-fark",
+      "title": "टर्म बीमा और एंडोमेंट में फर्क: पॉलिसी में क्या तय होता है",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1526,
+      "category": "finance",
       "hasImage": true,
       "hasSources": true
     },
@@ -164,12 +174,32 @@
       "hasSources": true
     },
     {
+      "slug": "loan-transfer-se-pehle-ki-janch",
+      "title": "लोन ट्रांसफर करने से पहले की जाँच: बैंक के 21 दिन और KFS का हिसाब",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1708,
+      "category": "finance",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
       "slug": "ibja-bhav-calendar-update-2027-01-02",
       "title": "सोने-चांदी का भाव: 2027 में किन दिन दर नहीं छपेगी",
       "published": "2027-01-02",
       "updated": "2027-01-02",
       "words": 1730,
       "category": "sone-chandi",
+      "hasImage": true,
+      "hasSources": true
+    },
+    {
+      "slug": "health-insurance-claim-kaise-kare",
+      "title": "हेल्थ इंश्योरेंस का क्लेम कैसे करें: कैशलेस, कागज और समय-सीमा",
+      "published": "2027-01-02",
+      "updated": "2027-01-02",
+      "words": 1589,
+      "category": "finance",
       "hasImage": true,
       "hasSources": true
     },
@@ -358,7 +388,7 @@
       "title": "होम लोन पहले चुकाएँ या निवेश करें: नियम क्या कहते हैं",
       "published": "2027-01-01",
       "updated": "2027-01-01",
-      "words": 1648,
+      "words": 1652,
       "category": "finance",
       "hasImage": true,
       "hasSources": true
@@ -578,7 +608,7 @@
       "title": "NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है",
       "published": "2026-12-30",
       "updated": "2026-12-30",
-      "words": 2101,
+      "words": 2105,
       "category": "finance",
       "hasImage": true,
       "hasSources": true

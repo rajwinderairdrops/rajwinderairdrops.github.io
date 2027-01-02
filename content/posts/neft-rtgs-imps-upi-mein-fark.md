@@ -158,7 +158,7 @@ RBI के अपने हेल्प डेस्क भी हैं। NEFT
 ## और पढ़ें
 
 - [UPI की सीमा और शुल्क: कौन तय करता है, कहाँ छपा है](/upi-ki-seema-aur-shulk/)
+- [लोन ट्रांसफर करने से पहले की जाँच: बैंक के 21 दिन और KFS का हिसाब](/loan-transfer-se-pehle-ki-janch/)
 - [क्रेडिट स्कोर कैसे सुधरता है: रिपोर्ट, सुधार और समय-सीमा](/credit-score-kaise-sudharta-hai/)
-- [पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता पड़ता है और क्यों](/personal-loan-ya-credit-card-kaun-sasta/)
 <!-- interlink:end -->
 
