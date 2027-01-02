@@ -128,8 +128,8 @@ SEBI का जोखिम का पैमाना भी वहीं सम
 <!-- interlink:start -->
 ## और पढ़ें
 
+- [लोन ट्रांसफर करने से पहले की जाँच: बैंक के 21 दिन और KFS का हिसाब](/loan-transfer-se-pehle-ki-janch/)
 - [बैंक से शिकायत कहाँ करें: बैंक, RBI और ऑम्बुड्समैन का सही क्रम](/bank-se-shikayat-kahan-kare/)
 - [FD समय से पहले तोड़ने पर क्या कटता है: ब्याज, जुर्माना और नियम](/fd-samay-se-pehle-todne-par-kya-katta-hai/)
-- [पर्सनल लोन या क्रेडिट कार्ड: कौन सस्ता पड़ता है और क्यों](/personal-loan-ya-credit-card-kaun-sasta/)
 <!-- interlink:end -->
 

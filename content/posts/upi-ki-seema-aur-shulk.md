@@ -166,7 +166,7 @@ UPI Lite पन्ने की सबसे जरूरी बात सीम
 ## और पढ़ें
 
 - [NEFT, RTGS, IMPS और UPI में फर्क: कौन किस काम का है](/neft-rtgs-imps-upi-mein-fark/)
+- [लोन ट्रांसफर करने से पहले की जाँच: बैंक के 21 दिन और KFS का हिसाब](/loan-transfer-se-pehle-ki-janch/)
 - [EMI का गणित: किस्त का कितना हिस्सा ब्याज है और क्यों](/emi-ka-ganit-byaj-kahan-jata-hai/)
-- [बचत खाते का ब्याज कैसे तय होता है: RBI के नियम और बैंक की दर](/bachat-khate-ka-byaj-kaise-tay-hota-hai/)
 <!-- interlink:end -->
 
